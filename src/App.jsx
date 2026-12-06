@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import { AuthProvider } from "./context/AuthContext";
 import { SiteDataProvider } from "./context/SiteDataContext";
@@ -62,6 +63,7 @@ export default function App() {
       <SiteDataProvider>
         <Router>
           <ScrollToTop />
+          <SpeedInsights />
           <Routes>
             {/* ── Public pages ── */}
             <Route
