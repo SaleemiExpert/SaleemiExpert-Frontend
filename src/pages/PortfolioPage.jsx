@@ -2,12 +2,18 @@ import { useState } from "react";
 import { useSiteData } from "../context/SiteDataContext";
 import { Link } from "react-router-dom";
 import { PortfolioGrid } from "../components/PortfolioGrid";
+import { usePageMeta } from "../hooks/usePageMeta";
 import { AnimatedCounter } from "../components/AnimatedCounter";
 
 const CATEGORIES = ["All", "E-commerce", "Automation", "Web Development"];
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
 export const PortfolioPage = () => {
+  usePageMeta({
+    title: "Portfolio — Ecommerce Projects | SaleemiExpert",
+    description:
+      "See recent Shopify & WooCommerce work: bulk uploads, CSV imports, store setups and automation projects by SaleemiExpert.",
+  });
   const { portfolio, stats } = useSiteData();
   const loading = false;
   const [activeCategory, setActiveCategory] = useState("All");

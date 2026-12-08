@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { useSiteData } from "../context/SiteDataContext";
+import { usePageMeta } from "../hooks/usePageMeta";
 import { SectionHeader } from "../components/SectionHeader";
 
 
@@ -14,6 +15,11 @@ const steps = [
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
 export const ServicesPage = () => {
+  usePageMeta({
+    title: "Shopify CSV Import & Bulk Upload Services | SaleemiExpert",
+    description:
+      "Shopify & WooCommerce bulk product upload, CSV import, variants, images & data entry — done fast and accurately by an expert.",
+  });
   const { services } = useSiteData();
   const loading = false;
 

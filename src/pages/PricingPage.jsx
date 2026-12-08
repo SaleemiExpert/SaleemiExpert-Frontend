@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { useSiteData } from "../context/SiteDataContext";
+import { usePageMeta } from "../hooks/usePageMeta";
 import { getFaqs } from "../services/api.js";
 
 const DEFAULT_FAQS = [
@@ -279,6 +280,11 @@ const PricingCard = ({ pkg }) => (
 );
 
 export const PricingPage = () => {
+  usePageMeta({
+    title: "Pricing — Product Upload & Store Services | SaleemiExpert",
+    description:
+      "Simple, transparent pricing for Shopify & WooCommerce product uploads, CSV imports and store services. Get a free quote today.",
+  });
   const { pricing: PRICING_PACKAGES } = useSiteData();
   const [displayFaqs, setDisplayFaqs] = useState(DEFAULT_FAQS);
 

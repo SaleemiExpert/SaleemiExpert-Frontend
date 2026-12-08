@@ -1,6 +1,7 @@
 import { memo } from "react";
 import { Link } from "react-router-dom";
 import { useSiteData } from "../context/SiteDataContext";
+import { usePageMeta } from "../hooks/usePageMeta";
 import { SocialIcon } from "../components/SocialIcon";
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
@@ -137,6 +138,11 @@ const TimelineItem = memo(({ item, isLast }) => (
 ));
 
 export const AboutPage = () => {
+  usePageMeta({
+    title: "About Haroon Saleemi — Ecommerce Product Upload Expert",
+    description:
+      "Haroon Saleemi (SaleemiExpert) — Shopify & WooCommerce product upload specialist helping stores list products fast and accurately since 2019.",
+  });
   const { owner, skills, timeline, certs, socialLinks, loading, error } =
     useSiteData();
 

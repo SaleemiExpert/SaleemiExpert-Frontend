@@ -6,6 +6,7 @@ import { PortfolioCard } from "../components/PortfolioGrid";
 import { TestimonialsGrid } from "../components/TestimonialsGrid";
 import { ContactForm } from "../components/ContactForm";
 import { useSiteData } from "../context/SiteDataContext";
+import { usePageMeta } from "../hooks/usePageMeta";
 
 const S = {
   section: (bg) => ({
@@ -30,6 +31,11 @@ const S = {
 };
 
 export const HomePage = () => {
+  usePageMeta({
+    title: "Shopify & WooCommerce Product Upload | SaleemiExpert",
+    description:
+      "Bulk product uploads, CSV import & store setup for Shopify and WooCommerce. Fast, accurate, affordable — get a free quote within 24 hours.",
+  });
   const { services, portfolio, testimonials } = useSiteData();
 
   return (

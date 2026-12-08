@@ -2,6 +2,7 @@ import { ContactForm } from "../components/ContactForm";
 import { TestimonialsGrid } from "../components/TestimonialsGrid";
 import { SectionHeader } from "../components/SectionHeader";
 import { useSiteData } from "../context/SiteDataContext";
+import { usePageMeta } from "../hooks/usePageMeta";
 
 const faqs = [
   {
@@ -29,6 +30,11 @@ const faqs = [
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
 export const ContactPage = () => {
+  usePageMeta({
+    title: "Contact SaleemiExpert — Get a Free Quote",
+    description:
+      "Tell us about your store and products — get a free quote for Shopify & WooCommerce uploads within 24 hours. WhatsApp available.",
+  });
   // ← all contact info comes from database via context
   const { testimonials, owner } = useSiteData();
 
