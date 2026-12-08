@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 
 import { AuthProvider } from "./context/AuthContext";
 import { SiteDataProvider } from "./context/SiteDataContext";
@@ -18,6 +18,7 @@ import { PortfolioPage } from "./pages/PortfolioPage";
 import { PortfolioDetailPage } from "./pages/PortfolioDetailPage";
 import { PricingPage } from "./pages/PricingPage";
 import { ContactPage } from "./pages/ContactPage";
+import { FaqsPage } from "./pages/FaqsPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { LeaveReviewPage } from "./pages/LeaveReviewPage";
 
@@ -117,6 +118,17 @@ export default function App() {
               element={
                 <PublicLayout>
                   <ContactPage />
+                </PublicLayout>
+              }
+            />
+            {/* NEW 2026-12-09 — /faqs route was missing: FaqsPage.jsx existed
+                and sitemap.xml listed /faqs, but no route rendered it, so
+                /faqs fell through to the 404 page. */}
+            <Route
+              path="/faqs"
+              element={
+                <PublicLayout>
+                  <FaqsPage />
                 </PublicLayout>
               }
             />
@@ -240,6 +252,16 @@ export default function App() {
                   <TeamPage />{" "}
                 </AdminPage>
               }
+            />
+
+            {/* ── Redirects for moved old URLs (Soft 404 fix, 2026-12-09) ──
+                These run before the catch-all below. The matching 301s are
+                also in vercel.json so Google sees them at HTTP level. */}
+            <Route path="/home" element={<Navigate to="/" replace />} />
+            <Route path="/about/faqs" element={<Navigate to="/faqs" replace />} />
+            <Route
+              path="/services/seo-optimization"
+              element={<Navigate to="/services" replace />}
             />
 
             {/* ── 404 ── */}

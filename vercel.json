@@ -1,12 +1,120 @@
 {
-  "rewrites": [
-    {
-      "source": "/api/:path*",
-      "destination": "https://saleemi-backend-ecru.vercel.app/api/:path*"
-    },
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
-  ]
+    "redirects": [
+        {
+            "destination": "/",
+            "permanent": true,
+            "source": "/home"
+        },
+        {
+            "destination": "/",
+            "permanent": true,
+            "source": "/home/"
+        },
+        {
+            "destination": "/faqs",
+            "permanent": true,
+            "source": "/about/faqs"
+        },
+        {
+            "destination": "/faqs",
+            "permanent": true,
+            "source": "/about/faqs/"
+        },
+        {
+            "destination": "/services",
+            "permanent": true,
+            "source": "/services/seo-optimization"
+        },
+        {
+            "destination": "/services",
+            "permanent": true,
+            "source": "/services/seo-optimization/"
+        }
+    ],
+    "rewrites": [
+        {
+            "destination": "https://saleemi-backend-ecru.vercel.app/api/:path*",
+            "source": "/api/:path*"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/about"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/about/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/services"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/services/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/portfolio"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/portfolio/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/portfolio/:id"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/portfolio/:id/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/pricing"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/pricing/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/contact"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/contact/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/faqs"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/faqs/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/leave-review"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/leave-review/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/admin"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/admin/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/admin/:path*"
+        }
+    ]
 }
