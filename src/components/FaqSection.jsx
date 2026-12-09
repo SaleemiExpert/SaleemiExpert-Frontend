@@ -16,7 +16,7 @@ import { SectionHeader } from "./SectionHeader";
 // If the database has no FAQs, the page says so instead of
 // inventing questions.
 export const FaqSection = () => {
-  const { faqs } = useSiteData();
+  const { faqs, loading } = useSiteData();
   const [openIndex, setOpenIndex] = useState(0);
 
   const items = Array.isArray(faqs) ? faqs : [];
@@ -39,7 +39,11 @@ export const FaqSection = () => {
       >
         <SectionHeader eyebrow="FAQs" title="Frequently Asked Questions" />
 
-        {items.length === 0 ? (
+        {loading ? (
+          <p style={{ color: "#9ca3af", textAlign: "center" }}>
+            Loading FAQs…
+          </p>
+        ) : items.length === 0 ? (
           <p style={{ color: "#9ca3af", textAlign: "center" }}>
             No FAQs have been published yet — please check back soon.
           </p>
