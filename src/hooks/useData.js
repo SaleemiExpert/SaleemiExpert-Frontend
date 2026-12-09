@@ -43,7 +43,7 @@ export const useFetch = (fetcher, deps = []) => {
 /**
  * Contact form hook — handles state, validation, and submission.
  */
-export const useContactForm = (submitFn) => {
+export const useContactForm = (submitFn, captchaToken = "") => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -63,6 +63,7 @@ export const useContactForm = (submitFn) => {
       return "A valid email is required.";
     if (!formData.subject.trim()) return "Subject is required.";
     if (!formData.message.trim()) return "Message is required.";
+    if (!captchaToken) return "Please complete the CAPTCHA check.";
     return null;
   };
 
@@ -77,7 +78,9 @@ export const useContactForm = (submitFn) => {
     setStatus("loading");
     setErrorMsg("");
     try {
-      await submitFn(formData);
+      // The Turnstile token goes with the form data — the backend
+      // verifies it with Cloudflare before saving or emailing.
+      await submitFn({ ...formData, turnstileToken: captchaToken });
       setStatus("success");
       setFormData({ name: "", email: "", subject: "", message: "" });
     } catch (err) {
