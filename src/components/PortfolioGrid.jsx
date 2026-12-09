@@ -3,13 +3,17 @@ import { Link } from "react-router-dom";
 // Public card mirrors the admin card layout: content starts at the top,
 // no header panel and no empty space above it.
 export const PortfolioCard = ({ item }) => (
-  <Link to={`/portfolio/${item._id}`} style={{ textDecoration: "none" }}>
+  <Link
+    to={`/portfolio/${item._id}`}
+    style={{ textDecoration: "none", display: "block", height: "100%" }}
+  >
     <div
       style={{
         position: "relative",
         display: "flex",
         flexDirection: "column",
         justifyContent: "flex-start",
+        height: "100%",
         padding: "clamp(1.25rem, 2vw, 2rem)",
         overflow: "hidden",
         borderRadius: "1.5rem",
