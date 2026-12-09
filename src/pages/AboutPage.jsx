@@ -494,7 +494,7 @@ export const AboutPage = () => {
 
       {/* ── Skills ─────────────────────────────────────────── */}
       {skills.length > 0 && (
-        <section style={{ ...section(), padding: "6rem 0 2rem" }}>
+        <section style={{ ...section(), padding: "6rem 0 0" }}>
           <div style={inner}>
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
@@ -563,7 +563,7 @@ export const AboutPage = () => {
 
       {/* ── Timeline ───────────────────────────────────────── */}
       {timeline.length > 0 && (
-        <section style={{ ...section("#070b1d"), padding: "2rem 0 6rem" }}>
+        <section style={{ ...section("#070b1d"), padding: "0 0 6rem" }}>
           <div style={inner}>
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
