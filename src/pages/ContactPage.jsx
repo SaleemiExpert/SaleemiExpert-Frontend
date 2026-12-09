@@ -30,13 +30,19 @@ const faqs = [
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
 export const ContactPage = () => {
-  usePageMeta({
-    title: "Contact SaleemiExpert — Get a Free Quote",
-    description:
-      "Tell us about your store and products — get a free quote for Shopify & WooCommerce uploads within 1 hour. WhatsApp available.",
-  });
   // ← all contact info comes from database via context
   const { testimonials, owner } = useSiteData();
+  // Response time is editable in Admin → About → Profile Info.
+  // Stored as just the duration ("1 hour"); strip a leading "Within"
+  // in case it was ever typed with one.
+  const responseTime =
+    (owner.responseTime || "1 hour").replace(/^within\s+/i, "").trim() ||
+    "1 hour";
+
+  usePageMeta({
+    title: "Contact SaleemiExpert — Get a Free Quote",
+    description: `Tell us about your store and products — get a free quote for Shopify & WooCommerce uploads within ${responseTime}. WhatsApp available.`,
+  });
 
   const whatsappNumber = (owner.whatsapp || "").replace(/\D/g, "");
 
@@ -60,7 +66,7 @@ export const ContactPage = () => {
       value: owner.location,
       href: null,
     },
-    { icon: "⏰", label: "Response", value: "Within 1 hour", href: null },
+    { icon: "⏰", label: "Response", value: `Within ${responseTime}`, href: null },
   ].filter(Boolean);
 
   return (
@@ -136,7 +142,7 @@ export const ContactPage = () => {
                   fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)",
                 }}
               >
-                Fill out the form and I'll get back to you within 1 hour.
+                Fill out the form and I'll get back to you within {responseTime}.
               </p>
 
               {/* Contact info cards — built from database */}
@@ -251,7 +257,7 @@ export const ContactPage = () => {
                 >
                   Usually responds within{" "}
                   <span style={{ color: "#22d3ee", fontWeight: 600 }}>
-                    1 hour
+                    {responseTime}
                   </span>
                 </span>
               </div>

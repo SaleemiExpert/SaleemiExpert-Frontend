@@ -240,12 +240,14 @@ export const AboutAdminPage = () => {
             ["email", "Email Address"],
             ["whatsapp", "WhatsApp (+92...)"],
             ["location", "Location"],
-          ].map(([name, label]) => (
+            ["responseTime", "Response Time", "e.g. 1 hour"],
+          ].map(([name, label, ph]) => (
             <div key={name}>
               <label style={labelStyle}>{label}</label>
               <input
                 name={name}
                 value={profile[name] || ""}
+                placeholder={ph || ""}
                 onChange={handleProfile}
                 style={inputStyle}
                 onFocus={focus()}
@@ -254,6 +256,12 @@ export const AboutAdminPage = () => {
             </div>
           ))}
         </div>
+        <p
+          style={{ color: "#6b7280", fontSize: "0.75rem", marginTop: "-5px", marginBottom: "1rem" }}
+        >
+          Response Time shows on the Contact page (Response card + badge).
+          Just type the duration, e.g. 1 hour — no need to write "Within".
+        </p>
 
         {/* CV URL */}
         <div style={{ marginBottom: "1rem" }}>
