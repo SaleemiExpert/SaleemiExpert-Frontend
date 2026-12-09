@@ -228,7 +228,7 @@ export const MessagesPage = () => {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: selected ? "1fr 1fr" : "1fr",
+            gridTemplateColumns: "1fr",
             gap: "1.5rem",
           }}
         >
@@ -267,6 +267,7 @@ export const MessagesPage = () => {
                   padding: "1.25rem",
                   borderRadius: "14px",
                   cursor: "pointer",
+                  minWidth: 0,
                   backgroundColor:
                     selected?._id === msg._id
                       ? "rgba(34,211,238,0.08)"
@@ -358,6 +359,24 @@ export const MessagesPage = () => {
                     >
                       {msg.status}
                     </span>
+                    <button
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handleDelete(msg._id);
+                      }}
+                      style={{
+                        padding: "3px 10px",
+                        borderRadius: "9999px",
+                        fontSize: "0.7rem",
+                        fontWeight: 600,
+                        cursor: "pointer",
+                        color: "#f87171",
+                        backgroundColor: "rgba(239,68,68,0.1)",
+                        border: "1px solid rgba(239,68,68,0.2)",
+                      }}
+                    >
+                      🗑 Delete
+                    </button>
                     {msg.assignedToName && isSuperAdmin && (
                       <span
                         style={{
@@ -380,6 +399,7 @@ export const MessagesPage = () => {
                     fontWeight: 600,
                     fontSize: "0.875rem",
                     marginBottom: "4px",
+                    overflowWrap: "anywhere",
                   }}
                 >
                   {msg.subject}
@@ -408,20 +428,34 @@ export const MessagesPage = () => {
             ))}
           </div>
 
-          {/* Message detail */}
+          {/* Message detail — modal overlay, always on screen */}
           {selected && (
             <div
+              onClick={() => setSelected(null)}
+              style={{
+                position: "fixed",
+                inset: 0,
+                backgroundColor: "rgba(0,0,0,0.7)",
+                display: "flex",
+                alignItems: "flex-start",
+                justifyContent: "center",
+                padding: "2rem 1rem",
+                zIndex: 100,
+                overflowY: "auto",
+              }}
+            >
+            <div
+              onClick={(e) => e.stopPropagation()}
               style={{
                 display: "flex",
                 flexDirection: "column",
                 gap: "1.25rem",
                 padding: "1.5rem",
                 borderRadius: "16px",
-                backgroundColor: "rgba(255,255,255,0.04)",
+                backgroundColor: "#111827",
                 border: "1px solid rgba(255,255,255,0.08)",
-                height: "fit-content",
-                position: "sticky",
-                top: "1rem",
+                width: "100%",
+                maxWidth: "640px",
               }}
             >
               <div
@@ -436,6 +470,7 @@ export const MessagesPage = () => {
                     color: "#ffffff",
                     fontWeight: 700,
                     fontSize: "1rem",
+                    overflowWrap: "anywhere",
                   }}
                 >
                   {selected.subject}
@@ -487,7 +522,13 @@ export const MessagesPage = () => {
                 >
                   📩 Original Message
                 </p>
-                <p style={{ color: "#d1d5db", lineHeight: 1.7 }}>
+                <p
+                  style={{
+                    color: "#d1d5db",
+                    lineHeight: 1.7,
+                    overflowWrap: "anywhere",
+                  }}
+                >
                   {selected.message}
                 </p>
               </div>
@@ -557,6 +598,7 @@ export const MessagesPage = () => {
                             fontSize: "0.875rem",
                             lineHeight: 1.7,
                             whiteSpace: "pre-wrap",
+                            overflowWrap: "anywhere",
                           }}
                         >
                           {r.text}
@@ -752,6 +794,7 @@ export const MessagesPage = () => {
                   {sending ? "Sending..." : "Send Reply ✉️"}
                 </button>
               </div>
+            </div>
             </div>
           )}
         </div>
