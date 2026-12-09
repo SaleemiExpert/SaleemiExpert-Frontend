@@ -66,8 +66,8 @@ const ExperienceCard = memo(({ item }) => (
     style={{
       backgroundColor: "rgba(255,255,255,0.04)",
       border: "1px solid rgba(255,255,255,0.08)",
-      borderRadius: "16px",
-      padding: "clamp(1.25rem, 2vw, 2rem)",
+      borderRadius: "1.5rem",
+      padding: "clamp(1.5rem, 2vw, 2.5rem)",
       display: "flex",
       flexDirection: "column",
       overflowWrap: "anywhere",
@@ -563,7 +563,7 @@ export const AboutPage = () => {
 
       {/* ── Timeline ───────────────────────────────────────── */}
       {timeline.length > 0 && (
-        <section style={section("#070b1d")}>
+        <section style={{ ...section("#070b1d"), padding: "3rem 0 6rem" }}>
           <div style={inner}>
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
@@ -589,11 +589,9 @@ export const AboutPage = () => {
             </div>
             <div
               style={{
-                maxWidth: "1100px",
-                margin: "0 auto",
                 display: "grid",
                 gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
-                gap: "1.5rem",
+                gap: "2rem",
               }}
             >
               {timeline.map((item, i) => (
