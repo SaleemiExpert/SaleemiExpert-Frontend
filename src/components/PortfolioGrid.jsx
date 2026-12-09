@@ -25,7 +25,7 @@ export const PortfolioCard = ({ item }) => {
         overflow: "hidden",
         borderRadius: "1.5rem",
         border: "1px solid rgba(255,255,255,0.1)",
-        height: "clamp(18rem, 20vw, 26rem)",
+        minHeight: "clamp(18rem, 20vw, 26rem)",
         background:
           "linear-gradient(135deg, rgba(6,182,212,0.22), rgba(99,102,241,0.1))",
         transition: "transform 0.3s, border-color 0.3s",
