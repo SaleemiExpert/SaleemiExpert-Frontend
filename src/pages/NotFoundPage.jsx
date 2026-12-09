@@ -1,6 +1,10 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
 
+// Retrigger 2026-12-09: the soft-404 fix commit 48f487e6 never went live on
+// Vercel (live bundle was still the older build), so this no-op commit
+// re-triggers the Vercel deployment. No behaviour change in this file.
+
 // 404 page — same look as before. NEW 2026-12-09 (Soft 404 fix):
 // the page now tells Google not to index it. Before this, a dead URL
 // rendered this page with a normal title and a canonical tag inherited
