@@ -71,7 +71,7 @@ export const ContactForm = () => {
         <Turnstile
           ref={turnstileRef}
           siteKey={siteKey}
-          onVerify={setCaptchaToken}
+          onSuccess={setCaptchaToken}
           onExpire={() => setCaptchaToken("")}
           onError={() => setCaptchaToken("")}
           theme="dark"
