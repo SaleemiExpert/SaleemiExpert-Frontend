@@ -48,38 +48,59 @@ export const PortfolioCard = ({ item }) => {
             "linear-gradient(to top, rgba(0,0,0,0.88) 40%, rgba(0,0,0,0.15) 100%)",
         }}
       />
-      {/* Headline stat fills the top visual area (was empty gradient).
-          In normal flow above the text block, so it can never overlap it. */}
+      {/* Header panel: designed gradient + dot texture with the headline
+          stat left-aligned and a growth mark on the right, so short stats
+          never float in empty space. */}
       <div
         style={{
           position: "relative",
           zIndex: 1,
-          textAlign: "center",
-          padding: "0 1rem",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          gap: "1rem",
+          padding: "1rem 1.25rem",
+          borderRadius: "1rem",
+          border: "1px solid rgba(255,255,255,0.15)",
+          background:
+            "linear-gradient(135deg, rgba(6,182,212,0.45), rgba(99,102,241,0.45)), radial-gradient(rgba(255,255,255,0.20) 1px, transparent 1px)",
+          backgroundSize: "auto, 16px 16px",
         }}
       >
-        <div
-          style={{
-            color: "#ffffff",
-            fontSize: "clamp(1.8rem, 3vw, 3rem)",
-            fontWeight: 900,
-            lineHeight: 1,
-            letterSpacing: "-0.02em",
-          }}
-        >
-          {stat.value}
+        <div>
+          <div
+            style={{
+              color: "#ffffff",
+              fontSize: "clamp(1.5rem, 2.2vw, 2rem)",
+              fontWeight: 900,
+              lineHeight: 1,
+              letterSpacing: "-0.02em",
+            }}
+          >
+            {stat.value}
+          </div>
+          <div
+            style={{
+              color: "#a5f3fc",
+              fontSize: "clamp(0.65rem, 0.9vw, 0.8rem)",
+              fontWeight: 700,
+              textTransform: "uppercase",
+              letterSpacing: "2px",
+              marginTop: "0.35rem",
+            }}
+          >
+            {stat.label}
+          </div>
         </div>
         <div
           style={{
-            color: "#22d3ee",
-            fontSize: "clamp(0.65rem, 0.9vw, 0.85rem)",
+            color: "rgba(255,255,255,0.45)",
+            fontSize: "clamp(2rem, 3vw, 2.75rem)",
             fontWeight: 700,
-            textTransform: "uppercase",
-            letterSpacing: "2px",
-            marginTop: "0.5rem",
+            lineHeight: 1,
           }}
         >
-          {stat.label}
+          ↗
         </div>
       </div>
       <div style={{ position: "relative", zIndex: 1 }}>
