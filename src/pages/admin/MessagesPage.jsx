@@ -27,6 +27,7 @@ export const MessagesPage = () => {
   const [isFiltered, setIsFiltered] = useState(false);
   const [team, setTeam] = useState([]);
   const [assigning, setAssigning] = useState(false);
+  const [selectedIds, setSelectedIds] = useState(new Set());
 
   useEffect(() => {
     loadMessages();
@@ -51,6 +52,7 @@ export const MessagesPage = () => {
       setMessages(data.data || []);
       setUnreadCount(data.unreadCount || 0);
       setIsFiltered(data.isFiltered || false);
+      setSelectedIds(new Set());
     } catch (err) {
       console.error(err);
     } finally {
@@ -116,8 +118,58 @@ export const MessagesPage = () => {
     if (!window.confirm("Delete this message?")) return;
     try {
       await deleteMessage(id);
-      setMessages((prev) => prev.filter((m) => m._id !== id));
+      setMessages((prev) => {
+        const removed = prev.find((m) => m._id === id);
+        if (removed?.status === "unread")
+          setUnreadCount((c) => Math.max(0, c - 1));
+        return prev.filter((m) => m._id !== id);
+      });
+      setSelectedIds((prev) => {
+        if (!prev.has(id)) return prev;
+        const next = new Set(prev);
+        next.delete(id);
+        return next;
+      });
       if (selected?._id === id) setSelected(null);
+    } catch (err) {
+      console.error(err);
+    }
+  };
+
+  const toggleSelect = (id) => {
+    setSelectedIds((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  };
+
+  const toggleSelectAll = () => {
+    if (selectedIds.size === messages.length && messages.length > 0) {
+      setSelectedIds(new Set());
+    } else {
+      setSelectedIds(new Set(messages.map((m) => m._id)));
+    }
+  };
+
+  const handleDeleteSelected = async () => {
+    if (selectedIds.size === 0) return;
+    if (!window.confirm(`Delete ${selectedIds.size} selected message(s)?`))
+      return;
+    const ids = [...selectedIds];
+    try {
+      await Promise.allSettled(ids.map((id) => deleteMessage(id)));
+      setMessages((prev) => {
+        const removedUnread = prev.filter(
+          (m) => selectedIds.has(m._id) && m.status === "unread",
+        ).length;
+        if (removedUnread > 0)
+          setUnreadCount((c) => Math.max(0, c - removedUnread));
+        return prev.filter((m) => !selectedIds.has(m._id));
+      });
+      if (selected && selectedIds.has(selected._id)) setSelected(null);
+      setSelectedIds(new Set());
     } catch (err) {
       console.error(err);
     }
@@ -193,6 +245,83 @@ export const MessagesPage = () => {
             </button>
           ))}
         </div>
+      </div>
+
+      {/* Bulk select toolbar */}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          gap: "12px",
+          marginBottom: "1rem",
+          flexWrap: "wrap",
+        }}
+      >
+        <label
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "8px",
+            color: "#9ca3af",
+            fontSize: "0.85rem",
+            cursor: "pointer",
+            userSelect: "none",
+          }}
+        >
+          <input
+            type="checkbox"
+            checked={
+              messages.length > 0 && selectedIds.size === messages.length
+            }
+            onChange={toggleSelectAll}
+            style={{
+              width: "18px",
+              height: "18px",
+              cursor: "pointer",
+              accentColor: "#06b6d4",
+            }}
+          />
+          Select all
+        </label>
+        {selectedIds.size > 0 && (
+          <>
+            <span
+              style={{ color: "#22d3ee", fontSize: "0.85rem", fontWeight: 600 }}
+            >
+              {selectedIds.size} selected
+            </span>
+            <button
+              onClick={handleDeleteSelected}
+              style={{
+                padding: "7px 16px",
+                borderRadius: "8px",
+                fontSize: "0.8rem",
+                fontWeight: 600,
+                cursor: "pointer",
+                backgroundColor: "rgba(239,68,68,0.15)",
+                color: "#f87171",
+                border: "1px solid rgba(239,68,68,0.3)",
+              }}
+            >
+              🗑 Delete selected ({selectedIds.size})
+            </button>
+            <button
+              onClick={() => setSelectedIds(new Set())}
+              style={{
+                padding: "7px 16px",
+                borderRadius: "8px",
+                fontSize: "0.8rem",
+                fontWeight: 600,
+                cursor: "pointer",
+                backgroundColor: "transparent",
+                color: "#9ca3af",
+                border: "1px solid rgba(255,255,255,0.1)",
+              }}
+            >
+              Clear
+            </button>
+          </>
+        )}
       </div>
 
       {/* Filtered notice */}
@@ -305,6 +434,19 @@ export const MessagesPage = () => {
                       gap: "10px",
                     }}
                   >
+                    <input
+                      type="checkbox"
+                      checked={selectedIds.has(msg._id)}
+                      onChange={() => toggleSelect(msg._id)}
+                      onClick={(e) => e.stopPropagation()}
+                      style={{
+                        width: "18px",
+                        height: "18px",
+                        cursor: "pointer",
+                        accentColor: "#06b6d4",
+                        flexShrink: 0,
+                      }}
+                    />
                     <div
                       style={{
                         width: "36px",
