@@ -20,12 +20,12 @@ export const PortfolioCard = ({ item }) => {
         position: "relative",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "flex-end",
+        justifyContent: "space-between",
         padding: "clamp(1.25rem, 2vw, 2rem)",
         overflow: "hidden",
         borderRadius: "1.5rem",
         border: "1px solid rgba(255,255,255,0.1)",
-        height: "clamp(16rem, 20vw, 26rem)",
+        height: "clamp(18rem, 20vw, 26rem)",
         background:
           "linear-gradient(135deg, rgba(6,182,212,0.22), rgba(99,102,241,0.1))",
         transition: "transform 0.3s, border-color 0.3s",
@@ -48,13 +48,11 @@ export const PortfolioCard = ({ item }) => {
             "linear-gradient(to top, rgba(0,0,0,0.88) 40%, rgba(0,0,0,0.15) 100%)",
         }}
       />
-      {/* Headline stat fills the top visual area (was empty gradient) */}
+      {/* Headline stat fills the top visual area (was empty gradient).
+          In normal flow above the text block, so it can never overlap it. */}
       <div
         style={{
-          position: "absolute",
-          top: "clamp(1rem, 2.5vw, 2rem)",
-          left: 0,
-          right: 0,
+          position: "relative",
           zIndex: 1,
           textAlign: "center",
           padding: "0 1rem",
@@ -63,7 +61,7 @@ export const PortfolioCard = ({ item }) => {
         <div
           style={{
             color: "#ffffff",
-            fontSize: "clamp(2rem, 3.4vw, 3.5rem)",
+            fontSize: "clamp(1.8rem, 3vw, 3rem)",
             fontWeight: 900,
             lineHeight: 1,
             letterSpacing: "-0.02em",
