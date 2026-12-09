@@ -1,31 +1,19 @@
 import { Link } from "react-router-dom";
 
-// Headline stat shown in the card's top visual area, from each project's
-// own real result (keyed by Mongo _id so it survives title edits).
-const CARD_STATS = {
-  "6a2263f4ae7c565adf4844e5": { value: "160,000+", label: "Images Migrated" },
-  "6a2263f4ae7c565adf4844e6": { value: "85%", label: "Less Import Time" },
-  "6a2263f4ae7c565adf4844e7": { value: "0", label: "Inventory Errors" },
-  "6a2263f4ae7c565adf4844e8": { value: "10,000+", label: "SKUs Automated" },
-  "6a2263f4ae7c565adf4844e9": { value: "40%", label: "Higher Conversion Rate" },
-  "6a2263f4ae7c565adf4844ea": { value: "15", label: "Vendors on Day 1" },
-};
-
-export const PortfolioCard = ({ item }) => {
-  const stat = CARD_STATS[item._id] || { value: "✓", label: "Project Delivered" };
-  return (
+// Public card mirrors the admin card layout: content starts at the top,
+// no header panel and no empty space above it.
+export const PortfolioCard = ({ item }) => (
   <Link to={`/portfolio/${item._id}`} style={{ textDecoration: "none" }}>
     <div
       style={{
         position: "relative",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "space-between",
+        justifyContent: "flex-start",
         padding: "clamp(1.25rem, 2vw, 2rem)",
         overflow: "hidden",
         borderRadius: "1.5rem",
         border: "1px solid rgba(255,255,255,0.1)",
-        minHeight: "clamp(18rem, 20vw, 26rem)",
         background:
           "linear-gradient(135deg, rgba(6,182,212,0.22), rgba(99,102,241,0.1))",
         transition: "transform 0.3s, border-color 0.3s",
@@ -48,61 +36,6 @@ export const PortfolioCard = ({ item }) => {
             "linear-gradient(to top, rgba(0,0,0,0.88) 40%, rgba(0,0,0,0.15) 100%)",
         }}
       />
-      {/* Header panel: designed gradient + dot texture with the headline
-          stat left-aligned and a growth mark on the right, so short stats
-          never float in empty space. */}
-      <div
-        style={{
-          position: "relative",
-          zIndex: 1,
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "space-between",
-          gap: "1rem",
-          padding: "1rem 1.25rem",
-          borderRadius: "1rem",
-          border: "1px solid rgba(255,255,255,0.15)",
-          background:
-            "linear-gradient(135deg, rgba(6,182,212,0.45), rgba(99,102,241,0.45)), radial-gradient(rgba(255,255,255,0.20) 1px, transparent 1px)",
-          backgroundSize: "auto, 16px 16px",
-        }}
-      >
-        <div>
-          <div
-            style={{
-              color: "#ffffff",
-              fontSize: "clamp(1.5rem, 2.2vw, 2rem)",
-              fontWeight: 900,
-              lineHeight: 1,
-              letterSpacing: "-0.02em",
-            }}
-          >
-            {stat.value}
-          </div>
-          <div
-            style={{
-              color: "#a5f3fc",
-              fontSize: "clamp(0.65rem, 0.9vw, 0.8rem)",
-              fontWeight: 700,
-              textTransform: "uppercase",
-              letterSpacing: "2px",
-              marginTop: "0.35rem",
-            }}
-          >
-            {stat.label}
-          </div>
-        </div>
-        <div
-          style={{
-            color: "rgba(255,255,255,0.45)",
-            fontSize: "clamp(2rem, 3vw, 2.75rem)",
-            fontWeight: 700,
-            lineHeight: 1,
-          }}
-        >
-          ↗
-        </div>
-      </div>
       <div style={{ position: "relative", zIndex: 1 }}>
         <span
           style={{
@@ -166,8 +99,7 @@ export const PortfolioCard = ({ item }) => {
       </div>
     </div>
   </Link>
-  );
-};
+);
 
 export const PortfolioGrid = ({ items }) => (
   <div
