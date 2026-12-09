@@ -22,9 +22,17 @@ const divider = {
   margin: "2px 2px",
 };
 
+const SYMBOLS = [
+  "✓", "✔", "✅", "❌", "→", "←", "↑", "↓", "•", "●", "○", "★", "☆",
+  "♥", "♦", "©", "®", "™", "—", "–", "…", "“", "”", "‘", "’", "§",
+  "¶", "€", "£", "¥", "×", "÷", "±", "≠", "≤", "≥", "☑", "☐", "➜",
+  "►", "◆", "■", "▲", "⚠", "°", "½", "¼", "¾",
+];
+
 export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
   const editorRef = useRef(null);
   const [showHtml, setShowHtml] = useState(false);
+  const [showSymbols, setShowSymbols] = useState(false);
   const [html, setHtml] = useState(value || "");
 
   // Keep the editable area in sync with the outside value, without
@@ -48,6 +56,14 @@ export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
   const handleInput = () => {
     const el = editorRef.current;
     if (el) onChange(el.innerHTML);
+  };
+
+  const insertSymbol = (char) => {
+    const el = editorRef.current;
+    if (!el || showHtml) return;
+    el.focus();
+    document.execCommand("insertText", false, char);
+    onChange(el.innerHTML);
   };
 
   const toggleHtml = () => {
@@ -96,6 +112,9 @@ export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
         {btn("U", "Underline", "underline", null, {
           textDecoration: "underline",
         })}
+        {btn("S", "Strikethrough", "strikeThrough", null, {
+          textDecoration: "line-through",
+        })}
         <span style={divider} />
         {btn("Left", "Align left", "justifyLeft")}
         {btn("Center", "Align center", "justifyCenter")}
@@ -107,6 +126,28 @@ export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
         <span style={divider} />
         {btn("• List", "Bullet list", "insertUnorderedList")}
         {btn("1. List", "Numbered list", "insertOrderedList")}
+        <span style={divider} />
+        {btn("Clear", "Clear formatting", "removeFormat")}
+        <button
+          type="button"
+          title="Insert special character"
+          onMouseDown={(e) => {
+            e.preventDefault();
+            setShowSymbols((s) => !s);
+          }}
+          style={{
+            ...toolbarBtn,
+            backgroundColor: showSymbols
+              ? "rgba(34,211,238,0.2)"
+              : toolbarBtn.backgroundColor,
+            color: showSymbols ? "#22d3ee" : toolbarBtn.color,
+            borderColor: showSymbols
+              ? "rgba(34,211,238,0.4)"
+              : toolbarBtn.border,
+          }}
+        >
+          Ω Symbols
+        </button>
         <span style={divider} />
         <button
           type="button"
@@ -130,6 +171,44 @@ export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
           {"</> HTML"}
         </button>
       </div>
+      {showSymbols && !showHtml && (
+        <div
+          style={{
+            display: "flex",
+            gap: "4px",
+            flexWrap: "wrap",
+            padding: "8px",
+            backgroundColor: "rgba(255,255,255,0.04)",
+            border: "1px solid rgba(255,255,255,0.1)",
+            borderTop: "none",
+          }}
+        >
+          {SYMBOLS.map((ch) => (
+            <button
+              key={ch}
+              type="button"
+              title={`Insert ${ch}`}
+              onMouseDown={(e) => {
+                e.preventDefault();
+                insertSymbol(ch);
+              }}
+              style={{
+                minWidth: "30px",
+                height: "30px",
+                padding: "2px 6px",
+                borderRadius: "6px",
+                fontSize: "1rem",
+                cursor: "pointer",
+                backgroundColor: "rgba(255,255,255,0.06)",
+                color: "#ffffff",
+                border: "1px solid rgba(255,255,255,0.1)",
+              }}
+            >
+              {ch}
+            </button>
+          ))}
+        </div>
+      )}
       {showHtml ? (
         <textarea
           rows="5"
