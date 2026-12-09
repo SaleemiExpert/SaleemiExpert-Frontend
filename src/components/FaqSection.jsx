@@ -1,6 +1,9 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
+
 import { useSiteData } from "../context/SiteDataContext";
+
 import { SectionHeader } from "./SectionHeader";
+
 
 // FAQ accordion, rendered by src/pages/FaqsPage.jsx on /faqs.
 //
@@ -15,11 +18,54 @@ import { SectionHeader } from "./SectionHeader";
 // (GET /api/about → data.faqs, items shaped { question, answer }).
 // If the database has no FAQs, the page says so instead of
 // inventing questions.
+//
+// SCHEMA 2026-12-09 — Ahrefs Site Audit crawl of 2026-12-09 06:04 UTC
+// flagged "FAQ page missing FAQPage schema" (1 issue). The useEffect
+// below adds a FAQPage JSON-LD script to <head>, built from the same
+// DB items the accordion shows, so the schema and the visible text
+// can never drift apart. Today the DB holds 1 FAQ ("Are these prices
+// fixed?"), so the schema holds 1 Question; it grows automatically
+// as FAQs are added in the admin/DB. No questions are invented here.
+// Google reads JSON-LD after rendering the page, same as the
+// usePageMeta title/meta tags.
 export const FaqSection = () => {
   const { faqs, loading } = useSiteData();
+
   const [openIndex, setOpenIndex] = useState(0);
 
   const items = Array.isArray(faqs) ? faqs : [];
+
+  useEffect(() => {
+    const existing = document.head.querySelector(
+      'script[data-faq-schema="true"]'
+    );
+    if (items.length === 0) {
+      if (existing) existing.remove();
+      return;
+    }
+    const schema = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: items.map((item) => ({
+        "@type": "Question",
+        name: item.question || item.q || item.title || "Untitled question",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer || item.a || item.content || "",
+        },
+      })),
+    };
+    const script = existing || document.createElement("script");
+    script.type = "application/ld+json";
+    script.setAttribute("data-faq-schema", "true");
+    script.textContent = JSON.stringify(schema);
+    if (!existing) document.head.appendChild(script);
+    return () => {
+      // Remove on unmount so navigating away does not leave stale
+      // FAQ data in <head>.
+      script.remove();
+    };
+  }, [items]);
 
   return (
     <section
@@ -56,6 +102,7 @@ export const FaqSection = () => {
                 item.question || item.q || item.title || "Untitled question";
               const answer = item.answer || item.a || item.content || "";
               const open = openIndex === index;
+
               return (
                 <div
                   key={item._id || index}
