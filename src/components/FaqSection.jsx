@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 import { useSiteData } from "../context/SiteDataContext";
 
@@ -20,14 +20,22 @@ import { SectionHeader } from "./SectionHeader";
 // inventing questions.
 //
 // SCHEMA 2026-12-09 — Ahrefs Site Audit crawl of 2026-12-09 06:04 UTC
-// flagged "FAQ page missing FAQPage schema" (1 issue). The useEffect
-// below adds a FAQPage JSON-LD script to <head>, built from the same
-// DB items the accordion shows, so the schema and the visible text
-// can never drift apart. Today the DB holds 1 FAQ ("Are these prices
-// fixed?"), so the schema holds 1 Question; it grows automatically
-// as FAQs are added in the admin/DB. No questions are invented here.
-// Google reads JSON-LD after rendering the page, same as the
-// usePageMeta title/meta tags.
+// flagged "FAQ page missing FAQPage schema" (1 issue). The <script>
+// rendered below adds FAQPage JSON-LD, built from the same DB items
+// the accordion shows, so the schema and the visible text can never
+// drift apart. It is part of the component output (not an effect), so
+// it is in the DOM from the same commit that shows the FAQ items, with
+// no cleanup that can remove it. Today the DB holds 1 FAQ ("Are these
+// prices fixed?"), so the schema holds 1 Question; it grows
+// automatically as FAQs are added in the admin/DB. No questions are
+// invented here. Google reads JSON-LD after rendering the page, same
+// as the usePageMeta title/meta tags.
+//
+// REVISION 2026-12-09 16:20 PKT — the first version injected the script
+// with a useEffect (commit 1300961f). The script was verified present
+// in a real Firefox DOM, but Google's Rich Results Test (4 fresh
+// crawls) never detected it, so the effect injection is replaced with
+// this declarative render, the standard React pattern for JSON-LD.
 export const FaqSection = () => {
   const { faqs, loading } = useSiteData();
 
@@ -35,37 +43,23 @@ export const FaqSection = () => {
 
   const items = Array.isArray(faqs) ? faqs : [];
 
-  useEffect(() => {
-    const existing = document.head.querySelector(
-      'script[data-faq-schema="true"]'
-    );
-    if (items.length === 0) {
-      if (existing) existing.remove();
-      return;
-    }
-    const schema = {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      mainEntity: items.map((item) => ({
-        "@type": "Question",
-        name: item.question || item.q || item.title || "Untitled question",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: item.answer || item.a || item.content || "",
-        },
-      })),
-    };
-    const script = existing || document.createElement("script");
-    script.type = "application/ld+json";
-    script.setAttribute("data-faq-schema", "true");
-    script.textContent = JSON.stringify(schema);
-    if (!existing) document.head.appendChild(script);
-    return () => {
-      // Remove on unmount so navigating away does not leave stale
-      // FAQ data in <head>.
-      script.remove();
-    };
-  }, [items]);
+  // FAQPage JSON-LD string, rendered as a <script> in the component
+  // output below (null while the FAQs are still loading / empty).
+  const faqSchema =
+    items.length > 0
+      ? JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: items.map((item) => ({
+            "@type": "Question",
+            name: item.question || item.q || item.title || "Untitled question",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.answer || item.a || item.content || "",
+            },
+          })),
+        })
+      : null;
 
   return (
     <section
@@ -75,6 +69,13 @@ export const FaqSection = () => {
         backgroundColor: "#050816",
       }}
     >
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          data-faq-schema="true"
+          dangerouslySetInnerHTML={{ __html: faqSchema }}
+        />
+      )}
       <div
         style={{
           width: "100%",
