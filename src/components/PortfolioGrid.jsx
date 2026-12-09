@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 
 export const PortfolioCard = ({ item }) => (
-  <Link to={`/portfolio/${item.id}`} style={{ textDecoration: "none" }}>
+  <Link to={`/portfolio/${item._id}`} style={{ textDecoration: "none" }}>
     <div
       style={{
         position: "relative",

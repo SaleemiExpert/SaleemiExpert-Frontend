@@ -5,9 +5,20 @@ const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
 export const PortfolioDetailPage = () => {
   const { id }   = useParams();
-  const { portfolio: PORTFOLIO_ITEMS } = useSiteData();
+  const { portfolio: PORTFOLIO_ITEMS, loading } = useSiteData();
   const navigate = useNavigate();
-  const item     = PORTFOLIO_ITEMS.find(p => p.id === Number(id));
+  const item     = PORTFOLIO_ITEMS.find(p => p._id === id);
+
+  // Data still loading (e.g. direct visit / refresh) — don't flash "Not Found"
+  // while the portfolio list is being fetched from the API.
+  if (!item && loading) {
+    return (
+      <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", backgroundColor: "#050816", textAlign: "center", padding: "2rem", paddingTop: "8rem" }}>
+        <h1 style={{ color: "#ffffff", fontSize: "2rem", fontWeight: 900, marginBottom: "1rem" }}>Loading project…</h1>
+        <Link to="/portfolio" style={{ color: "#22d3ee", textDecoration: "none", fontWeight: 600 }}>← Back to Portfolio</Link>
+      </div>
+    );
+  }
 
   if (!item) {
     return (
@@ -19,7 +30,7 @@ export const PortfolioDetailPage = () => {
   }
 
   // Prev / Next navigation
-  const currentIndex = PORTFOLIO_ITEMS.findIndex(p => p.id === item.id);
+  const currentIndex = PORTFOLIO_ITEMS.findIndex(p => p._id === item._id);
   const prev = PORTFOLIO_ITEMS[currentIndex - 1];
   const next = PORTFOLIO_ITEMS[currentIndex + 1];
 
@@ -118,7 +129,7 @@ export const PortfolioDetailPage = () => {
         <div style={inner}>
           <div style={{ display: "flex", justifyContent: "space-between", gap: "1rem", flexWrap: "wrap" }}>
             {prev ? (
-              <Link to={`/portfolio/${prev.id}`} style={{ padding: "1.25rem 2rem", borderRadius: "1rem", border: "1px solid rgba(255,255,255,0.1)", textDecoration: "none", backgroundColor: "rgba(255,255,255,0.04)", transition: "border-color 0.2s", maxWidth: "45%" }}
+              <Link to={`/portfolio/${prev._id}`} style={{ padding: "1.25rem 2rem", borderRadius: "1rem", border: "1px solid rgba(255,255,255,0.1)", textDecoration: "none", backgroundColor: "rgba(255,255,255,0.04)", transition: "border-color 0.2s", maxWidth: "45%" }}
                 onMouseEnter={e => e.currentTarget.style.borderColor = "#22d3ee"}
                 onMouseLeave={e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"}
               >
@@ -128,7 +139,7 @@ export const PortfolioDetailPage = () => {
             ) : <div />}
 
             {next && (
-              <Link to={`/portfolio/${next.id}`} style={{ padding: "1.25rem 2rem", borderRadius: "1rem", border: "1px solid rgba(255,255,255,0.1)", textDecoration: "none", backgroundColor: "rgba(255,255,255,0.04)", transition: "border-color 0.2s", textAlign: "right", maxWidth: "45%" }}
+              <Link to={`/portfolio/${next._id}`} style={{ padding: "1.25rem 2rem", borderRadius: "1rem", border: "1px solid rgba(255,255,255,0.1)", textDecoration: "none", backgroundColor: "rgba(255,255,255,0.04)", transition: "border-color 0.2s", textAlign: "right", maxWidth: "45%" }}
                 onMouseEnter={e => e.currentTarget.style.borderColor = "#22d3ee"}
                 onMouseLeave={e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"}
               >
