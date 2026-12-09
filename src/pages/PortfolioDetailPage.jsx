@@ -80,12 +80,15 @@ export const PortfolioDetailPage = () => {
       {/* Hero */}
       <section style={{ width: "100%", padding: "3rem 0 4rem" }}>
         <div style={inner}>
+          {/* Full-width title over both columns */}
+          <div style={{ marginBottom: "2.5rem" }}>
+            <span style={{ display: "inline-block", padding: "4px 14px", borderRadius: "9999px", backgroundColor: "rgba(34,211,238,0.1)", color: "#22d3ee", fontSize: "clamp(0.75rem, 0.9vw, 0.9rem)", fontWeight: 700, textTransform: "uppercase", letterSpacing: "2px", marginBottom: "1rem" }}>
+              {item.category}
+            </span>
+            <h1 style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 4.5rem)", fontWeight: 900, lineHeight: 1.15, margin: 0 }}>{item.title}</h1>
+          </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "3rem", alignItems: "center" }}>
             <div>
-              <span style={{ display: "inline-block", padding: "4px 14px", borderRadius: "9999px", backgroundColor: "rgba(34,211,238,0.1)", color: "#22d3ee", fontSize: "clamp(0.75rem, 0.9vw, 0.9rem)", fontWeight: 700, textTransform: "uppercase", letterSpacing: "2px", marginBottom: "1rem" }}>
-                {item.category}
-              </span>
-              <h1 style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 4.5rem)", fontWeight: 900, lineHeight: 1.2, marginBottom: "1.5rem" }}>{item.title}</h1>
               {renderDescription(item.description)}
 
               {/* Tags */}
@@ -119,17 +122,17 @@ export const PortfolioDetailPage = () => {
               <div style={{ position: "absolute", top: "-60px", right: "-60px", width: "220px", height: "220px", borderRadius: "50%", background: "rgba(34,211,238,0.25)", filter: "blur(60px)" }} />
               <div style={{ position: "absolute", bottom: "-80px", left: "-40px", width: "240px", height: "240px", borderRadius: "50%", background: "rgba(99,102,241,0.3)", filter: "blur(70px)" }} />
               <div style={{ position: "relative", zIndex: 1, display: "flex", flexDirection: "column", alignItems: "center" }}>
-                <span style={{ width: "72px", height: "72px", borderRadius: "50%", backgroundColor: "#06b6d4", color: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "2rem", fontWeight: 700, marginBottom: "1.25rem" }}>✓</span>
-                <p style={{ color: "#22d3ee", fontSize: "0.8rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "3px", marginBottom: "0.75rem" }}>Project Delivered</p>
-                <p style={{ color: "#ffffff", fontSize: "clamp(1.15rem, 1.6vw, 1.5rem)", fontWeight: 700, lineHeight: 1.4, maxWidth: "22rem", marginBottom: "1.5rem" }}>{item.result || "Delivered on time"}</p>
+                <span style={{ width: "84px", height: "84px", borderRadius: "50%", backgroundColor: "#06b6d4", color: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "2.4rem", fontWeight: 700, marginBottom: "1.25rem" }}>✓</span>
+                <p style={{ color: "#22d3ee", fontSize: "0.95rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "3px", marginBottom: "0.75rem" }}>Project Delivered</p>
+                <p style={{ color: "#ffffff", fontSize: "clamp(1.4rem, 2.2vw, 2rem)", fontWeight: 700, lineHeight: 1.4, maxWidth: "26rem", marginBottom: "1.75rem" }}>{item.result || "Delivered on time"}</p>
                 <div style={{ display: "flex", gap: "2.5rem" }}>
                   <div>
-                    <p style={{ color: "#9ca3af", fontSize: "0.75rem", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "4px" }}>Duration</p>
-                    <p style={{ color: "#ffffff", fontWeight: 700, margin: 0 }}>{item.duration || "Custom"}</p>
+                    <p style={{ color: "#9ca3af", fontSize: "0.85rem", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "4px" }}>Duration</p>
+                    <p style={{ color: "#ffffff", fontWeight: 700, fontSize: "clamp(1rem, 1.3vw, 1.3rem)", margin: 0 }}>{item.duration || "Custom"}</p>
                   </div>
                   <div>
-                    <p style={{ color: "#9ca3af", fontSize: "0.75rem", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "4px" }}>Category</p>
-                    <p style={{ color: "#ffffff", fontWeight: 700, margin: 0 }}>{item.category}</p>
+                    <p style={{ color: "#9ca3af", fontSize: "0.85rem", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "4px" }}>Category</p>
+                    <p style={{ color: "#ffffff", fontWeight: 700, fontSize: "clamp(1rem, 1.3vw, 1.3rem)", margin: 0 }}>{item.category}</p>
                   </div>
                 </div>
               </div>
