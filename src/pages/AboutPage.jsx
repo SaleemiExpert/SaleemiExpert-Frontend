@@ -61,79 +61,62 @@ const SkillBar = memo(({ name, level }) => (
   </div>
 ));
 
-const TimelineItem = memo(({ item, isLast }) => (
-  <div style={{ display: "flex", gap: "1.5rem", position: "relative" }}>
-    <div
+const ExperienceCard = memo(({ item }) => (
+  <div
+    style={{
+      backgroundColor: "rgba(255,255,255,0.04)",
+      border: "1px solid rgba(255,255,255,0.08)",
+      borderRadius: "16px",
+      padding: "clamp(1.25rem, 2vw, 2rem)",
+      display: "flex",
+      flexDirection: "column",
+      overflowWrap: "anywhere",
+    }}
+  >
+    <span
       style={{
-        display: "flex",
-        flexDirection: "column",
-        alignItems: "center",
-        flexShrink: 0,
+        alignSelf: "flex-start",
+        padding: "4px 12px",
+        borderRadius: "9999px",
+        backgroundColor: "rgba(34,211,238,0.1)",
+        color: "#22d3ee",
+        fontSize: "clamp(0.75rem, 1vw, 0.9rem)",
+        fontWeight: 700,
+        letterSpacing: "1px",
+        marginBottom: "1rem",
       }}
     >
-      <div
-        style={{
-          width: "16px",
-          height: "16px",
-          borderRadius: "9999px",
-          backgroundColor: "#22d3ee",
-          border: "3px solid #050816",
-          flexShrink: 0,
-          zIndex: 1,
-        }}
-      />
-      {!isLast && (
-        <div
-          style={{
-            width: "2px",
-            flex: 1,
-            backgroundColor: "rgba(34,211,238,0.2)",
-            marginTop: "4px",
-          }}
-        />
-      )}
-    </div>
-    <div style={{ paddingBottom: isLast ? 0 : "2.5rem", flex: 1 }}>
-      <span
-        style={{
-          color: "#22d3ee",
-          fontSize: "clamp(0.75rem, 1vw, 0.9rem)",
-          fontWeight: 700,
-          letterSpacing: "1px",
-        }}
-      >
-        {item.year}
-      </span>
-      <h4
-        style={{
-          color: "#ffffff",
-          fontSize: "clamp(1rem, 1.3vw, 1.25rem)",
-          fontWeight: 700,
-          margin: "4px 0",
-        }}
-      >
-        {item.role}
-      </h4>
-      <p
-        style={{
-          color: "#06b6d4",
-          fontSize: "clamp(0.8rem, 1vw, 1rem)",
-          marginBottom: "8px",
-          fontWeight: 500,
-        }}
-      >
-        {item.company}
-      </p>
-      <p
-        style={{
-          color: "#9ca3af",
-          fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)",
-          lineHeight: 1.7,
-        }}
-      >
-        {item.desc}
-      </p>
-    </div>
+      {item.year}
+    </span>
+    <h4
+      style={{
+        color: "#ffffff",
+        fontSize: "clamp(1rem, 1.3vw, 1.25rem)",
+        fontWeight: 700,
+        margin: "0 0 4px",
+      }}
+    >
+      {item.role}
+    </h4>
+    <p
+      style={{
+        color: "#06b6d4",
+        fontSize: "clamp(0.8rem, 1vw, 1rem)",
+        marginBottom: "12px",
+        fontWeight: 500,
+      }}
+    >
+      {item.company}
+    </p>
+    <p
+      style={{
+        color: "#9ca3af",
+        fontSize: "clamp(0.875rem, 1.1vw, 1.05rem)",
+        lineHeight: 1.7,
+      }}
+    >
+      {item.desc}
+    </p>
   </div>
 ));
 
@@ -604,13 +587,17 @@ export const AboutPage = () => {
                 Experience
               </h2>
             </div>
-            <div style={{ maxWidth: "800px", margin: "0 auto" }}>
+            <div
+              style={{
+                maxWidth: "1100px",
+                margin: "0 auto",
+                display: "grid",
+                gridTemplateColumns: "repeat(auto-fit, minmax(320px, 1fr))",
+                gap: "1.5rem",
+              }}
+            >
               {timeline.map((item, i) => (
-                <TimelineItem
-                  key={(item.year || "") + i}
-                  item={item}
-                  isLast={i === timeline.length - 1}
-                />
+                <ExperienceCard key={(item.year || "") + i} item={item} />
               ))}
             </div>
           </div>
