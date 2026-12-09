@@ -1,6 +1,19 @@
 import { Link } from "react-router-dom";
 
-export const PortfolioCard = ({ item }) => (
+// Headline stat shown in the card's top visual area, from each project's
+// own real result (keyed by Mongo _id so it survives title edits).
+const CARD_STATS = {
+  "6a2263f4ae7c565adf4844e5": { value: "160,000+", label: "Images Migrated" },
+  "6a2263f4ae7c565adf4844e6": { value: "85%", label: "Less Import Time" },
+  "6a2263f4ae7c565adf4844e7": { value: "0", label: "Inventory Errors" },
+  "6a2263f4ae7c565adf4844e8": { value: "10,000+", label: "SKUs Automated" },
+  "6a2263f4ae7c565adf4844e9": { value: "40%", label: "Higher Conversion Rate" },
+  "6a2263f4ae7c565adf4844ea": { value: "15", label: "Vendors on Day 1" },
+};
+
+export const PortfolioCard = ({ item }) => {
+  const stat = CARD_STATS[item._id] || { value: "✓", label: "Project Delivered" };
+  return (
   <Link to={`/portfolio/${item._id}`} style={{ textDecoration: "none" }}>
     <div
       style={{
@@ -35,6 +48,42 @@ export const PortfolioCard = ({ item }) => (
             "linear-gradient(to top, rgba(0,0,0,0.88) 40%, rgba(0,0,0,0.15) 100%)",
         }}
       />
+      {/* Headline stat fills the top visual area (was empty gradient) */}
+      <div
+        style={{
+          position: "absolute",
+          top: "clamp(1rem, 2.5vw, 2rem)",
+          left: 0,
+          right: 0,
+          zIndex: 1,
+          textAlign: "center",
+          padding: "0 1rem",
+        }}
+      >
+        <div
+          style={{
+            color: "#ffffff",
+            fontSize: "clamp(2rem, 3.4vw, 3.5rem)",
+            fontWeight: 900,
+            lineHeight: 1,
+            letterSpacing: "-0.02em",
+          }}
+        >
+          {stat.value}
+        </div>
+        <div
+          style={{
+            color: "#22d3ee",
+            fontSize: "clamp(0.65rem, 0.9vw, 0.85rem)",
+            fontWeight: 700,
+            textTransform: "uppercase",
+            letterSpacing: "2px",
+            marginTop: "0.5rem",
+          }}
+        >
+          {stat.label}
+        </div>
+      </div>
       <div style={{ position: "relative", zIndex: 1 }}>
         <span
           style={{
@@ -98,7 +147,8 @@ export const PortfolioCard = ({ item }) => (
       </div>
     </div>
   </Link>
-);
+  );
+};
 
 export const PortfolioGrid = ({ items }) => (
   <div
