@@ -138,31 +138,12 @@ export const PortfolioDetailPage = () => {
         </div>
       </section>
 
-      {/* Stats */}
-      <section style={{ width: "100%", padding: "4rem 0", backgroundColor: "#070b1d" }}>
-        <div style={inner}>
-          <div style={{ display: "grid", gap: "1.5rem", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))" }}>
-            {[
-              { label: "Category",  value: item.category },
-              { label: "Duration",  value: item.duration || "Custom" },
-              { label: "Result",    value: item.result   || "Delivered on time" },
-              { label: "Status",    value: "Completed ✓" },
-            ].map(({ label, value }) => (
-              <div key={label} style={{ padding: "1.5rem", borderRadius: "1.25rem", backgroundColor: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)", textAlign: "center" }}>
-                <p style={{ color: "#9ca3af", fontSize: "clamp(0.75rem, 0.9vw, 0.9rem)", fontWeight: 600, textTransform: "uppercase", letterSpacing: "1px", marginBottom: "8px" }}>{label}</p>
-                <p style={{ color: "#22d3ee", fontSize: "clamp(0.9rem, 1.2vw, 1.15rem)", fontWeight: 700 }}>{value}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* What was done */}
       <section style={{ width: "100%", padding: "5rem 0" }}>
         <div style={inner}>
           <div style={{ display: "grid", gap: "3rem", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}>
             {[
-              { num: "01", title: "The Challenge",  text: `The client needed ${item.title.toLowerCase()} handled professionally, accurately and fast — with zero margin for error.` },
+              { num: "01", title: "The Challenge",  text: "The client needed this project handled professionally, accurately and fast — with zero margin for error." },
               { num: "02", title: "My Approach",    text: "I analyzed the full scope of work first, planned a structured workflow, then executed step by step with regular client check-ins to ensure everything was on track." },
               { num: "03", title: "The Result",     text: item.result ? `${item.result}. The client was extremely satisfied with the quality and turnaround time.` : "Delivered on time, within budget, and to the exact specifications provided by the client." },
             ].map(({ num, title, text }) => (
