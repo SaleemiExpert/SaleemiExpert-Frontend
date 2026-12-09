@@ -3,6 +3,38 @@ import { useSiteData } from "../context/SiteDataContext";
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
+// Render the stored description professionally: ✅ lines become a clean
+// checklist with a styled check badge, an intro line ending in ":" becomes
+// a subheading, everything else stays as normal paragraphs. The stored
+// text itself is never edited — only its presentation changes.
+const renderDescription = (text) => {
+  const lines = String(text || "").split(/\n+/).map((l) => l.trim()).filter(Boolean);
+  if (!lines.length) return null;
+  const hasChecks = lines.some((l) => l.startsWith("✅"));
+  if (!hasChecks) {
+    return lines.map((l, i) => (
+      <p key={i} style={{ color: "#9ca3af", fontSize: "clamp(1rem, 1.3vw, 1.25rem)", lineHeight: 1.8, marginBottom: "1rem" }}>{l}</p>
+    ));
+  }
+  return (
+    <div style={{ marginBottom: "0.5rem" }}>
+      {lines.map((l, i) => {
+        if (l.startsWith("✅")) {
+          return (
+            <div key={i} style={{ display: "flex", gap: "12px", alignItems: "flex-start", marginBottom: "0.85rem" }}>
+              <span style={{ flexShrink: 0, width: "24px", height: "24px", borderRadius: "50%", backgroundColor: "rgba(34,211,238,0.15)", color: "#22d3ee", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "0.8rem", fontWeight: 700, marginTop: "2px" }}>✓</span>
+              <p style={{ color: "#d1d5db", fontSize: "clamp(0.95rem, 1.2vw, 1.15rem)", lineHeight: 1.7, margin: 0 }}>{l.replace(/^✅\s*/, "")}</p>
+            </div>
+          );
+        }
+        return (
+          <h3 key={i} style={{ color: "#ffffff", fontSize: "clamp(1rem, 1.3vw, 1.2rem)", fontWeight: 700, marginBottom: "1.25rem" }}>{l}</h3>
+        );
+      })}
+    </div>
+  );
+};
+
 export const PortfolioDetailPage = () => {
   const { id }   = useParams();
   const { portfolio: PORTFOLIO_ITEMS, loading } = useSiteData();
@@ -54,7 +86,7 @@ export const PortfolioDetailPage = () => {
                 {item.category}
               </span>
               <h1 style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 4.5rem)", fontWeight: 900, lineHeight: 1.2, marginBottom: "1.5rem" }}>{item.title}</h1>
-              <p style={{ color: "#9ca3af", fontSize: "clamp(1rem, 1.3vw, 1.25rem)", lineHeight: 1.8, marginBottom: "2rem" }}>{item.description}</p>
+              {renderDescription(item.description)}
 
               {/* Tags */}
               <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginBottom: "2rem" }}>
@@ -69,18 +101,38 @@ export const PortfolioDetailPage = () => {
               >Start Similar Project →</Link>
             </div>
 
-            {/* Project image / placeholder */}
+            {/* Project visual — designed cover card (no photo is stored for projects) */}
             <div style={{
-              height:          "clamp(250px, 25vw, 400px)",
-              borderRadius:    "1.5rem",
-              background:      "linear-gradient(135deg, rgba(6,182,212,0.2), rgba(99,102,241,0.15))",
-              border:          "1px solid rgba(255,255,255,0.1)",
-              display:         "flex",
-              alignItems:      "center",
-              justifyContent:  "center",
-              fontSize:        "5rem",
+              position: "relative",
+              minHeight: "clamp(280px, 25vw, 400px)",
+              borderRadius: "1.5rem",
+              background: "linear-gradient(135deg, rgba(6,182,212,0.25), rgba(99,102,241,0.2))",
+              border: "1px solid rgba(255,255,255,0.12)",
+              overflow: "hidden",
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",
+              justifyContent: "center",
+              textAlign: "center",
+              padding: "2.5rem",
             }}>
-              {item.category === "E-commerce" ? "🛒" : item.category === "Automation" ? "⚡" : "🌐"}
+              <div style={{ position: "absolute", top: "-60px", right: "-60px", width: "220px", height: "220px", borderRadius: "50%", background: "rgba(34,211,238,0.25)", filter: "blur(60px)" }} />
+              <div style={{ position: "absolute", bottom: "-80px", left: "-40px", width: "240px", height: "240px", borderRadius: "50%", background: "rgba(99,102,241,0.3)", filter: "blur(70px)" }} />
+              <div style={{ position: "relative", zIndex: 1, display: "flex", flexDirection: "column", alignItems: "center" }}>
+                <span style={{ width: "72px", height: "72px", borderRadius: "50%", backgroundColor: "#06b6d4", color: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "2rem", fontWeight: 700, marginBottom: "1.25rem" }}>✓</span>
+                <p style={{ color: "#22d3ee", fontSize: "0.8rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "3px", marginBottom: "0.75rem" }}>Project Delivered</p>
+                <p style={{ color: "#ffffff", fontSize: "clamp(1.15rem, 1.6vw, 1.5rem)", fontWeight: 700, lineHeight: 1.4, maxWidth: "22rem", marginBottom: "1.5rem" }}>{item.result || "Delivered on time"}</p>
+                <div style={{ display: "flex", gap: "2.5rem" }}>
+                  <div>
+                    <p style={{ color: "#9ca3af", fontSize: "0.75rem", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "4px" }}>Duration</p>
+                    <p style={{ color: "#ffffff", fontWeight: 700, margin: 0 }}>{item.duration || "Custom"}</p>
+                  </div>
+                  <div>
+                    <p style={{ color: "#9ca3af", fontSize: "0.75rem", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "4px" }}>Category</p>
+                    <p style={{ color: "#ffffff", fontWeight: 700, margin: 0 }}>{item.category}</p>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -110,12 +162,12 @@ export const PortfolioDetailPage = () => {
         <div style={inner}>
           <div style={{ display: "grid", gap: "3rem", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}>
             {[
-              { icon: "🎯", title: "The Challenge",  text: `The client needed ${item.title.toLowerCase()} handled professionally, accurately and fast — with zero margin for error.` },
-              { icon: "💡", title: "My Approach",    text: "I analyzed the full scope of work first, planned a structured workflow, then executed step by step with regular client check-ins to ensure everything was on track." },
-              { icon: "✅", title: "The Result",     text: item.result ? `${item.result}. The client was extremely satisfied with the quality and turnaround time.` : "Delivered on time, within budget, and to the exact specifications provided by the client." },
-            ].map(({ icon, title, text }) => (
+              { num: "01", title: "The Challenge",  text: `The client needed ${item.title.toLowerCase()} handled professionally, accurately and fast — with zero margin for error.` },
+              { num: "02", title: "My Approach",    text: "I analyzed the full scope of work first, planned a structured workflow, then executed step by step with regular client check-ins to ensure everything was on track." },
+              { num: "03", title: "The Result",     text: item.result ? `${item.result}. The client was extremely satisfied with the quality and turnaround time.` : "Delivered on time, within budget, and to the exact specifications provided by the client." },
+            ].map(({ num, title, text }) => (
               <div key={title} style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", borderRadius: "1.5rem", backgroundColor: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
-                <div style={{ fontSize: "2.5rem", marginBottom: "1rem" }}>{icon}</div>
+                <div style={{ fontSize: "2rem", fontWeight: 900, color: "#22d3ee", marginBottom: "1rem" }}>{num}</div>
                 <h3 style={{ color: "#ffffff", fontSize: "clamp(1.1rem, 1.5vw, 1.5rem)", fontWeight: 700, marginBottom: "0.75rem" }}>{title}</h3>
                 <p style={{ color: "#9ca3af", fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)", lineHeight: 1.8 }}>{text}</p>
               </div>
