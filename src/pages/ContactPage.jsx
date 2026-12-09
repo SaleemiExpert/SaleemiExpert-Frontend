@@ -33,7 +33,7 @@ export const ContactPage = () => {
   usePageMeta({
     title: "Contact SaleemiExpert — Get a Free Quote",
     description:
-      "Tell us about your store and products — get a free quote for Shopify & WooCommerce uploads within 24 hours. WhatsApp available.",
+      "Tell us about your store and products — get a free quote for Shopify & WooCommerce uploads within 1 hour. WhatsApp available.",
   });
   // ← all contact info comes from database via context
   const { testimonials, owner } = useSiteData();
@@ -60,7 +60,7 @@ export const ContactPage = () => {
       value: owner.location,
       href: null,
     },
-    { icon: "⏰", label: "Response", value: "Within 24 hours", href: null },
+    { icon: "⏰", label: "Response", value: "Within 1 hour", href: null },
   ].filter(Boolean);
 
   return (
@@ -136,7 +136,7 @@ export const ContactPage = () => {
                   fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)",
                 }}
               >
-                Fill out the form and I'll get back to you within 24 hours.
+                Fill out the form and I'll get back to you within 1 hour.
               </p>
 
               {/* Contact info cards — built from database */}
@@ -251,7 +251,7 @@ export const ContactPage = () => {
                 >
                   Usually responds within{" "}
                   <span style={{ color: "#22d3ee", fontWeight: 600 }}>
-                    24 hours
+                    1 hour
                   </span>
                 </span>
               </div>
