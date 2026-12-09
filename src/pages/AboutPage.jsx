@@ -108,15 +108,15 @@ const ExperienceCard = memo(({ item }) => (
     >
       {item.company}
     </p>
-    <p
+    {/* Description may contain formatting from the admin rich-text editor */}
+    <div
       style={{
         color: "#9ca3af",
         fontSize: "clamp(0.875rem, 1.1vw, 1.05rem)",
         lineHeight: 1.7,
       }}
-    >
-      {item.desc}
-    </p>
+      dangerouslySetInnerHTML={{ __html: item.desc || "" }}
+    />
   </div>
 ));
 

@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { useSiteData } from "../../context/SiteDataContext";
+import { RichTextEditor } from "../../components/admin/RichTextEditor";
 
 const inputStyle = {
   width: "100%",
@@ -616,13 +617,9 @@ export const AboutAdminPage = () => {
               </div>
               <div style={{ marginBottom: "10px" }}>
                 <label style={labelStyle}>Description</label>
-                <textarea
-                  rows="2"
+                <RichTextEditor
                   value={item.desc || ""}
-                  onChange={(e) => updateTl(i, "desc", e.target.value)}
-                  style={{ ...inputStyle, resize: "none" }}
-                  onFocus={focus()}
-                  onBlur={blur}
+                  onChange={(val) => updateTl(i, "desc", val)}
                 />
               </div>
               <button
