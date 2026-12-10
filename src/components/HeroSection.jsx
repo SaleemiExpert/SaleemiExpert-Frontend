@@ -11,7 +11,7 @@ import { AnimatedCounter }  from "./AnimatedCounter";
 const DEFAULT_STATS = [
   { value: 1750, suffix: "+",  label: "Projects Completed", icon: "🚀" },
   { value: 10,   suffix: "+",  label: "Years Experience",   icon: "⭐" },
-  { value: 1500, suffix: "+",  label: "Happy Clients",      icon: "🤝" },
+  { value: 35,   suffix: "+",  label: "Countries",          icon: "🤝" },
   { value: 24,   suffix: "/7", label: "Support Available",  icon: "🕐" },
 ];
 
