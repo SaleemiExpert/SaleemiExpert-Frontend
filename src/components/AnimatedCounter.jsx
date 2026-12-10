@@ -43,7 +43,12 @@ export const AnimatedCounter = ({ target, suffix = "+", duration = 2000 }) => {
   useEffect(() => {
     if (!started) return;
     if (numTarget === 0) { setCount(0); return; }
-    if (count >= numTarget) return; // already showing the final value
+    // If the count is already at or above the target, snap to the final
+    // value instead of bailing out: the target can DROP when the live
+    // stats arrive (fallback 50 -> DB 24), and leaving the stale count
+    // up shows e.g. "50/7" for a 24/7 stat. Snapping keeps the number
+    // correct; a lower count still gets the count-up animation below.
+    if (count >= numTarget) { setCount(numTarget); return; }
 
     const steps    = 60;
     const interval = duration / steps;
