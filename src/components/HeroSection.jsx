@@ -3,12 +3,16 @@ import { HERO_CARDS }       from "../data/constants";
 import { useSiteData }      from "../context/SiteDataContext";
 import { AnimatedCounter }  from "./AnimatedCounter";
 
-// Fallback stats if none in database
+// Fallback stats if none in database — kept identical to the live
+// database values (and in the same order) so the first paint already
+// shows the right numbers; when the API data arrives nothing visibly
+// changes. If the stats are ever changed in Admin → About, update
+// these to match, or the old numbers will flash briefly on load.
 const DEFAULT_STATS = [
-  { value: 100, suffix: "+",  label: "Projects Completed", icon: "🚀" },
-  { value: 5,   suffix: "+",  label: "Years Experience",   icon: "⭐" },
-  { value: 24,  suffix: "/7", label: "Support Available",  icon: "🕐" },
-  { value: 50,  suffix: "+",  label: "Happy Clients",      icon: "🤝" },
+  { value: 1750, suffix: "+",  label: "Projects Completed", icon: "🚀" },
+  { value: 10,   suffix: "+",  label: "Years Experience",   icon: "⭐" },
+  { value: 1500, suffix: "+",  label: "Happy Clients",      icon: "🤝" },
+  { value: 24,   suffix: "/7", label: "Support Available",  icon: "🕐" },
 ];
 
 export const HeroSection = () => {
