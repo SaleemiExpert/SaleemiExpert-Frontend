@@ -34,7 +34,7 @@ export const HomePage = () => {
   usePageMeta({
     title: "Shopify & WooCommerce Product Upload | SaleemiExpert",
     description:
-      "Bulk product uploads, CSV import & store setup for Shopify and WooCommerce. Fast, accurate, affordable — get a free quote within 24 hours.",
+      "Bulk product uploads, CSV import & store setup for Shopify and WooCommerce. Fast, accurate, affordable — get a free quote within 1 hour.",
   });
   const { services, portfolio, testimonials } = useSiteData();
 

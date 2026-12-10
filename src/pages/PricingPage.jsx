@@ -27,7 +27,7 @@ const DEFAULT_FAQS = [
   {
     question: "How do we communicate?",
     answer:
-      "Primarily via email and WhatsApp. I respond within a few hours during business hours.",
+      "Primarily via email and WhatsApp. I respond within 1 hour during business hours.",
   },
 ];
 
@@ -382,7 +382,7 @@ export const PricingPage = () => {
               }}
             >
               Every project is different. Reach out and I'll give you a tailored
-              quote within 24 hours.
+              quote within 1 hour.
             </p>
             <Link
               to="/contact"

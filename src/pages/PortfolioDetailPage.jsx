@@ -1,5 +1,6 @@
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { useSiteData } from "../context/SiteDataContext";
+import { usePageMeta } from "../hooks/usePageMeta";
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
@@ -40,6 +41,28 @@ export const PortfolioDetailPage = () => {
   const { portfolio: PORTFOLIO_ITEMS, loading } = useSiteData();
   const navigate = useNavigate();
   const item     = PORTFOLIO_ITEMS.find(p => p._id === id);
+
+  // Per-page title/meta/canonical (H1 fix) — before this the detail pages
+  // all showed the homepage title and no canonical. Unknown ids get a
+  // noindex + "Project Not Found" title (H2) instead of a soft 404:
+  // a true HTTP 404 is not possible for these URLs in a client-side SPA,
+  // so noindex is the correct mitigation. While data is still loading,
+  // keep a neutral portfolio title — never flash "Not Found" to Google.
+  const metaTitle = loading
+    ? "Portfolio | SaleemiExpert"
+    : item
+      ? `${item.title} | SaleemiExpert`
+      : "Project Not Found | SaleemiExpert";
+  const metaDescription = loading
+    ? "SaleemiExpert portfolio project — Shopify & WooCommerce work."
+    : item
+      ? `${item.result || item.category} — ${item.title}. ${item.category}${item.duration ? `, completed in ${item.duration}` : ""}.`.slice(0, 155)
+      : "This project could not be found.";
+  usePageMeta({
+    title: metaTitle,
+    description: metaDescription,
+    robots: !loading && !item ? "noindex" : undefined,
+  });
 
   // Data still loading (e.g. direct visit / refresh) — don't flash "Not Found"
   // while the portfolio list is being fetched from the API.

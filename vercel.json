@@ -29,6 +29,46 @@
             "destination": "/services",
             "permanent": true,
             "source": "/services/seo-optimization/"
+        },
+        {
+            "destination": "/services",
+            "permanent": true,
+            "source": "/services/"
+        },
+        {
+            "destination": "/portfolio",
+            "permanent": true,
+            "source": "/portfolio/"
+        },
+        {
+            "destination": "/portfolio/:id",
+            "permanent": true,
+            "source": "/portfolio/:id/"
+        },
+        {
+            "destination": "/pricing",
+            "permanent": true,
+            "source": "/pricing/"
+        },
+        {
+            "destination": "/about",
+            "permanent": true,
+            "source": "/about/"
+        },
+        {
+            "destination": "/contact",
+            "permanent": true,
+            "source": "/contact/"
+        },
+        {
+            "destination": "/faqs",
+            "permanent": true,
+            "source": "/faqs/"
+        },
+        {
+            "destination": "/leave-review",
+            "permanent": true,
+            "source": "/leave-review/"
         }
     ],
     "rewrites": [

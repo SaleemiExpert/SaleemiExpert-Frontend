@@ -84,7 +84,7 @@ export const FaqSection = () => {
           padding: "0 clamp(1.5rem, 5vw, 6rem)",
         }}
       >
-        <SectionHeader eyebrow="FAQs" title="Frequently Asked Questions" />
+        <SectionHeader eyebrow="FAQs" title="Frequently Asked Questions" titleTag="h1" />
 
         {loading ? (
           <p style={{ color: "#9ca3af", textAlign: "center" }}>
