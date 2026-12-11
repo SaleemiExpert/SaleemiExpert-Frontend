@@ -105,7 +105,7 @@ export const HomePage = () => {
       <section style={S.section()}>
         <div style={S.inner}>
           <SectionHeader eyebrow="Testimonials" title="Client Reviews" />
-          <TestimonialsGrid testimonials={testimonials.slice(0, 3)} />
+          <TestimonialsGrid testimonials={testimonials} />
         </div>
       </section>
 
