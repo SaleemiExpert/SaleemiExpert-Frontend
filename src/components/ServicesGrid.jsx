@@ -82,14 +82,7 @@ export const ServiceCard = ({ service, showLink = false }) => (
 );
 
 export const ServicesGrid = ({ services, showLink = false }) => (
-  <div
-    style={{
-      display: "grid",
-      gap: "clamp(1rem, 2vw, 2rem)",
-      gridTemplateColumns:
-        "repeat(auto-fit, minmax(clamp(200px, 20vw, 280px), 1fr))",
-    }}
-  >
+  <div className="services-grid">
     {services.map((service) => (
       <ServiceCard key={service._id} service={service} showLink={showLink} />
     ))}

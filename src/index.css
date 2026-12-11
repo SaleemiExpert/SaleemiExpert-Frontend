@@ -62,3 +62,20 @@ input, textarea {
 input::placeholder, textarea::placeholder {
   color: #6b7280;
 }
+
+/* Services grid: 3 per row on desktop, 2 on tablet, 1 on mobile */
+.services-grid {
+  display: grid;
+  gap: clamp(1rem, 2vw, 2rem);
+  grid-template-columns: 1fr;
+}
+@media (min-width: 640px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
