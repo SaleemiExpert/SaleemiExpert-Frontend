@@ -9,6 +9,7 @@ const navLinks = [
   { label: "Portfolio", to: "/portfolio" },
   { label: "Pricing", to: "/pricing" },
   { label: "Contact", to: "/contact" },
+  { label: "Privacy Policy", to: "/privacy-policy" },
 ];
 
 export const Footer = () => {

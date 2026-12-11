@@ -19,6 +19,7 @@ import { PortfolioDetailPage } from "./pages/PortfolioDetailPage";
 import { PricingPage } from "./pages/PricingPage";
 import { ContactPage } from "./pages/ContactPage";
 import { FaqsPage } from "./pages/FaqsPage";
+import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { LeaveReviewPage } from "./pages/LeaveReviewPage";
 
@@ -129,6 +130,14 @@ export default function App() {
               element={
                 <PublicLayout>
                   <FaqsPage />
+                </PublicLayout>
+              }
+            />
+            <Route
+              path="/privacy-policy"
+              element={
+                <PublicLayout>
+                  <PrivacyPolicyPage />
                 </PublicLayout>
               }
             />
