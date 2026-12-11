@@ -69,6 +69,11 @@
             "destination": "/leave-review",
             "permanent": true,
             "source": "/leave-review/"
+        },
+        {
+            "destination": "/privacy-policy",
+            "permanent": true,
+            "source": "/privacy-policy/"
         }
     ],
     "rewrites": [
@@ -143,6 +148,14 @@
         {
             "destination": "/index.html",
             "source": "/leave-review/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/privacy-policy"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/privacy-policy/"
         },
         {
             "destination": "/index.html",
