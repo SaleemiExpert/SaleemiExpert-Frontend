@@ -23,29 +23,37 @@ export const ServiceCard = ({ service, showLink = false }) => (
   >
     <div
       style={{
-        width: "clamp(48px, 4vw, 72px)",
-        height: "clamp(48px, 4vw, 72px)",
-        borderRadius: "1rem",
-        backgroundColor: "rgba(6,182,212,0.2)",
         display: "flex",
         alignItems: "center",
-        justifyContent: "center",
-        fontSize: "clamp(1.25rem, 2vw, 2rem)",
-        marginBottom: "1.5rem",
-      }}
-    >
-      {service.icon}
-    </div>
-    <h3
-      style={{
-        color: "#ffffff",
-        fontSize: "clamp(1.1rem, 1.5vw, 1.75rem)",
-        fontWeight: 700,
+        gap: "1rem",
         marginBottom: "1rem",
       }}
     >
-      {service.title}
-    </h3>
+      <div
+        style={{
+          width: "clamp(48px, 4vw, 72px)",
+          height: "clamp(48px, 4vw, 72px)",
+          borderRadius: "1rem",
+          backgroundColor: "rgba(6,182,212,0.2)",
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          fontSize: "clamp(1.25rem, 2vw, 2rem)",
+          flex: "none",
+        }}
+      >
+        {service.icon}
+      </div>
+      <h3
+        style={{
+          color: "#ffffff",
+          fontSize: "clamp(1.1rem, 1.5vw, 1.75rem)",
+          fontWeight: 700,
+        }}
+      >
+        {service.title}
+      </h3>
+    </div>
     <p
       style={{
         color: "#9ca3af",
