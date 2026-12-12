@@ -1,0 +1,65 @@
+HOW TO BULK UPLOAD PRODUCTS TO SHOPIFY (STEP-BY-STEP GUIDE)
+============================================================
+Free guide from SaleemiExpert — www.saleemiexpert.com
+Shopify & WooCommerce Product Upload Specialist
+
+WHAT YOU NEED
+-------------
+1. A Shopify store (any plan).
+2. Your products in a CSV file. A ready-made template is available
+   free on the Downloads page: "Shopify Product CSV Template".
+3. Product images hosted on public URLs (Shopify imports images
+   from links — the image must open in a browser without login).
+
+STEP 1 — PREPARE YOUR CSV
+-------------------------
+- Open the CSV template in Excel or Google Sheets.
+- One row = one variant. A product with 3 sizes = 3 rows.
+- "Handle" is the product's unique ID in lowercase with hyphens,
+  e.g. classic-cotton-t-shirt. All variant rows of the same
+  product must use the SAME Handle, and only the first row needs
+  Title, Description (Body HTML) and Image.
+- Fill in: Title, Vendor, Type, Tags, Option1 Name/Value (e.g.
+  Size / S), Variant SKU, Variant Price, Variant Inventory Qty.
+- "Image Src" must be a direct public image URL ending in
+  .jpg, .png or .webp.
+- Keep "Published" = TRUE and "Status" = active so products go
+  live immediately after import.
+- Save the file as CSV (UTF-8). Do NOT save as .xlsx.
+
+STEP 2 — IMPORT INTO SHOPIFY
+----------------------------
+1. In Shopify admin, go to Products.
+2. Click "Import" (top right).
+3. Click "Add file" and choose your CSV.
+4. Click "Upload and preview".
+5. Check the preview: product count, prices and images.
+6. If everything looks right, click "Import products".
+
+STEP 3 — CHECK THE RESULT
+-------------------------
+- Open a few products: title, price, variants, stock, images.
+- If images are missing, the Image Src link was probably not
+  public. Fix the link and re-import only those products.
+- Duplicate Handles overwrite/update the existing product, so
+  re-importing is safe for fixing mistakes.
+
+COMMON MISTAKES TO AVOID
+------------------------
+- Excel changing SKUs/barcodes into numbers or dates. Format
+  those columns as Text before pasting values.
+- Prices with currency symbols or commas. Use plain numbers:
+  19.99 (not $19.99).
+- Variant rows with different Handles — Shopify will create
+  separate products instead of one product with variants.
+- Image links from Google Drive "share" pages — they are not
+  direct image URLs and will fail.
+
+NEED HELP?
+----------
+Bulk uploads of thousands of products, CSV cleanup, variant
+mapping or full store setup — contact SaleemiExpert:
+Website:  https://www.saleemiexpert.com/contact
+WhatsApp: +92 334 7167040
+Email:    Info@saleemiexpert.com
+Usually responds within 1 hour.

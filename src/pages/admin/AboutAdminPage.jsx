@@ -1,6 +1,11 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { useSiteData } from "../../context/SiteDataContext";
 import { RichTextEditor } from "../../components/admin/RichTextEditor";
+import {
+  DEFAULT_DOWNLOADS,
+  DOWNLOAD_TYPES,
+  DOWNLOAD_TYPE_ICONS,
+} from "../../constants/downloads";
 
 const inputStyle = {
   width: "100%",
@@ -443,6 +448,9 @@ export const AboutAdminPage = () => {
 
       {/* ── Social Links ── */}
       <SocialLinksSection owner={owner} updateOwner={updateOwner} />
+
+      {/* ── Downloads ── */}
+      <DownloadsSection owner={owner} updateOwner={updateOwner} />
 
       {/* ── Skills ── */}
       <div style={sectionCard}>
@@ -1489,6 +1497,411 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
           ))}
         </div>
       )}
+    </div>
+  );
+};
+
+// ── Downloads ─────────────────────────────────────────────────
+// Free files shown on the public /downloads page (software, videos,
+// text files, templates…). Edits are local until "Save Changes" is
+// pressed, so the whole list is written in one go. Until Haroon saves
+// his own list, the 2 built-in starter files are shown here and on
+// the public page.
+const emptyDownload = {
+  title: "",
+  description: "",
+  fileUrl: "",
+  fileType: "Software",
+  size: "",
+};
+
+const DownloadsSection = ({ owner, updateOwner }) => {
+  const toItems = (val) =>
+    Array.isArray(val) && val.length > 0
+      ? val.map((d) => ({ ...emptyDownload, ...d }))
+      : DEFAULT_DOWNLOADS.map((d) => ({ ...d }));
+
+  const [items, setItems] = useState(() => toItems(owner?.downloads));
+  const [saving, setSaving] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [error, setError] = useState("");
+  const [showForm, setShowForm] = useState(false);
+  const [form, setForm] = useState(emptyDownload);
+  const [editing, setEditing] = useState(null); // index
+  const syncedRef = useRef(false);
+
+  // Sync once when the owner data first loads from the backend —
+  // later owner changes must not clobber unsaved edits here.
+  useEffect(() => {
+    if (!syncedRef.current && owner && Object.keys(owner).length > 0) {
+      setItems(toItems(owner.downloads));
+      syncedRef.current = true;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [owner]);
+
+  const handleSaveList = async () => {
+    setSaving(true);
+    setError("");
+    try {
+      await updateOwner({ ...owner, downloads: items });
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2500);
+    } catch (err) {
+      setError(err.message || "Failed to save downloads.");
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const handleAddOrEdit = () => {
+    if (!form.title.trim() || !form.fileUrl.trim()) {
+      setError("Title and File URL are required.");
+      return;
+    }
+    setError("");
+    if (editing !== null) {
+      setItems(items.map((d, i) => (i === editing ? { ...form } : d)));
+    } else {
+      setItems([...items, { ...form }]);
+    }
+    setForm(emptyDownload);
+    setEditing(null);
+    setShowForm(false);
+  };
+
+  const handleEdit = (i) => {
+    setForm({ ...emptyDownload, ...items[i] });
+    setEditing(i);
+    setShowForm(true);
+    setError("");
+  };
+
+  const handleDelete = (i) => {
+    if (!window.confirm(`Delete "${items[i].title}"?`)) return;
+    setItems(items.filter((_, idx) => idx !== i));
+  };
+
+  const handleMove = (i, dir) => {
+    const j = i + dir;
+    if (j < 0 || j >= items.length) return;
+    const next = [...items];
+    [next[i], next[j]] = [next[j], next[i]];
+    setItems(next);
+  };
+
+  const smallBtn = {
+    padding: "6px 12px",
+    borderRadius: "8px",
+    fontSize: "0.75rem",
+    fontWeight: 600,
+    cursor: "pointer",
+    backgroundColor: "rgba(255,255,255,0.06)",
+    color: "#d1d5db",
+    border: "1px solid rgba(255,255,255,0.12)",
+    flexShrink: 0,
+  };
+
+  return (
+    <div style={sectionCard}>
+      {/* Header */}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          marginBottom: "6px",
+          flexWrap: "wrap",
+          gap: "1rem",
+        }}
+      >
+        <div>
+          <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
+            ⬇ Downloads
+          </h3>
+          <p style={{ color: "#6b7280", fontSize: "0.8rem", marginTop: "3px" }}>
+            {items.length} file{items.length !== 1 ? "s" : ""} · Shown on the
+            public Downloads page and homepage
+          </p>
+        </div>
+        <button
+          onClick={() => {
+            setShowForm(true);
+            setEditing(null);
+            setForm(emptyDownload);
+            setError("");
+          }}
+          style={{
+            padding: "9px 20px",
+            backgroundColor: "#06b6d4",
+            color: "#ffffff",
+            border: "none",
+            borderRadius: "10px",
+            fontWeight: 700,
+            cursor: "pointer",
+            fontSize: "0.85rem",
+            transition: "background-color 0.2s",
+            flexShrink: 0,
+          }}
+          onMouseEnter={(e) =>
+            (e.currentTarget.style.backgroundColor = "#22d3ee")
+          }
+          onMouseLeave={(e) =>
+            (e.currentTarget.style.backgroundColor = "#06b6d4")
+          }
+        >
+          + Add Download
+        </button>
+      </div>
+
+      <p
+        style={{
+          color: "#6b7280",
+          fontSize: "0.75rem",
+          marginBottom: "1rem",
+          lineHeight: 1.6,
+        }}
+      >
+        File link can be Google Drive (Share → "Anyone with the link"),
+        YouTube, or any direct file link. The 2 starter files show until you
+        save your own list — edit or delete them, add yours, then press Save
+        Changes.
+      </p>
+
+      {saved && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(16,185,129,0.1)",
+            border: "1px solid rgba(16,185,129,0.25)",
+            borderRadius: "8px",
+            color: "#10b981",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          ✓ Downloads saved successfully!
+        </div>
+      )}
+      {error && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(239,68,68,0.1)",
+            border: "1px solid rgba(239,68,68,0.25)",
+            borderRadius: "8px",
+            color: "#f87171",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          {error}
+        </div>
+      )}
+
+      {/* Add / Edit form */}
+      {showForm && (
+        <div
+          style={{
+            padding: "1.25rem",
+            borderRadius: "12px",
+            backgroundColor: "rgba(255,255,255,0.03)",
+            border: "1px solid rgba(34,211,238,0.25)",
+            marginBottom: "1.25rem",
+            display: "flex",
+            flexDirection: "column",
+            gap: "1rem",
+          }}
+        >
+          <div
+            style={{
+              display: "grid",
+              gap: "1rem",
+              gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+            }}
+          >
+            <div>
+              <label style={labelStyle}>Title</label>
+              <input
+                value={form.title}
+                onChange={(e) => setForm({ ...form, title: e.target.value })}
+                placeholder="e.g. Shopify Importer Software"
+                style={inputStyle}
+                onFocus={focus()}
+                onBlur={blur}
+              />
+            </div>
+            <div>
+              <label style={labelStyle}>File Type</label>
+              <select
+                value={form.fileType}
+                onChange={(e) =>
+                  setForm({ ...form, fileType: e.target.value })
+                }
+                style={{ ...inputStyle, colorScheme: "dark" }}
+                onFocus={focus()}
+                onBlur={blur}
+              >
+                {DOWNLOAD_TYPES.map((t) => (
+                  <option key={t} value={t}>
+                    {DOWNLOAD_TYPE_ICONS[t]} {t}
+                  </option>
+                ))}
+              </select>
+            </div>
+            <div>
+              <label style={labelStyle}>Size (optional)</label>
+              <input
+                value={form.size}
+                onChange={(e) => setForm({ ...form, size: e.target.value })}
+                placeholder="e.g. 12 MB"
+                style={inputStyle}
+                onFocus={focus()}
+                onBlur={blur}
+              />
+            </div>
+          </div>
+          <div>
+            <label style={labelStyle}>File URL</label>
+            <input
+              value={form.fileUrl}
+              onChange={(e) => setForm({ ...form, fileUrl: e.target.value })}
+              placeholder="https://drive.google.com/file/d/... or any direct file link"
+              style={inputStyle}
+              onFocus={focus()}
+              onBlur={blur}
+            />
+          </div>
+          <div>
+            <label style={labelStyle}>Description</label>
+            <textarea
+              value={form.description}
+              onChange={(e) =>
+                setForm({ ...form, description: e.target.value })
+              }
+              placeholder="What is this file? Who is it for?"
+              rows={3}
+              style={{ ...inputStyle, resize: "vertical" }}
+              onFocus={focus()}
+              onBlur={blur}
+            />
+          </div>
+          <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
+            <button
+              onClick={handleAddOrEdit}
+              style={{
+                padding: "10px 24px",
+                backgroundColor: "#06b6d4",
+                color: "#ffffff",
+                border: "none",
+                borderRadius: "10px",
+                fontWeight: 700,
+                cursor: "pointer",
+                fontSize: "0.875rem",
+              }}
+            >
+              {editing !== null ? "Update Item" : "Add to List"}
+            </button>
+            <button
+              onClick={() => {
+                setShowForm(false);
+                setEditing(null);
+                setForm(emptyDownload);
+              }}
+              style={{
+                padding: "10px 24px",
+                backgroundColor: "transparent",
+                color: "#9ca3af",
+                border: "1px solid rgba(255,255,255,0.15)",
+                borderRadius: "10px",
+                fontWeight: 600,
+                cursor: "pointer",
+                fontSize: "0.875rem",
+              }}
+            >
+              Cancel
+            </button>
+          </div>
+        </div>
+      )}
+
+      {/* Items list */}
+      <div
+        style={{ display: "flex", flexDirection: "column", gap: "10px", marginBottom: "1.25rem" }}
+      >
+        {items.map((d, i) => (
+          <div
+            key={`${d.title}-${i}`}
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: "12px",
+              padding: "12px 16px",
+              borderRadius: "12px",
+              backgroundColor: "rgba(255,255,255,0.03)",
+              border: "1px solid rgba(255,255,255,0.07)",
+              flexWrap: "wrap",
+            }}
+          >
+            <span style={{ fontSize: "1.3rem", flexShrink: 0 }}>
+              {DOWNLOAD_TYPE_ICONS[d.fileType] || "📦"}
+            </span>
+            <div style={{ flex: 1, minWidth: "180px" }}>
+              <p style={{ color: "#ffffff", fontWeight: 600, fontSize: "0.9rem", margin: 0 }}>
+                {d.title}
+                <span style={{ color: "#22d3ee", fontSize: "0.75rem", fontWeight: 700, marginLeft: "8px" }}>
+                  {d.fileType}
+                </span>
+                {d.size ? (
+                  <span style={{ color: "#6b7280", fontSize: "0.75rem", marginLeft: "8px" }}>
+                    {d.size}
+                  </span>
+                ) : null}
+              </p>
+              <p
+                style={{
+                  color: "#6b7280",
+                  fontSize: "0.75rem",
+                  margin: "2px 0 0",
+                  overflow: "hidden",
+                  textOverflow: "ellipsis",
+                  whiteSpace: "nowrap",
+                  maxWidth: "480px",
+                }}
+              >
+                {d.fileUrl}
+              </p>
+            </div>
+            <button onClick={() => handleMove(i, -1)} style={smallBtn} title="Move up">
+              ↑
+            </button>
+            <button onClick={() => handleMove(i, 1)} style={smallBtn} title="Move down">
+              ↓
+            </button>
+            <button onClick={() => handleEdit(i)} style={smallBtn}>
+              Edit
+            </button>
+            <button
+              onClick={() => handleDelete(i)}
+              style={{
+                ...smallBtn,
+                backgroundColor: "rgba(239,68,68,0.1)",
+                color: "#f87171",
+                border: "1px solid rgba(239,68,68,0.2)",
+              }}
+            >
+              Del
+            </button>
+          </div>
+        ))}
+        {items.length === 0 && (
+          <p style={{ color: "#6b7280", fontSize: "0.85rem" }}>
+            No downloads yet — click "+ Add Download" to add your first file.
+          </p>
+        )}
+      </div>
+
+      <SaveBtn onClick={handleSaveList} saved={saved} saving={saving} />
     </div>
   );
 };

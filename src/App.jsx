@@ -17,6 +17,7 @@ import { ServicesPage } from "./pages/ServicesPage";
 import { PortfolioPage } from "./pages/PortfolioPage";
 import { PortfolioDetailPage } from "./pages/PortfolioDetailPage";
 import { PricingPage } from "./pages/PricingPage";
+import { DownloadsPage } from "./pages/DownloadsPage";
 import { ContactPage } from "./pages/ContactPage";
 import { FaqsPage } from "./pages/FaqsPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
@@ -111,6 +112,14 @@ export default function App() {
               element={
                 <PublicLayout>
                   <PricingPage />
+                </PublicLayout>
+              }
+            />
+            <Route
+              path="/downloads"
+              element={
+                <PublicLayout>
+                  <DownloadsPage />
                 </PublicLayout>
               }
             />

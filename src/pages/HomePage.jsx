@@ -5,6 +5,8 @@ import { SectionHeader } from "../components/SectionHeader";
 import { ServicesGrid } from "../components/ServicesGrid";
 import { PortfolioCard } from "../components/PortfolioGrid";
 import { TestimonialsGrid } from "../components/TestimonialsGrid";
+import { DownloadsGrid } from "../components/DownloadsGrid";
+import { getDownloads } from "../constants/downloads";
 import { ContactForm } from "../components/ContactForm";
 import { useSiteData } from "../context/SiteDataContext";
 import { usePageMeta } from "../hooks/usePageMeta";
@@ -37,7 +39,7 @@ export const HomePage = () => {
     description:
       "Bulk product uploads, CSV import & store setup for Shopify and WooCommerce. Fast, accurate, affordable — get a free quote within 1 hour.",
   });
-  const { services, portfolio, testimonials } = useSiteData();
+  const { services, portfolio, testimonials, owner } = useSiteData();
   const [showAllReviews, setShowAllReviews] = useState(false);
 
   return (
@@ -103,8 +105,35 @@ export const HomePage = () => {
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* Free Downloads */}
       <section style={S.section()}>
+        <div style={S.inner}>
+          <SectionHeader
+            eyebrow="Free Downloads"
+            title="Software, Videos & Templates"
+          />
+          <DownloadsGrid items={getDownloads(owner)} limit={3} />
+          <div style={{ textAlign: "center" }}>
+            <Link
+              to="/downloads"
+              style={S.ctaBtn}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.borderColor = "#22d3ee";
+                e.currentTarget.style.color = "#22d3ee";
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)";
+                e.currentTarget.style.color = "#ffffff";
+              }}
+            >
+              View All Downloads →
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section style={S.section("#070b1d")}>
         <div style={S.inner}>
           <SectionHeader eyebrow="Testimonials" title="Client Reviews" />
           <TestimonialsGrid
@@ -144,7 +173,7 @@ export const HomePage = () => {
       </section>
 
       {/* Contact */}
-      <section style={S.section("#070b1d")}>
+      <section style={S.section()}>
         <div style={{ width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" }}>
           <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
             <p
