@@ -6,6 +6,7 @@ import { ProtectedRoute } from "./components/admin/ProtectedRoute";
 import { AdminLayout } from "./components/admin/AdminLayout";
 import { WithPermission } from "./components/admin/WithPermission";
 import { ScrollToTop } from "./components/ScrollToTop";
+import { VisitorTracker } from "./components/VisitorTracker";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
@@ -27,6 +28,7 @@ import { LeaveReviewPage } from "./pages/LeaveReviewPage";
 // Admin pages
 import { LoginPage } from "./pages/admin/LoginPage";
 import { DashboardPage } from "./pages/admin/DashboardPage";
+import { VisitorsPage } from "./pages/admin/VisitorsPage";
 import { MessagesPage } from "./pages/admin/MessagesPage";
 import { MailboxPage } from "./pages/admin/MailboxPage";
 import { TestimonialsAdminPage } from "./pages/admin/TestimonialsAdminPage";
@@ -65,6 +67,7 @@ export default function App() {
       <SiteDataProvider>
         <Router>
           <ScrollToTop />
+          <VisitorTracker />
           <Routes>
             {/* ── Public pages ── */}
             <Route
@@ -160,6 +163,14 @@ export default function App() {
                 <AdminPage permission="dashboard">
                   {" "}
                   <DashboardPage />{" "}
+                </AdminPage>
+              }
+            />
+            <Route
+              path="/admin/visitors"
+              element={
+                <AdminPage permission="dashboard">
+                  <VisitorsPage />
                 </AdminPage>
               }
             />

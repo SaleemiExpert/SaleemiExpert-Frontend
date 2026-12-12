@@ -18,6 +18,7 @@ const sections = [
       "Contact form: when you send us a message through the contact page, we collect the name, email address, and message details you provide, so we can reply to your enquiry.",
       "Direct communication: if you contact us by email or WhatsApp, we keep that correspondence so we can respond and, where relevant, deliver the services you asked about.",
       "Technical data: like most websites, our hosting provider automatically records basic technical information such as your IP address, browser type, device type, and the pages you visit. This is used for security, troubleshooting, and understanding how the site is used.",
+      "Visitor statistics: we record anonymous visit statistics — the pages viewed, the website or platform you arrived from (for example Facebook, LinkedIn or Google), approximate location (country and city), and device and browser type. This helps us understand where our visitors come from and improve the site. We do not use this to identify you personally.",
       "Bot protection: our contact form uses Cloudflare Turnstile to block spam and automated abuse. Turnstile may process technical signals from your browser to confirm you are a real visitor.",
     ],
   },

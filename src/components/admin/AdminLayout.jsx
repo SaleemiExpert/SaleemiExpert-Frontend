@@ -6,6 +6,7 @@ import api from "../../services/httpClient.js";
 // permission key matches ALL_PERMISSIONS in Admin.model.js
 const navItems = [
   { label: "Dashboard", to: "/admin", icon: "📊", permission: "dashboard" },
+  { label: "Visitors", to: "/admin/visitors", icon: "🌍", permission: "dashboard" },
   {
     label: "Messages",
     to: "/admin/messages",

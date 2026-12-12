@@ -96,3 +96,7 @@ export const deleteEmail = (id) =>
   api.delete(`/emails/${id}`).then((r) => r.data);
 export const clearEmails = (status) =>
   api.delete(`/emails?status=${status || "all"}`).then((r) => r.data);
+
+// ── Visitors ──────────────────────────────────────────────────
+export const fetchVisitorStats = () =>
+  api.get("/visitors/stats").then((r) => r.data.data);
