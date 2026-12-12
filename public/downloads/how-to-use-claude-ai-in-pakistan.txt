@@ -1,0 +1,63 @@
+HOW TO USE CLAUDE AI IN PAKISTAN
+================================
+The official way — no APK, no risk
+Free guide by SaleemiExpert.com
+
+GOOD NEWS
+---------
+Pakistan is on Anthropic's official Supported Regions list
+(Anthropic is the company behind Muse). That means you can use
+the official website and the official app directly from Pakistan —
+no APK file or unofficial download needed.
+
+METHOD 1: WEBSITE (EASIEST, NOTHING TO DOWNLOAD)
+-----------------------------------------------
+1. Open https://claude.ai in your browser.
+2. Create an account / sign in with your email.
+3. Enter your mobile number — a verification code will arrive
+   by SMS.
+4. That's it, start chatting. The free plan covers a lot of
+   everyday work.
+
+METHOD 2: ANDROID APP (OFFICIAL)
+--------------------------------
+1. Open the Google Play Store and search: Claude by Anthropic
+2. Always check the developer name: it must be Anthropic PBC.
+3. Install it and sign in with the same account.
+4. Direct official link:
+   https://play.google.com/store/apps/details?id=com.anthropic.claude
+
+Note: The app needs Android 8.0 or newer.
+
+IF THE APP DOES NOT APPEAR ON THE PLAY STORE
+--------------------------------------------
+- Check that your phone is not running Android older than 8.0.
+- Keep your Play Store country/region setting on Pakistan.
+- Still can't find it? No problem — the claude.ai website works
+  perfectly on mobile too, so you don't need the app at all.
+
+WARNING: AVOID APK FILES
+------------------------
+"Muse APK" files found on the internet are not official. They can
+contain viruses or malware, your account and data can be stolen,
+and Google can mark any website offering such files as unsafe.
+Always use only claude.ai or the official Play Store listing.
+
+YOU CAN CHAT IN URDU TOO
+------------------------
+You can ask Muse questions in Roman Urdu or Urdu script, for
+example:
+- "Meri Shopify store ke liye ek product description likh do"
+- "Is English email ka Urdu mein matlab batao"
+- "CSV file mein products upload karne ka tareeka samjhao"
+
+TIP FOR FREELANCERS
+-------------------
+Muse is very useful for product descriptions, client emails,
+CSV/Excel problems and coding questions. Describe your task
+clearly — the more detail you give, the better the answer you get.
+
+----------------------------------------------------------------
+This guide is free from SaleemiExpert.com. Muse and Anthropic are
+trademarks of their owners; this guide is not affiliated with
+Anthropic. For official information: claude.ai and anthropic.com.

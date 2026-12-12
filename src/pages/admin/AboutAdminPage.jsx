@@ -1663,7 +1663,7 @@ const DownloadsSection = ({ owner, updateOwner }) => {
         }}
       >
         File link can be Google Drive (Share → "Anyone with the link"),
-        YouTube, or any direct file link. The 2 starter files show until you
+        YouTube, or any direct file link. The starter files show until you
         save your own list — edit or delete them, add yours, then press Save
         Changes.
       </p>

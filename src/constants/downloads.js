@@ -3,7 +3,7 @@
 // (software, videos, text files, templates…).
 //
 // The live list is editable in Admin → About → Downloads and stored
-// in the database (owner.downloads). The two starter files below are
+// in the database (owner.downloads). The starter files below are
 // shown until Haroon saves his own list — they ship with the site
 // (public/downloads/) so the page is never empty.
 
@@ -39,6 +39,14 @@ export const DEFAULT_DOWNLOADS = [
     description:
       "Step-by-step text guide: prepare your CSV, import products with variants, images and prices into Shopify — plus the common mistakes to avoid.",
     fileUrl: "/downloads/how-to-bulk-upload-shopify-products.txt",
+    fileType: "Text file",
+    size: "",
+  },
+  {
+    title: "How to Use Muse AI in Pakistan",
+    description:
+      "Free guide: use Muse AI in Pakistan the official way — claude.ai website and the official Android app, no APK needed. Includes Urdu chat examples and freelancer tips.",
+    fileUrl: "/downloads/how-to-use-claude-ai-in-pakistan.txt",
     fileType: "Text file",
     size: "",
   },
