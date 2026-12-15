@@ -36,13 +36,13 @@ export const OnlineClassesPage = () => {
   calBase.setDate(1);
   calBase.setMonth(calBase.getMonth() + monthOffset);
   const cal = monthCalendar(calBase);
-  const monthTabs = [0, 1].map((offset) => {
+  const monthTabs = [-1, 0, 1].map((offset) => {
     const d = new Date();
     d.setDate(1);
     d.setMonth(d.getMonth() + offset);
     return {
       offset,
-      label: `${d.toLocaleString("en-GB", { month: "short" })}-${String(d.getFullYear()).slice(2)}`,
+      label: `${d.toLocaleString("en-GB", { month: "long" })} ${d.getFullYear()}`,
     };
   });
   // "Now" in Pakistan time, so Expired is correct for every visitor.
@@ -348,11 +348,12 @@ export const OnlineClassesPage = () => {
                 marginBottom: "0.5rem",
               }}
             >
-              📅 Available Time Slots ({cal.monthName} {cal.year})
+              📅 Available Time Slots
             </h3>
             <div
               style={{
                 display: "flex",
+                flexWrap: "wrap",
                 gap: "0.5rem",
                 justifyContent: "center",
                 marginBottom: "1rem",
@@ -421,15 +422,22 @@ export const OnlineClassesPage = () => {
                 const prevMonthDays = new Date(cal.year, cal.month, 0).getDate();
                 const day = prevMonthDays - cal.firstWeekday + 1 + i;
                 return (
-                  <div
+                  <button
                     key={`prev-${day}`}
+                    type="button"
+                    onClick={() => {
+                      setMonthOffset(monthOffset - 1);
+                      setSelectedDay(day);
+                    }}
                     style={{
                       padding: "0.55rem 0.2rem",
                       borderRadius: "10px",
                       textAlign: "center",
-                      border: "1px dashed rgba(255,255,255,0.06)",
-                      color: "#4b5563",
-                      opacity: 0.55,
+                      cursor: "pointer",
+                      border: "1px dashed rgba(255,255,255,0.12)",
+                      backgroundColor: "rgba(255,255,255,0.02)",
+                      color: "#6b7280",
+                      opacity: 0.75,
                     }}
                   >
                     <div style={{ fontWeight: 900, fontSize: "1.3rem" }}>
@@ -438,14 +446,19 @@ export const OnlineClassesPage = () => {
                     <div style={{ fontSize: "0.8rem", fontWeight: 700 }}>
                       Expired
                     </div>
-                  </div>
+                  </button>
                 );
               })}
               {cal.dates.map((day) => {
                 const now = pktNow;
                 const isCurrentMonth =
                   cal.month === now.getMonth() && cal.year === now.getFullYear();
-                const isPastDay = isCurrentMonth && day < now.getDate();
+                const isPastMonth =
+                  cal.year < now.getFullYear() ||
+                  (cal.year === now.getFullYear() &&
+                    cal.month < now.getMonth());
+                const isPastDay =
+                  isPastMonth || (isCurrentMonth && day < now.getDate());
                 const expiredCount = isPastDay
                   ? CLASS_SLOT_HOURS.length
                   : isCurrentMonth && day === now.getDate()
@@ -522,15 +535,13 @@ export const OnlineClassesPage = () => {
                     key={`next-${day}`}
                     type="button"
                     onClick={() => {
-                      if (monthOffset === 0) {
-                        setMonthOffset(1);
-                        setSelectedDay(day);
-                      }
+                      setMonthOffset(monthOffset + 1);
+                      setSelectedDay(day);
                     }}
                     style={{
                       padding: "0.55rem 0.2rem",
                       borderRadius: "10px",
-                      cursor: monthOffset === 0 ? "pointer" : "default",
+                      cursor: "pointer",
                       textAlign: "center",
                       border: "1px dashed rgba(255,255,255,0.12)",
                       backgroundColor: "rgba(255,255,255,0.02)",
