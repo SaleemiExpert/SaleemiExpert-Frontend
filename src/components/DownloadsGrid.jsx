@@ -89,7 +89,13 @@ export const DownloadsGrid = ({ items = [], limit }) => {
       style={{
         display: "grid",
         gap: "1.5rem",
-        gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))",
+        // Fixed-width cards, centred — a single download must NOT
+        // stretch across the whole page on desktop (Haroon,
+        // 2026-12-15). auto-fill + a capped track keeps every card
+        // the same normal size whether there is 1 file or many.
+        gridTemplateColumns:
+          "repeat(auto-fill, minmax(min(100%, 320px), 380px))",
+        justifyContent: "center",
       }}
     >
       {shown.map((item, i) => {
