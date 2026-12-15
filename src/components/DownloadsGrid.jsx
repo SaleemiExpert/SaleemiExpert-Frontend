@@ -9,7 +9,7 @@ import { DOWNLOAD_TYPE_ICONS } from "../constants/downloads";
 // and can always continue to their download. Once they continue,
 // the prompt is not shown again for 30 days on that browser.
 const FACEBOOK_PAGE_URL =
-  "https://www.facebook.com/profile.php?id=61594635495614";
+  "https://www.facebook.com/people/Learn-With-Saleemi/100089109350658/";
 const FOLLOW_PROMPT_KEY = "saleemiexpert_fb_follow_prompt_done";
 const FOLLOW_PROMPT_DAYS = 30;
 
@@ -215,7 +215,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
       <div
         role="dialog"
         aria-modal="true"
-        aria-label="Follow Saleemi Expert on Facebook"
+        aria-label="Follow Learn With Saleemi on Facebook"
         onClick={() => setPendingItem(null)}
         style={{
           position: "fixed",
@@ -277,7 +277,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
               marginBottom: "1.5rem",
             }}
           >
-            Follow <strong style={{ color: "#e5e7eb" }}>Saleemi Expert</strong>{" "}
+            Follow <strong style={{ color: "#e5e7eb" }}>Learn With Saleemi</strong>{" "}
             on Facebook for new free tools, templates and Shopify tips —
             then continue to download{" "}
             <strong style={{ color: "#e5e7eb" }}>{pendingItem.title}</strong>.
