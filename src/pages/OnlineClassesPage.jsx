@@ -56,6 +56,15 @@ export const OnlineClassesPage = () => {
   const slotsRef = useRef(null);
   const paymentRef = useRef(null);
   const [selectedSlot, setSelectedSlot] = useState(null);
+  // Consecutive class days per plan (same time every day).
+  const planDays = (name = "") => {
+    const n = name.toLowerCase();
+    const num = n.match(/(\d+)\s*days?/);
+    if (num) return Number(num[1]);
+    if (n.includes("weekly")) return 6;
+    if (n.includes("monthly")) return 20;
+    return 1;
+  };
   const choosePlan = (pkg) => {
     setSelectedPlan(pkg.name);
     setTimeout(
@@ -670,9 +679,25 @@ export const OnlineClassesPage = () => {
                     type="button"
                     disabled={booked || expired}
                     onClick={() => {
+                      const days = planDays(selectedPlan);
+                      const dates = Array.from({ length: days }, (_, i) => {
+                        const d = new Date(
+                          cal.year,
+                          cal.month,
+                          selectedDay + i,
+                        );
+                        const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}-${hour}`;
+                        return {
+                          key,
+                          text: `${d.getDate()} ${d.toLocaleString("en-GB", { month: "long" })} ${d.getFullYear()}`,
+                          taken: (classInfo.bookedSlots || []).includes(key),
+                        };
+                      });
                       setSelectedSlot({
                         key: cal.keyFor(selectedDay, hour),
                         hour,
+                        days,
+                        dates,
                         dateText: `${selectedDay} ${cal.monthName} ${cal.year}`,
                         timeText: slotLabel(hour),
                       });
@@ -763,8 +788,11 @@ export const OnlineClassesPage = () => {
                       showPrices && pkg?.price
                         ? `${pkg.price} ${pkg.unit || ""}`.trim()
                         : "Ask price on WhatsApp";
+                    const datesList = (selectedSlot.dates || [])
+                      .map((d, i) => `Day ${i + 1}: ${d.text}`)
+                      .join("\n");
                     const message = encodeURIComponent(
-                      `Assalam-o-Alaikum! I want to book Online Classes.\nPlan: ${selectedPlan} (${priceText})\nDate: ${selectedSlot.dateText}\nTime: ${selectedSlot.timeText} (Pakistan time)\nPlease share the payment details to confirm my seat.`,
+                      `Assalam-o-Alaikum! I want to book Online Classes.\nPlan: ${selectedPlan} (${priceText})\nTime: ${selectedSlot.timeText} (Pakistan time)\nDates:\n${datesList}\nPlease share the payment details to confirm my seat.`,
                     );
                     return (
                       <>
@@ -778,9 +806,52 @@ export const OnlineClassesPage = () => {
                         >
                           <strong>{selectedPlan}</strong> · {priceText}
                           <br />
-                          📅 {selectedSlot.dateText} · 🕖{" "}
-                          {selectedSlot.timeText} (Pakistan time)
+                          🕖 {selectedSlot.timeText} (Pakistan time)
                         </p>
+                        <div
+                          style={{
+                            display: "flex",
+                            flexWrap: "wrap",
+                            gap: "0.4rem",
+                            justifyContent: "center",
+                            maxWidth: "760px",
+                            margin: "0 auto 1rem",
+                          }}
+                        >
+                          {(selectedSlot.dates || []).map((d, i) => (
+                            <span
+                              key={d.key}
+                              style={{
+                                padding: "5px 12px",
+                                borderRadius: "999px",
+                                fontSize: "0.8rem",
+                                fontWeight: 700,
+                                color: d.taken ? "#f87171" : "#04202b",
+                                backgroundColor: d.taken
+                                  ? "rgba(239,68,68,0.15)"
+                                  : "#22d3ee",
+                                border: `1px solid ${d.taken ? "rgba(239,68,68,0.5)" : "#22d3ee"}`,
+                              }}
+                            >
+                              Day {i + 1}: {d.text}
+                              {d.taken ? " · Booked" : ""}
+                            </span>
+                          ))}
+                        </div>
+                        {(selectedSlot.dates || []).some((d) => d.taken) && (
+                          <p
+                            style={{
+                              color: "#f87171",
+                              fontSize: "0.88rem",
+                              fontWeight: 700,
+                              marginBottom: "1rem",
+                            }}
+                          >
+                            ⚠️ Kuch dates par ye time pehle se booked hai —
+                            WhatsApp par confirm karte waqt hum doosra time
+                            adjust kar dein ge, ya aap koi aur slot chun lein.
+                          </p>
+                        )}
                         <p
                           style={{
                             color: "#9ca3af",
