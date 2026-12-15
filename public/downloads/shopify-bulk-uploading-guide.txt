@@ -1,0 +1,142 @@
+Shopify Bulk Uploading: Products & CSV Import Guide
+====================================================
+
+By SaleemiExpert — www.saleemiexpert.com
+
+Who this guide is for
+---------------------
+This guide is for store owners and freelancers who need to upload
+many products to Shopify quickly and correctly. You will learn how
+the Shopify product CSV works, what each important column means,
+how variants and images are structured, and how to avoid the
+errors that break imports or create duplicate products.
+
+1. Export a Sample CSV First
+============================
+Never build a CSV from memory. In Shopify admin, go to Products,
+select one existing product (or create a sample product with
+variants and images), and click Export. Open the downloaded CSV in
+Excel or Google Sheets. This file shows the exact columns and
+format your store expects. Use it as your template and delete the
+sample rows when your data is ready.
+
+Save the final file as CSV UTF-8. This matters for special
+characters, currency symbols, and non-English text. A file saved
+in the wrong encoding imports with broken characters.
+
+2. Understand the Key Columns
+=============================
+Handle: the URL name of the product, in lowercase with hyphens,
+for example blue-cotton-shirt. Rows with the same Handle belong
+to the same product. The Handle is how Shopify matches products
+during import, so never change it carelessly.
+
+Title: the product name. Only the first row of a product needs
+the title; variant rows below it leave Title blank.
+
+Body (HTML): the product description. You can use simple HTML
+such as <p>, <strong>, and <ul><li> for bullet points.
+
+Vendor: the brand or supplier name. Type: your product category
+label. Tags: comma-separated keywords for search and collections.
+Published: TRUE to show the product in the store, FALSE for draft.
+
+Option1 Name and Option1 Value: variant options such as Size and
+M. A product can have up to three options, for example Size,
+Color, and Material. Every combination needs its own row.
+
+Variant SKU: your stock code for that exact variant. Variant
+Price and Variant Compare At Price: the selling price and the
+crossed-out original price. Variant Inventory Qty: stock quantity
+for the store location. Variant Requires Shipping and Variant
+Taxable: usually TRUE for physical products. Variant Weight and
+Variant Weight Unit: needed for accurate shipping rates.
+
+Image Src: the full public URL of a product image. Image Position
+controls the order. Variant Image links one image to a specific
+variant, which is how the photo changes when a customer picks a
+color.
+
+Status: active, draft, or archived. New products you are still
+checking should be draft.
+
+3. Structure Variants and Images
+================================
+One product with three sizes and two colors has six variant rows,
+all sharing the same Handle. The first row carries the title,
+description, vendor, tags, and the first option values. Each extra
+row repeats the Handle and gives the next option combination,
+price, SKU, and quantity.
+
+Images follow the same pattern: add extra rows with the same
+Handle and only the Image Src and Image Position filled in. Image
+URLs must be publicly reachable; links behind a login, such as
+private Drive files, will fail. Keep image file names descriptive
+and add Image Alt Text for accessibility and SEO.
+
+4. Prepare Your Data Before Import
+==================================
+Clean the data in your spreadsheet first:
+- Remove duplicate Handles unless they are variant rows
+- Check every variant has a price and a unique SKU
+- Confirm option values are consistent: "Black" and "black" will
+  create two different values
+- Make sure prices are plain numbers, with no currency symbols
+- Test image URLs in a browser before importing
+
+Keep a backup export of your current products before any large
+import. If something goes wrong, the backup is your way back.
+
+5. Import and Review
+====================
+Go to Products > Import, upload the CSV, and read the preview
+carefully. Shopify shows how many products will be created or
+updated. The option "Overwrite products with matching handles"
+updates existing products instead of creating duplicates; use it
+when you are intentionally updating prices, stock, or images, and
+leave it off for brand-new products.
+
+Start with a small test file of 5-10 products. Check the result in
+the store: titles, variant selectors, images, prices, stock, and
+collections. Only then import the full file. Large imports run in
+the background and Shopify emails you the result, including any
+rows that failed and why.
+
+6. After the Import
+===================
+Check a sample of products on desktop and mobile. Confirm products
+appear in the right collections; collections based on tags or type
+update automatically, while manual collections need products added
+by hand. Verify inventory at the correct location, and place a
+test order for one imported variant.
+
+Common Mistakes to Avoid
+========================
+- Changing Handles and creating duplicate products
+- Saving the file in the wrong format instead of CSV UTF-8
+- Private or broken image URLs
+- Prices typed with commas or currency symbols
+- Importing 1,000 products without a 10-product test first
+- Forgetting variant weight, then overpaying for shipping
+- Overwriting live products without a backup export
+
+Bulk Upload Checklist
+=====================
+[ ] Sample CSV exported and used as the template
+[ ] Handles unique, lowercase, hyphenated
+[ ] Variants: one row per combination, unique SKUs
+[ ] Prices as plain numbers, quantities filled in
+[ ] Image URLs public and tested, alt text added
+[ ] File saved as CSV UTF-8
+[ ] Backup export taken before a large import
+[ ] Small test import checked in the storefront
+
+Get Help and Learn Faster
+=========================
+Bulk uploading looks simple until variants, images, and thousands
+of rows meet a deadline. If you need products uploaded, cleaned,
+or migrated professionally, visit www.saleemiexpert.com and
+request a free quote for Shopify product uploading services. You
+can also learn the full process in 1-on-1 live classes through
+the Online Classes page on the website, or contact us through
+the website or WhatsApp with your product file.

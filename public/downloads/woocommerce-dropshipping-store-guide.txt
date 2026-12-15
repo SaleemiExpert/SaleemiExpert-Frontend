@@ -1,0 +1,141 @@
+WooCommerce Dropshipping Store: Complete Beginner Guide
+========================================================
+
+By SaleemiExpert — www.saleemiexpert.com
+
+Who this guide is for
+---------------------
+This guide is for beginners who want a dropshipping store on
+WordPress with WooCommerce. WooCommerce gives you full control and
+lower monthly costs than hosted platforms, but you are responsible
+for hosting, updates, security, and backups. You will learn how to
+set up the store, connect suppliers, configure shipping and
+payments, and test everything before launch.
+
+1. Hosting, Domain, and WordPress
+=================================
+Choose reliable hosting with an SSL certificate, PHP 8 or newer,
+and enough resources for WooCommerce. Very cheap shared hosting is
+the main cause of slow WooCommerce stores. Install WordPress, set
+your site title, time zone, and permalink structure to "Post name"
+under Settings > Permalinks.
+
+Install WooCommerce from Plugins > Add New and run its setup
+wizard: store address, currency, product types, and payment
+options. Keep WordPress, WooCommerce, your theme, and plugins
+updated, and set up automatic backups from day one. One failed
+update without a backup can take your whole store offline.
+
+2. Theme and Essential Plugins
+==============================
+Use a lightweight WooCommerce theme such as Storefront, Astra, or
+GeneratePress. Avoid heavy page-builder designs on product pages;
+speed directly affects sales, especially on mobile.
+
+Install only what you need: a security plugin, a caching plugin,
+an SEO plugin such as Rank Math or Yoast, and your supplier plugin.
+Delete plugins you are not using. Every extra plugin is another
+thing that can break or be hacked.
+
+3. Choose a Niche and Products
+==============================
+Pick one niche and 5-10 products to start. Choose items that solve
+a problem, photograph well, ship safely, and are not cheaper in
+local shops. Work out the full margin first: product cost plus
+shipping, payment gateway fees, and advertising must still leave
+profit.
+
+Do not sell trademarked brands, counterfeit goods, or products
+with medical claims. WooCommerce gives you freedom, but payment
+gateways and ad platforms still enforce their rules.
+
+Rewrite every product title and description. Supplier text is
+written for resellers, not customers. Explain the benefit, the
+size or material, what is in the package, and the honest delivery
+time. Add categories and tags so customers can browse easily.
+
+4. Connect a Dropshipping Supplier
+==================================
+Common WooCommerce routes in 2026 include AliDropship or DSers-style
+AliExpress importing, CJ Dropshipping, Spocket, and print-on-demand
+services such as Printful or Printify. Some suppliers also accept
+manual orders by CSV or email, which is fine when order volume is
+low.
+
+Before listing anything, verify:
+- Shipping time and tracking to your target country
+- Who handles returns and where returns are sent
+- Automatic stock and price updates, so you never sell sold-out
+  items at an old price
+- Sample quality: order your main product yourself
+
+Set product prices with a clear rule, for example a fixed markup
+or a margin percentage, and review them when supplier prices
+change. Imported products often arrive with messy titles, wrong
+categories, and huge images; clean them before publishing.
+
+5. Shipping Zones and Rates
+===========================
+Go to WooCommerce > Settings > Shipping. Create a shipping zone
+for each region you sell to and add methods such as flat rate or
+free shipping over a minimum order value. Delete or disable zones
+you do not serve, so customers in unsupported countries cannot
+check out and then demand a refund.
+
+Match the delivery estimate on the product page, the shipping
+policy page, and your order emails. If your supplier needs 10-15
+days, say so. Honest times with tracking updates prevent most
+disputes.
+
+6. Payments, Taxes, and Policies
+================================
+Install your payment gateway plugin, for example WooCommerce
+Payments, Stripe, or PayPal, and connect your account. Run the
+gateway in test mode first, then switch to live mode and place a
+small real order to confirm money reaches your account.
+
+Configure tax settings for your situation under WooCommerce >
+Settings > Tax, or get advice from an accountant if you sell
+across borders. Publish refund, shipping, privacy, and terms
+pages, and link them in the footer. Add a contact page with a
+working email; gateways check for these pages before approving
+accounts.
+
+7. Test the Whole Journey
+=========================
+Place a test order as a customer: add to cart, check out, pay,
+receive the emails, and confirm the order reaches the supplier.
+Check the site on a phone, because most traffic will be mobile.
+Test the contact form, search, filters, and discount codes too.
+
+Common Mistakes to Avoid
+========================
+- Cheap, slow hosting that makes checkout unusable
+- Importing hundreds of products with copied descriptions
+- No backups, no updates, and too many plugins
+- Selling to every country with one unrealistic shipping rate
+- Fake reviews or invented sales claims
+- Launching ads before payment and supplier flow are tested
+
+Launch Checklist
+================
+[ ] Fast hosting, SSL, domain, and backups active
+[ ] WooCommerce set up: currency, address, permalinks
+[ ] Lightweight theme and only essential plugins
+[ ] One niche, cleaned products, honest descriptions
+[ ] Supplier checked: shipping, tracking, returns, sample
+[ ] Shipping zones and rates for target countries only
+[ ] Payment gateway live and tested with a real order
+[ ] Policies and contact page published
+[ ] Mobile checkout tested end to end
+
+Get Help and Learn Faster
+=========================
+WooCommerce rewards owners who set it up properly: clean products,
+fast pages, correct shipping, and reliable suppliers. If you want
+your WooCommerce dropshipping store built professionally, or help
+with bulk product uploading and store setup, visit
+www.saleemiexpert.com and request a free quote. You can also join
+the Online Classes page on the website for 1-on-1 live classes,
+or contact us through the website or WhatsApp to discuss your
+store.

@@ -1,0 +1,146 @@
+WooCommerce Bulk Uploading: Products & CSV Import Guide
+========================================================
+
+By SaleemiExpert — www.saleemiexpert.com
+
+Who this guide is for
+---------------------
+This guide is for WooCommerce owners and freelancers adding or
+updating many products at once. You will learn how the CSV
+importer works, what the key fields mean, how variable products
+and images are structured, and how to test an import safely.
+
+1. Export a Sample CSV First
+============================
+In WordPress admin, go to Products > All Products and click
+Export. Choose a few products, including one variable product with
+images if you have one. The exported CSV shows the exact column
+names WooCommerce expects. Build your import file from this
+template instead of guessing field names.
+
+Save the file as CSV UTF-8 so special characters and non-English
+text import correctly. Work in Excel or Google Sheets, but keep
+SKUs and barcodes formatted as text so leading zeros are not
+deleted by the spreadsheet.
+
+2. Understand the Key Fields
+============================
+ID: leave blank for new products. When updating, the importer can
+match by ID or SKU, so keep these stable.
+
+Type: simple, variable, variation, grouped, or external. This one
+field decides how the product behaves, so get it right.
+
+SKU: your unique stock code. WooCommerce uses it to match
+existing products during updates. Duplicate SKUs cause failed or
+merged imports, so every product and variation needs its own SKU.
+
+Name: the product title. Published: 1 for live, 0 for draft.
+Is featured: 1 to feature the product. Visibility in catalog:
+visible, catalog, search, or hidden.
+
+Short description and Description: the short text shown near the
+price, and the full product description. Basic HTML is allowed.
+
+Regular price and Sale price: plain numbers with a decimal point,
+for example 24.99, with no currency symbol or thousands comma.
+Date sale price starts and ends can schedule a sale.
+
+In stock: 1 or 0. Stock: the quantity, used when Manage stock is
+1. Low stock amount warns you before you run out. Weight and
+dimensions (length, width, height) are needed for shipping
+calculations, so fill them for physical products.
+
+Categories: use the hierarchy with ">" for subcategories, for
+example Clothing > Shirts, and separate multiple categories with
+commas inside the field. Tags work the same way. Images: public
+image URLs separated by commas; the first image becomes the main
+product image. The URLs must open without a login.
+
+3. Structure Variable Products
+==============================
+A variable product, such as a shirt in sizes and colors, uses one
+parent row plus one row per variation.
+
+The parent row has Type "variable", the product name, description,
+categories, and images. It defines the attributes: Attribute 1
+name (for example Size), Attribute 1 value(s) separated by a
+vertical bar (S|M|L), Attribute 1 visible, and Attribute 1
+global. Global attributes are shared across products and are best
+for filtering; create them first under Products > Attributes.
+
+Each variation row has Type "variation", its own SKU and price,
+and a Parent field containing the parent product's SKU. The
+variation states its attribute values, for example Attribute 1
+name "Size" and Attribute 1 value "M". Every combination of size
+and color needs its own variation row with its own price and
+stock.
+
+4. Prepare and Clean Your Data
+==============================
+Before importing, check the spreadsheet:
+- Every SKU is unique, including variations
+- Prices are plain numbers, sale price lower than regular price
+- Category names match your existing categories exactly, or new
+  ones will be created by mistake
+- Image URLs are public, working, and not oversized
+- Attribute values are consistent: "Black" and "black" are
+  treated as different values
+
+Take a full site backup before a large import. WooCommerce imports
+change the database directly, and a backup is the only clean way
+back from a bad file.
+
+5. Run the Import
+=================
+Go to Products > All Products > Import and upload your CSV. On the
+mapping screen, match each CSV column to the correct WooCommerce
+field; columns named exactly as in the export map automatically.
+Tick "Update existing products" only when you intend to update
+products matched by ID or SKU. Leave it unticked for new products.
+
+Always test with 5-10 products first, including one variable
+product. Then check the storefront: title, price, variations,
+images, stock, categories, and the add-to-cart flow. When the
+test is clean, import the full file. Large files may need to be
+split into batches of a few hundred products, depending on your
+hosting limits.
+
+6. After the Import
+===================
+Spot-check products on mobile and desktop. Confirm category pages
+and filters show the new items, and place a test order for one
+imported variation to confirm stock reduces correctly. Clear any
+caching plugin so visitors see the updated catalog.
+
+Common Mistakes to Avoid
+========================
+- Duplicate or missing SKUs, especially on variations
+- Prices typed with currency symbols or commas
+- Variation rows without a Parent SKU
+- Private image links that WooCommerce cannot download
+- Category typos that create dozens of empty categories
+- Updating live products without a backup
+- Importing the full catalog before a small test
+
+Bulk Upload Checklist
+=====================
+[ ] Sample CSV exported and used as the template
+[ ] Unique SKU on every product and variation
+[ ] Type set correctly: simple, variable, variation
+[ ] Parent SKU filled on every variation row
+[ ] Prices as plain numbers, stock and weight filled
+[ ] Categories, tags, and global attributes consistent
+[ ] Image URLs public and tested
+[ ] Full backup taken, small test import checked
+
+Get Help and Learn Faster
+=========================
+WooCommerce bulk uploading is powerful, but one wrong column can
+break prices, variations, or stock across the whole store. If you
+need products uploaded, cleaned, or migrated professionally,
+visit www.saleemiexpert.com and request a free quote for
+WooCommerce product uploading services. You can also learn the
+complete process in 1-on-1 live classes through the Online
+Classes page on the website, or contact us through the website
+or WhatsApp with your product file.

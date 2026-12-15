@@ -1,0 +1,177 @@
+AI Tools Guide: Best Free AI Tools for Freelancers & Store Owners
+=================================================================
+
+By SaleemiExpert — www.saleemiexpert.com
+
+INTRODUCTION
+============
+
+This guide is for freelancers and store owners who want to work
+faster with AI without many subscriptions. You will learn which
+free tools help, how to prompt well, and mistakes to avoid.
+
+Honest note: free plans change quickly, so check current limits
+before depending on a tool. AI assists; your judgement decides.
+
+1. GOLDEN RULES FOR AI AT WORK
+==============================
+
+- You are responsible for final output. If AI writes it and you
+  deliver it, it is your work and reputation.
+- Never paste private client data, passwords, payment details, or
+  personal information into AI tools. Remove names, emails, and
+  order numbers first.
+- Check facts, prices, sizes, and instructions. AI can sound
+  confident while being wrong.
+- Never create fake reviews, testimonials, product claims, or
+  copied content with AI. That breaks marketplace rules and
+  destroys trust.
+- Be truthful if clients ask how work was produced, and follow each
+  platform's AI-content rules.
+
+
+2. AI CHAT ASSISTANTS
+=====================
+
+Tools such as ChatGPT, Claude, and Google Gemini are general
+helpers; free plans usually cover daily freelancer work. Good uses:
+
+- Drafting product descriptions from facts you provide, then
+  editing them into your voice.
+- Turning rough notes into clear client messages, proposal
+  outlines, or FAQ lists.
+- Explaining formulas, error messages, or new topics simply.
+
+Specific input gives useful output; vague input gives filler.
+
+3. PROMPTS THAT WORK
+====================
+
+A good prompt has four parts: role, task, facts, format.
+
+Example: "You are helping a Shopify store owner. Write a product
+description for [product]. Facts: [material, size, colours,
+features, who it is for]. Tone: friendly and simple. About 120
+words. End by inviting the customer to check the size chart."
+
+Tips:
+- Give an example of the style you like.
+- Ask for options: "Give me five headline choices."
+- Improve in rounds: "Shorter." "Simpler English." "Add the size
+  information."
+- Save your best prompts; the library grows in value weekly.
+
+4. AI FOR SPREADSHEETS AND DATA
+===============================
+
+- Ask for formulas in plain language: "Write an Excel formula
+  joining brand and product name with a dash, and explain it."
+  Test on a few rows before using it on thousands.
+- Get help cleaning data: extra spaces, capital letters, splitting
+  text into columns.
+- For bulk uploads, AI can help plan column mapping and draft
+  descriptions in batches — always hand-check a sample before
+  importing into a live store.
+
+Never let AI silently change prices, SKUs, or barcodes. Store data
+errors cost real money.
+
+5. AI FOR IMAGES AND DESIGN
+===========================
+
+Free design tools with AI features, such as Canva's free plan, help
+non-designers produce clean work:
+
+- Social posts, gig thumbnails, and banners from templates you
+  customise with your own text and colours.
+- Background removal and basic cleanup for product images, where
+  the tool and your rights allow.
+- AI image generators for backgrounds and illustrations — check the
+  licence before commercial use, and never present an AI image as
+  a real photo of a real product.
+
+Customers must receive what the picture shows: clean and present,
+never mislead.
+
+6. AI FOR VIDEO, AUDIO, AND MEETINGS
+====================================
+
+- Captions: many editors auto-generate subtitles; correct names
+  and technical words afterwards.
+- Speech-to-text turns voice notes into drafts; text-to-speech
+  helps practise presentations. Never clone a voice without clear
+  permission.
+- AI meeting notes can summarise calls, but tell the other person
+  and get agreement first, especially clients.
+
+7. AI INSIDE TOOLS YOU ALREADY USE
+==================================
+
+Before buying anything, check what you have:
+
+- Shopify and WooCommerce ecosystems include AI helpers for
+  descriptions and store tasks; review output like any draft.
+- Email and document tools draft and summarise, speeding client
+  communication.
+- Translation tools help with other languages; check important
+  messages.
+
+Start free; upgrade only when it clearly pays for itself.
+
+8. A SIMPLE AI WORKFLOW
+=======================
+
+Example: preparing 50 product descriptions.
+
+1. Collect facts first: name, material, size, colours, features.
+2. Write one strong prompt with those facts and your tone.
+3. Generate a small batch; read every line; fix anything wrong or
+   exaggerated.
+4. Paste into your spreadsheet; check prices and SKUs separately —
+   AI does not touch those columns.
+5. Import a few products, view them live, then import the rest.
+
+Pattern: facts in, draft out, human check, small test, scale.
+
+9. AI TOOLS CHECKLIST
+=====================
+
+[ ] One AI chat assistant you know well
+[ ] Saved prompt library for repeated tasks
+[ ] Formulas tested on sample rows first
+[ ] Design tool for thumbnails and posts
+[ ] Captions added and corrected on videos
+[ ] No private client data in any tool
+[ ] Every output read and edited before delivery
+[ ] Licences checked for AI images
+[ ] Free-plan limits checked before depending on them
+[ ] Platform AI-content rules checked
+
+10. COMMON MISTAKES TO AVOID
+============================
+
+- Publishing AI text unchanged, including wrong facts or invented
+  features.
+- Fake reviews, testimonials, or "customer" stories. Dishonest, and
+  can get stores and accounts banned.
+- Asking AI to reword a competitor's descriptions. Reworded
+  copying is still copying.
+- Uploading client files, customer lists, or credentials to random
+  free tools without permission.
+- Trusting AI for calculations, prices, or legal/tax advice
+  without checking reliable sources or professionals.
+- Buying many subscriptions before mastering free tools. Prompt
+  skill beats unused apps.
+
+FINAL WORDS
+===========
+
+Those who benefit most from AI have clear processes: good facts,
+good prompts, and a human check before anything reaches a client.
+Start with one assistant and add tools only when needed.
+
+Want personal help with Excel, Shopify, WooCommerce, or freelancing
+skills? Join SaleemiExpert's live 1-on-1 Online Classes — daily,
+weekly, and monthly packages are listed at www.saleemiexpert.com.
+Bring your real store or client task, and we will build your AI
+workflow together, step by step.

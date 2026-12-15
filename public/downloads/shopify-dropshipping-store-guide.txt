@@ -1,0 +1,138 @@
+Shopify Dropshipping Store: Complete Beginner Guide
+====================================================
+
+By SaleemiExpert — www.saleemiexpert.com
+
+Who this guide is for
+---------------------
+This guide is for beginners starting a Shopify dropshipping store
+without holding stock. You will learn store setup, choosing
+products and suppliers, shipping and payments, and placing a test
+order before spending on ads. Follow the steps in order to avoid
+the mistakes that stop most new stores early.
+
+1. Create and Configure Your Store
+==================================
+Sign up for Shopify and choose a clear store name. In Settings,
+complete the store details first: legal business name, email,
+address, currency, and time zone. Currency is hard to change after
+your first sale, so decide now which country you will sell to.
+
+Pick a fast, clean theme such as Dawn, Shopify's free theme. Do not
+install ten apps on day one; every app slows your store and adds
+cost. Start with a logo, a simple menu, and a homepage that
+explains what you sell. Buy a custom domain and connect it in
+Settings > Domains; your own domain builds trust and is essential
+for ads later.
+
+2. Choose a Niche and Products
+==============================
+Pick one niche instead of a general store with random products. A
+focused store is easier to market and customers trust it more.
+Choose products that solve a problem, are easy to demonstrate in a
+short video, are not fragile, and are not easily bought in a local
+shop for less.
+
+Check the margin before you fall in love with a product. Your price
+must cover the product cost, shipping, Shopify and payment fees,
+and your advertising cost, with profit left over. If the numbers do
+not work on paper, they will not work with ads.
+
+Avoid trademarked brands, medical claims, and restricted items.
+Selling counterfeit or branded goods without permission can get
+your store and ad accounts closed.
+
+3. Find a Reliable Supplier
+===========================
+Dropshipping means your supplier stores, packs, and ships the
+product to your customer. In 2026 the common routes are supplier
+apps inside Shopify, such as DSers or CJ Dropshipping for
+AliExpress-style sourcing, Spocket or Zendrop for faster shipping
+from US/EU warehouses, and print-on-demand apps like Printful for
+custom designs.
+
+Whichever you choose, check these points before listing a product:
+- Real shipping time to your target country, not the best case
+- Tracking that works in the customer's country
+- Return address and who pays for returns
+- Product quality: order a sample of your main product
+- Stock levels, so you do not sell items that are out of stock
+
+Never copy a supplier's photos and description word for word.
+Rewrite the title and description in your own words, focus on
+benefits, and add clear sizing or usage information. Good product
+pages reduce refunds and support messages.
+
+4. Set Up Shipping Correctly
+============================
+Go to Settings > Shipping and delivery. Create shipping zones for
+the countries you actually sell to, and remove countries you cannot
+ship to. For each zone, set a rate your margin can survive: free
+shipping with the cost built into the price, or a flat rate.
+
+Write your delivery estimate honestly on the product page, in the
+shipping policy, and in the order confirmation. Most chargebacks in
+dropshipping come from customers who expected fast delivery and
+heard nothing for weeks. Send tracking as soon as the supplier
+provides it.
+
+5. Payments, Taxes, and Policies
+================================
+Activate Shopify Payments if it is available in your country, or
+connect a supported payment gateway such as PayPal. Test that the
+checkout works in your store currency.
+
+Add the four policy pages under Settings > Policies: refund,
+shipping, privacy, and terms of service. Edit the templates so the
+delivery times, return window, and contact email match your real
+process. Add a contact page with a working email address. Stores
+without policies lose trust and can be rejected by payment
+providers.
+
+6. Build Trust Before Ads
+=========================
+Add an About page, clear product photos, honest delivery times,
+and a simple FAQ. Do not invent reviews, ratings, or sales numbers.
+Fake social proof can get your store reported and your ad account
+banned. Collect real reviews after real orders using a review app,
+and answer customer emails within one working day.
+
+7. Place a Test Order
+=====================
+Before advertising, place a real test order through your own store
+using a discount code or a draft order, and let it flow to the
+supplier. Check the confirmation email, the tracking update, the
+packaging, and the delivery time. This one test finds problems
+that no tutorial can: wrong variants, missing tracking, poor
+quality, or a supplier who never ships.
+
+Common Mistakes to Avoid
+========================
+- Launching with 100 copied products instead of 5-10 tested ones
+- Pricing too low to cover ads, fees, and refunds
+- Promising 3-day delivery when the supplier needs 12 days
+- Ignoring returns until the first angry customer arrives
+- Installing many apps before making the first sale
+- Running ads before the checkout and policies are finished
+
+Launch Checklist
+================
+[ ] Store details, currency, and domain completed
+[ ] One niche, 5-10 products with rewritten descriptions
+[ ] Supplier checked: shipping time, tracking, returns, sample
+[ ] Shipping zones and rates set for target countries only
+[ ] Payments active and checkout tested
+[ ] Refund, shipping, privacy, and terms policies published
+[ ] Contact and About pages live
+[ ] Test order placed and tracked
+
+Get Help and Learn Faster
+=========================
+Building the store is only step one. Product research, bulk
+product uploading, store setup, and marketing decide whether it
+sells. If you want your Shopify dropshipping store set up
+professionally, or you want to learn the process step by step,
+visit www.saleemiexpert.com. You can request a free quote for
+store setup and product uploading services, or join the Online
+Classes page on the website for 1-on-1 live classes. Contact us
+through the website or WhatsApp to discuss your store.
