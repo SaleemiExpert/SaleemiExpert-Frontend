@@ -14,7 +14,7 @@ import { usePageMeta } from "../hooks/usePageMeta";
 const S = {
   section: (bg) => ({
     width: "100%",
-    padding: "6rem 0",
+    padding: "3rem 0",
     backgroundColor: bg || "#050816",
   }),
   inner: { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" },

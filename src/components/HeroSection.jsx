@@ -20,7 +20,7 @@ export const HeroSection = () => {
   const displayStats = stats?.length > 0 ? stats : DEFAULT_STATS;
 
   return (
-    <section style={{ width: "100%", padding: "9rem 0 6rem", backgroundColor: "#050816" }}>
+    <section style={{ width: "100%", padding: "9rem 0 2.5rem", backgroundColor: "#050816" }}>
       <div style={{
         width: "100%",
         padding: "0 clamp(1.5rem, 5vw, 6rem)",
