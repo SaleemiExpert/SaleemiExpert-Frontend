@@ -200,6 +200,19 @@ export const OnlineClassesPage = () => {
                         ? "0 14px 44px rgba(34,211,238,0.35)"
                         : "none",
                     position: "relative",
+                    transition: "transform 0.3s, box-shadow 0.3s",
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.transform = "translateY(-8px)";
+                    e.currentTarget.style.boxShadow =
+                      "0 20px 60px rgba(34,211,238,0.19)";
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.transform = "translateY(0)";
+                    e.currentTarget.style.boxShadow =
+                      selectedPlan === pkg.name
+                        ? "0 14px 44px rgba(34,211,238,0.35)"
+                        : "none";
                   }}
                 >
                   {pkg.highlighted && (
