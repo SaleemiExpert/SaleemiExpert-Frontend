@@ -7,18 +7,18 @@ import { DOWNLOAD_TYPE_ICONS } from "../constants/downloads";
 // 2014 and like-gating is against Meta policy), so this is a
 // friendly prompt, not a hard lock: visitors are asked to follow,
 // and can always continue to their download. Once they continue,
-// the prompt is not shown again for 30 days on that browser.
+// the prompt is not shown again for 24 hours on that browser.
 const FACEBOOK_PAGE_URL =
   "https://www.facebook.com/people/Learn-With-Saleemi/100089109350658/";
 const FOLLOW_PROMPT_KEY = "saleemiexpert_fb_follow_prompt_done";
-const FOLLOW_PROMPT_DAYS = 30;
+const FOLLOW_PROMPT_HOURS = 24;
 
 const followPromptDone = () => {
   try {
     const saved = Number(localStorage.getItem(FOLLOW_PROMPT_KEY));
     return (
       saved > 0 &&
-      Date.now() - saved < FOLLOW_PROMPT_DAYS * 24 * 60 * 60 * 1000
+      Date.now() - saved < FOLLOW_PROMPT_HOURS * 60 * 60 * 1000
     );
   } catch {
     return false;
