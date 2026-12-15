@@ -208,7 +208,7 @@ export const AboutPage = () => {
   return (
     <div style={{ paddingTop: "6rem" }}>
       {/* ── Hero ───────────────────────────────────────────── */}
-      <section style={{ ...section("#070b1d"), padding: "5rem 0 6rem" }}>
+      <section style={{ ...section("#070b1d"), padding: "1.5rem 0 6rem" }}>
         <div style={inner}>
           <div
             style={{
