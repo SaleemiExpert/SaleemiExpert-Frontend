@@ -453,9 +453,6 @@ export const AboutAdminPage = () => {
       {/* ── Downloads ── */}
       <DownloadsSection owner={owner} updateOwner={updateOwner} />
 
-      {/* ── Online Classes ── */}
-      <ClassPackagesSection owner={owner} updateOwner={updateOwner} />
-
       {/* ── Skills ── */}
       <div style={sectionCard}>
         <h3
@@ -1924,7 +1921,7 @@ const emptyClassPackage = {
   highlighted: false,
 };
 
-const ClassPackagesSection = ({ owner, updateOwner }) => {
+export const ClassPackagesSection = ({ owner, updateOwner }) => {
   const toItems = (val) =>
     Array.isArray(val) && val.length > 0
       ? val.map((p) => ({ ...emptyClassPackage, ...p }))

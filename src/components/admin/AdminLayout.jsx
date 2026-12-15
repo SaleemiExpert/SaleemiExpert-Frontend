@@ -35,6 +35,12 @@ const navItems = [
     permission: "services",
   },
   { label: "About Me", to: "/admin/about", icon: "👤", permission: "about" },
+  {
+    label: "Online Classes",
+    to: "/admin/online-classes",
+    icon: "🎓",
+    permission: "about",
+  },
   { label: "Hero Stats", to: "/admin/stats", icon: "📈", permission: "stats" },
   { label: "Pricing", to: "/admin/pricing", icon: "💰", permission: "pricing" },
   {

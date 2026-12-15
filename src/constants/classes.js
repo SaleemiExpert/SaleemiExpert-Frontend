@@ -1,7 +1,7 @@
 // ── Online Classes ────────────────────────────────────────────
 // 1-on-1 live online classes shown on the public /online-classes
 // page. Packages (including prices) are editable in
-// Admin → About → Online Classes and stored in the database
+// Admin → Online Classes and stored in the database
 // (owner.classPackages). Haroon sets the prices himself there —
 // until he does, price stays blank and the page shows
 // "Ask price on WhatsApp" instead of a made-up number.
