@@ -1608,6 +1608,167 @@ const emptyDownload = {
   size: "",
 };
 
+// ── Downloads: Facebook follow popup settings ──────────────
+// On/off, remember-hours and Page link for the follow prompt
+// shown before a download (owner.followPrompt).
+export const FollowPromptSection = ({ owner, updateOwner }) => {
+  const defaults = {
+    enabled: true,
+    hours: 24,
+    pageUrl:
+      "https://www.facebook.com/people/Learn-With-Saleemi/100089109350658/",
+  };
+  const [settings, setSettings] = useState(() => ({
+    ...defaults,
+    ...(owner?.followPrompt || {}),
+  }));
+  const [saving, setSaving] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [error, setError] = useState("");
+  const syncedRef = useRef(false);
+
+  useEffect(() => {
+    if (!syncedRef.current && owner && Object.keys(owner).length > 0) {
+      setSettings({ ...defaults, ...(owner.followPrompt || {}) });
+      syncedRef.current = true;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [owner]);
+
+  const handleSave = async () => {
+    setSaving(true);
+    setError("");
+    try {
+      await updateOwner({
+        ...owner,
+        followPrompt: {
+          enabled: !!settings.enabled,
+          hours: Math.max(0, Number(settings.hours) || 0),
+          pageUrl: (settings.pageUrl || "").trim() || defaults.pageUrl,
+        },
+      });
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2500);
+    } catch (err) {
+      setError(err.message || "Failed to save follow popup settings.");
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <div style={sectionCard}>
+      <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
+        📘 Facebook Follow Popup (before download)
+      </h3>
+      <p
+        style={{
+          color: "#6b7280",
+          fontSize: "0.8rem",
+          marginTop: "3px",
+          marginBottom: "1rem",
+          lineHeight: 1.6,
+        }}
+      >
+        Download se pehle aane wala "Follow on Facebook" popup. Yahan se
+        on/off karein, kitne ghante yaad rakhe, aur Page ka link badlein —
+        phir Save Changes dabayein.
+      </p>
+      {saved && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(16,185,129,0.1)",
+            border: "1px solid rgba(16,185,129,0.25)",
+            borderRadius: "8px",
+            color: "#10b981",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          ✓ Follow popup settings saved!
+        </div>
+      )}
+      {error && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(239,68,68,0.1)",
+            border: "1px solid rgba(239,68,68,0.25)",
+            borderRadius: "8px",
+            color: "#f87171",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          {error}
+        </div>
+      )}
+      <label
+        style={{
+          display: "flex",
+          alignItems: "center",
+          gap: "0.6rem",
+          color: "#e5e7eb",
+          fontWeight: 700,
+          fontSize: "0.92rem",
+          marginBottom: "1rem",
+          cursor: "pointer",
+        }}
+      >
+        <input
+          type="checkbox"
+          checked={!!settings.enabled}
+          onChange={(e) =>
+            setSettings({ ...settings, enabled: e.target.checked })
+          }
+          style={{ width: "18px", height: "18px", accentColor: "#22d3ee" }}
+        />
+        Show follow popup before download
+      </label>
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+          gap: "0.75rem",
+          marginBottom: "1rem",
+        }}
+      >
+        <div>
+          <label style={labelStyle}>
+            Dobara na poochhe (ghante) — 24 = 1 din
+          </label>
+          <input
+            style={inputStyle}
+            type="number"
+            min="0"
+            value={settings.hours}
+            onChange={(e) =>
+              setSettings({ ...settings, hours: e.target.value })
+            }
+            onFocus={focus()}
+            onBlur={blur}
+          />
+        </div>
+        <div>
+          <label style={labelStyle}>Facebook Page link</label>
+          <input
+            style={inputStyle}
+            value={settings.pageUrl}
+            placeholder="https://www.facebook.com/..."
+            onChange={(e) =>
+              setSettings({ ...settings, pageUrl: e.target.value })
+            }
+            onFocus={focus()}
+            onBlur={blur}
+          />
+        </div>
+      </div>
+      <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
+    </div>
+  );
+};
+
 export const DownloadsSection = ({ owner, updateOwner }) => {
   const toItems = (val) =>
     Array.isArray(val) && val.length > 0

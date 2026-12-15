@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { DOWNLOAD_TYPE_ICONS } from "../constants/downloads";
+import { useSiteData } from "../context/SiteDataContext";
 
 // Facebook follow prompt shown before a download starts.
 // NOTE: Facebook does not let any website verify whether a visitor
@@ -13,13 +14,10 @@ const FACEBOOK_PAGE_URL =
 const FOLLOW_PROMPT_KEY = "saleemiexpert_fb_follow_prompt_done";
 const FOLLOW_PROMPT_HOURS = 24;
 
-const followPromptDone = () => {
+const followPromptDone = (hours) => {
   try {
     const saved = Number(localStorage.getItem(FOLLOW_PROMPT_KEY));
-    return (
-      saved > 0 &&
-      Date.now() - saved < FOLLOW_PROMPT_HOURS * 60 * 60 * 1000
-    );
+    return saved > 0 && Date.now() - saved < hours * 60 * 60 * 1000;
   } catch {
     return false;
   }
@@ -50,6 +48,15 @@ const startDownload = (item) => {
 // Card grid of downloadable files — shared by the Downloads page
 // and the homepage Downloads section.
 export const DownloadsGrid = ({ items = [], limit }) => {
+  const { owner } = useSiteData();
+  // Admin → Downloads settings; defaults keep current behaviour.
+  const promptSettings = owner?.followPrompt || {};
+  const promptEnabled = promptSettings.enabled !== false;
+  const promptHours =
+    Number(promptSettings.hours) > 0
+      ? Number(promptSettings.hours)
+      : FOLLOW_PROMPT_HOURS;
+  const facebookPageUrl = promptSettings.pageUrl || FACEBOOK_PAGE_URL;
   const shown = limit ? items.slice(0, limit) : items;
   const [pendingItem, setPendingItem] = useState(null);
 
@@ -63,7 +70,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
   }, [pendingItem]);
 
   const handleDownloadClick = (e, item) => {
-    if (followPromptDone()) return; // let the normal link work
+    if (!promptEnabled || followPromptDone(promptHours)) return;
     e.preventDefault();
     setPendingItem(item);
   };
@@ -290,7 +297,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
             <strong style={{ color: "#e5e7eb" }}>{pendingItem.title}</strong>.
           </p>
           <a
-            href={FACEBOOK_PAGE_URL}
+            href={facebookPageUrl}
             target="_blank"
             rel="noopener noreferrer"
             style={{

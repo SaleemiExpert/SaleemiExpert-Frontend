@@ -1,5 +1,5 @@
 import { useSiteData } from "../../context/SiteDataContext";
-import { DownloadsSection } from "./AboutAdminPage";
+import { DownloadsSection, FollowPromptSection } from "./AboutAdminPage";
 
 // Admin → Downloads: manage the free files shown on the public
 // /downloads page and the homepage Downloads section.
@@ -29,6 +29,7 @@ export const DownloadsAdminPage = () => {
         Add, edit or remove the free files visitors can download from the
         public Downloads page.
       </p>
+      <FollowPromptSection owner={owner} updateOwner={updateOwner} />
       <DownloadsSection owner={owner} updateOwner={updateOwner} />
     </div>
   );
