@@ -1004,7 +1004,66 @@ export const OnlineClassesPage = () => {
                               marginBottom: "0.35rem",
                             }}
                           >
-                            Pay on JazzCash / Easypaisa / Raast ID
+                            Pay on
+                          </div>
+                          <div
+                            style={{
+                              display: "flex",
+                              flexWrap: "wrap",
+                              gap: "0.5rem",
+                              justifyContent: "center",
+                              marginBottom: "0.6rem",
+                            }}
+                          >
+                            {[
+                              {
+                                icon: "🎵",
+                                name: "JazzCash",
+                                bg: "#e4002b",
+                              },
+                              {
+                                icon: "💚",
+                                name: "Easypaisa",
+                                bg: "#00a651",
+                              },
+                              {
+                                icon: "🏦",
+                                name: "Raast ID",
+                                bg: "#6c2bd9",
+                              },
+                            ].map((m) => (
+                              <span
+                                key={m.name}
+                                style={{
+                                  display: "inline-flex",
+                                  alignItems: "center",
+                                  gap: "7px",
+                                  padding: "7px 16px",
+                                  borderRadius: "999px",
+                                  backgroundColor: m.bg,
+                                  color: "#ffffff",
+                                  fontWeight: 900,
+                                  fontSize: "0.9rem",
+                                  boxShadow: `0 6px 18px ${m.bg}55`,
+                                }}
+                              >
+                                <span
+                                  style={{
+                                    display: "inline-flex",
+                                    alignItems: "center",
+                                    justifyContent: "center",
+                                    width: "22px",
+                                    height: "22px",
+                                    borderRadius: "50%",
+                                    backgroundColor: "rgba(255,255,255,0.25)",
+                                    fontSize: "0.8rem",
+                                  }}
+                                >
+                                  {m.icon}
+                                </span>
+                                {m.name}
+                              </span>
+                            ))}
                           </div>
                           <div
                             style={{
