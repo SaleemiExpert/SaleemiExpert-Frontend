@@ -31,7 +31,20 @@ export const OnlineClassesPage = () => {
   const { owner } = useSiteData();
   const packages = getClassPackages(owner);
   const classInfo = getClassInfo(owner);
-  const cal = monthCalendar();
+  const [monthOffset, setMonthOffset] = useState(0);
+  const calBase = new Date();
+  calBase.setDate(1);
+  calBase.setMonth(calBase.getMonth() + monthOffset);
+  const cal = monthCalendar(calBase);
+  const monthTabs = [0, 1].map((offset) => {
+    const d = new Date();
+    d.setDate(1);
+    d.setMonth(d.getMonth() + offset);
+    return {
+      offset,
+      label: `${d.toLocaleString("en-GB", { month: "short" })}-${String(d.getFullYear()).slice(2)}`,
+    };
+  });
   // "Now" in Pakistan time, so Expired is correct for every visitor.
   const pktNow = new Date(
     new Date().toLocaleString("en-US", { timeZone: "Asia/Karachi" }),
@@ -333,8 +346,43 @@ export const OnlineClassesPage = () => {
                 marginBottom: "0.35rem",
               }}
             >
-              📅 Monthly Available Time Slots ({cal.monthName})
+              📅 Monthly Available Time Slots (
+              {cal.monthName.slice(0, 3)}-{String(cal.year).slice(2)})
             </h3>
+            <div
+              style={{
+                display: "flex",
+                gap: "0.5rem",
+                justifyContent: "center",
+                marginBottom: "1rem",
+              }}
+            >
+              {monthTabs.map((tab) => (
+                <button
+                  key={tab.offset}
+                  type="button"
+                  onClick={() => {
+                    setMonthOffset(tab.offset);
+                    setSelectedDay(tab.offset === 0 ? new Date().getDate() : 1);
+                  }}
+                  style={{
+                    padding: "7px 22px",
+                    borderRadius: "999px",
+                    cursor: "pointer",
+                    fontWeight: 800,
+                    fontSize: "0.9rem",
+                    border: `1px solid ${monthOffset === tab.offset ? "#22d3ee" : "rgba(255,255,255,0.15)"}`,
+                    backgroundColor:
+                      monthOffset === tab.offset
+                        ? "rgba(34,211,238,0.16)"
+                        : "rgba(255,255,255,0.04)",
+                    color: monthOffset === tab.offset ? "#22d3ee" : "#9ca3af",
+                  }}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
             <p
               style={{
                 color: "#6b7280",
@@ -373,19 +421,20 @@ export const OnlineClassesPage = () => {
               ))}
               {cal.dates.map((day) => {
                 const now = pktNow;
-                const isPastDay =
-                  day < now.getDate() &&
-                  cal.month === now.getMonth() &&
-                  cal.year === now.getFullYear();
+                const isCurrentMonth =
+                  cal.month === now.getMonth() && cal.year === now.getFullYear();
+                const isPastDay = isCurrentMonth && day < now.getDate();
                 const expiredCount = isPastDay
                   ? CLASS_SLOT_HOURS.length
-                  : day === now.getDate()
+                  : isCurrentMonth && day === now.getDate()
                     ? CLASS_SLOT_HOURS.filter((hour) => hour <= now.getHours())
                         .length
                     : 0;
                 const bookedCount = CLASS_SLOT_HOURS.filter(
                   (hour) =>
-                    hour > now.getHours() || day !== now.getDate(),
+                    !isCurrentMonth ||
+                    day !== now.getDate() ||
+                    hour > now.getHours(),
                 ).filter((hour) =>
                   (classInfo.bookedSlots || []).includes(cal.keyFor(day, hour)),
                 ).length;

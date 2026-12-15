@@ -2412,7 +2412,20 @@ export const ClassInfoSection = ({ owner, updateOwner }) => {
 // booked hours (8 AM – 10 PM); visitors see them red/"Booked" on
 // /online-classes. Keys are per-date: "2026-12-15-8".
 export const BookedSlotsSection = ({ owner, updateOwner }) => {
-  const cal = monthCalendar();
+  const [monthOffset, setMonthOffset] = useState(0);
+  const calBase = new Date();
+  calBase.setDate(1);
+  calBase.setMonth(calBase.getMonth() + monthOffset);
+  const cal = monthCalendar(calBase);
+  const monthTabs = [0, 1].map((offset) => {
+    const d = new Date();
+    d.setDate(1);
+    d.setMonth(d.getMonth() + offset);
+    return {
+      offset,
+      label: `${d.toLocaleString("en-GB", { month: "short" })}-${String(d.getFullYear()).slice(2)}`,
+    };
+  });
   const [selectedDay, setSelectedDay] = useState(new Date().getDate());
   const [booked, setBooked] = useState(
     Array.isArray(owner?.classInfo?.bookedSlots)
@@ -2463,8 +2476,42 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
   return (
     <div style={sectionCard}>
       <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
-        📅 Booked Time Slots ({cal.monthName})
+        📅 Booked Time Slots ({cal.monthName.slice(0, 3)}-
+        {String(cal.year).slice(2)})
       </h3>
+      <div
+        style={{
+          display: "flex",
+          gap: "0.5rem",
+          marginBottom: "1rem",
+        }}
+      >
+        {monthTabs.map((tab) => (
+          <button
+            key={tab.offset}
+            type="button"
+            onClick={() => {
+              setMonthOffset(tab.offset);
+              setSelectedDay(tab.offset === 0 ? new Date().getDate() : 1);
+            }}
+            style={{
+              padding: "7px 22px",
+              borderRadius: "999px",
+              cursor: "pointer",
+              fontWeight: 800,
+              fontSize: "0.9rem",
+              border: `1px solid ${monthOffset === tab.offset ? "#22d3ee" : "rgba(255,255,255,0.15)"}`,
+              backgroundColor:
+                monthOffset === tab.offset
+                  ? "rgba(34,211,238,0.16)"
+                  : "rgba(255,255,255,0.04)",
+              color: monthOffset === tab.offset ? "#22d3ee" : "#9ca3af",
+            }}
+          >
+            {tab.label}
+          </button>
+        ))}
+      </div>
       <p
         style={{
           color: "#6b7280",
