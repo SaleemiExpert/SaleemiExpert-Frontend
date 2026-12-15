@@ -690,6 +690,10 @@ export const OnlineClassesPage = () => {
                         const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}-${hour}`;
                         return {
                           key,
+                          hour,
+                          y: d.getFullYear(),
+                          m: d.getMonth(),
+                          d: d.getDate(),
                           text: `${d.getDate()} ${d.toLocaleString("en-GB", { month: "long" })} ${d.getFullYear()}`,
                           taken: (classInfo.bookedSlots || []).includes(key),
                         };
@@ -790,7 +794,10 @@ export const OnlineClassesPage = () => {
                         ? `${pkg.price} ${pkg.unit || ""}`.trim()
                         : "Ask price on WhatsApp";
                     const datesList = (selectedSlot.dates || [])
-                      .map((d, i) => `Day ${i + 1}: ${d.text}`)
+                      .map(
+                        (d, i) =>
+                          `Day ${i + 1}: ${d.text} · ${slotLabel(d.hour ?? selectedSlot.hour)}`,
+                      )
                       .join("\n");
                     const message = encodeURIComponent(
                       `Assalam-o-Alaikum! I want to book Online Classes.\nPlan: ${selectedPlan} (${priceText})\nTime: ${selectedSlot.timeText} (Pakistan time)\nDates:\n${datesList}\nPlease share the payment details to confirm my seat.`,
@@ -835,25 +842,150 @@ export const OnlineClassesPage = () => {
                               }}
                             >
                               Day {i + 1}: {d.text}
+                              {d.hour !== selectedSlot.hour
+                                ? ` · ${slotLabel(d.hour)}`
+                                : ""}
                               {d.taken ? " · Booked" : ""}
                             </span>
                           ))}
                         </div>
-                        {(selectedSlot.dates || []).some((d) => d.taken) && (
-                          <p
-                            style={{
-                              color: "#f87171",
-                              fontSize: "0.88rem",
-                              fontWeight: 700,
-                              marginBottom: "1rem",
-                            }}
-                          >
-                            ⚠️ This time is already booked on some of these
-                            dates — we will adjust another time when you
-                            confirm on WhatsApp, or please choose a
-                            different slot.
-                          </p>
-                        )}
+                        {(selectedSlot.dates || [])
+                          .map((d, i) => ({ ...d, i }))
+                          .filter((d) => d.taken)
+                          .map((d) => {
+                            const keyFor = (y, m, day, h) =>
+                              `${y}-${String(m + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}-${h}`;
+                            const freeHours = CLASS_SLOT_HOURS.filter(
+                              (h) =>
+                                !(classInfo.bookedSlots || []).includes(
+                                  keyFor(d.y, d.m, d.d, h),
+                                ) &&
+                                new Date(d.y, d.m, d.d, h) > pktNow,
+                            );
+                            const next = new Date(d.y, d.m, d.d + 1);
+                            const nextKey = keyFor(
+                              next.getFullYear(),
+                              next.getMonth(),
+                              next.getDate(),
+                              selectedSlot.hour,
+                            );
+                            const nextFree = !(
+                              classInfo.bookedSlots || []
+                            ).includes(nextKey);
+                            const applyAlt = (patch) =>
+                              setSelectedSlot({
+                                ...selectedSlot,
+                                dates: selectedSlot.dates.map((x, idx) =>
+                                  idx === d.i
+                                    ? { ...x, ...patch, taken: false }
+                                    : x,
+                                ),
+                              });
+                            return (
+                              <div
+                                key={d.key}
+                                style={{
+                                  maxWidth: "760px",
+                                  margin: "0 auto 1rem",
+                                  padding: "0.9rem 1rem",
+                                  borderRadius: "12px",
+                                  border: "1px solid rgba(239,68,68,0.45)",
+                                  backgroundColor: "rgba(239,68,68,0.08)",
+                                }}
+                              >
+                                <div
+                                  style={{
+                                    color: "#f87171",
+                                    fontWeight: 800,
+                                    fontSize: "0.9rem",
+                                    marginBottom: "0.6rem",
+                                  }}
+                                >
+                                  ⚠️ Day {d.i + 1} ({d.text}) —{" "}
+                                  {selectedSlot.timeText} is already booked.
+                                  Pick another time:
+                                </div>
+                                <div
+                                  style={{
+                                    display: "flex",
+                                    flexWrap: "wrap",
+                                    gap: "0.4rem",
+                                    justifyContent: "center",
+                                  }}
+                                >
+                                  {freeHours.map((h) => (
+                                    <button
+                                      key={h}
+                                      type="button"
+                                      onClick={() =>
+                                        applyAlt({
+                                          hour: h,
+                                          key: keyFor(d.y, d.m, d.d, h),
+                                        })
+                                      }
+                                      style={{
+                                        padding: "6px 13px",
+                                        borderRadius: "999px",
+                                        border:
+                                          "1px solid rgba(52,211,153,0.55)",
+                                        backgroundColor:
+                                          "rgba(16,185,129,0.14)",
+                                        color: "#34d399",
+                                        fontWeight: 800,
+                                        fontSize: "0.8rem",
+                                        cursor: "pointer",
+                                      }}
+                                    >
+                                      Same day · {slotLabel(h)}
+                                    </button>
+                                  ))}
+                                  {nextFree && (
+                                    <button
+                                      type="button"
+                                      onClick={() =>
+                                        applyAlt({
+                                          key: nextKey,
+                                          y: next.getFullYear(),
+                                          m: next.getMonth(),
+                                          d: next.getDate(),
+                                          text: `${next.getDate()} ${next.toLocaleString("en-GB", { month: "long" })} ${next.getFullYear()}`,
+                                        })
+                                      }
+                                      style={{
+                                        padding: "6px 13px",
+                                        borderRadius: "999px",
+                                        border:
+                                          "1px solid rgba(34,211,238,0.55)",
+                                        backgroundColor:
+                                          "rgba(34,211,238,0.14)",
+                                        color: "#22d3ee",
+                                        fontWeight: 800,
+                                        fontSize: "0.8rem",
+                                        cursor: "pointer",
+                                      }}
+                                    >
+                                      Next day · {next.getDate()}{" "}
+                                      {next.toLocaleString("en-GB", {
+                                        month: "short",
+                                      })}{" "}
+                                      · {selectedSlot.timeText}
+                                    </button>
+                                  )}
+                                  {freeHours.length === 0 && !nextFree && (
+                                    <span
+                                      style={{
+                                        color: "#9ca3af",
+                                        fontSize: "0.85rem",
+                                      }}
+                                    >
+                                      No free slot that day — we will adjust
+                                      on WhatsApp.
+                                    </span>
+                                  )}
+                                </div>
+                              </div>
+                            );
+                          })}
                         <div
                           style={{
                             maxWidth: "560px",
