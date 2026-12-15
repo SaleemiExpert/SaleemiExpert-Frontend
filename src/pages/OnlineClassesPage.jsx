@@ -1134,6 +1134,16 @@ export const OnlineClassesPage = () => {
                           </div>
                           <div
                             style={{
+                              color: "#e5e7eb",
+                              fontWeight: 800,
+                              fontSize: "1rem",
+                              marginTop: "0.35rem",
+                            }}
+                          >
+                            Haroon Saleem
+                          </div>
+                          <div
+                            style={{
                               color: "#9ca3af",
                               fontSize: "0.88rem",
                               marginTop: "0.4rem",
