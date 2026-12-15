@@ -1054,7 +1054,7 @@ export const OnlineClassesPage = () => {
                                   display: "inline-flex",
                                   alignItems: "center",
                                   gap: "7px",
-                                  padding: "6px 16px",
+                                  padding: "8px 20px",
                                   borderRadius: "999px",
                                   backgroundColor: "#ffffff",
                                   color: "#111827",
@@ -1067,13 +1067,12 @@ export const OnlineClassesPage = () => {
                                   src={m.logo}
                                   alt={m.name}
                                   style={{
-                                    height: "26px",
+                                    height: "34px",
                                     width: "auto",
-                                    maxWidth: "90px",
+                                    maxWidth: "120px",
                                     objectFit: "contain",
                                   }}
                                 />
-                                {m.name}
                               </span>
                             ))}
                           </div>
