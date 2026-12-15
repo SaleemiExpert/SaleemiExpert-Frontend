@@ -612,69 +612,32 @@ export const OnlineClassesPage = () => {
                     {expired
                       ? " · Expired"
                       : booked
-                        ? ` · Booked${classInfo.slotStudents?.[cal.keyFor(selectedDay, hour)] ? ` · ${classInfo.slotStudents[cal.keyFor(selectedDay, hour)]}` : ""}`
+                        ? " · Booked"
                         : " · Available"}
                   </span>
                 );
               })}
             </div>
 
-            {(() => {
-              const enrolled = Object.entries(classInfo.slotStudents || {})
-                .filter(([key, name]) => name && name.trim())
-                .map(([key, name]) => {
-                  const [y, m, d, h] = key.split("-").map(Number);
-                  return { key, name, date: new Date(y, m - 1, d, h) };
-                })
-                .filter((e) => e.date >= pktNow)
-                .sort((a, b) => a.date - b.date);
-              if (enrolled.length === 0) return null;
-              return (
-                <div style={{ marginTop: "1.75rem" }}>
-                  <h4
-                    style={{
-                      color: "#ffffff",
-                      fontSize: "1rem",
-                      fontWeight: 800,
-                      textAlign: "center",
-                      marginBottom: "0.75rem",
-                    }}
-                  >
-                    🎓 Enrolled Students
-                  </h4>
-                  <div
-                    style={{
-                      display: "flex",
-                      flexWrap: "wrap",
-                      gap: "0.5rem",
-                      justifyContent: "center",
-                    }}
-                  >
-                    {enrolled.map((e) => (
-                      <span
-                        key={e.key}
-                        style={{
-                          padding: "6px 14px",
-                          borderRadius: "999px",
-                          fontSize: "0.82rem",
-                          fontWeight: 700,
-                          color: "#e5e7eb",
-                          backgroundColor: "rgba(34,211,238,0.1)",
-                          border: "1px solid rgba(34,211,238,0.35)",
-                        }}
-                      >
-                        {e.name} ·{" "}
-                        {e.date.toLocaleDateString("en-GB", {
-                          day: "numeric",
-                          month: "short",
-                        })}{" "}
-                        · {slotLabel(e.date.getHours())}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              );
-            })()}
+            <div
+              style={{
+                marginTop: "1.75rem",
+                textAlign: "center",
+                padding: "1rem",
+                borderRadius: "14px",
+                backgroundColor: "rgba(34,211,238,0.08)",
+                border: "1px solid rgba(34,211,238,0.3)",
+              }}
+            >
+              <span
+                style={{ color: "#22d3ee", fontSize: "1.6rem", fontWeight: 900 }}
+              >
+                🎓 {classInfo.studentsLearned ?? 749}
+              </span>{" "}
+              <span style={{ color: "#e5e7eb", fontWeight: 700 }}>
+                students already learned with SaleemiExpert
+              </span>
+            </div>
           </div>
 
           {/* How to join + payment */}

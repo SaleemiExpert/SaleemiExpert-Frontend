@@ -2435,6 +2435,13 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
   const [students, setStudents] = useState(
     owner?.classInfo?.slotStudents || {},
   );
+  const [studentsLearned, setStudentsLearned] = useState(
+    owner?.classInfo?.studentsLearned ?? 749,
+  );
+  const [enrollName, setEnrollName] = useState("");
+  const [enrollPackage, setEnrollPackage] = useState("weekly");
+  const [enrollHour, setEnrollHour] = useState(19);
+  const [enrollMsg, setEnrollMsg] = useState("");
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState("");
@@ -2448,6 +2455,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           : [],
       );
       setStudents(owner.classInfo?.slotStudents || {});
+      setStudentsLearned(owner.classInfo?.studentsLearned ?? 749);
       syncedRef.current = true;
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -2460,6 +2468,37 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
         : [...booked, key],
     );
 
+  const handleEnroll = () => {
+    const name = enrollName.trim();
+    if (!name) {
+      setEnrollMsg("Pehle student ka naam likhein.");
+      return;
+    }
+    const daysCount =
+      enrollPackage === "daily" ? 1 : enrollPackage === "weekly" ? 6 : 24;
+    const newBooked = [...booked];
+    const newStudents = { ...students };
+    let added = 0;
+    let skipped = 0;
+    for (let i = 0; i < daysCount; i++) {
+      const d = new Date(cal.year, cal.month, selectedDay + i);
+      const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}-${enrollHour}`;
+      if (newBooked.includes(key)) {
+        skipped++;
+      } else {
+        newBooked.push(key);
+        added++;
+      }
+      newStudents[key] = name;
+    }
+    setBooked(newBooked);
+    setStudents(newStudents);
+    setEnrollMsg(
+      `${name}: ${added} slot(s) booked${skipped ? `, ${skipped} pehle se booked thay` : ""}. Ab Save Changes dabayein.`,
+    );
+    setEnrollName("");
+  };
+
   const handleSave = async () => {
     setSaving(true);
     setError("");
@@ -2470,6 +2509,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           ...(owner.classInfo || {}),
           bookedSlots: booked,
           slotStudents: students,
+          studentsLearned: Number(studentsLearned) || 0,
         },
       });
       setSaved(true);
@@ -2564,6 +2604,128 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           {error}
         </div>
       )}
+
+      <div
+        style={{
+          border: "1px solid rgba(34,211,238,0.35)",
+          backgroundColor: "rgba(34,211,238,0.06)",
+          borderRadius: "12px",
+          padding: "1rem",
+          marginBottom: "1rem",
+        }}
+      >
+        <div
+          style={{
+            color: "#ffffff",
+            fontWeight: 700,
+            fontSize: "0.95rem",
+            marginBottom: "0.35rem",
+          }}
+        >
+          🎓 Enroll Student (auto-book)
+        </div>
+        <p
+          style={{
+            color: "#6b7280",
+            fontSize: "0.78rem",
+            lineHeight: 1.6,
+            marginBottom: "0.85rem",
+          }}
+        >
+          Student ka naam sirf Admin mein show hoga, website par nahi.
+          Neeche calendar se start date select karein, package aur time
+          choose karein — Daily = 1 din, Weekly = 6 din, Monthly = 24 din,
+          roz usi time par slot auto-book ho jayega. Phir Save Changes
+          dabayein.
+        </p>
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))",
+            gap: "0.75rem",
+            alignItems: "end",
+          }}
+        >
+          <div>
+            <label style={labelStyle}>Student Name (Admin only)</label>
+            <input
+              style={inputStyle}
+              placeholder="Student name"
+              value={enrollName}
+              onChange={(e) => setEnrollName(e.target.value)}
+              onFocus={focus()}
+              onBlur={blur}
+            />
+          </div>
+          <div>
+            <label style={labelStyle}>Package</label>
+            <select
+              style={inputStyle}
+              value={enrollPackage}
+              onChange={(e) => setEnrollPackage(e.target.value)}
+            >
+              <option value="daily">Daily (1 class)</option>
+              <option value="weekly">Weekly (6 classes)</option>
+              <option value="monthly">Monthly (24 classes)</option>
+            </select>
+          </div>
+          <div>
+            <label style={labelStyle}>Class Time</label>
+            <select
+              style={inputStyle}
+              value={enrollHour}
+              onChange={(e) => setEnrollHour(Number(e.target.value))}
+            >
+              {CLASS_SLOT_HOURS.map((hour) => (
+                <option key={hour} value={hour}>
+                  {slotShortLabel(hour)}
+                </option>
+              ))}
+            </select>
+          </div>
+          <button
+            type="button"
+            onClick={handleEnroll}
+            style={{
+              padding: "11px 18px",
+              borderRadius: "10px",
+              border: "none",
+              cursor: "pointer",
+              fontWeight: 800,
+              fontSize: "0.9rem",
+              backgroundColor: "#22d3ee",
+              color: "#04202b",
+            }}
+          >
+            Enroll &amp; Book Slots
+          </button>
+        </div>
+        {enrollMsg && (
+          <div
+            style={{
+              marginTop: "0.75rem",
+              color: "#34d399",
+              fontSize: "0.85rem",
+              fontWeight: 600,
+            }}
+          >
+            {enrollMsg}
+          </div>
+        )}
+        <div style={{ marginTop: "1rem", maxWidth: "260px" }}>
+          <label style={labelStyle}>
+            Students already learned (website counter)
+          </label>
+          <input
+            style={inputStyle}
+            type="number"
+            value={studentsLearned}
+            onChange={(e) => setStudentsLearned(e.target.value)}
+            onFocus={focus()}
+            onBlur={blur}
+          />
+        </div>
+      </div>
 
       <div
         style={{
@@ -2742,7 +2904,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
               marginBottom: "0.6rem",
             }}
           >
-            🎓 Enrolled student names (shown on the website)
+            🎓 Enrolled student names (Admin only — website par show nahi hongay)
           </div>
           {CLASS_SLOT_HOURS.filter((hour) =>
             booked.includes(cal.keyFor(selectedDay, hour)),
