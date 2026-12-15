@@ -154,7 +154,7 @@ export const PortfolioPage = () => {
 
       {/* Stats — from database */}
       <section
-        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#070b1d" }}
+        style={{ width: "100%", padding: "1.5rem 0", backgroundColor: "#070b1d" }}
       >
         <div style={inner}>
           <div
@@ -226,7 +226,7 @@ export const PortfolioPage = () => {
       <section
         style={{
           width: "100%",
-          padding: "3rem 0",
+          padding: "1.5rem 0 3rem",
           backgroundColor: "#050816",
           textAlign: "center",
         }}
