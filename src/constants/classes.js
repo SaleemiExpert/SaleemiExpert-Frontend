@@ -127,3 +127,29 @@ export const getClassInfo = (owner) => {
         : DEFAULT_CLASS_INFO.steps,
   };
 };
+
+// Class slots run 8:00 AM to 10:00 PM, one hour each.
+// bookedSlots keys use the start hour, e.g. "Mon-8", "Sat-21".
+export const CLASS_SLOT_HOURS = [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];
+export const CLASS_DAYS = [
+  "Monday",
+  "Tuesday",
+  "Wednesday",
+  "Thursday",
+  "Friday",
+  "Saturday",
+  "Sunday",
+];
+export const slotLabel = (hour) => {
+  const fmt = (h) => {
+    const suffix = h >= 12 ? "PM" : "AM";
+    const display = h % 12 === 0 ? 12 : h % 12;
+    return `${display}:00 ${suffix}`;
+  };
+  return `${fmt(hour)}–${fmt(hour + 1)}`;
+};
+export const slotShortLabel = (hour) => {
+  const suffix = hour >= 12 ? "PM" : "AM";
+  const display = hour % 12 === 0 ? 12 : hour % 12;
+  return `${display} ${suffix}`;
+};

@@ -6,6 +6,9 @@ import {
   getClassPackages,
   getClassInfo,
   cacheClassData,
+  CLASS_SLOT_HOURS,
+  CLASS_DAYS,
+  slotLabel,
 } from "../constants/classes";
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
@@ -304,10 +307,10 @@ export const OnlineClassesPage = () => {
           </div>
 
 
-          {/* Booked / available slots */}
+          {/* Booked / available slots: 8 AM – 10 PM, hourly */}
           <div
             style={{
-              maxWidth: "760px",
+              maxWidth: "860px",
               margin: "2rem auto 0",
               padding: "clamp(1.25rem, 2vw, 2rem)",
               borderRadius: "1.5rem",
@@ -334,106 +337,62 @@ export const OnlineClassesPage = () => {
                 marginBottom: "1.25rem",
               }}
             >
-              Pakistan time — book your slot on WhatsApp before it fills.
+              Monday to Sunday, 8:00 AM – 10:00 PM (Pakistan time). Green =
+              available, red = booked. Book your slot on WhatsApp before it
+              fills.
             </p>
-            <div style={{ overflowX: "auto" }}>
-              <table
+            {CLASS_DAYS.map((day) => (
+              <div
+                key={day}
                 style={{
-                  width: "100%",
-                  borderCollapse: "collapse",
-                  minWidth: "420px",
+                  display: "flex",
+                  flexWrap: "wrap",
+                  alignItems: "center",
+                  gap: "0.5rem",
+                  padding: "0.7rem 0",
+                  borderTop: "1px solid rgba(255,255,255,0.06)",
                 }}
               >
-                <thead>
-                  <tr>
-                    <th
+                <span
+                  style={{
+                    color: "#e5e7eb",
+                    fontWeight: 700,
+                    fontSize: "0.92rem",
+                    width: "96px",
+                    flexShrink: 0,
+                  }}
+                >
+                  {day}
+                </span>
+                {CLASS_SLOT_HOURS.map((hour) => {
+                  const booked = (classInfo.bookedSlots || []).includes(
+                    `${day.slice(0, 3)}-${hour}`,
+                  );
+                  return (
+                    <span
+                      key={hour}
+                      title={booked ? "Booked" : "Available"}
                       style={{
-                        color: "#9ca3af",
-                        fontSize: "0.85rem",
-                        textAlign: "left",
-                        padding: "0.6rem 0.75rem",
+                        padding: "4px 10px",
+                        borderRadius: "999px",
+                        fontSize: "0.75rem",
+                        fontWeight: 700,
+                        whiteSpace: "nowrap",
+                        color: booked ? "#f87171" : "#34d399",
+                        backgroundColor: booked
+                          ? "rgba(239,68,68,0.12)"
+                          : "rgba(16,185,129,0.12)",
+                        border: `1px solid ${booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
+                        textDecoration: booked ? "line-through" : "none",
                       }}
                     >
-                      Day
-                    </th>
-                    {[classInfo.slot1Label, classInfo.slot2Label].map(
-                      (label) => (
-                        <th
-                          key={label}
-                          style={{
-                            color: "#9ca3af",
-                            fontSize: "0.85rem",
-                            textAlign: "center",
-                            padding: "0.6rem 0.75rem",
-                          }}
-                        >
-                          {label}
-                        </th>
-                      ),
-                    )}
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    "Monday",
-                    "Tuesday",
-                    "Wednesday",
-                    "Thursday",
-                    "Friday",
-                    "Saturday",
-                  ].map((day) => (
-                    <tr
-                      key={day}
-                      style={{
-                        borderTop: "1px solid rgba(255,255,255,0.06)",
-                      }}
-                    >
-                      <td
-                        style={{
-                          color: "#e5e7eb",
-                          fontWeight: 600,
-                          fontSize: "0.92rem",
-                          padding: "0.6rem 0.75rem",
-                        }}
-                      >
-                        {day}
-                      </td>
-                      {[1, 2].map((slot) => {
-                        const booked = (
-                          classInfo.bookedSlots || []
-                        ).includes(`${day.slice(0, 3)}-${slot}`);
-                        return (
-                          <td
-                            key={slot}
-                            style={{
-                              textAlign: "center",
-                              padding: "0.6rem 0.75rem",
-                            }}
-                          >
-                            <span
-                              style={{
-                                display: "inline-block",
-                                padding: "4px 14px",
-                                borderRadius: "999px",
-                                fontSize: "0.8rem",
-                                fontWeight: 700,
-                                color: booked ? "#f87171" : "#34d399",
-                                backgroundColor: booked
-                                  ? "rgba(239,68,68,0.12)"
-                                  : "rgba(16,185,129,0.12)",
-                                border: `1px solid ${booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
-                              }}
-                            >
-                              {booked ? "Booked" : "Available"}
-                            </span>
-                          </td>
-                        );
-                      })}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+                      {slotLabel(hour)}
+                      {booked ? " · Booked" : ""}
+                    </span>
+                  );
+                })}
+              </div>
+            ))}
           </div>
 
           {/* How to join + payment */}
