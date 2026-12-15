@@ -41,6 +41,12 @@ const navItems = [
     icon: "🎓",
     permission: "about",
   },
+  {
+    label: "Downloads",
+    to: "/admin/downloads",
+    icon: "⬇",
+    permission: "about",
+  },
   { label: "Hero Stats", to: "/admin/stats", icon: "📈", permission: "stats" },
   { label: "Pricing", to: "/admin/pricing", icon: "💰", permission: "pricing" },
   {

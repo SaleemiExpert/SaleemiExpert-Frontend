@@ -9,7 +9,7 @@ import { getDownloads } from "../constants/downloads";
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
 // Free downloads page — software, videos, text files, templates.
-// The list is editable in Admin → About → Downloads; until Haroon
+// The list is editable in Admin → Downloads; until Haroon
 // saves his own list, the built-in starter files are shown.
 export const DownloadsPage = () => {
   usePageMeta({

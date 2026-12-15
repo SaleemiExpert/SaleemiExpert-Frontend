@@ -450,9 +450,6 @@ export const AboutAdminPage = () => {
       {/* ── Social Links ── */}
       <SocialLinksSection owner={owner} updateOwner={updateOwner} />
 
-      {/* ── Downloads ── */}
-      <DownloadsSection owner={owner} updateOwner={updateOwner} />
-
       {/* ── Skills ── */}
       <div style={sectionCard}>
         <h3
@@ -1516,7 +1513,7 @@ const emptyDownload = {
   size: "",
 };
 
-const DownloadsSection = ({ owner, updateOwner }) => {
+export const DownloadsSection = ({ owner, updateOwner }) => {
   const toItems = (val) =>
     Array.isArray(val) && val.length > 0
       ? val.map((d) => ({ ...emptyDownload, ...d }))

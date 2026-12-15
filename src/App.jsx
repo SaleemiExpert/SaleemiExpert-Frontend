@@ -38,6 +38,7 @@ import { PortfolioAdminPage } from "./pages/admin/PortfolioAdminPage";
 import { ServicesAdminPage } from "./pages/admin/ServicesAdminPage";
 import { AboutAdminPage } from "./pages/admin/AboutAdminPage";
 import { OnlineClassesAdminPage } from "./pages/admin/OnlineClassesAdminPage";
+import { DownloadsAdminPage } from "./pages/admin/DownloadsAdminPage";
 import { StatsAdminPage } from "./pages/admin/StatsAdminPage";
 import { PricingAdminPage } from "./pages/admin/PricingAdminPage";
 import { EmailSettingsPage } from "./pages/admin/EmailSettingsPage";
@@ -252,6 +253,14 @@ export default function App() {
               element={
                 <AdminPage permission="about">
                   <OnlineClassesAdminPage />
+                </AdminPage>
+              }
+            />
+            <Route
+              path="/admin/downloads"
+              element={
+                <AdminPage permission="about">
+                  <DownloadsAdminPage />
                 </AdminPage>
               }
             />

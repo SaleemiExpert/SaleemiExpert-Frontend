@@ -2,7 +2,7 @@
 // Free files visitors can download from the Downloads page
 // (software, videos, text files, templates…).
 //
-// The live list is editable in Admin → About → Downloads and stored
+// The live list is editable in Admin → Downloads and stored
 // in the database (owner.downloads). The starter files below are
 // shown until Haroon saves his own list — they ship with the site
 // (public/downloads/) so the page is never empty.
