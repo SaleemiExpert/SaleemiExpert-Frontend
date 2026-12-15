@@ -1161,7 +1161,7 @@ export const OnlineClassesPage = () => {
                             fontSize: "1rem",
                           }}
                         >
-                          💬 Confirm &amp; Pay on WhatsApp
+                          💬 Pay &amp; Send Screenshot for Confirmation
                         </a>
                       </>
                     );
