@@ -1,9 +1,79 @@
+import { useEffect, useState } from "react";
 import { DOWNLOAD_TYPE_ICONS } from "../constants/downloads";
+
+// Facebook follow prompt shown before a download starts.
+// NOTE: Facebook does not let any website verify whether a visitor
+// actually follows a Page (the old "liked" check was removed in
+// 2014 and like-gating is against Meta policy), so this is a
+// friendly prompt, not a hard lock: visitors are asked to follow,
+// and can always continue to their download. Once they continue,
+// the prompt is not shown again for 30 days on that browser.
+const FACEBOOK_PAGE_URL =
+  "https://www.facebook.com/profile.php?id=61594635495614";
+const FOLLOW_PROMPT_KEY = "saleemiexpert_fb_follow_prompt_done";
+const FOLLOW_PROMPT_DAYS = 30;
+
+const followPromptDone = () => {
+  try {
+    const saved = Number(localStorage.getItem(FOLLOW_PROMPT_KEY));
+    return (
+      saved > 0 &&
+      Date.now() - saved < FOLLOW_PROMPT_DAYS * 24 * 60 * 60 * 1000
+    );
+  } catch {
+    return false;
+  }
+};
+
+const markFollowPromptDone = () => {
+  try {
+    localStorage.setItem(FOLLOW_PROMPT_KEY, String(Date.now()));
+  } catch {
+    // Private mode etc. — the prompt may show again next time.
+  }
+};
+
+const startDownload = (item) => {
+  const isLocal = (item.fileUrl || "").startsWith("/");
+  if (isLocal) {
+    const a = document.createElement("a");
+    a.href = item.fileUrl;
+    a.download = "";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  } else {
+    window.open(item.fileUrl, "_blank", "noopener,noreferrer");
+  }
+};
 
 // Card grid of downloadable files — shared by the Downloads page
 // and the homepage Downloads section.
 export const DownloadsGrid = ({ items = [], limit }) => {
   const shown = limit ? items.slice(0, limit) : items;
+  const [pendingItem, setPendingItem] = useState(null);
+
+  useEffect(() => {
+    if (!pendingItem) return undefined;
+    const onKey = (e) => {
+      if (e.key === "Escape") setPendingItem(null);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [pendingItem]);
+
+  const handleDownloadClick = (e, item) => {
+    if (followPromptDone()) return; // let the normal link work
+    e.preventDefault();
+    setPendingItem(item);
+  };
+
+  const continueToDownload = () => {
+    if (!pendingItem) return;
+    markFollowPromptDone();
+    startDownload(pendingItem);
+    setPendingItem(null);
+  };
 
   if (!shown.length) {
     return (
@@ -14,6 +84,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
   }
 
   return (
+    <>
     <div
       style={{
         display: "grid",
@@ -108,6 +179,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
 
             <a
               href={item.fileUrl}
+              onClick={(e) => handleDownloadClick(e, item)}
               {...(isLocal
                 ? { download: true }
                 : { target: "_blank", rel: "noopener noreferrer" })}
@@ -138,5 +210,131 @@ export const DownloadsGrid = ({ items = [], limit }) => {
         );
       })}
     </div>
+
+    {pendingItem && (
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label="Follow Saleemi Expert on Facebook"
+        onClick={() => setPendingItem(null)}
+        style={{
+          position: "fixed",
+          inset: 0,
+          zIndex: 1000,
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "center",
+          padding: "1rem",
+          backgroundColor: "rgba(0,0,0,0.72)",
+        }}
+      >
+        <div
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            width: "100%",
+            maxWidth: "420px",
+            padding: "2rem",
+            borderRadius: "1.25rem",
+            backgroundColor: "#0b1226",
+            border: "1px solid rgba(34,211,238,0.35)",
+            textAlign: "center",
+            boxShadow: "0 24px 60px rgba(0,0,0,0.5)",
+          }}
+        >
+          <div
+            style={{
+              width: "56px",
+              height: "56px",
+              margin: "0 auto 1rem",
+              borderRadius: "50%",
+              backgroundColor: "#1877f2",
+              color: "#ffffff",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+              fontSize: "1.9rem",
+              fontWeight: 800,
+              fontFamily: "Arial, sans-serif",
+            }}
+          >
+            f
+          </div>
+          <h3
+            style={{
+              color: "#ffffff",
+              fontSize: "1.3rem",
+              fontWeight: 700,
+              marginBottom: "0.6rem",
+            }}
+          >
+            One quick step before your download
+          </h3>
+          <p
+            style={{
+              color: "#9ca3af",
+              fontSize: "0.95rem",
+              lineHeight: 1.65,
+              marginBottom: "1.5rem",
+            }}
+          >
+            Follow <strong style={{ color: "#e5e7eb" }}>Saleemi Expert</strong>{" "}
+            on Facebook for new free tools, templates and Shopify tips —
+            then continue to download{" "}
+            <strong style={{ color: "#e5e7eb" }}>{pendingItem.title}</strong>.
+          </p>
+          <a
+            href={FACEBOOK_PAGE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: "block",
+              padding: "13px 24px",
+              marginBottom: "0.75rem",
+              backgroundColor: "#1877f2",
+              color: "#ffffff",
+              borderRadius: "10px",
+              textDecoration: "none",
+              fontWeight: 700,
+              fontSize: "0.95rem",
+            }}
+          >
+            1. Follow on Facebook
+          </a>
+          <button
+            type="button"
+            onClick={continueToDownload}
+            style={{
+              display: "block",
+              width: "100%",
+              padding: "13px 24px",
+              backgroundColor: "#06b6d4",
+              color: "#ffffff",
+              border: "none",
+              borderRadius: "10px",
+              fontWeight: 700,
+              fontSize: "0.95rem",
+              cursor: "pointer",
+            }}
+          >
+            2. Continue to Download ⬇
+          </button>
+          <button
+            type="button"
+            onClick={() => setPendingItem(null)}
+            style={{
+              marginTop: "0.9rem",
+              background: "none",
+              border: "none",
+              color: "#6b7280",
+              fontSize: "0.85rem",
+              cursor: "pointer",
+            }}
+          >
+            Cancel
+          </button>
+        </div>
+      </div>
+    )}
+    </>
   );
 };
