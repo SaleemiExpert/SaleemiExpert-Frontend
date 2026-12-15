@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useSiteData } from "../context/SiteDataContext";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { SectionHeader } from "../components/SectionHeader";
@@ -7,8 +7,8 @@ import {
   getClassInfo,
   cacheClassData,
   CLASS_SLOT_HOURS,
-  CLASS_DAYS,
   slotLabel,
+  monthCalendar,
 } from "../constants/classes";
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
@@ -31,6 +31,8 @@ export const OnlineClassesPage = () => {
   const { owner } = useSiteData();
   const packages = getClassPackages(owner);
   const classInfo = getClassInfo(owner);
+  const cal = monthCalendar();
+  const [selectedDay, setSelectedDay] = useState(new Date().getDate());
 
   // Remember the latest Admin values so the next visit paints
   // prices/slots instantly, with no loading placeholder.
@@ -307,7 +309,7 @@ export const OnlineClassesPage = () => {
           </div>
 
 
-          {/* Booked / available slots: 8 AM – 10 PM, hourly */}
+          {/* Monthly booked / available slots calendar */}
           <div
             style={{
               maxWidth: "860px",
@@ -327,7 +329,7 @@ export const OnlineClassesPage = () => {
                 marginBottom: "0.35rem",
               }}
             >
-              📅 Available Time Slots
+              📅 Monthly Available Time Slots ({cal.monthName})
             </h3>
             <p
               style={{
@@ -337,62 +339,113 @@ export const OnlineClassesPage = () => {
                 marginBottom: "1.25rem",
               }}
             >
-              Monday to Sunday, 8:00 AM – 10:00 PM (Pakistan time). Green =
-              available, red = booked. Book your slot on WhatsApp before it
-              fills.
+              8:00 AM – 10:00 PM (Pakistan time). Tap a date to see its
+              slots — green is available, red is booked.
             </p>
-            {CLASS_DAYS.map((day) => (
-              <div
-                key={day}
-                style={{
-                  display: "flex",
-                  flexWrap: "wrap",
-                  alignItems: "center",
-                  gap: "0.5rem",
-                  padding: "0.7rem 0",
-                  borderTop: "1px solid rgba(255,255,255,0.06)",
-                }}
-              >
-                <span
+            <div
+              style={{
+                display: "grid",
+                gridTemplateColumns: "repeat(7, 1fr)",
+                gap: "0.45rem",
+                marginBottom: "1.25rem",
+              }}
+            >
+              {["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((d) => (
+                <div
+                  key={d}
                   style={{
-                    color: "#e5e7eb",
+                    color: "#6b7280",
+                    fontSize: "0.75rem",
                     fontWeight: 700,
-                    fontSize: "0.92rem",
-                    width: "96px",
-                    flexShrink: 0,
+                    textAlign: "center",
+                    padding: "0.25rem 0",
                   }}
                 >
-                  {day}
-                </span>
-                {CLASS_SLOT_HOURS.map((hour) => {
-                  const booked = (classInfo.bookedSlots || []).includes(
-                    `${day.slice(0, 3)}-${hour}`,
-                  );
-                  return (
-                    <span
-                      key={hour}
-                      title={booked ? "Booked" : "Available"}
+                  {d}
+                </div>
+              ))}
+              {Array.from({ length: cal.firstWeekday }).map((_, i) => (
+                <div key={`blank-${i}`} />
+              ))}
+              {cal.dates.map((day) => {
+                const bookedCount = CLASS_SLOT_HOURS.filter((hour) =>
+                  (classInfo.bookedSlots || []).includes(cal.keyFor(day, hour)),
+                ).length;
+                const full = bookedCount >= CLASS_SLOT_HOURS.length;
+                const selected = day === selectedDay;
+                return (
+                  <button
+                    key={day}
+                    type="button"
+                    onClick={() => setSelectedDay(day)}
+                    style={{
+                      padding: "0.55rem 0.2rem",
+                      borderRadius: "10px",
+                      cursor: "pointer",
+                      textAlign: "center",
+                      border: `1px solid ${selected ? "#22d3ee" : "rgba(255,255,255,0.1)"}`,
+                      backgroundColor: selected
+                        ? "rgba(34,211,238,0.14)"
+                        : "rgba(255,255,255,0.03)",
+                      color: "#e5e7eb",
+                    }}
+                  >
+                    <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
+                      {day}
+                    </div>
+                    <div
                       style={{
-                        padding: "4px 10px",
-                        borderRadius: "999px",
-                        fontSize: "0.75rem",
+                        fontSize: "0.65rem",
                         fontWeight: 700,
-                        whiteSpace: "nowrap",
-                        color: booked ? "#f87171" : "#34d399",
-                        backgroundColor: booked
-                          ? "rgba(239,68,68,0.12)"
-                          : "rgba(16,185,129,0.12)",
-                        border: `1px solid ${booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
-                        textDecoration: booked ? "line-through" : "none",
+                        color: full ? "#f87171" : "#34d399",
                       }}
                     >
-                      {slotLabel(hour)}
-                      {booked ? " · Booked" : ""}
-                    </span>
-                  );
-                })}
-              </div>
-            ))}
+                      {full
+                        ? "Full"
+                        : `${CLASS_SLOT_HOURS.length - bookedCount} free`}
+                    </div>
+                  </button>
+                );
+              })}
+            </div>
+            <div
+              style={{
+                color: "#e5e7eb",
+                fontWeight: 700,
+                fontSize: "0.95rem",
+                marginBottom: "0.6rem",
+              }}
+            >
+              {selectedDay} {cal.monthName} {cal.year}
+            </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+              {CLASS_SLOT_HOURS.map((hour) => {
+                const booked = (classInfo.bookedSlots || []).includes(
+                  cal.keyFor(selectedDay, hour),
+                );
+                return (
+                  <span
+                    key={hour}
+                    style={{
+                      padding: "5px 12px",
+                      borderRadius: "999px",
+                      fontSize: "0.78rem",
+                      fontWeight: 700,
+                      whiteSpace: "nowrap",
+                      color: booked ? "#f87171" : "#34d399",
+                      backgroundColor: booked
+                        ? "rgba(239,68,68,0.12)"
+                        : "rgba(16,185,129,0.12)",
+                      border: `1px solid ${booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
+                      textDecoration: booked ? "line-through" : "none",
+                    }}
+                  >
+                    {slotLabel(hour)}
+                    {booked ? " · Booked" : " · Available"}
+                  </span>
+                );
+              })}
+            </div>
           </div>
 
           {/* How to join + payment */}

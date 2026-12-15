@@ -153,3 +153,17 @@ export const slotShortLabel = (hour) => {
   const display = hour % 12 === 0 ? 12 : hour % 12;
   return `${display} ${suffix}`;
 };
+
+// Monthly slots calendar (current month). bookedSlots keys are
+// per-date: "2026-12-15-8" = 15 Dec, 8 AM slot.
+export const monthCalendar = (base = new Date()) => {
+  const year = base.getFullYear();
+  const month = base.getMonth();
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  const firstWeekday = (new Date(year, month, 1).getDay() + 6) % 7; // Mon=0
+  const monthName = base.toLocaleString("en-GB", { month: "long" });
+  const dates = Array.from({ length: daysInMonth }, (_, i) => i + 1);
+  const keyFor = (day, hour) =>
+    `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}-${hour}`;
+  return { year, month, monthName, daysInMonth, firstWeekday, dates, keyFor };
+};

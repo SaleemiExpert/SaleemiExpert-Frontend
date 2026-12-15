@@ -10,8 +10,8 @@ import {
   DEFAULT_CLASS_PACKAGES,
   DEFAULT_CLASS_INFO,
   CLASS_SLOT_HOURS,
-  CLASS_DAYS,
   slotShortLabel,
+  monthCalendar,
 } from "../../constants/classes";
 
 const inputStyle = {
@@ -2407,12 +2407,13 @@ export const ClassInfoSection = ({ owner, updateOwner }) => {
   );
 };
 
-// ── Online Classes: Booked time slots ────────────────────────
-// Slots run 8:00 AM – 10:00 PM hourly, Monday to Sunday. Tick a
-// slot when a student books it; visitors see it red/"Booked" on
-// /online-classes, unticked slots show green/"Available".
-// Stored in owner.classInfo.bookedSlots, e.g. ["Mon-8", "Sat-21"].
+// ── Online Classes: Booked time slots (monthly) ──────────────
+// Monthly calendar for the current month. Pick a date, tick the
+// booked hours (8 AM – 10 PM); visitors see them red/"Booked" on
+// /online-classes. Keys are per-date: "2026-12-15-8".
 export const BookedSlotsSection = ({ owner, updateOwner }) => {
+  const cal = monthCalendar();
+  const [selectedDay, setSelectedDay] = useState(new Date().getDate());
   const [booked, setBooked] = useState(
     Array.isArray(owner?.classInfo?.bookedSlots)
       ? owner.classInfo.bookedSlots
@@ -2462,7 +2463,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
   return (
     <div style={sectionCard}>
       <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
-        📅 Booked Time Slots
+        📅 Booked Time Slots ({cal.monthName})
       </h3>
       <p
         style={{
@@ -2473,10 +2474,9 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           lineHeight: 1.6,
         }}
       >
-        Slots run 8:00 AM to 10:00 PM, one hour each, Monday to Sunday.
-        Tick a slot when a student books it — visitors will see it as
-        "Booked" on the Online Classes page. Unticked slots show
-        "Available". Press Save Changes when done.
+        Pick a date, then tick the hours that are booked (8:00 AM to
+        10:00 PM). Visitors see ticked slots as "Booked" on the Online
+        Classes page. Press Save Changes when done.
       </p>
 
       {saved && (
@@ -2510,66 +2510,115 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
         </div>
       )}
 
-      {CLASS_DAYS.map((day) => (
-        <div
-          key={day}
-          style={{
-            padding: "0.7rem 0",
-            borderTop: "1px solid rgba(255,255,255,0.06)",
-          }}
-        >
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(7, 1fr)",
+          gap: "0.4rem",
+          marginBottom: "1rem",
+        }}
+      >
+        {["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((d) => (
           <div
+            key={d}
             style={{
-              color: "#e5e7eb",
+              color: "#6b7280",
+              fontSize: "0.72rem",
               fontWeight: 700,
-              fontSize: "0.9rem",
-              marginBottom: "0.5rem",
+              textAlign: "center",
             }}
           >
-            {day}
+            {d}
           </div>
-          <div
-            style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fill, minmax(92px, 1fr))",
-              gap: "0.45rem",
-            }}
-          >
-            {CLASS_SLOT_HOURS.map((hour) => {
-              const key = `${day.slice(0, 3)}-${hour}`;
-              const isBooked = booked.includes(key);
-              return (
-                <label
-                  key={key}
-                  style={{
-                    display: "flex",
-                    alignItems: "center",
-                    gap: "6px",
-                    padding: "6px 8px",
-                    borderRadius: "8px",
-                    border: `1px solid ${isBooked ? "rgba(239,68,68,0.45)" : "rgba(255,255,255,0.1)"}`,
-                    backgroundColor: isBooked
-                      ? "rgba(239,68,68,0.1)"
-                      : "transparent",
-                    color: isBooked ? "#f87171" : "#9ca3af",
-                    fontSize: "0.8rem",
-                    fontWeight: isBooked ? 700 : 400,
-                    cursor: "pointer",
-                  }}
-                >
-                  <input
-                    type="checkbox"
-                    checked={isBooked}
-                    onChange={() => toggle(key)}
-                    style={{ width: "15px", height: "15px", accentColor: "#ef4444" }}
-                  />
-                  {slotShortLabel(hour)}
-                </label>
-              );
-            })}
-          </div>
-        </div>
-      ))}
+        ))}
+        {Array.from({ length: cal.firstWeekday }).map((_, i) => (
+          <div key={`blank-${i}`} />
+        ))}
+        {cal.dates.map((day) => {
+          const bookedCount = CLASS_SLOT_HOURS.filter((hour) =>
+            booked.includes(cal.keyFor(day, hour)),
+          ).length;
+          const selected = day === selectedDay;
+          return (
+            <button
+              key={day}
+              type="button"
+              onClick={() => setSelectedDay(day)}
+              style={{
+                padding: "0.45rem 0.15rem",
+                borderRadius: "9px",
+                cursor: "pointer",
+                textAlign: "center",
+                border: `1px solid ${selected ? "#22d3ee" : "rgba(255,255,255,0.1)"}`,
+                backgroundColor: selected
+                  ? "rgba(34,211,238,0.14)"
+                  : "rgba(255,255,255,0.03)",
+                color: "#e5e7eb",
+              }}
+            >
+              <div style={{ fontWeight: 800, fontSize: "0.9rem" }}>{day}</div>
+              <div
+                style={{
+                  fontSize: "0.62rem",
+                  fontWeight: 700,
+                  color: bookedCount > 0 ? "#f87171" : "#34d399",
+                }}
+              >
+                {bookedCount > 0 ? `${bookedCount} booked` : "free"}
+              </div>
+            </button>
+          );
+        })}
+      </div>
+
+      <div
+        style={{
+          color: "#e5e7eb",
+          fontWeight: 700,
+          fontSize: "0.92rem",
+          marginBottom: "0.6rem",
+        }}
+      >
+        {selectedDay} {cal.monthName} {cal.year} — tick booked hours
+      </div>
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fill, minmax(92px, 1fr))",
+          gap: "0.45rem",
+        }}
+      >
+        {CLASS_SLOT_HOURS.map((hour) => {
+          const key = cal.keyFor(selectedDay, hour);
+          const isBooked = booked.includes(key);
+          return (
+            <label
+              key={key}
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "6px",
+                padding: "6px 8px",
+                borderRadius: "8px",
+                border: `1px solid ${isBooked ? "rgba(239,68,68,0.45)" : "rgba(255,255,255,0.1)"}`,
+                backgroundColor: isBooked ? "rgba(239,68,68,0.1)" : "transparent",
+                color: isBooked ? "#f87171" : "#9ca3af",
+                fontSize: "0.8rem",
+                fontWeight: isBooked ? 700 : 400,
+                cursor: "pointer",
+              }}
+            >
+              <input
+                type="checkbox"
+                checked={isBooked}
+                onChange={() => toggle(key)}
+                style={{ width: "15px", height: "15px", accentColor: "#ef4444" }}
+              />
+              {slotShortLabel(hour)}
+            </label>
+          );
+        })}
+      </div>
 
       <div style={{ marginTop: "1rem" }}>
         <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
