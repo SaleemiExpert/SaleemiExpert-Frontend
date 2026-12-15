@@ -819,10 +819,20 @@ export const OnlineClassesPage = () => {
                         <div
                           style={{
                             display: "grid",
-                            gridTemplateColumns:
-                              "repeat(auto-fill, minmax(210px, 1fr))",
+                            gridTemplateColumns: `repeat(${
+                              (selectedSlot.dates || []).length <= 3
+                                ? (selectedSlot.dates || []).length || 1
+                                : (selectedSlot.dates || []).length === 6
+                                  ? 3
+                                  : 4
+                            }, minmax(0, 1fr))`,
                             gap: "0.45rem",
-                            maxWidth: "920px",
+                            maxWidth:
+                              (selectedSlot.dates || []).length <= 3
+                                ? "560px"
+                                : (selectedSlot.dates || []).length === 6
+                                  ? "720px"
+                                  : "920px",
                             margin: "0 auto 1rem",
                           }}
                         >
