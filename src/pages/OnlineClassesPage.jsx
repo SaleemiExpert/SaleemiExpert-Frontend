@@ -67,6 +67,7 @@ export const OnlineClassesPage = () => {
   };
   const choosePlan = (pkg) => {
     setSelectedPlan(pkg.name);
+    setSelectedSlot(null);
     setTimeout(
       () =>
         slotsRef.current?.scrollIntoView({
