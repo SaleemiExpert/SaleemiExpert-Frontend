@@ -44,6 +44,95 @@ const focus = (color) => (e) =>
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 
+const DarkSelect = ({ value, options, onChange }) => {
+  const [open, setOpen] = useState(false);
+  const current = options.find((o) => String(o.value) === String(value));
+  return (
+    <div style={{ position: "relative" }}>
+      <button
+        type="button"
+        onClick={() => setOpen(!open)}
+        style={{
+          width: "100%",
+          textAlign: "left",
+          padding: "10px 14px",
+          borderRadius: "10px",
+          border: `1px solid ${open ? "#22d3ee" : "rgba(255,255,255,0.15)"}`,
+          backgroundColor: "rgba(255,255,255,0.05)",
+          color: "#e5e7eb",
+          fontSize: "0.92rem",
+          cursor: "pointer",
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+        }}
+      >
+        <span>{current ? current.label : value}</span>
+        <span style={{ color: "#22d3ee", fontSize: "0.75rem" }}>▼</span>
+      </button>
+      {open && (
+        <div
+          style={{
+            position: "absolute",
+            top: "calc(100% + 6px)",
+            left: 0,
+            right: 0,
+            zIndex: 50,
+            maxHeight: "260px",
+            overflowY: "auto",
+            borderRadius: "12px",
+            border: "1px solid rgba(34,211,238,0.45)",
+            backgroundColor: "#0b1622",
+            boxShadow: "0 18px 44px rgba(0,0,0,0.6)",
+            padding: "6px",
+          }}
+        >
+          {options.map((o) => {
+            const active = String(o.value) === String(value);
+            return (
+              <button
+                key={o.value}
+                type="button"
+                onClick={() => {
+                  onChange(o.value);
+                  setOpen(false);
+                }}
+                style={{
+                  display: "block",
+                  width: "100%",
+                  textAlign: "left",
+                  padding: "9px 12px",
+                  borderRadius: "8px",
+                  border: "none",
+                  backgroundColor: active
+                    ? "rgba(34,211,238,0.22)"
+                    : "transparent",
+                  color: active ? "#22d3ee" : "#e5e7eb",
+                  fontWeight: active ? 800 : 500,
+                  fontSize: "0.92rem",
+                  cursor: "pointer",
+                }}
+                onMouseEnter={(e) => {
+                  if (!active)
+                    e.currentTarget.style.backgroundColor =
+                      "rgba(255,255,255,0.07)";
+                }}
+                onMouseLeave={(e) => {
+                  if (!active)
+                    e.currentTarget.style.backgroundColor = "transparent";
+                }}
+              >
+                {active ? "✓ " : ""}
+                {o.label}
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+};
+
 const SaveBtn = ({ onClick, saved, saving }) => (
   <button
     onClick={onClick}
@@ -2680,29 +2769,26 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           </div>
           <div>
             <label style={labelStyle}>Package</label>
-            <select
-              style={inputStyle}
+            <DarkSelect
               value={enrollPackage}
-              onChange={(e) => setEnrollPackage(e.target.value)}
-            >
-              <option value="daily">Daily (1 class)</option>
-              <option value="weekly">Weekly (6 classes)</option>
-              <option value="monthly">Monthly (24 classes)</option>
-            </select>
+              onChange={setEnrollPackage}
+              options={[
+                { value: "daily", label: "Daily (1 class)" },
+                { value: "weekly", label: "Weekly (6 classes)" },
+                { value: "monthly", label: "Monthly (24 classes)" },
+              ]}
+            />
           </div>
           <div>
             <label style={labelStyle}>Class Time</label>
-            <select
-              style={inputStyle}
+            <DarkSelect
               value={enrollHour}
-              onChange={(e) => setEnrollHour(Number(e.target.value))}
-            >
-              {CLASS_SLOT_HOURS.map((hour) => (
-                <option key={hour} value={hour}>
-                  {slotShortLabel(hour)}
-                </option>
-              ))}
-            </select>
+              onChange={(v) => setEnrollHour(Number(v))}
+              options={CLASS_SLOT_HOURS.map((hour) => ({
+                value: hour,
+                label: slotShortLabel(hour),
+              }))}
+            />
           </div>
           <button
             type="button"
