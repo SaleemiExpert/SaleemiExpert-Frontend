@@ -384,6 +384,7 @@ export const OnlineClassesPage = () => {
           <div
             ref={slotsRef}
             style={{
+              scrollMarginTop: "110px",
               width: "100%",
               maxWidth: "1188px",
               margin: "2rem auto 0",
