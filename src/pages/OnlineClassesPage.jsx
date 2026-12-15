@@ -302,6 +302,139 @@ export const OnlineClassesPage = () => {
             </p>
           </div>
 
+
+          {/* Booked / available slots */}
+          <div
+            style={{
+              maxWidth: "760px",
+              margin: "2rem auto 0",
+              padding: "clamp(1.25rem, 2vw, 2rem)",
+              borderRadius: "1.5rem",
+              backgroundColor: "rgba(255,255,255,0.04)",
+              border: "1px solid rgba(255,255,255,0.08)",
+            }}
+          >
+            <h3
+              style={{
+                color: "#ffffff",
+                fontSize: "1.15rem",
+                fontWeight: 800,
+                textAlign: "center",
+                marginBottom: "0.35rem",
+              }}
+            >
+              📅 Available Time Slots
+            </h3>
+            <p
+              style={{
+                color: "#6b7280",
+                fontSize: "0.85rem",
+                textAlign: "center",
+                marginBottom: "1.25rem",
+              }}
+            >
+              Pakistan time — book your slot on WhatsApp before it fills.
+            </p>
+            <div style={{ overflowX: "auto" }}>
+              <table
+                style={{
+                  width: "100%",
+                  borderCollapse: "collapse",
+                  minWidth: "420px",
+                }}
+              >
+                <thead>
+                  <tr>
+                    <th
+                      style={{
+                        color: "#9ca3af",
+                        fontSize: "0.85rem",
+                        textAlign: "left",
+                        padding: "0.6rem 0.75rem",
+                      }}
+                    >
+                      Day
+                    </th>
+                    {[classInfo.slot1Label, classInfo.slot2Label].map(
+                      (label) => (
+                        <th
+                          key={label}
+                          style={{
+                            color: "#9ca3af",
+                            fontSize: "0.85rem",
+                            textAlign: "center",
+                            padding: "0.6rem 0.75rem",
+                          }}
+                        >
+                          {label}
+                        </th>
+                      ),
+                    )}
+                  </tr>
+                </thead>
+                <tbody>
+                  {[
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday",
+                  ].map((day) => (
+                    <tr
+                      key={day}
+                      style={{
+                        borderTop: "1px solid rgba(255,255,255,0.06)",
+                      }}
+                    >
+                      <td
+                        style={{
+                          color: "#e5e7eb",
+                          fontWeight: 600,
+                          fontSize: "0.92rem",
+                          padding: "0.6rem 0.75rem",
+                        }}
+                      >
+                        {day}
+                      </td>
+                      {[1, 2].map((slot) => {
+                        const booked = (
+                          classInfo.bookedSlots || []
+                        ).includes(`${day.slice(0, 3)}-${slot}`);
+                        return (
+                          <td
+                            key={slot}
+                            style={{
+                              textAlign: "center",
+                              padding: "0.6rem 0.75rem",
+                            }}
+                          >
+                            <span
+                              style={{
+                                display: "inline-block",
+                                padding: "4px 14px",
+                                borderRadius: "999px",
+                                fontSize: "0.8rem",
+                                fontWeight: 700,
+                                color: booked ? "#f87171" : "#34d399",
+                                backgroundColor: booked
+                                  ? "rgba(239,68,68,0.12)"
+                                  : "rgba(16,185,129,0.12)",
+                                border: `1px solid ${booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
+                              }}
+                            >
+                              {booked ? "Booked" : "Available"}
+                            </span>
+                          </td>
+                        );
+                      })}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
           {/* How to join + payment */}
           <h3
             style={{

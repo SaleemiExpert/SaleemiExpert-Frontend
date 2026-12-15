@@ -52,6 +52,11 @@ export const DEFAULT_CLASS_INFO = {
   // Tick in Admin → Online Classes: true = show package prices,
   // false = show "Ask price on WhatsApp" on every card.
   showPrices: true,
+  // Booked time slots ticked in Admin → Online Classes, e.g.
+  // "Mon-1" = Monday first slot. Shown to visitors as Booked.
+  bookedSlots: [],
+  slot1Label: "7:00–8:00 PM",
+  slot2Label: "8:00–9:00 PM",
   scheduleTitle: "🕖 Class Schedule",
   scheduleText:
     "Monday to Saturday — evening slots 7:00–8:00 PM and 8:00–9:00 PM (Pakistan time). Every class is 1 hour, live and 1-on-1 on Google Meet / Zoom. Need a different time? Ask on WhatsApp — flexible slots are available for students outside Pakistan.",

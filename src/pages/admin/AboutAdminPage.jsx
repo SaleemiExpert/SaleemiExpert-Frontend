@@ -2403,3 +2403,201 @@ export const ClassInfoSection = ({ owner, updateOwner }) => {
     </div>
   );
 };
+
+// ── Online Classes: Booked time slots ────────────────────────
+// Tick the slots that are already booked; visitors see them as
+// "Booked" (red) in the Available Time Slots table on
+// /online-classes, everything else shows "Available" (green).
+// Stored in owner.classInfo.bookedSlots, e.g. ["Mon-1", "Wed-2"].
+export const BookedSlotsSection = ({ owner, updateOwner }) => {
+  const days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const [booked, setBooked] = useState(
+    Array.isArray(owner?.classInfo?.bookedSlots)
+      ? owner.classInfo.bookedSlots
+      : [],
+  );
+  const [slot1Label, setSlot1Label] = useState(
+    owner?.classInfo?.slot1Label || "7:00–8:00 PM",
+  );
+  const [slot2Label, setSlot2Label] = useState(
+    owner?.classInfo?.slot2Label || "8:00–9:00 PM",
+  );
+  const [saving, setSaving] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [error, setError] = useState("");
+  const syncedRef = useRef(false);
+
+  useEffect(() => {
+    if (!syncedRef.current && owner && Object.keys(owner).length > 0) {
+      setBooked(
+        Array.isArray(owner.classInfo?.bookedSlots)
+          ? owner.classInfo.bookedSlots
+          : [],
+      );
+      setSlot1Label(owner.classInfo?.slot1Label || "7:00–8:00 PM");
+      setSlot2Label(owner.classInfo?.slot2Label || "8:00–9:00 PM");
+      syncedRef.current = true;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [owner]);
+
+  const toggle = (key) =>
+    setBooked(
+      booked.includes(key)
+        ? booked.filter((k) => k !== key)
+        : [...booked, key],
+    );
+
+  const handleSave = async () => {
+    setSaving(true);
+    setError("");
+    try {
+      await updateOwner({
+        ...owner,
+        classInfo: {
+          ...(owner.classInfo || {}),
+          bookedSlots: booked,
+          slot1Label,
+          slot2Label,
+        },
+      });
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2500);
+    } catch (err) {
+      setError(err.message || "Failed to save booked slots.");
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <div style={sectionCard}>
+      <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
+        📅 Booked Time Slots
+      </h3>
+      <p
+        style={{
+          color: "#6b7280",
+          fontSize: "0.8rem",
+          marginTop: "3px",
+          marginBottom: "1rem",
+          lineHeight: 1.6,
+        }}
+      >
+        Tick a slot when a student books it — visitors will see it as
+        "Booked" on the Online Classes page. Unticked slots show
+        "Available". Press Save Changes when done.
+      </p>
+
+      {saved && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(16,185,129,0.1)",
+            border: "1px solid rgba(16,185,129,0.25)",
+            borderRadius: "8px",
+            color: "#10b981",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          ✓ Booked slots saved successfully!
+        </div>
+      )}
+      {error && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(239,68,68,0.1)",
+            border: "1px solid rgba(239,68,68,0.25)",
+            borderRadius: "8px",
+            color: "#f87171",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          {error}
+        </div>
+      )}
+
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "1fr 1fr",
+          gap: "0.75rem",
+          marginBottom: "1rem",
+        }}
+      >
+        <div>
+          <label style={labelStyle}>First Slot Time</label>
+          <input
+            style={inputStyle}
+            value={slot1Label}
+            onChange={(e) => setSlot1Label(e.target.value)}
+            onFocus={focus()}
+            onBlur={blur}
+          />
+        </div>
+        <div>
+          <label style={labelStyle}>Second Slot Time</label>
+          <input
+            style={inputStyle}
+            value={slot2Label}
+            onChange={(e) => setSlot2Label(e.target.value)}
+            onFocus={focus()}
+            onBlur={blur}
+          />
+        </div>
+      </div>
+
+      {days.map((day) => (
+        <div
+          key={day}
+          style={{
+            display: "grid",
+            gridTemplateColumns: "110px 1fr 1fr",
+            gap: "0.75rem",
+            alignItems: "center",
+            padding: "0.55rem 0",
+            borderTop: "1px solid rgba(255,255,255,0.06)",
+          }}
+        >
+          <span style={{ color: "#e5e7eb", fontWeight: 600, fontSize: "0.9rem" }}>
+            {day}
+          </span>
+          {[1, 2].map((slot) => {
+            const key = `${day.slice(0, 3)}-${slot}`;
+            const isBooked = booked.includes(key);
+            return (
+              <label
+                key={key}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "8px",
+                  color: isBooked ? "#f87171" : "#9ca3af",
+                  fontSize: "0.85rem",
+                  fontWeight: isBooked ? 700 : 400,
+                  cursor: "pointer",
+                }}
+              >
+                <input
+                  type="checkbox"
+                  checked={isBooked}
+                  onChange={() => toggle(key)}
+                  style={{ width: "17px", height: "17px", accentColor: "#ef4444" }}
+                />
+                {slot === 1 ? slot1Label : slot2Label}
+                {isBooked ? " — Booked" : ""}
+              </label>
+            );
+          })}
+        </div>
+      ))}
+
+      <div style={{ marginTop: "1rem" }}>
+        <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
+      </div>
+    </div>
+  );
+};
