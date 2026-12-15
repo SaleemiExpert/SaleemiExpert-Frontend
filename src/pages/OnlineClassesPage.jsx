@@ -317,27 +317,27 @@ export const OnlineClassesPage = () => {
                       ? "✓ Selected — available time slots below 👇"
                       : "👆 Tap this plan to see available time slots"}
                   </div>
-                  <a
-                    href={enrollHref(pkg)}
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <button
+                    type="button"
+                    onClick={() => choosePlan(pkg)}
                     style={{
                       display: "inline-flex",
                       alignItems: "center",
                       justifyContent: "center",
                       gap: "8px",
                       padding: "13px 24px",
-                      backgroundColor: "#25d366",
+                      backgroundColor: "#06b6d4",
                       color: "#ffffff",
+                      border: "none",
+                      cursor: "pointer",
                       borderRadius: "10px",
-                      textDecoration: "none",
                       fontWeight: 800,
                       fontSize: "0.95rem",
                       marginTop: "auto",
                     }}
                   >
-                    Enroll Now on WhatsApp
-                  </a>
+                    📅 Book Me
+                  </button>
                 </div>
               );
             })}
