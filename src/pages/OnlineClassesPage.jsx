@@ -1136,9 +1136,11 @@ export const OnlineClassesPage = () => {
                             style={{
                               color: "#22d3ee",
                               fontWeight: 900,
-                              fontSize: "1.7rem",
+                              fontSize: "1.45rem",
                               letterSpacing: "1px",
                               marginTop: "0.35rem",
+                              textAlign: "center",
+                              width: "100%",
                             }}
                           >
                             HAROON SALEEM
