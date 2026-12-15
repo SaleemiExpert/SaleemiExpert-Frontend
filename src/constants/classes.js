@@ -44,3 +44,50 @@ export const getClassPackages = (owner) =>
   Array.isArray(owner?.classPackages) && owner.classPackages.length > 0
     ? owner.classPackages
     : DEFAULT_CLASS_PACKAGES;
+
+// Schedule + "How to Join & Pay" steps shown under the packages.
+// Also editable in Admin → Online Classes (owner.classInfo) so
+// Haroon can change timings / payment wording himself.
+export const DEFAULT_CLASS_INFO = {
+  scheduleTitle: "🕖 Class Schedule",
+  scheduleText:
+    "Monday to Saturday — evening slots 7:00–8:00 PM and 8:00–9:00 PM (Pakistan time). Every class is 1 hour, live and 1-on-1 on Google Meet / Zoom. Need a different time? Ask on WhatsApp — flexible slots are available for students outside Pakistan.",
+  stepsTitle: "How to Join & Pay",
+  steps: [
+    {
+      icon: "📦",
+      title: "1. Choose a Package",
+      text: "Daily, Weekly or Monthly — pick what suits your time and budget.",
+    },
+    {
+      icon: "💬",
+      title: "2. Enrol on WhatsApp",
+      text: "Tap Enroll Now and tell us your subject and preferred time slot.",
+    },
+    {
+      icon: "💳",
+      title: "3. Send Payment",
+      text: "Pay easily via Easypaisa, JazzCash or bank transfer — details are shared with you privately on WhatsApp. Send the payment screenshot to confirm your seat.",
+    },
+    {
+      icon: "🎥",
+      title: "4. Join Your Class",
+      text: "You receive the Google Meet / Zoom link and your live 1-on-1 class starts at your slot.",
+    },
+  ],
+  paymentNote:
+    "Payment methods: Easypaisa, JazzCash and bank transfer (Pakistan) — international students can ask for Wise / PayPal options on WhatsApp. Your seat is confirmed as soon as your payment screenshot is received.",
+};
+
+export const getClassInfo = (owner) => {
+  const saved = owner?.classInfo;
+  if (!saved || typeof saved !== "object") return DEFAULT_CLASS_INFO;
+  return {
+    ...DEFAULT_CLASS_INFO,
+    ...saved,
+    steps:
+      Array.isArray(saved.steps) && saved.steps.length > 0
+        ? saved.steps
+        : DEFAULT_CLASS_INFO.steps,
+  };
+};

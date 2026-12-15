@@ -1,7 +1,7 @@
 import { useSiteData } from "../context/SiteDataContext";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { SectionHeader } from "../components/SectionHeader";
-import { getClassPackages } from "../constants/classes";
+import { getClassPackages, getClassInfo } from "../constants/classes";
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
@@ -22,6 +22,7 @@ export const OnlineClassesPage = () => {
 
   const { owner } = useSiteData();
   const packages = getClassPackages(owner);
+  const classInfo = getClassInfo(owner);
   const whatsapp = (owner?.whatsapp || "").replace(/\D/g, "");
 
   const enrollHref = (pkg) => {
@@ -36,28 +37,7 @@ export const OnlineClassesPage = () => {
       : "/contact";
   };
 
-  const steps = [
-    {
-      icon: "📦",
-      title: "1. Choose a Package",
-      text: "Daily, Weekly or Monthly — pick what suits your time and budget.",
-    },
-    {
-      icon: "💬",
-      title: "2. Enrol on WhatsApp",
-      text: "Tap Enroll Now and tell us your subject and preferred time slot.",
-    },
-    {
-      icon: "💳",
-      title: "3. Send Payment",
-      text: "Pay easily via Easypaisa, JazzCash or bank transfer — details are shared with you privately on WhatsApp. Send the payment screenshot to confirm your seat.",
-    },
-    {
-      icon: "🎥",
-      title: "4. Join Your Class",
-      text: "You receive the Google Meet / Zoom link and your live 1-on-1 class starts at your slot.",
-    },
-  ];
+  const steps = classInfo.steps;
 
   return (
     <div style={{ paddingTop: "6rem", backgroundColor: "#050816" }}>
@@ -296,16 +276,17 @@ export const OnlineClassesPage = () => {
                 marginBottom: "0.75rem",
               }}
             >
-              🕖 Class Schedule
+              {classInfo.scheduleTitle}
             </h3>
-            <p style={{ color: "#9ca3af", lineHeight: 1.75, fontSize: "1rem" }}>
-              <strong style={{ color: "#e5e7eb" }}>Monday to Saturday</strong>{" "}
-              — evening slots{" "}
-              <strong style={{ color: "#e5e7eb" }}>7:00–8:00 PM</strong> and{" "}
-              <strong style={{ color: "#e5e7eb" }}>8:00–9:00 PM</strong>{" "}
-              (Pakistan time). Every class is 1 hour, live and 1-on-1 on
-              Google Meet / Zoom. Need a different time? Ask on WhatsApp —
-              flexible slots are available for students outside Pakistan.
+            <p
+              style={{
+                color: "#9ca3af",
+                lineHeight: 1.75,
+                fontSize: "1rem",
+                whiteSpace: "pre-line",
+              }}
+            >
+              {classInfo.scheduleText}
             </p>
           </div>
 
@@ -319,7 +300,7 @@ export const OnlineClassesPage = () => {
               margin: "4rem 0 2rem",
             }}
           >
-            How to Join &amp; Pay
+            {classInfo.stepsTitle}
           </h3>
           <div
             style={{
@@ -376,10 +357,7 @@ export const OnlineClassesPage = () => {
               lineHeight: 1.7,
             }}
           >
-            Payment methods: Easypaisa, JazzCash and bank transfer (Pakistan)
-            — international students can ask for Wise / PayPal options on
-            WhatsApp. Your seat is confirmed as soon as your payment
-            screenshot is received.
+            {classInfo.paymentNote}
           </p>
         </div>
       </section>

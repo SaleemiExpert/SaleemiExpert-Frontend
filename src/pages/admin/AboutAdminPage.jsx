@@ -6,7 +6,10 @@ import {
   DOWNLOAD_TYPES,
   DOWNLOAD_TYPE_ICONS,
 } from "../../constants/downloads";
-import { DEFAULT_CLASS_PACKAGES } from "../../constants/classes";
+import {
+  DEFAULT_CLASS_PACKAGES,
+  DEFAULT_CLASS_INFO,
+} from "../../constants/classes";
 
 const inputStyle = {
   width: "100%",
@@ -2156,6 +2159,211 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
         </button>
         <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
       </div>
+    </div>
+  );
+};
+
+// ── Online Classes: Schedule + How to Join & Pay ─────────────
+// The schedule box and join/pay steps shown under the packages
+// on /online-classes. Editable here so Haroon can change timings
+// and payment wording himself (owner.classInfo).
+export const ClassInfoSection = ({ owner, updateOwner }) => {
+  const toInfo = (val) =>
+    val && typeof val === "object"
+      ? {
+          ...DEFAULT_CLASS_INFO,
+          ...val,
+          steps:
+            Array.isArray(val.steps) && val.steps.length > 0
+              ? val.steps.map((s) => ({ icon: "", title: "", text: "", ...s }))
+              : DEFAULT_CLASS_INFO.steps.map((s) => ({ ...s })),
+        }
+      : {
+          ...DEFAULT_CLASS_INFO,
+          steps: DEFAULT_CLASS_INFO.steps.map((s) => ({ ...s })),
+        };
+
+  const [info, setInfo] = useState(() => toInfo(owner?.classInfo));
+  const [saving, setSaving] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [error, setError] = useState("");
+  const syncedRef = useRef(false);
+
+  useEffect(() => {
+    if (!syncedRef.current && owner && Object.keys(owner).length > 0) {
+      setInfo(toInfo(owner.classInfo));
+      syncedRef.current = true;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [owner]);
+
+  const updateStep = (i, field, value) =>
+    setInfo({
+      ...info,
+      steps: info.steps.map((s, idx) =>
+        idx === i ? { ...s, [field]: value } : s,
+      ),
+    });
+
+  const handleSave = async () => {
+    setSaving(true);
+    setError("");
+    try {
+      await updateOwner({ ...owner, classInfo: info });
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2500);
+    } catch (err) {
+      setError(err.message || "Failed to save schedule & steps.");
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <div style={sectionCard}>
+      <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
+        🕖 Schedule &amp; How to Join
+      </h3>
+      <p
+        style={{
+          color: "#6b7280",
+          fontSize: "0.8rem",
+          marginTop: "3px",
+          marginBottom: "1rem",
+          lineHeight: 1.6,
+        }}
+      >
+        The Class Schedule box and "How to Join &amp; Pay" steps shown under
+        the packages on the Online Classes page. Edit anything, then press
+        Save Changes.
+      </p>
+
+      {saved && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(16,185,129,0.1)",
+            border: "1px solid rgba(16,185,129,0.25)",
+            borderRadius: "8px",
+            color: "#10b981",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          ✓ Schedule &amp; steps saved successfully!
+        </div>
+      )}
+      {error && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(239,68,68,0.1)",
+            border: "1px solid rgba(239,68,68,0.25)",
+            borderRadius: "8px",
+            color: "#f87171",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          {error}
+        </div>
+      )}
+
+      <div style={{ marginBottom: "0.75rem" }}>
+        <label style={labelStyle}>Schedule Heading</label>
+        <input
+          style={inputStyle}
+          value={info.scheduleTitle}
+          onChange={(e) => setInfo({ ...info, scheduleTitle: e.target.value })}
+          onFocus={focus()}
+          onBlur={blur}
+        />
+      </div>
+      <div style={{ marginBottom: "1rem" }}>
+        <label style={labelStyle}>Schedule Text (days &amp; timings)</label>
+        <textarea
+          style={{ ...inputStyle, minHeight: "90px", resize: "vertical" }}
+          value={info.scheduleText}
+          onChange={(e) => setInfo({ ...info, scheduleText: e.target.value })}
+          onFocus={focus()}
+          onBlur={blur}
+        />
+      </div>
+      <div style={{ marginBottom: "1rem" }}>
+        <label style={labelStyle}>Steps Heading</label>
+        <input
+          style={inputStyle}
+          value={info.stepsTitle}
+          onChange={(e) => setInfo({ ...info, stepsTitle: e.target.value })}
+          onFocus={focus()}
+          onBlur={blur}
+        />
+      </div>
+
+      {info.steps.map((step, i) => (
+        <div
+          key={i}
+          style={{
+            border: "1px solid rgba(255,255,255,0.08)",
+            borderRadius: "12px",
+            padding: "1rem",
+            marginBottom: "1rem",
+          }}
+        >
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "90px 1fr",
+              gap: "0.75rem",
+              marginBottom: "0.75rem",
+            }}
+          >
+            <div>
+              <label style={labelStyle}>Icon</label>
+              <input
+                style={inputStyle}
+                value={step.icon}
+                onChange={(e) => updateStep(i, "icon", e.target.value)}
+                onFocus={focus()}
+                onBlur={blur}
+              />
+            </div>
+            <div>
+              <label style={labelStyle}>Step Title</label>
+              <input
+                style={inputStyle}
+                value={step.title}
+                onChange={(e) => updateStep(i, "title", e.target.value)}
+                onFocus={focus()}
+                onBlur={blur}
+              />
+            </div>
+          </div>
+          <div>
+            <label style={labelStyle}>Step Text</label>
+            <textarea
+              style={{ ...inputStyle, minHeight: "70px", resize: "vertical" }}
+              value={step.text}
+              onChange={(e) => updateStep(i, "text", e.target.value)}
+              onFocus={focus()}
+              onBlur={blur}
+            />
+          </div>
+        </div>
+      ))}
+
+      <div style={{ marginBottom: "1rem" }}>
+        <label style={labelStyle}>Payment Note (under the steps)</label>
+        <textarea
+          style={{ ...inputStyle, minHeight: "80px", resize: "vertical" }}
+          value={info.paymentNote}
+          onChange={(e) => setInfo({ ...info, paymentNote: e.target.value })}
+          onFocus={focus()}
+          onBlur={blur}
+        />
+      </div>
+
+      <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
     </div>
   );
 };

@@ -1,5 +1,5 @@
 import { useSiteData } from "../../context/SiteDataContext";
-import { ClassPackagesSection } from "./AboutAdminPage";
+import { ClassPackagesSection, ClassInfoSection } from "./AboutAdminPage";
 
 // Admin → Online Classes: set the Daily / Weekly / Monthly
 // package prices shown on the public /online-classes page.
@@ -30,6 +30,7 @@ export const OnlineClassesAdminPage = () => {
         on the public Online Classes page as soon as you press Save Changes.
       </p>
       <ClassPackagesSection owner={owner} updateOwner={updateOwner} />
+      <ClassInfoSection owner={owner} updateOwner={updateOwner} />
     </div>
   );
 };
