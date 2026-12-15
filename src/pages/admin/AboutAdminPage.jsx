@@ -2397,6 +2397,72 @@ export const ClassInfoSection = ({ owner, updateOwner }) => {
         </div>
       )}
 
+      <div style={{ marginBottom: "1.25rem" }}>
+        <label style={labelStyle}>
+          🎓 Class Subjects / Services (badges on the website)
+        </label>
+        {(info.subjects || []).map((subject, i) => (
+          <div
+            key={i}
+            style={{ display: "flex", gap: "0.5rem", marginBottom: "0.5rem" }}
+          >
+            <input
+              style={{ ...inputStyle, flex: 1 }}
+              value={subject}
+              placeholder="e.g. 📊 Microsoft Excel"
+              onChange={(e) =>
+                setInfo({
+                  ...info,
+                  subjects: info.subjects.map((x, idx) =>
+                    idx === i ? e.target.value : x,
+                  ),
+                })
+              }
+              onFocus={focus()}
+              onBlur={blur}
+            />
+            <button
+              type="button"
+              onClick={() =>
+                setInfo({
+                  ...info,
+                  subjects: info.subjects.filter((_, idx) => idx !== i),
+                })
+              }
+              style={{
+                padding: "9px 14px",
+                borderRadius: "10px",
+                border: "1px solid rgba(239,68,68,0.5)",
+                backgroundColor: "rgba(239,68,68,0.12)",
+                color: "#f87171",
+                fontWeight: 800,
+                cursor: "pointer",
+              }}
+            >
+              🗑
+            </button>
+          </div>
+        ))}
+        <button
+          type="button"
+          onClick={() =>
+            setInfo({ ...info, subjects: [...(info.subjects || []), ""] })
+          }
+          style={{
+            padding: "8px 16px",
+            borderRadius: "10px",
+            border: "1px solid rgba(34,211,238,0.5)",
+            backgroundColor: "rgba(34,211,238,0.12)",
+            color: "#22d3ee",
+            fontWeight: 800,
+            fontSize: "0.85rem",
+            cursor: "pointer",
+          }}
+        >
+          + Add Subject
+        </button>
+      </div>
+
       <div style={{ marginBottom: "0.75rem" }}>
         <label style={labelStyle}>Schedule Heading</label>
         <input

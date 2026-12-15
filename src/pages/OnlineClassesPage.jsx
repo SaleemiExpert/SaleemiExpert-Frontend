@@ -96,12 +96,7 @@ export const OnlineClassesPage = () => {
               marginBottom: "3rem",
             }}
           >
-            {[
-              "📊 Microsoft Excel",
-              "🛍️ Shopify & WooCommerce",
-              "📦 Bulk Product Upload",
-              "💼 E-commerce & Freelancing",
-            ].map((subject) => (
+            {(classInfo.subjects || []).map((subject) => (
               <span
                 key={subject}
                 style={{
@@ -701,9 +696,7 @@ export const OnlineClassesPage = () => {
                 }}
               >
                 {[
-                  "📊 Microsoft Excel",
-                  "🛍️ Shopify & WooCommerce",
-                  "📦 Bulk Product Upload",
+                  ...(classInfo.subjects || []),
                   "🕖 Mon–Sun · 8 AM–10 PM",
                   "🎥 Live 1-on-1 Classes",
                 ].map((badge) => (

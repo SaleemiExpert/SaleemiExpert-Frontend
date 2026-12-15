@@ -80,6 +80,14 @@ export const DEFAULT_CLASS_INFO = {
   // Tick in Admin → Online Classes: true = show package prices,
   // false = show "Ask price on WhatsApp" on every card.
   showPrices: true,
+  // Subject badges on /online-classes (hero + enrolled counter).
+  // Editable in Admin → Online Classes.
+  subjects: [
+    "📊 Microsoft Excel",
+    "🛍️ Shopify & WooCommerce",
+    "📦 Bulk Product Upload",
+    "💼 E-commerce & Freelancing",
+  ],
   // Booked time slots ticked in Admin → Online Classes, e.g.
   // "Mon-1" = Monday first slot. Shown to visitors as Booked.
   bookedSlots: [],
@@ -125,6 +133,10 @@ export const getClassInfo = (owner) => {
       Array.isArray(saved.steps) && saved.steps.length > 0
         ? saved.steps
         : DEFAULT_CLASS_INFO.steps,
+    subjects:
+      Array.isArray(saved.subjects) && saved.subjects.length > 0
+        ? saved.subjects
+        : DEFAULT_CLASS_INFO.subjects,
   };
 };
 
