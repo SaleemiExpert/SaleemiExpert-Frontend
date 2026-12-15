@@ -848,9 +848,10 @@ export const OnlineClassesPage = () => {
                               marginBottom: "1rem",
                             }}
                           >
-                            ⚠️ Kuch dates par ye time pehle se booked hai —
-                            WhatsApp par confirm karte waqt hum doosra time
-                            adjust kar dein ge, ya aap koi aur slot chun lein.
+                            ⚠️ This time is already booked on some of these
+                            dates — we will adjust another time when you
+                            confirm on WhatsApp, or please choose a
+                            different slot.
                           </p>
                         )}
                         <div
@@ -922,8 +923,8 @@ export const OnlineClassesPage = () => {
                               marginTop: "0.4rem",
                             }}
                           >
-                            Payment karne ke baad screenshot WhatsApp par
-                            bhejein — seat confirm ho jayegi.
+                            After payment, send the screenshot on WhatsApp
+                            — your seat will be confirmed.
                           </div>
                         </div>
                         <p
