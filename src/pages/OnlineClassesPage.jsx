@@ -54,6 +54,8 @@ export const OnlineClassesPage = () => {
   // Available Time Slots stay hidden until a plan is clicked.
   const [selectedPlan, setSelectedPlan] = useState(null);
   const slotsRef = useRef(null);
+  const paymentRef = useRef(null);
+  const [selectedSlot, setSelectedSlot] = useState(null);
   const choosePlan = (pkg) => {
     setSelectedPlan(pkg.name);
     setTimeout(
@@ -660,40 +662,164 @@ export const OnlineClassesPage = () => {
                   hour,
                 );
                 const expired = slotStart <= pktNow;
+                const isSelected =
+                  selectedSlot?.key === cal.keyFor(selectedDay, hour);
                 return (
-                  <span
+                  <button
                     key={hour}
+                    type="button"
+                    disabled={booked || expired}
+                    onClick={() => {
+                      setSelectedSlot({
+                        key: cal.keyFor(selectedDay, hour),
+                        hour,
+                        dateText: `${selectedDay} ${cal.monthName} ${cal.year}`,
+                        timeText: slotLabel(hour),
+                      });
+                      setTimeout(
+                        () =>
+                          paymentRef.current?.scrollIntoView({
+                            behavior: "smooth",
+                            block: "center",
+                          }),
+                        80,
+                      );
+                    }}
                     style={{
-                      padding: "5px 12px",
+                      padding: "7px 14px",
+                      cursor: booked || expired ? "not-allowed" : "pointer",
                       borderRadius: "999px",
                       fontSize: "0.78rem",
                       fontWeight: 700,
                       whiteSpace: "nowrap",
-                      color: expired
-                        ? "#6b7280"
-                        : booked
-                          ? "#f87171"
-                          : "#34d399",
-                      backgroundColor: expired
-                        ? "rgba(107,114,128,0.12)"
-                        : booked
-                          ? "rgba(239,68,68,0.12)"
-                          : "rgba(16,185,129,0.12)",
-                      border: `1px solid ${expired ? "rgba(107,114,128,0.35)" : booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
+                      color: isSelected
+                        ? "#04202b"
+                        : expired
+                          ? "#6b7280"
+                          : booked
+                            ? "#f87171"
+                            : "#34d399",
+                      backgroundColor: isSelected
+                        ? "#22d3ee"
+                        : expired
+                          ? "rgba(107,114,128,0.12)"
+                          : booked
+                            ? "rgba(239,68,68,0.12)"
+                            : "rgba(16,185,129,0.12)",
+                      border: `1px solid ${isSelected ? "#22d3ee" : expired ? "rgba(107,114,128,0.35)" : booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
+                      boxShadow: isSelected
+                        ? "0 8px 28px rgba(34,211,238,0.45)"
+                        : "none",
                       textDecoration:
                         booked || expired ? "line-through" : "none",
                     }}
                   >
+                    {isSelected ? "✓ " : ""}
                     {slotLabel(hour)}
                     {expired
                       ? " · Expired"
                       : booked
                         ? " · Booked"
-                        : " · Available"}
-                  </span>
+                        : isSelected
+                          ? " · Selected"
+                          : " · Available"}
+                  </button>
                 );
               })}
             </div>
+
+            {selectedSlot &&
+              selectedSlot.key.startsWith(
+                cal.keyFor(selectedDay, 0).slice(0, -2),
+              ) && (
+                <div
+                  ref={paymentRef}
+                  style={{
+                    marginTop: "1.75rem",
+                    padding: "1.5rem",
+                    borderRadius: "16px",
+                    border: "1px solid rgba(34,211,238,0.5)",
+                    background:
+                      "linear-gradient(135deg, rgba(34,211,238,0.16), rgba(34,211,238,0.04))",
+                    textAlign: "center",
+                    scrollMarginTop: "110px",
+                  }}
+                >
+                  <h4
+                    style={{
+                      color: "#ffffff",
+                      fontSize: "1.25rem",
+                      fontWeight: 900,
+                      marginBottom: "0.75rem",
+                    }}
+                  >
+                    💳 Payment
+                  </h4>
+                  {(() => {
+                    const pkg = packages.find(
+                      (x) => x.name === selectedPlan,
+                    );
+                    const priceText =
+                      showPrices && pkg?.price
+                        ? `${pkg.price} ${pkg.unit || ""}`.trim()
+                        : "Ask price on WhatsApp";
+                    const message = encodeURIComponent(
+                      `Assalam-o-Alaikum! I want to book Online Classes.\nPlan: ${selectedPlan} (${priceText})\nDate: ${selectedSlot.dateText}\nTime: ${selectedSlot.timeText} (Pakistan time)\nPlease share the payment details to confirm my seat.`,
+                    );
+                    return (
+                      <>
+                        <p
+                          style={{
+                            color: "#e5e7eb",
+                            fontSize: "1rem",
+                            lineHeight: 1.8,
+                            marginBottom: "0.5rem",
+                          }}
+                        >
+                          <strong>{selectedPlan}</strong> · {priceText}
+                          <br />
+                          📅 {selectedSlot.dateText} · 🕖{" "}
+                          {selectedSlot.timeText} (Pakistan time)
+                        </p>
+                        <p
+                          style={{
+                            color: "#9ca3af",
+                            fontSize: "0.92rem",
+                            lineHeight: 1.7,
+                            maxWidth: "640px",
+                            margin: "0 auto 1.25rem",
+                          }}
+                        >
+                          {classInfo.paymentNote}
+                        </p>
+                        <a
+                          href={
+                            whatsapp
+                              ? `https://wa.me/${whatsapp}?text=${message}`
+                              : "/contact"
+                          }
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{
+                            display: "inline-flex",
+                            alignItems: "center",
+                            gap: "8px",
+                            padding: "14px 30px",
+                            backgroundColor: "#25d366",
+                            color: "#ffffff",
+                            borderRadius: "12px",
+                            textDecoration: "none",
+                            fontWeight: 900,
+                            fontSize: "1rem",
+                          }}
+                        >
+                          💬 Confirm &amp; Pay on WhatsApp
+                        </a>
+                      </>
+                    );
+                  })()}
+                </div>
+              )}
 
           </div>
           )}
