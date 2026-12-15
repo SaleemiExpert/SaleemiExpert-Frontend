@@ -1093,22 +1093,36 @@ export const OnlineClassesPage = () => {
                           <div
                             style={{
                               display: "flex",
-                              alignItems: "center",
+                              alignItems: "flex-start",
                               justifyContent: "center",
                               gap: "0.75rem",
                               flexWrap: "wrap",
                             }}
                           >
-                            <span
-                              style={{
-                                color: "#22d3ee",
-                                fontSize: "1.7rem",
-                                fontWeight: 900,
-                                letterSpacing: "1px",
-                              }}
-                            >
-                              0333 7623998
-                            </span>
+                            <div style={{ textAlign: "left" }}>
+                              <div
+                                style={{
+                                  color: "#22d3ee",
+                                  fontSize: "1.7rem",
+                                  fontWeight: 900,
+                                  letterSpacing: "1px",
+                                  lineHeight: 1.2,
+                                }}
+                              >
+                                0333 7623998
+                              </div>
+                              <div
+                                style={{
+                                  color: "#22d3ee",
+                                  fontWeight: 900,
+                                  fontSize: "1.45rem",
+                                  letterSpacing: "1px",
+                                  lineHeight: 1.2,
+                                }}
+                              >
+                                HAROON SALEEM
+                              </div>
+                            </div>
                             <button
                               type="button"
                               onClick={(e) => {
@@ -1127,23 +1141,11 @@ export const OnlineClassesPage = () => {
                                 fontWeight: 800,
                                 fontSize: "0.78rem",
                                 cursor: "pointer",
+                                marginTop: "0.45rem",
                               }}
                             >
                               📋 Copy
                             </button>
-                          </div>
-                          <div
-                            style={{
-                              color: "#22d3ee",
-                              fontWeight: 900,
-                              fontSize: "1.45rem",
-                              letterSpacing: "1px",
-                              marginTop: "0.35rem",
-                              textAlign: "center",
-                              width: "100%",
-                            }}
-                          >
-                            HAROON SALEEM
                           </div>
                           <div
                             style={{
