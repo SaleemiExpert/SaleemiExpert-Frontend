@@ -2291,6 +2291,164 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
   );
 };
 
+// ── Online Classes: Subjects / Services badges ──────────────
+// The subject pills under "Learn Live, 1-on-1" and in the
+// enrolled-students counter (owner.classInfo.subjects).
+export const ClassSubjectsSection = ({ owner, updateOwner }) => {
+  const [subjects, setSubjects] = useState(
+    () => owner?.classInfo?.subjects || DEFAULT_CLASS_INFO.subjects,
+  );
+  const [saving, setSaving] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [error, setError] = useState("");
+  const syncedRef = useRef(false);
+
+  useEffect(() => {
+    if (!syncedRef.current && owner && Object.keys(owner).length > 0) {
+      setSubjects(
+        owner.classInfo?.subjects?.length > 0
+          ? owner.classInfo.subjects
+          : DEFAULT_CLASS_INFO.subjects,
+      );
+      syncedRef.current = true;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [owner]);
+
+  const handleSave = async () => {
+    setSaving(true);
+    setError("");
+    try {
+      await updateOwner({
+        ...owner,
+        classInfo: {
+          ...(owner.classInfo || {}),
+          subjects: subjects.map((x) => x.trim()).filter(Boolean),
+        },
+      });
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2500);
+    } catch (err) {
+      setError(err.message || "Failed to save subjects.");
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <div style={sectionCard}>
+      <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
+        🎓 Class Subjects / Services
+      </h3>
+      <p
+        style={{
+          color: "#6b7280",
+          fontSize: "0.8rem",
+          marginTop: "3px",
+          marginBottom: "1rem",
+          lineHeight: 1.6,
+        }}
+      >
+        Ye badges website par "Learn Live, 1-on-1" ke neeche aur Total
+        Enrolled Students wale box mein show hotay hain. Naam badlein, naya
+        add karein ya delete karein, phir Save Changes dabayein.
+      </p>
+      {saved && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(16,185,129,0.1)",
+            border: "1px solid rgba(16,185,129,0.25)",
+            borderRadius: "8px",
+            color: "#10b981",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          ✓ Subjects saved successfully!
+        </div>
+      )}
+      {error && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(239,68,68,0.1)",
+            border: "1px solid rgba(239,68,68,0.25)",
+            borderRadius: "8px",
+            color: "#f87171",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          {error}
+        </div>
+      )}
+      {subjects.map((subject, i) => (
+        <div
+          key={i}
+          style={{ display: "flex", gap: "0.5rem", marginBottom: "0.5rem" }}
+        >
+          <input
+            style={{ ...inputStyle, flex: 1 }}
+            value={subject}
+            placeholder="e.g. 📊 Microsoft Excel"
+            onChange={(e) =>
+              setSubjects(
+                subjects.map((x, idx) => (idx === i ? e.target.value : x)),
+              )
+            }
+            onFocus={focus()}
+            onBlur={blur}
+          />
+          <button
+            type="button"
+            onClick={() =>
+              setSubjects(subjects.filter((_, idx) => idx !== i))
+            }
+            style={{
+              padding: "9px 14px",
+              borderRadius: "10px",
+              border: "1px solid rgba(239,68,68,0.5)",
+              backgroundColor: "rgba(239,68,68,0.12)",
+              color: "#f87171",
+              fontWeight: 800,
+              cursor: "pointer",
+            }}
+          >
+            🗑 Delete
+          </button>
+        </div>
+      ))}
+      <div
+        style={{
+          display: "flex",
+          gap: "0.75rem",
+          marginTop: "0.75rem",
+          flexWrap: "wrap",
+        }}
+      >
+        <button
+          type="button"
+          onClick={() => setSubjects([...subjects, ""])}
+          style={{
+            padding: "9px 16px",
+            borderRadius: "10px",
+            border: "1px solid rgba(34,211,238,0.5)",
+            backgroundColor: "rgba(34,211,238,0.12)",
+            color: "#22d3ee",
+            fontWeight: 800,
+            fontSize: "0.85rem",
+            cursor: "pointer",
+          }}
+        >
+          + Add Subject
+        </button>
+        <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
+      </div>
+    </div>
+  );
+};
+
 // ── Online Classes: Schedule + How to Join & Pay ─────────────
 // The schedule box and join/pay steps shown under the packages
 // on /online-classes. Editable here so Haroon can change timings
@@ -2396,72 +2554,6 @@ export const ClassInfoSection = ({ owner, updateOwner }) => {
           {error}
         </div>
       )}
-
-      <div style={{ marginBottom: "1.25rem" }}>
-        <label style={labelStyle}>
-          🎓 Class Subjects / Services (badges on the website)
-        </label>
-        {(info.subjects || []).map((subject, i) => (
-          <div
-            key={i}
-            style={{ display: "flex", gap: "0.5rem", marginBottom: "0.5rem" }}
-          >
-            <input
-              style={{ ...inputStyle, flex: 1 }}
-              value={subject}
-              placeholder="e.g. 📊 Microsoft Excel"
-              onChange={(e) =>
-                setInfo({
-                  ...info,
-                  subjects: info.subjects.map((x, idx) =>
-                    idx === i ? e.target.value : x,
-                  ),
-                })
-              }
-              onFocus={focus()}
-              onBlur={blur}
-            />
-            <button
-              type="button"
-              onClick={() =>
-                setInfo({
-                  ...info,
-                  subjects: info.subjects.filter((_, idx) => idx !== i),
-                })
-              }
-              style={{
-                padding: "9px 14px",
-                borderRadius: "10px",
-                border: "1px solid rgba(239,68,68,0.5)",
-                backgroundColor: "rgba(239,68,68,0.12)",
-                color: "#f87171",
-                fontWeight: 800,
-                cursor: "pointer",
-              }}
-            >
-              🗑
-            </button>
-          </div>
-        ))}
-        <button
-          type="button"
-          onClick={() =>
-            setInfo({ ...info, subjects: [...(info.subjects || []), ""] })
-          }
-          style={{
-            padding: "8px 16px",
-            borderRadius: "10px",
-            border: "1px solid rgba(34,211,238,0.5)",
-            backgroundColor: "rgba(34,211,238,0.12)",
-            color: "#22d3ee",
-            fontWeight: 800,
-            fontSize: "0.85rem",
-            cursor: "pointer",
-          }}
-        >
-          + Add Subject
-        </button>
-      </div>
 
       <div style={{ marginBottom: "0.75rem" }}>
         <label style={labelStyle}>Schedule Heading</label>

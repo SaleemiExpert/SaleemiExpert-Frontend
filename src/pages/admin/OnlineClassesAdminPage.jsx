@@ -1,5 +1,6 @@
 import { useSiteData } from "../../context/SiteDataContext";
 import {
+  ClassSubjectsSection,
   ClassPackagesSection,
   ClassInfoSection,
   BookedSlotsSection,
@@ -33,6 +34,7 @@ export const OnlineClassesAdminPage = () => {
         Set your Daily, Weekly and Monthly package prices here. They appear
         on the public Online Classes page as soon as you press Save Changes.
       </p>
+      <ClassSubjectsSection owner={owner} updateOwner={updateOwner} />
       <ClassPackagesSection owner={owner} updateOwner={updateOwner} />
       <ClassInfoSection owner={owner} updateOwner={updateOwner} />
       <BookedSlotsSection owner={owner} updateOwner={updateOwner} />
