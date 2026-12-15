@@ -32,6 +32,10 @@ export const OnlineClassesPage = () => {
   const packages = getClassPackages(owner);
   const classInfo = getClassInfo(owner);
   const cal = monthCalendar();
+  // "Now" in Pakistan time, so Expired is correct for every visitor.
+  const pktNow = new Date(
+    new Date().toLocaleString("en-US", { timeZone: "Asia/Karachi" }),
+  );
   const [selectedDay, setSelectedDay] = useState(new Date().getDate());
 
   // Remember the latest Admin values so the next visit paints
@@ -368,7 +372,7 @@ export const OnlineClassesPage = () => {
                 <div key={`blank-${i}`} />
               ))}
               {cal.dates.map((day) => {
-                const now = new Date();
+                const now = pktNow;
                 const isPastDay =
                   day < now.getDate() &&
                   cal.month === now.getMonth() &&
@@ -451,7 +455,7 @@ export const OnlineClassesPage = () => {
                   selectedDay,
                   hour,
                 );
-                const expired = slotStart <= new Date();
+                const expired = slotStart <= pktNow;
                 return (
                   <span
                     key={hour}
