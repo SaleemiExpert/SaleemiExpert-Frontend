@@ -342,14 +342,13 @@ export const OnlineClassesPage = () => {
             <h3
               style={{
                 color: "#ffffff",
-                fontSize: "1.15rem",
+                fontSize: "1.45rem",
                 fontWeight: 800,
                 textAlign: "center",
-                marginBottom: "0.35rem",
+                marginBottom: "0.5rem",
               }}
             >
-              📅 Monthly Available Time Slots (
-              {cal.monthName.slice(0, 3)}-{String(cal.year).slice(2)})
+              📅 Available Time Slots ({cal.monthName} {cal.year})
             </h3>
             <div
               style={{
@@ -409,8 +408,8 @@ export const OnlineClassesPage = () => {
                   key={d}
                   style={{
                     color: "#6b7280",
-                    fontSize: "0.75rem",
-                    fontWeight: 700,
+                    fontSize: "0.9rem",
+                    fontWeight: 800,
                     textAlign: "center",
                     padding: "0.25rem 0",
                   }}
@@ -433,10 +432,10 @@ export const OnlineClassesPage = () => {
                       opacity: 0.55,
                     }}
                   >
-                    <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>
+                    <div style={{ fontWeight: 900, fontSize: "1.3rem" }}>
                       {day}
                     </div>
-                    <div style={{ fontSize: "0.65rem", fontWeight: 700 }}>
+                    <div style={{ fontSize: "0.8rem", fontWeight: 700 }}>
                       Expired
                     </div>
                   </div>
@@ -482,12 +481,12 @@ export const OnlineClassesPage = () => {
                       color: "#e5e7eb",
                     }}
                   >
-                    <div style={{ fontWeight: 800, fontSize: "0.95rem" }}>
+                    <div style={{ fontWeight: 900, fontSize: "1.3rem" }}>
                       {day}
                     </div>
                     <div
                       style={{
-                        fontSize: "0.65rem",
+                        fontSize: "0.8rem",
                         fontWeight: 700,
                         color: isPastDay
                           ? "#6b7280"
@@ -539,12 +538,12 @@ export const OnlineClassesPage = () => {
                       opacity: 0.75,
                     }}
                   >
-                    <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>
+                    <div style={{ fontWeight: 900, fontSize: "1.3rem" }}>
                       {day}
                     </div>
                     <div
                       style={{
-                        fontSize: "0.65rem",
+                        fontSize: "0.8rem",
                         fontWeight: 700,
                         color: "#34d399",
                       }}
