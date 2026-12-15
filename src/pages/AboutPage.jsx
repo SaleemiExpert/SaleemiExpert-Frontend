@@ -563,7 +563,7 @@ export const AboutPage = () => {
 
       {/* ── Timeline ───────────────────────────────────────── */}
       {timeline.length > 0 && (
-        <section style={{ ...section("#070b1d"), padding: "1.5rem 0 6rem" }}>
+        <section style={{ ...section("#070b1d"), padding: "2rem 0 2.5rem" }}>
           <div style={inner}>
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
@@ -604,7 +604,7 @@ export const AboutPage = () => {
 
       {/* ── Certifications ─────────────────────────────────── */}
       {certs.length > 0 && (
-        <section style={section()}>
+        <section style={{ ...section(), padding: "2.5rem 0" }}>
           <div style={inner}>
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
@@ -698,7 +698,7 @@ export const AboutPage = () => {
       )}
 
       {/* ── CTA ────────────────────────────────────────────── */}
-      <section style={{ ...section("#070b1d"), textAlign: "center" }}>
+      <section style={{ ...section("#070b1d"), padding: "3.5rem 0", textAlign: "center" }}>
         <div style={inner}>
           <h2
             style={{
