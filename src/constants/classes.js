@@ -49,6 +49,9 @@ export const getClassPackages = (owner) =>
 // Also editable in Admin → Online Classes (owner.classInfo) so
 // Haroon can change timings / payment wording himself.
 export const DEFAULT_CLASS_INFO = {
+  // Tick in Admin → Online Classes: true = show package prices,
+  // false = show "Ask price on WhatsApp" on every card.
+  showPrices: true,
   scheduleTitle: "🕖 Class Schedule",
   scheduleText:
     "Monday to Saturday — evening slots 7:00–8:00 PM and 8:00–9:00 PM (Pakistan time). Every class is 1 hour, live and 1-on-1 on Google Meet / Zoom. Need a different time? Ask on WhatsApp — flexible slots are available for students outside Pakistan.",

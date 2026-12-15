@@ -1928,6 +1928,9 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
       : DEFAULT_CLASS_PACKAGES.map((p) => ({ ...p }));
 
   const [items, setItems] = useState(() => toItems(owner?.classPackages));
+  const [showPrices, setShowPrices] = useState(
+    owner?.classInfo?.showPrices !== false,
+  );
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState("");
@@ -1936,6 +1939,7 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
   useEffect(() => {
     if (!syncedRef.current && owner && Object.keys(owner).length > 0) {
       setItems(toItems(owner.classPackages));
+      setShowPrices(owner.classInfo?.showPrices !== false);
       syncedRef.current = true;
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -1952,7 +1956,11 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
     setSaving(true);
     setError("");
     try {
-      await updateOwner({ ...owner, classPackages: items });
+      await updateOwner({
+        ...owner,
+        classPackages: items,
+        classInfo: { ...(owner.classInfo || {}), showPrices },
+      });
       setSaved(true);
       setTimeout(() => setSaved(false), 2500);
     } catch (err) {
@@ -1980,6 +1988,34 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
         here (for example "Rs 500") — leave Price blank to show "Ask price
         on WhatsApp". One feature per line. Press Save Changes when done.
       </p>
+
+      <label
+        style={{
+          display: "flex",
+          alignItems: "center",
+          gap: "10px",
+          padding: "12px 14px",
+          marginBottom: "1rem",
+          borderRadius: "10px",
+          border: "1px solid rgba(34,211,238,0.35)",
+          backgroundColor: "rgba(34,211,238,0.06)",
+          color: "#e5e7eb",
+          fontSize: "0.9rem",
+          fontWeight: 600,
+          cursor: "pointer",
+        }}
+      >
+        <input
+          type="checkbox"
+          checked={showPrices}
+          onChange={(e) => setShowPrices(e.target.checked)}
+          style={{ width: "18px", height: "18px", accentColor: "#22d3ee" }}
+        />
+        Show prices on the website
+        <span style={{ color: "#6b7280", fontWeight: 400 }}>
+          (untick to show "Ask price on WhatsApp" instead)
+        </span>
+      </label>
 
       {saved && (
         <div

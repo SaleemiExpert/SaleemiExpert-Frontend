@@ -20,13 +20,15 @@ export const OnlineClassesPage = () => {
       "1-on-1 live online classes with SaleemiExpert: Microsoft Excel, Shopify & WooCommerce and e-commerce. Daily, weekly and monthly packages, Monday to Saturday evening (Pakistan time). Enrol on WhatsApp.",
   });
 
-  const { owner } = useSiteData();
+  const { owner, loading } = useSiteData();
   const packages = getClassPackages(owner);
   const classInfo = getClassInfo(owner);
   const whatsapp = (owner?.whatsapp || "").replace(/\D/g, "");
 
+  const showPrices = classInfo.showPrices !== false;
+
   const enrollHref = (pkg) => {
-    const priceLine = pkg.price
+    const priceLine = showPrices && pkg.price
       ? ` (${pkg.price} ${pkg.unit || ""})`.trimEnd()
       : "";
     const message = encodeURIComponent(
@@ -152,7 +154,17 @@ export const OnlineClassesPage = () => {
                   </h3>
 
                   <div style={{ textAlign: "center", marginBottom: "1rem" }}>
-                    {pkg.price ? (
+                    {loading ? (
+                      <span
+                        style={{
+                          color: "#374151",
+                          fontSize: "1.05rem",
+                          fontWeight: 700,
+                        }}
+                      >
+                        …
+                      </span>
+                    ) : showPrices && pkg.price ? (
                       <>
                         <span
                           style={{
