@@ -50,6 +50,7 @@ export const OnlineClassesPage = () => {
     new Date().toLocaleString("en-US", { timeZone: "Asia/Karachi" }),
   );
   const [selectedDay, setSelectedDay] = useState(new Date().getDate());
+  const [counterHover, setCounterHover] = useState(false);
 
   // Remember the latest Admin values so the next visit paints
   // prices/slots instantly, with no loading placeholder.
@@ -620,17 +621,35 @@ export const OnlineClassesPage = () => {
             </div>
 
             <div
+              onMouseEnter={() => setCounterHover(true)}
+              onMouseLeave={() => setCounterHover(false)}
               style={{
                 marginTop: "2rem",
                 textAlign: "center",
                 padding: "2.5rem 1rem",
                 borderRadius: "18px",
-                background:
-                  "linear-gradient(135deg, rgba(34,211,238,0.14), rgba(34,211,238,0.04))",
-                border: "1px solid rgba(34,211,238,0.4)",
+                background: counterHover
+                  ? "linear-gradient(135deg, rgba(34,211,238,0.28), rgba(34,211,238,0.08))"
+                  : "linear-gradient(135deg, rgba(34,211,238,0.14), rgba(34,211,238,0.04))",
+                border: `1px solid ${counterHover ? "#22d3ee" : "rgba(34,211,238,0.4)"}`,
+                boxShadow: counterHover
+                  ? "0 18px 50px rgba(34,211,238,0.35)"
+                  : "0 6px 24px rgba(0,0,0,0.25)",
+                transform: counterHover ? "translateY(-4px) scale(1.01)" : "none",
+                transition: "all 0.35s ease",
+                cursor: "default",
               }}
             >
-              <div style={{ fontSize: "2.6rem", lineHeight: 1 }}>🎓</div>
+              <div
+                style={{
+                  fontSize: "2.6rem",
+                  lineHeight: 1,
+                  transform: counterHover ? "scale(1.25) rotate(-6deg)" : "none",
+                  transition: "transform 0.35s ease",
+                }}
+              >
+                🎓
+              </div>
               <div
                 style={{
                   color: "#22d3ee",
@@ -651,6 +670,51 @@ export const OnlineClassesPage = () => {
                 }}
               >
                 Total Enrolled Students
+              </div>
+              <p
+                style={{
+                  color: "#9ca3af",
+                  fontSize: "0.95rem",
+                  marginTop: "0.6rem",
+                }}
+              >
+                Students from Pakistan and around the world learning live,
+                1-on-1 — join them today.
+              </p>
+              <div
+                style={{
+                  display: "flex",
+                  flexWrap: "wrap",
+                  gap: "0.5rem",
+                  justifyContent: "center",
+                  marginTop: "1.1rem",
+                }}
+              >
+                {[
+                  "📊 Microsoft Excel",
+                  "🛍️ Shopify & WooCommerce",
+                  "📦 Bulk Product Upload",
+                  "🕖 Mon–Sun · 8 AM–10 PM",
+                  "🎥 Live 1-on-1 Classes",
+                ].map((badge) => (
+                  <span
+                    key={badge}
+                    style={{
+                      padding: "6px 14px",
+                      borderRadius: "999px",
+                      fontSize: "0.82rem",
+                      fontWeight: 700,
+                      color: counterHover ? "#ffffff" : "#a5f3fc",
+                      backgroundColor: counterHover
+                        ? "rgba(34,211,238,0.3)"
+                        : "rgba(34,211,238,0.12)",
+                      border: "1px solid rgba(34,211,238,0.4)",
+                      transition: "all 0.35s ease",
+                    }}
+                  >
+                    {badge}
+                  </span>
+                ))}
               </div>
             </div>
           </div>
