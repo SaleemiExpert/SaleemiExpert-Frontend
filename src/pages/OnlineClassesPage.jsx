@@ -1,7 +1,12 @@
+import { useEffect } from "react";
 import { useSiteData } from "../context/SiteDataContext";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { SectionHeader } from "../components/SectionHeader";
-import { getClassPackages, getClassInfo } from "../constants/classes";
+import {
+  getClassPackages,
+  getClassInfo,
+  cacheClassData,
+} from "../constants/classes";
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
@@ -20,9 +25,15 @@ export const OnlineClassesPage = () => {
       "1-on-1 live online classes with SaleemiExpert: Microsoft Excel, Shopify & WooCommerce and e-commerce. Daily, weekly and monthly packages, Monday to Saturday evening (Pakistan time). Enrol on WhatsApp.",
   });
 
-  const { owner, loading } = useSiteData();
+  const { owner } = useSiteData();
   const packages = getClassPackages(owner);
   const classInfo = getClassInfo(owner);
+
+  // Remember the latest Admin values so the next visit paints
+  // prices/slots instantly, with no loading placeholder.
+  useEffect(() => {
+    cacheClassData(owner);
+  }, [owner]);
   const whatsapp = (owner?.whatsapp || "").replace(/\D/g, "");
 
   const showPrices = classInfo.showPrices !== false;
@@ -154,17 +165,7 @@ export const OnlineClassesPage = () => {
                   </h3>
 
                   <div style={{ textAlign: "center", marginBottom: "1rem" }}>
-                    {loading ? (
-                      <span
-                        style={{
-                          color: "#374151",
-                          fontSize: "1.05rem",
-                          fontWeight: 700,
-                        }}
-                      >
-                        …
-                      </span>
-                    ) : showPrices && pkg.price ? (
+                    {showPrices && pkg.price ? (
                       <>
                         <span
                           style={{

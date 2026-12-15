@@ -9,7 +9,7 @@
 export const DEFAULT_CLASS_PACKAGES = [
   {
     name: "Daily Package",
-    price: "",
+    price: "999",
     unit: "per class",
     description:
       "One live 1-hour class. Perfect to try a class first or learn one specific topic.",
@@ -18,7 +18,7 @@ export const DEFAULT_CLASS_PACKAGES = [
   },
   {
     name: "Weekly Package",
-    price: "",
+    price: "4999",
     unit: "per week",
     description:
       "A full week of live classes to build a strong base, step by step.",
@@ -28,7 +28,7 @@ export const DEFAULT_CLASS_PACKAGES = [
   },
   {
     name: "Monthly Package",
-    price: "",
+    price: "9999",
     unit: "per month",
     description:
       "The complete course — best value for serious learners who want real skill.",
@@ -40,10 +40,38 @@ export const DEFAULT_CLASS_PACKAGES = [
 
 // The packages to show visitors: Haroon's saved list when he has
 // one, otherwise the built-in defaults above.
-export const getClassPackages = (owner) =>
-  Array.isArray(owner?.classPackages) && owner.classPackages.length > 0
-    ? owner.classPackages
+const readClassCache = () => {
+  try {
+    return JSON.parse(localStorage.getItem("saleemiexpert_classes_cache")) || {};
+  } catch {
+    return {};
+  }
+};
+
+export const cacheClassData = (owner) => {
+  try {
+    if (owner?.classPackages || owner?.classInfo) {
+      localStorage.setItem(
+        "saleemiexpert_classes_cache",
+        JSON.stringify({
+          classPackages: owner.classPackages,
+          classInfo: owner.classInfo,
+        }),
+      );
+    }
+  } catch {
+    // storage unavailable — defaults still cover first paint
+  }
+};
+
+export const getClassPackages = (owner) => {
+  if (Array.isArray(owner?.classPackages) && owner.classPackages.length > 0)
+    return owner.classPackages;
+  const cached = readClassCache().classPackages;
+  return Array.isArray(cached) && cached.length > 0
+    ? cached
     : DEFAULT_CLASS_PACKAGES;
+};
 
 // Schedule + "How to Join & Pay" steps shown under the packages.
 // Also editable in Admin → Online Classes (owner.classInfo) so
@@ -88,7 +116,7 @@ export const DEFAULT_CLASS_INFO = {
 };
 
 export const getClassInfo = (owner) => {
-  const saved = owner?.classInfo;
+  const saved = owner?.classInfo || readClassCache().classInfo;
   if (!saved || typeof saved !== "object") return DEFAULT_CLASS_INFO;
   return {
     ...DEFAULT_CLASS_INFO,
