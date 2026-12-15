@@ -73,7 +73,7 @@ export const ContactPage = () => {
     <div style={{ paddingTop: "6rem" }}>
       {/* Header */}
       <section
-        style={{ width: "100%", padding: "5rem 0", backgroundColor: "#070b1d" }}
+        style={{ width: "100%", padding: "1.5rem 0 2rem", backgroundColor: "#070b1d" }}
       >
         <div style={{ ...inner, textAlign: "center" }}>
           <p
@@ -111,7 +111,7 @@ export const ContactPage = () => {
 
       {/* Contact section */}
       <section
-        style={{ width: "100%", padding: "6rem 0", backgroundColor: "#050816" }}
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#050816" }}
       >
         <div style={inner}>
           <div
@@ -280,7 +280,7 @@ export const ContactPage = () => {
 
       {/* FAQ */}
       <section
-        style={{ width: "100%", padding: "6rem 0", backgroundColor: "#070b1d" }}
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#070b1d" }}
       >
         <div style={inner}>
           <SectionHeader
@@ -342,7 +342,7 @@ export const ContactPage = () => {
 
       {/* Testimonials */}
       <section
-        style={{ width: "100%", padding: "6rem 0", backgroundColor: "#050816" }}
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#050816" }}
       >
         <div style={inner}>
           <SectionHeader eyebrow="Testimonials" title="Client Reviews" />

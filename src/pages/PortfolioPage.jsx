@@ -27,7 +27,7 @@ export const PortfolioPage = () => {
     <div style={{ paddingTop: "6rem" }}>
       {/* Header */}
       <section
-        style={{ width: "100%", padding: "5rem 0", backgroundColor: "#070b1d" }}
+        style={{ width: "100%", padding: "1.5rem 0 2rem", backgroundColor: "#070b1d" }}
       >
         <div style={{ ...inner, textAlign: "center" }}>
           <p
@@ -66,7 +66,7 @@ export const PortfolioPage = () => {
 
       {/* Portfolio */}
       <section
-        style={{ width: "100%", padding: "6rem 0", backgroundColor: "#050816" }}
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#050816" }}
       >
         <div style={inner}>
           {/* Filter tabs */}
@@ -142,7 +142,7 @@ export const PortfolioPage = () => {
               style={{
                 textAlign: "center",
                 color: "#9ca3af",
-                padding: "5rem 0",
+                padding: "3rem 0",
               }}
             >
               No projects found in this category.
@@ -153,7 +153,7 @@ export const PortfolioPage = () => {
 
       {/* Stats — from database */}
       <section
-        style={{ width: "100%", padding: "5rem 0", backgroundColor: "#070b1d" }}
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#070b1d" }}
       >
         <div style={inner}>
           <div
@@ -206,7 +206,7 @@ export const PortfolioPage = () => {
       <section
         style={{
           width: "100%",
-          padding: "6rem 0",
+          padding: "3rem 0",
           backgroundColor: "#050816",
           textAlign: "center",
         }}

@@ -26,7 +26,7 @@ export const ServicesPage = () => {
   return (
     <div style={{ paddingTop: "6rem" }}>
       {/* Header */}
-      <section style={{ width: "100%", padding: "5rem 0", backgroundColor: "#070b1d" }}>
+      <section style={{ width: "100%", padding: "1.5rem 0 2rem", backgroundColor: "#070b1d" }}>
         <div style={{ ...inner, textAlign: "center" }}>
           <p style={{ color: "#22d3ee", textTransform: "uppercase", letterSpacing: "4px", fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1rem" }}>What I Offer</p>
           <h1 style={{ color: "#ffffff", fontSize: "clamp(2.5rem, 4vw, 6rem)", fontWeight: 900, marginBottom: "1.5rem" }}>
@@ -39,7 +39,7 @@ export const ServicesPage = () => {
       </section>
 
       {/* Services */}
-      <section style={{ width: "100%", padding: "6rem 0", backgroundColor: "#050816" }}>
+      <section style={{ width: "100%", padding: "3rem 0", backgroundColor: "#050816" }}>
         <div style={inner}>
           {loading ? (
             <div style={{ display: "grid", gap: "2rem", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))" }}>
@@ -77,7 +77,7 @@ export const ServicesPage = () => {
       </section>
 
       {/* Process */}
-      <section style={{ width: "100%", padding: "6rem 0", backgroundColor: "#070b1d" }}>
+      <section style={{ width: "100%", padding: "3rem 0", backgroundColor: "#070b1d" }}>
         <div style={inner}>
           <SectionHeader eyebrow="How It Works" title="My Work Process" subtitle="A streamlined process designed to deliver results efficiently." />
           <div style={{ display: "grid", gap: "clamp(1rem, 2vw, 2rem)", gridTemplateColumns: "repeat(auto-fit, minmax(clamp(200px, 20vw, 340px), 1fr))" }}>
@@ -94,7 +94,7 @@ export const ServicesPage = () => {
       </section>
 
       {/* CTA */}
-      <section style={{ width: "100%", padding: "6rem 0", backgroundColor: "#050816", textAlign: "center" }}>
+      <section style={{ width: "100%", padding: "3rem 0", backgroundColor: "#050816", textAlign: "center" }}>
         <div style={inner}>
           <h2 style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 5rem)", fontWeight: 900, marginBottom: "1.5rem" }}>
             Ready to Get <span style={{ color: "#22d3ee" }}>Started?</span>

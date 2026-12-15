@@ -116,7 +116,7 @@ export const OnlineClassesPage = () => {
 
   return (
     <div style={{ paddingTop: "6rem", backgroundColor: "#050816" }}>
-      <section style={{ width: "100%", padding: "3rem 0 5rem" }}>
+      <section style={{ width: "100%", padding: "1.5rem 0 3rem" }}>
         <div style={inner}>
           <SectionHeader
             eyebrow="Online Classes"

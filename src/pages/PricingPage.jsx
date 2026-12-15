@@ -34,7 +34,7 @@ const DEFAULT_FAQS = [
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 const section = (bg) => ({
   width: "100%",
-  padding: "6rem 0",
+  padding: "3rem 0",
   backgroundColor: bg || "#050816",
 });
 
@@ -298,7 +298,7 @@ export const PricingPage = () => {
   return (
     <div style={{ paddingTop: "6rem" }}>
       {/* Header */}
-      <section style={{ ...section("#070b1d"), padding: "5rem 0 6rem" }}>
+      <section style={{ ...section("#070b1d"), padding: "1.5rem 0 3rem" }}>
         <div style={{ ...inner, textAlign: "center" }}>
           <p
             style={{
