@@ -17,6 +17,7 @@ export const PortfolioPage = () => {
   const { portfolio, stats } = useSiteData();
   const loading = false;
   const [activeCategory, setActiveCategory] = useState("All");
+  const [statsHover, setStatsHover] = useState(false);
 
   const filtered =
     activeCategory === "All"
@@ -157,11 +158,25 @@ export const PortfolioPage = () => {
       >
         <div style={inner}>
           <div
+            onMouseEnter={() => setStatsHover(true)}
+            onMouseLeave={() => setStatsHover(false)}
             style={{
               display: "grid",
               gap: "2rem",
               gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))",
               textAlign: "center",
+              padding: "2.5rem 1rem",
+              borderRadius: "18px",
+              border: `1px solid ${statsHover ? "#22d3ee" : "rgba(34,211,238,0.4)"}`,
+              background: statsHover
+                ? "linear-gradient(135deg, rgba(34,211,238,0.28), rgba(34,211,238,0.08))"
+                : "linear-gradient(135deg, rgba(34,211,238,0.14), rgba(34,211,238,0.04))",
+              boxShadow: statsHover
+                ? "0 18px 50px rgba(34,211,238,0.35)"
+                : "0 6px 24px rgba(0,0,0,0.25)",
+              transform: statsHover ? "translateY(-4px) scale(1.01)" : "none",
+              transition: "all 0.35s ease",
+              cursor: "default",
             }}
           >
             {(stats?.length > 0
@@ -180,6 +195,11 @@ export const PortfolioPage = () => {
                     fontSize: "clamp(2rem, 3.5vw, 5rem)",
                     fontWeight: 900,
                     marginBottom: "0.5rem",
+                    transform: statsHover ? "scale(1.12)" : "none",
+                    textShadow: statsHover
+                      ? "0 0 30px rgba(34,211,238,0.65)"
+                      : "none",
+                    transition: "all 0.35s ease",
                   }}
                 >
                   <AnimatedCounter
