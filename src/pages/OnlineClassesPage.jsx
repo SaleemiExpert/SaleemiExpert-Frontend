@@ -107,6 +107,9 @@ export const OnlineClassesPage = () => {
               gap: "10px",
               justifyContent: "center",
               marginBottom: "3rem",
+              maxWidth: "920px",
+              marginLeft: "auto",
+              marginRight: "auto",
             }}
           >
             {serviceBadges.map((subject) => (
