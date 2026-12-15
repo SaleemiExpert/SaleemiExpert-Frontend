@@ -101,17 +101,17 @@ export const DEFAULT_CLASS_INFO = {
     {
       icon: "📦",
       title: "1. Choose a Package",
-      text: "Daily, Weekly or Monthly — pick what suits your time and budget.",
+      text: "2 Days, Weekly or Monthly — pick what suits your time and budget.",
     },
     {
       icon: "💬",
-      title: "2. Enrol on WhatsApp",
-      text: "Tap Enroll Now and tell us your subject and preferred time slot.",
+      title: "2. Book Your Time Slot",
+      text: "Tap Book Me, then choose your date and available time slot.",
     },
     {
       icon: "💳",
       title: "3. Send Payment",
-      text: "Pay easily via Easypaisa, JazzCash or bank transfer — details are shared with you privately on WhatsApp. Send the payment screenshot to confirm your seat.",
+      text: "Pay on JazzCash, Easypaisa or Raast using the number shown in the Payment panel, then send the payment screenshot on WhatsApp to confirm your seat.",
     },
     {
       icon: "🎥",
