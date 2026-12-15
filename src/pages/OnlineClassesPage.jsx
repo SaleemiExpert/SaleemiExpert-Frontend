@@ -621,22 +621,37 @@ export const OnlineClassesPage = () => {
 
             <div
               style={{
-                marginTop: "1.75rem",
+                marginTop: "2rem",
                 textAlign: "center",
-                padding: "1rem",
-                borderRadius: "14px",
-                backgroundColor: "rgba(34,211,238,0.08)",
-                border: "1px solid rgba(34,211,238,0.3)",
+                padding: "2.5rem 1rem",
+                borderRadius: "18px",
+                background:
+                  "linear-gradient(135deg, rgba(34,211,238,0.14), rgba(34,211,238,0.04))",
+                border: "1px solid rgba(34,211,238,0.4)",
               }}
             >
-              <span
-                style={{ color: "#22d3ee", fontSize: "1.6rem", fontWeight: 900 }}
+              <div style={{ fontSize: "2.6rem", lineHeight: 1 }}>🎓</div>
+              <div
+                style={{
+                  color: "#22d3ee",
+                  fontSize: "clamp(3.2rem, 8vw, 5rem)",
+                  fontWeight: 900,
+                  lineHeight: 1.1,
+                }}
               >
-                🎓 {classInfo.studentsLearned ?? 749}
-              </span>{" "}
-              <span style={{ color: "#e5e7eb", fontWeight: 700 }}>
-                students already learned with SaleemiExpert
-              </span>
+                {classInfo.studentsLearned ?? 749}+
+              </div>
+              <div
+                style={{
+                  color: "#ffffff",
+                  fontSize: "clamp(1.15rem, 3vw, 1.6rem)",
+                  fontWeight: 800,
+                  letterSpacing: "0.04em",
+                  textTransform: "uppercase",
+                }}
+              >
+                Total Enrolled Students
+              </div>
             </div>
           </div>
 
