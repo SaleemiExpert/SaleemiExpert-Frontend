@@ -87,14 +87,13 @@ export const DownloadsGrid = ({ items = [], limit }) => {
     <>
     <div
       style={{
-        display: "grid",
+        display: "flex",
+        flexWrap: "wrap",
         gap: "1.5rem",
         // Fixed-width cards, centred — a single download must NOT
         // stretch across the whole page on desktop (Haroon,
-        // 2026-12-15). auto-fill + a capped track keeps every card
-        // the same normal size whether there is 1 file or many.
-        gridTemplateColumns:
-          "repeat(auto-fill, minmax(min(100%, 320px), 380px))",
+        // 2026-12-15). Flex + a capped card width keeps every card
+        // the same normal size and centred, 1 file or many.
         justifyContent: "center",
       }}
     >
@@ -107,6 +106,8 @@ export const DownloadsGrid = ({ items = [], limit }) => {
             style={{
               display: "flex",
               flexDirection: "column",
+              flex: "1 1 320px",
+              maxWidth: "380px",
               padding: "clamp(1.5rem, 2vw, 2rem)",
               borderRadius: "1.5rem",
               backgroundColor: "rgba(255,255,255,0.04)",
