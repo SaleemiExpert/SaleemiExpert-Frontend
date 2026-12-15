@@ -853,6 +853,79 @@ export const OnlineClassesPage = () => {
                             adjust kar dein ge, ya aap koi aur slot chun lein.
                           </p>
                         )}
+                        <div
+                          style={{
+                            maxWidth: "560px",
+                            margin: "0 auto 1.25rem",
+                            padding: "1rem 1.25rem",
+                            borderRadius: "14px",
+                            border: "1px solid rgba(34,211,238,0.45)",
+                            backgroundColor: "rgba(0,0,0,0.25)",
+                          }}
+                        >
+                          <div
+                            style={{
+                              color: "#e5e7eb",
+                              fontWeight: 800,
+                              fontSize: "0.95rem",
+                              marginBottom: "0.35rem",
+                            }}
+                          >
+                            Pay on JazzCash / Easypaisa / Raast ID
+                          </div>
+                          <div
+                            style={{
+                              display: "flex",
+                              alignItems: "center",
+                              justifyContent: "center",
+                              gap: "0.75rem",
+                              flexWrap: "wrap",
+                            }}
+                          >
+                            <span
+                              style={{
+                                color: "#22d3ee",
+                                fontSize: "1.7rem",
+                                fontWeight: 900,
+                                letterSpacing: "1px",
+                              }}
+                            >
+                              0333 7623998
+                            </span>
+                            <button
+                              type="button"
+                              onClick={(e) => {
+                                navigator.clipboard?.writeText("03337623998");
+                                e.currentTarget.textContent = "✓ Copied";
+                                setTimeout(() => {
+                                  e.currentTarget.textContent = "📋 Copy";
+                                }, 2000);
+                              }}
+                              style={{
+                                padding: "7px 14px",
+                                borderRadius: "9px",
+                                border: "1px solid rgba(34,211,238,0.5)",
+                                backgroundColor: "rgba(34,211,238,0.12)",
+                                color: "#22d3ee",
+                                fontWeight: 800,
+                                fontSize: "0.82rem",
+                                cursor: "pointer",
+                              }}
+                            >
+                              📋 Copy
+                            </button>
+                          </div>
+                          <div
+                            style={{
+                              color: "#9ca3af",
+                              fontSize: "0.88rem",
+                              marginTop: "0.4rem",
+                            }}
+                          >
+                            Payment karne ke baad screenshot WhatsApp par
+                            bhejein — seat confirm ho jayegi.
+                          </div>
+                        </div>
                         <p
                           style={{
                             color: "#9ca3af",
