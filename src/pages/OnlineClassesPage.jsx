@@ -818,11 +818,11 @@ export const OnlineClassesPage = () => {
                         </p>
                         <div
                           style={{
-                            display: "flex",
-                            flexWrap: "wrap",
-                            gap: "0.4rem",
-                            justifyContent: "center",
-                            maxWidth: "760px",
+                            display: "grid",
+                            gridTemplateColumns:
+                              "repeat(auto-fill, minmax(210px, 1fr))",
+                            gap: "0.45rem",
+                            maxWidth: "920px",
                             margin: "0 auto 1rem",
                           }}
                         >
@@ -830,10 +830,12 @@ export const OnlineClassesPage = () => {
                             <span
                               key={d.key}
                               style={{
-                                padding: "5px 12px",
+                                padding: "7px 12px",
                                 borderRadius: "999px",
-                                fontSize: "0.8rem",
+                                fontSize: "0.82rem",
                                 fontWeight: 700,
+                                textAlign: "center",
+                                whiteSpace: "nowrap",
                                 color: d.taken ? "#f87171" : "#04202b",
                                 backgroundColor: d.taken
                                   ? "rgba(239,68,68,0.15)"
