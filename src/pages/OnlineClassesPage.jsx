@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useSiteData } from "../context/SiteDataContext";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { SectionHeader } from "../components/SectionHeader";
@@ -51,6 +51,20 @@ export const OnlineClassesPage = () => {
   );
   const [selectedDay, setSelectedDay] = useState(new Date().getDate());
   const [counterHover, setCounterHover] = useState(false);
+  // Available Time Slots stay hidden until a plan is clicked.
+  const [selectedPlan, setSelectedPlan] = useState(null);
+  const slotsRef = useRef(null);
+  const choosePlan = (pkg) => {
+    setSelectedPlan(pkg.name);
+    setTimeout(
+      () =>
+        slotsRef.current?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        }),
+      80,
+    );
+  };
   // Badges = the same services as the /services page
   // (Admin → Services), replacing the old class subjects.
   const serviceBadges =
@@ -148,7 +162,12 @@ export const OnlineClassesPage = () => {
               return (
                 <div
                   key={`${pkg.name}-${i}`}
+                  onClick={(e) => {
+                    if (e.target.closest("a")) return;
+                    choosePlan(pkg);
+                  }}
                   style={{
+                    cursor: "pointer",
                     display: "flex",
                     flexDirection: "column",
                     flex: "1 1 320px",
@@ -158,9 +177,16 @@ export const OnlineClassesPage = () => {
                     backgroundColor: pkg.highlighted
                       ? "rgba(34,211,238,0.08)"
                       : "rgba(255,255,255,0.04)",
-                    border: pkg.highlighted
-                      ? "1px solid rgba(34,211,238,0.55)"
-                      : "1px solid rgba(255,255,255,0.08)",
+                    border:
+                      selectedPlan === pkg.name
+                        ? "2px solid #22d3ee"
+                        : pkg.highlighted
+                          ? "1px solid rgba(34,211,238,0.55)"
+                          : "1px solid rgba(255,255,255,0.08)",
+                    boxShadow:
+                      selectedPlan === pkg.name
+                        ? "0 14px 44px rgba(34,211,238,0.35)"
+                        : "none",
                     position: "relative",
                   }}
                 >
@@ -277,6 +303,20 @@ export const OnlineClassesPage = () => {
                     </ul>
                   )}
 
+                  <div
+                    style={{
+                      textAlign: "center",
+                      color:
+                        selectedPlan === pkg.name ? "#22d3ee" : "#6b7280",
+                      fontSize: "0.85rem",
+                      fontWeight: 700,
+                      marginBottom: "0.75rem",
+                    }}
+                  >
+                    {selectedPlan === pkg.name
+                      ? "✓ Selected — available time slots below 👇"
+                      : "👆 Tap this plan to see available time slots"}
+                  </div>
                   <a
                     href={enrollHref(pkg)}
                     target="_blank"
@@ -338,8 +378,11 @@ export const OnlineClassesPage = () => {
           </div>
 
 
-          {/* Monthly booked / available slots calendar */}
+          {/* Monthly booked / available slots calendar — shown
+              only after a plan is clicked */}
+          {selectedPlan && (
           <div
+            ref={slotsRef}
             style={{
               width: "100%",
               maxWidth: "1188px",
@@ -360,6 +403,16 @@ export const OnlineClassesPage = () => {
               }}
             >
               📅 Available Time Slots
+              <span
+                style={{
+                  display: "block",
+                  fontSize: "0.95rem",
+                  color: "#22d3ee",
+                  marginTop: "0.25rem",
+                }}
+              >
+                for {selectedPlan}
+              </span>
             </h3>
             <div
               style={{
@@ -641,11 +694,18 @@ export const OnlineClassesPage = () => {
               })}
             </div>
 
+          </div>
+          )}
+
             <div
               onMouseEnter={() => setCounterHover(true)}
               onMouseLeave={() => setCounterHover(false)}
               style={{
                 marginTop: "2rem",
+                width: "100%",
+                maxWidth: "1188px",
+                marginLeft: "auto",
+                marginRight: "auto",
                 textAlign: "center",
                 padding: "2.5rem 1rem",
                 borderRadius: "18px",
@@ -736,7 +796,6 @@ export const OnlineClassesPage = () => {
                 ))}
               </div>
             </div>
-          </div>
 
           {/* How to join + payment */}
           <h3
