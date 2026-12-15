@@ -832,9 +832,11 @@ export const OnlineClassesPage = () => {
                               style={{
                                 padding: "7px 12px",
                                 borderRadius: "999px",
-                                fontSize: "0.82rem",
+                                fontSize: "0.78rem",
                                 fontWeight: 700,
                                 textAlign: "center",
+                                overflow: "hidden",
+                                textOverflow: "ellipsis",
                                 whiteSpace: "nowrap",
                                 color: d.taken ? "#f87171" : "#04202b",
                                 backgroundColor: d.taken
@@ -1113,7 +1115,7 @@ export const OnlineClassesPage = () => {
                                 backgroundColor: "rgba(34,211,238,0.12)",
                                 color: "#22d3ee",
                                 fontWeight: 800,
-                                fontSize: "0.82rem",
+                                fontSize: "0.78rem",
                                 cursor: "pointer",
                               }}
                             >
@@ -1258,7 +1260,7 @@ export const OnlineClassesPage = () => {
                     style={{
                       padding: "6px 14px",
                       borderRadius: "999px",
-                      fontSize: "0.82rem",
+                      fontSize: "0.78rem",
                       fontWeight: 700,
                       color: counterHover ? "#ffffff" : "#a5f3fc",
                       backgroundColor: counterHover
