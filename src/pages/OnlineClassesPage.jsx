@@ -340,7 +340,7 @@ export const OnlineClassesPage = () => {
               }}
             >
               8:00 AM – 10:00 PM (Pakistan time). Tap a date to see its
-              slots — green is available, red is booked.
+              slots — green is available, red is booked, grey is expired.
             </p>
             <div
               style={{
@@ -368,10 +368,26 @@ export const OnlineClassesPage = () => {
                 <div key={`blank-${i}`} />
               ))}
               {cal.dates.map((day) => {
-                const bookedCount = CLASS_SLOT_HOURS.filter((hour) =>
+                const now = new Date();
+                const isPastDay =
+                  day < now.getDate() &&
+                  cal.month === now.getMonth() &&
+                  cal.year === now.getFullYear();
+                const expiredCount = isPastDay
+                  ? CLASS_SLOT_HOURS.length
+                  : day === now.getDate()
+                    ? CLASS_SLOT_HOURS.filter((hour) => hour <= now.getHours())
+                        .length
+                    : 0;
+                const bookedCount = CLASS_SLOT_HOURS.filter(
+                  (hour) =>
+                    hour > now.getHours() || day !== now.getDate(),
+                ).filter((hour) =>
                   (classInfo.bookedSlots || []).includes(cal.keyFor(day, hour)),
                 ).length;
-                const full = bookedCount >= CLASS_SLOT_HOURS.length;
+                const freeCount =
+                  CLASS_SLOT_HOURS.length - expiredCount - bookedCount;
+                const full = freeCount <= 0;
                 const selected = day === selectedDay;
                 return (
                   <button
@@ -397,12 +413,18 @@ export const OnlineClassesPage = () => {
                       style={{
                         fontSize: "0.65rem",
                         fontWeight: 700,
-                        color: full ? "#f87171" : "#34d399",
+                        color: isPastDay
+                          ? "#6b7280"
+                          : full
+                            ? "#f87171"
+                            : "#34d399",
                       }}
                     >
-                      {full
-                        ? "Full"
-                        : `${CLASS_SLOT_HOURS.length - bookedCount} free`}
+                      {isPastDay
+                        ? "Expired"
+                        : full
+                          ? "Full"
+                          : `${freeCount} free`}
                     </div>
                   </button>
                 );
@@ -423,6 +445,13 @@ export const OnlineClassesPage = () => {
                 const booked = (classInfo.bookedSlots || []).includes(
                   cal.keyFor(selectedDay, hour),
                 );
+                const slotStart = new Date(
+                  cal.year,
+                  cal.month,
+                  selectedDay,
+                  hour,
+                );
+                const expired = slotStart <= new Date();
                 return (
                   <span
                     key={hour}
@@ -432,16 +461,27 @@ export const OnlineClassesPage = () => {
                       fontSize: "0.78rem",
                       fontWeight: 700,
                       whiteSpace: "nowrap",
-                      color: booked ? "#f87171" : "#34d399",
-                      backgroundColor: booked
-                        ? "rgba(239,68,68,0.12)"
-                        : "rgba(16,185,129,0.12)",
-                      border: `1px solid ${booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
-                      textDecoration: booked ? "line-through" : "none",
+                      color: expired
+                        ? "#6b7280"
+                        : booked
+                          ? "#f87171"
+                          : "#34d399",
+                      backgroundColor: expired
+                        ? "rgba(107,114,128,0.12)"
+                        : booked
+                          ? "rgba(239,68,68,0.12)"
+                          : "rgba(16,185,129,0.12)",
+                      border: `1px solid ${expired ? "rgba(107,114,128,0.35)" : booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
+                      textDecoration:
+                        booked || expired ? "line-through" : "none",
                     }}
                   >
                     {slotLabel(hour)}
-                    {booked ? " · Booked" : " · Available"}
+                    {expired
+                      ? " · Expired"
+                      : booked
+                        ? " · Booked"
+                        : " · Available"}
                   </span>
                 );
               })}
