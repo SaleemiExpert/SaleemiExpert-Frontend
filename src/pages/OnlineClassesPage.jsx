@@ -316,7 +316,7 @@ export const OnlineClassesPage = () => {
           {/* Monthly booked / available slots calendar */}
           <div
             style={{
-              maxWidth: "860px",
+              width: "100%",
               margin: "2rem auto 0",
               padding: "clamp(1.25rem, 2vw, 2rem)",
               borderRadius: "1.5rem",
@@ -440,11 +440,19 @@ export const OnlineClassesPage = () => {
                 fontWeight: 700,
                 fontSize: "0.95rem",
                 marginBottom: "0.6rem",
+                textAlign: "center",
               }}
             >
               {selectedDay} {cal.monthName} {cal.year}
             </div>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+            <div
+              style={{
+                display: "flex",
+                flexWrap: "wrap",
+                gap: "0.5rem",
+                justifyContent: "center",
+              }}
+            >
               {CLASS_SLOT_HOURS.map((hour) => {
                 const booked = (classInfo.bookedSlots || []).includes(
                   cal.keyFor(selectedDay, hour),
