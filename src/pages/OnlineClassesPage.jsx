@@ -330,6 +330,7 @@ export const OnlineClassesPage = () => {
           <div
             style={{
               width: "100%",
+              maxWidth: "1188px",
               margin: "2rem auto 0",
               padding: "clamp(1.25rem, 2vw, 2rem)",
               borderRadius: "1.5rem",
