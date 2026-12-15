@@ -19,6 +19,7 @@ import { PortfolioPage } from "./pages/PortfolioPage";
 import { PortfolioDetailPage } from "./pages/PortfolioDetailPage";
 import { PricingPage } from "./pages/PricingPage";
 import { DownloadsPage } from "./pages/DownloadsPage";
+import { OnlineClassesPage } from "./pages/OnlineClassesPage";
 import { ContactPage } from "./pages/ContactPage";
 import { FaqsPage } from "./pages/FaqsPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
@@ -123,6 +124,14 @@ export default function App() {
               element={
                 <PublicLayout>
                   <DownloadsPage />
+                </PublicLayout>
+              }
+            />
+            <Route
+              path="/online-classes"
+              element={
+                <PublicLayout>
+                  <OnlineClassesPage />
                 </PublicLayout>
               }
             />

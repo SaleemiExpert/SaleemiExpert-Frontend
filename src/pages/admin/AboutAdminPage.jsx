@@ -6,6 +6,7 @@ import {
   DOWNLOAD_TYPES,
   DOWNLOAD_TYPE_ICONS,
 } from "../../constants/downloads";
+import { DEFAULT_CLASS_PACKAGES } from "../../constants/classes";
 
 const inputStyle = {
   width: "100%",
@@ -451,6 +452,9 @@ export const AboutAdminPage = () => {
 
       {/* ── Downloads ── */}
       <DownloadsSection owner={owner} updateOwner={updateOwner} />
+
+      {/* ── Online Classes ── */}
+      <ClassPackagesSection owner={owner} updateOwner={updateOwner} />
 
       {/* ── Skills ── */}
       <div style={sectionCard}>
@@ -1902,6 +1906,262 @@ const DownloadsSection = ({ owner, updateOwner }) => {
       </div>
 
       <SaveBtn onClick={handleSaveList} saved={saved} saving={saving} />
+    </div>
+  );
+};
+
+// ── Online Classes ────────────────────────────────────────────
+// Daily / Weekly / Monthly packages shown on the public
+// /online-classes page. Haroon sets the prices himself here —
+// leave Price blank to show "Ask price on WhatsApp" on the page.
+// Edits are local until "Save Changes" is pressed.
+const emptyClassPackage = {
+  name: "",
+  price: "",
+  unit: "",
+  description: "",
+  features: "",
+  highlighted: false,
+};
+
+const ClassPackagesSection = ({ owner, updateOwner }) => {
+  const toItems = (val) =>
+    Array.isArray(val) && val.length > 0
+      ? val.map((p) => ({ ...emptyClassPackage, ...p }))
+      : DEFAULT_CLASS_PACKAGES.map((p) => ({ ...p }));
+
+  const [items, setItems] = useState(() => toItems(owner?.classPackages));
+  const [saving, setSaving] = useState(false);
+  const [saved, setSaved] = useState(false);
+  const [error, setError] = useState("");
+  const syncedRef = useRef(false);
+
+  useEffect(() => {
+    if (!syncedRef.current && owner && Object.keys(owner).length > 0) {
+      setItems(toItems(owner.classPackages));
+      syncedRef.current = true;
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [owner]);
+
+  const updateItem = (i, field, value) =>
+    setItems(items.map((p, idx) => (idx === i ? { ...p, [field]: value } : p)));
+
+  const handleSave = async () => {
+    if (items.some((p) => !p.name.trim())) {
+      setError("Every package needs a name.");
+      return;
+    }
+    setSaving(true);
+    setError("");
+    try {
+      await updateOwner({ ...owner, classPackages: items });
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2500);
+    } catch (err) {
+      setError(err.message || "Failed to save class packages.");
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  return (
+    <div style={sectionCard}>
+      <h3 style={{ color: "#ffffff", fontWeight: 700, fontSize: "1.1rem" }}>
+        🎓 Online Classes
+      </h3>
+      <p
+        style={{
+          color: "#6b7280",
+          fontSize: "0.8rem",
+          marginTop: "3px",
+          marginBottom: "1rem",
+          lineHeight: 1.6,
+        }}
+      >
+        Packages shown on the public Online Classes page. Set your prices
+        here (for example "Rs 500") — leave Price blank to show "Ask price
+        on WhatsApp". One feature per line. Press Save Changes when done.
+      </p>
+
+      {saved && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(16,185,129,0.1)",
+            border: "1px solid rgba(16,185,129,0.25)",
+            borderRadius: "8px",
+            color: "#10b981",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          ✓ Online Classes packages saved successfully!
+        </div>
+      )}
+      {error && (
+        <div
+          style={{
+            padding: "10px 14px",
+            backgroundColor: "rgba(239,68,68,0.1)",
+            border: "1px solid rgba(239,68,68,0.25)",
+            borderRadius: "8px",
+            color: "#f87171",
+            fontSize: "0.8rem",
+            marginBottom: "1rem",
+          }}
+        >
+          {error}
+        </div>
+      )}
+
+      {items.map((pkg, i) => (
+        <div
+          key={i}
+          style={{
+            border: "1px solid rgba(255,255,255,0.08)",
+            borderRadius: "12px",
+            padding: "1rem",
+            marginBottom: "1rem",
+          }}
+        >
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(160px, 1fr))",
+              gap: "0.75rem",
+              marginBottom: "0.75rem",
+            }}
+          >
+            <div>
+              <label style={labelStyle}>Package Name</label>
+              <input
+                style={inputStyle}
+                value={pkg.name}
+                onChange={(e) => updateItem(i, "name", e.target.value)}
+                onFocus={focus()}
+                onBlur={blur}
+                placeholder="Daily Package"
+              />
+            </div>
+            <div>
+              <label style={labelStyle}>Price (blank = ask on WhatsApp)</label>
+              <input
+                style={inputStyle}
+                value={pkg.price}
+                onChange={(e) => updateItem(i, "price", e.target.value)}
+                onFocus={focus()}
+                onBlur={blur}
+                placeholder="Rs 500"
+              />
+            </div>
+            <div>
+              <label style={labelStyle}>Unit</label>
+              <input
+                style={inputStyle}
+                value={pkg.unit}
+                onChange={(e) => updateItem(i, "unit", e.target.value)}
+                onFocus={focus()}
+                onBlur={blur}
+                placeholder="per class / per week / per month"
+              />
+            </div>
+          </div>
+          <div style={{ marginBottom: "0.75rem" }}>
+            <label style={labelStyle}>Description</label>
+            <input
+              style={inputStyle}
+              value={pkg.description}
+              onChange={(e) => updateItem(i, "description", e.target.value)}
+              onFocus={focus()}
+              onBlur={blur}
+            />
+          </div>
+          <div style={{ marginBottom: "0.75rem" }}>
+            <label style={labelStyle}>Features (one per line)</label>
+            <textarea
+              style={{ ...inputStyle, minHeight: "90px", resize: "vertical" }}
+              value={pkg.features}
+              onChange={(e) => updateItem(i, "features", e.target.value)}
+              onFocus={focus()}
+              onBlur={blur}
+            />
+          </div>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "space-between",
+              flexWrap: "wrap",
+              gap: "0.75rem",
+            }}
+          >
+            <label
+              style={{
+                color: "#d1d5db",
+                fontSize: "0.85rem",
+                display: "flex",
+                alignItems: "center",
+                gap: "8px",
+                cursor: "pointer",
+              }}
+            >
+              <input
+                type="checkbox"
+                checked={!!pkg.highlighted}
+                onChange={(e) =>
+                  updateItem(i, "highlighted", e.target.checked)
+                }
+              />
+              Highlight as Best Value
+            </label>
+            <button
+              onClick={() => {
+                if (window.confirm(`Delete "${pkg.name || "this package"}"?`))
+                  setItems(items.filter((_, idx) => idx !== i));
+              }}
+              style={{
+                padding: "6px 12px",
+                borderRadius: "8px",
+                fontSize: "0.75rem",
+                fontWeight: 600,
+                cursor: "pointer",
+                backgroundColor: "rgba(239,68,68,0.1)",
+                color: "#f87171",
+                border: "1px solid rgba(239,68,68,0.2)",
+              }}
+            >
+              Delete Package
+            </button>
+          </div>
+        </div>
+      ))}
+
+      <div
+        style={{
+          display: "flex",
+          gap: "0.75rem",
+          flexWrap: "wrap",
+          alignItems: "center",
+        }}
+      >
+        <button
+          onClick={() => setItems([...items, { ...emptyClassPackage }])}
+          style={{
+            padding: "10px 20px",
+            backgroundColor: "rgba(255,255,255,0.06)",
+            color: "#d1d5db",
+            border: "1px solid rgba(255,255,255,0.12)",
+            borderRadius: "10px",
+            fontWeight: 700,
+            cursor: "pointer",
+            fontSize: "0.85rem",
+          }}
+        >
+          + Add Package
+        </button>
+        <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
+      </div>
     </div>
   );
 };

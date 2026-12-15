@@ -79,6 +79,11 @@
             "destination": "/downloads",
             "permanent": true,
             "source": "/downloads/"
+        },
+        {
+            "destination": "/online-classes",
+            "permanent": true,
+            "source": "/online-classes/"
         }
     ],
     "rewrites": [
@@ -169,6 +174,14 @@
         {
             "destination": "/index.html",
             "source": "/downloads/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/online-classes"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/online-classes/"
         },
         {
             "destination": "/index.html",
