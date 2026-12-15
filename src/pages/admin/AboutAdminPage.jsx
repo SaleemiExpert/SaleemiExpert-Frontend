@@ -2499,6 +2499,27 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
     setEnrollName("");
   };
 
+  const deleteSlot = (key) => {
+    setBooked(booked.filter((k) => k !== key));
+    const next = { ...students };
+    delete next[key];
+    setStudents(next);
+    setEnrollMsg("Slot delete ho gaya. Ab Save Changes dabayein.");
+  };
+
+  const deleteStudent = (name) => {
+    const keys = Object.keys(students).filter(
+      (k) => (students[k] || "").trim() === name,
+    );
+    setBooked(booked.filter((k) => !keys.includes(k)));
+    const next = { ...students };
+    keys.forEach((k) => delete next[k]);
+    setStudents(next);
+    setEnrollMsg(
+      `${name} ke ${keys.length} slot(s) delete ho gaye. Ab Save Changes dabayein.`,
+    );
+  };
+
   const handleSave = async () => {
     setSaving(true);
     setError("");
@@ -2915,7 +2936,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
                 key={key}
                 style={{
                   display: "grid",
-                  gridTemplateColumns: "110px 1fr",
+                  gridTemplateColumns: "110px 1fr auto",
                   gap: "0.75rem",
                   alignItems: "center",
                   marginBottom: "0.6rem",
@@ -2934,11 +2955,98 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
                   onFocus={focus()}
                   onBlur={blur}
                 />
+                <button
+                  type="button"
+                  onClick={() => deleteSlot(key)}
+                  title="Delete this booked slot"
+                  style={{
+                    padding: "9px 16px",
+                    borderRadius: "10px",
+                    border: "1px solid rgba(239,68,68,0.5)",
+                    backgroundColor: "rgba(239,68,68,0.12)",
+                    color: "#f87171",
+                    fontWeight: 800,
+                    fontSize: "0.85rem",
+                    cursor: "pointer",
+                  }}
+                >
+                  🗑 Delete
+                </button>
               </div>
             );
           })}
         </div>
       )}
+
+      {(() => {
+        const names = [
+          ...new Set(
+            Object.values(students)
+              .map((n) => (n || "").trim())
+              .filter(Boolean),
+          ),
+        ];
+        if (names.length === 0) return null;
+        return (
+          <div style={{ marginTop: "1.25rem" }}>
+            <div
+              style={{
+                color: "#e5e7eb",
+                fontWeight: 700,
+                fontSize: "0.92rem",
+                marginBottom: "0.6rem",
+              }}
+            >
+              🎓 Enrolled Students (Admin only)
+            </div>
+            {names.map((name) => {
+              const count = Object.values(students).filter(
+                (n) => (n || "").trim() === name,
+              ).length;
+              return (
+                <div
+                  key={name}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    gap: "0.75rem",
+                    padding: "0.6rem 0.85rem",
+                    marginBottom: "0.5rem",
+                    borderRadius: "10px",
+                    border: "1px solid rgba(255,255,255,0.1)",
+                    backgroundColor: "rgba(255,255,255,0.03)",
+                  }}
+                >
+                  <span style={{ color: "#e5e7eb", fontWeight: 700 }}>
+                    {name}
+                    <span style={{ color: "#6b7280", fontWeight: 400 }}>
+                      {" "}
+                      · {count} slot(s)
+                    </span>
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => deleteStudent(name)}
+                    style={{
+                      padding: "7px 14px",
+                      borderRadius: "9px",
+                      border: "1px solid rgba(239,68,68,0.5)",
+                      backgroundColor: "rgba(239,68,68,0.12)",
+                      color: "#f87171",
+                      fontWeight: 800,
+                      fontSize: "0.82rem",
+                      cursor: "pointer",
+                    }}
+                  >
+                    🗑 Delete Student
+                  </button>
+                </div>
+              );
+            })}
+          </div>
+        );
+      })()}
 
       <div style={{ marginTop: "1rem" }}>
         <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
