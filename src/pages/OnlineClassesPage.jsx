@@ -417,9 +417,30 @@ export const OnlineClassesPage = () => {
                   {d}
                 </div>
               ))}
-              {Array.from({ length: cal.firstWeekday }).map((_, i) => (
-                <div key={`blank-${i}`} />
-              ))}
+              {Array.from({ length: cal.firstWeekday }).map((_, i) => {
+                const prevMonthDays = new Date(cal.year, cal.month, 0).getDate();
+                const day = prevMonthDays - cal.firstWeekday + 1 + i;
+                return (
+                  <div
+                    key={`prev-${day}`}
+                    style={{
+                      padding: "0.55rem 0.2rem",
+                      borderRadius: "10px",
+                      textAlign: "center",
+                      border: "1px dashed rgba(255,255,255,0.06)",
+                      color: "#4b5563",
+                      opacity: 0.55,
+                    }}
+                  >
+                    <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>
+                      {day}
+                    </div>
+                    <div style={{ fontSize: "0.65rem", fontWeight: 700 }}>
+                      Expired
+                    </div>
+                  </div>
+                );
+              })}
               {cal.dates.map((day) => {
                 const now = pktNow;
                 const isCurrentMonth =
@@ -479,6 +500,55 @@ export const OnlineClassesPage = () => {
                         : full
                           ? "Full"
                           : `${freeCount} free`}
+                    </div>
+                  </button>
+                );
+              })}
+              {Array.from({
+                length:
+                  (7 - ((cal.firstWeekday + cal.daysInMonth) % 7)) % 7,
+              }).map((_, i) => {
+                const day = i + 1;
+                const nextCal = monthCalendar(
+                  new Date(cal.year, cal.month + 1, 1),
+                );
+                const bookedCount = CLASS_SLOT_HOURS.filter((hour) =>
+                  (classInfo.bookedSlots || []).includes(
+                    nextCal.keyFor(day, hour),
+                  ),
+                ).length;
+                return (
+                  <button
+                    key={`next-${day}`}
+                    type="button"
+                    onClick={() => {
+                      if (monthOffset === 0) {
+                        setMonthOffset(1);
+                        setSelectedDay(day);
+                      }
+                    }}
+                    style={{
+                      padding: "0.55rem 0.2rem",
+                      borderRadius: "10px",
+                      cursor: monthOffset === 0 ? "pointer" : "default",
+                      textAlign: "center",
+                      border: "1px dashed rgba(255,255,255,0.12)",
+                      backgroundColor: "rgba(255,255,255,0.02)",
+                      color: "#6b7280",
+                      opacity: 0.75,
+                    }}
+                  >
+                    <div style={{ fontWeight: 700, fontSize: "0.95rem" }}>
+                      {day}
+                    </div>
+                    <div
+                      style={{
+                        fontSize: "0.65rem",
+                        fontWeight: 700,
+                        color: "#34d399",
+                      }}
+                    >
+                      {CLASS_SLOT_HOURS.length - bookedCount} free
                     </div>
                   </button>
                 );
