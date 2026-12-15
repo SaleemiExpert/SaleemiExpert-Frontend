@@ -612,12 +612,69 @@ export const OnlineClassesPage = () => {
                     {expired
                       ? " · Expired"
                       : booked
-                        ? " · Booked"
+                        ? ` · Booked${classInfo.slotStudents?.[cal.keyFor(selectedDay, hour)] ? ` · ${classInfo.slotStudents[cal.keyFor(selectedDay, hour)]}` : ""}`
                         : " · Available"}
                   </span>
                 );
               })}
             </div>
+
+            {(() => {
+              const enrolled = Object.entries(classInfo.slotStudents || {})
+                .filter(([key, name]) => name && name.trim())
+                .map(([key, name]) => {
+                  const [y, m, d, h] = key.split("-").map(Number);
+                  return { key, name, date: new Date(y, m - 1, d, h) };
+                })
+                .filter((e) => e.date >= pktNow)
+                .sort((a, b) => a.date - b.date);
+              if (enrolled.length === 0) return null;
+              return (
+                <div style={{ marginTop: "1.75rem" }}>
+                  <h4
+                    style={{
+                      color: "#ffffff",
+                      fontSize: "1rem",
+                      fontWeight: 800,
+                      textAlign: "center",
+                      marginBottom: "0.75rem",
+                    }}
+                  >
+                    🎓 Enrolled Students
+                  </h4>
+                  <div
+                    style={{
+                      display: "flex",
+                      flexWrap: "wrap",
+                      gap: "0.5rem",
+                      justifyContent: "center",
+                    }}
+                  >
+                    {enrolled.map((e) => (
+                      <span
+                        key={e.key}
+                        style={{
+                          padding: "6px 14px",
+                          borderRadius: "999px",
+                          fontSize: "0.82rem",
+                          fontWeight: 700,
+                          color: "#e5e7eb",
+                          backgroundColor: "rgba(34,211,238,0.1)",
+                          border: "1px solid rgba(34,211,238,0.35)",
+                        }}
+                      >
+                        {e.name} ·{" "}
+                        {e.date.toLocaleDateString("en-GB", {
+                          day: "numeric",
+                          month: "short",
+                        })}{" "}
+                        · {slotLabel(e.date.getHours())}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              );
+            })()}
           </div>
 
           {/* How to join + payment */}

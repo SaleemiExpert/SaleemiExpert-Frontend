@@ -2432,6 +2432,9 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
       ? owner.classInfo.bookedSlots
       : [],
   );
+  const [students, setStudents] = useState(
+    owner?.classInfo?.slotStudents || {},
+  );
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState("");
@@ -2444,6 +2447,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           ? owner.classInfo.bookedSlots
           : [],
       );
+      setStudents(owner.classInfo?.slotStudents || {});
       syncedRef.current = true;
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -2462,7 +2466,11 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
     try {
       await updateOwner({
         ...owner,
-        classInfo: { ...(owner.classInfo || {}), bookedSlots: booked },
+        classInfo: {
+          ...(owner.classInfo || {}),
+          bookedSlots: booked,
+          slotStudents: students,
+        },
       });
       setSaved(true);
       setTimeout(() => setSaved(false), 2500);
@@ -2721,6 +2729,54 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           );
         })}
       </div>
+
+      {CLASS_SLOT_HOURS.filter((hour) =>
+        booked.includes(cal.keyFor(selectedDay, hour)),
+      ).length > 0 && (
+        <div style={{ marginTop: "1rem" }}>
+          <div
+            style={{
+              color: "#e5e7eb",
+              fontWeight: 700,
+              fontSize: "0.92rem",
+              marginBottom: "0.6rem",
+            }}
+          >
+            🎓 Enrolled student names (shown on the website)
+          </div>
+          {CLASS_SLOT_HOURS.filter((hour) =>
+            booked.includes(cal.keyFor(selectedDay, hour)),
+          ).map((hour) => {
+            const key = cal.keyFor(selectedDay, hour);
+            return (
+              <div
+                key={key}
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "110px 1fr",
+                  gap: "0.75rem",
+                  alignItems: "center",
+                  marginBottom: "0.6rem",
+                }}
+              >
+                <span style={{ color: "#f87171", fontSize: "0.85rem", fontWeight: 700 }}>
+                  {slotShortLabel(hour)} booked
+                </span>
+                <input
+                  style={inputStyle}
+                  placeholder="Student name"
+                  value={students[key] || ""}
+                  onChange={(e) =>
+                    setStudents({ ...students, [key]: e.target.value })
+                  }
+                  onFocus={focus()}
+                  onBlur={blur}
+                />
+              </div>
+            );
+          })}
+        </div>
+      )}
 
       <div style={{ marginTop: "1rem" }}>
         <SaveBtn onClick={handleSave} saved={saved} saving={saving} />
