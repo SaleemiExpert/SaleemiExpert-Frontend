@@ -512,7 +512,7 @@ export const OnlineClassesPage = () => {
                         ? "Expired"
                         : full
                           ? "Full"
-                          : `${freeCount} free`}
+                          : `${freeCount} Slots Available`}
                     </div>
                   </button>
                 );
@@ -559,7 +559,7 @@ export const OnlineClassesPage = () => {
                         color: "#34d399",
                       }}
                     >
-                      {CLASS_SLOT_HOURS.length - bookedCount} free
+                      {CLASS_SLOT_HOURS.length - bookedCount} Slots Available
                     </div>
                   </button>
                 );
