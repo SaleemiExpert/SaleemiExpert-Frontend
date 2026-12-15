@@ -28,7 +28,7 @@ export const OnlineClassesPage = () => {
       "1-on-1 live online classes with SaleemiExpert: Microsoft Excel, Shopify & WooCommerce and e-commerce. Daily, weekly and monthly packages, Monday to Saturday evening (Pakistan time). Enrol on WhatsApp.",
   });
 
-  const { owner } = useSiteData();
+  const { owner, services } = useSiteData();
   const packages = getClassPackages(owner);
   const classInfo = getClassInfo(owner);
   const [monthOffset, setMonthOffset] = useState(0);
@@ -51,6 +51,19 @@ export const OnlineClassesPage = () => {
   );
   const [selectedDay, setSelectedDay] = useState(new Date().getDate());
   const [counterHover, setCounterHover] = useState(false);
+  // Badges = the same services as the /services page
+  // (Admin → Services), replacing the old class subjects.
+  const serviceBadges =
+    services && services.length > 0
+      ? services.map((sv) => `${sv.icon || ""} ${sv.title}`.trim())
+      : [
+          "⚙️ Automation & Data Management",
+          "🎯 Data Scraping & Lead Generation",
+          "🌐 Website Development",
+          "⚡ E-Commerce Solutions",
+          "🎨 UI/UX & Creative Design",
+          "📈 SEO & Digital Marketing",
+        ];
 
   // Remember the latest Admin values so the next visit paints
   // prices/slots instantly, with no loading placeholder.
@@ -96,7 +109,7 @@ export const OnlineClassesPage = () => {
               marginBottom: "3rem",
             }}
           >
-            {(classInfo.subjects || []).map((subject) => (
+            {serviceBadges.map((subject) => (
               <span
                 key={subject}
                 style={{
@@ -696,7 +709,7 @@ export const OnlineClassesPage = () => {
                 }}
               >
                 {[
-                  ...(classInfo.subjects || []),
+                  ...serviceBadges,
                   "🕖 Mon–Sun · 8 AM–10 PM",
                   "🎥 Live 1-on-1 Classes",
                 ].map((badge) => (
