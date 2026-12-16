@@ -22,6 +22,12 @@ import { PortfolioDetailPage } from "./pages/PortfolioDetailPage";
 import { PricingPage } from "./pages/PricingPage";
 import { DownloadsPage } from "./pages/DownloadsPage";
 import { OnlineClassesPage } from "./pages/OnlineClassesPage";
+const BlogPage = lazy(() =>
+  import("./pages/BlogPage").then((m) => ({ default: m.BlogPage })),
+);
+const BlogPostPage = lazy(() =>
+  import("./pages/BlogPostPage").then((m) => ({ default: m.BlogPostPage })),
+);
 import { ContactPage } from "./pages/ContactPage";
 import { FaqsPage } from "./pages/FaqsPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
@@ -131,6 +137,22 @@ export default function App() {
               element={
                 <PublicLayout>
                   <DownloadsPage />
+                </PublicLayout>
+              }
+            />
+            <Route
+              path="/blog"
+              element={
+                <PublicLayout>
+                  <BlogPage />
+                </PublicLayout>
+              }
+            />
+            <Route
+              path="/blog/:slug"
+              element={
+                <PublicLayout>
+                  <BlogPostPage />
                 </PublicLayout>
               }
             />

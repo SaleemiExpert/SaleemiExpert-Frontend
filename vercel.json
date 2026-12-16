@@ -84,6 +84,16 @@
             "destination": "/online-classes",
             "permanent": true,
             "source": "/online-classes/"
+        },
+        {
+            "destination": "/blog",
+            "permanent": true,
+            "source": "/blog/"
+        },
+        {
+            "destination": "/blog/:slug",
+            "permanent": true,
+            "source": "/blog/:slug/"
         }
     ],
     "rewrites": [
@@ -182,6 +192,22 @@
         {
             "destination": "/index.html",
             "source": "/online-classes/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/blog"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/blog/"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/blog/:slug"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/blog/:slug/"
         },
         {
             "destination": "/index.html",
