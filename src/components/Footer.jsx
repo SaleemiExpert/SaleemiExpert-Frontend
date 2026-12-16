@@ -176,10 +176,12 @@ export const Footer = () => {
             <ul
               style={{
                 listStyle: "none",
-                display: "flex",
-                flexDirection: "column",
-                gap: "10px",
-                alignItems: "center",
+                display: "grid",
+                gridTemplateColumns: "1fr 1fr",
+                gap: "10px 32px",
+                justifyItems: "center",
+                margin: 0,
+                padding: 0,
               }}
             >
               {navLinks.map(({ label, to }) => (
