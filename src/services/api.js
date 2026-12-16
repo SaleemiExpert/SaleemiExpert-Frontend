@@ -73,6 +73,14 @@ export const deleteMessage = (id) =>
 // r.data.data  → aboutDoc  (has socialLinks, skills, etc.)
 export const fetchAbout = () => api.get("/about").then((r) => r.data.data);
 export const updateAbout = (b) => api.put("/about", b).then((r) => r.data.data);
+
+// ── Blog ──────────────────────────────────────────────────────
+export const fetchBlogPosts = () =>
+  api.get("/blog").then((r) => r.data.data ?? []);
+export const upsertBlogPost = (slug, b) =>
+  api.put(`/blog/${encodeURIComponent(slug)}`, b).then((r) => r.data.data);
+export const deleteBlogPostRow = (slug) =>
+  api.delete(`/blog/${encodeURIComponent(slug)}`).then((r) => r.data);
 export const getFaqs = () => api.get("/about/faqs").then((r) => r.data.data);
 export const saveFaqsApi = (faqs) =>
   api.put("/about/faqs", { faqs }).then((r) => r.data);

@@ -28,6 +28,9 @@ const BlogPage = lazy(() =>
 const BlogPostPage = lazy(() =>
   import("./pages/BlogPostPage").then((m) => ({ default: m.BlogPostPage })),
 );
+const BlogAdminPage = lazy(() =>
+  import("./pages/admin/BlogAdminPage").then((m) => ({ default: m.BlogAdminPage })),
+);
 import { ContactPage } from "./pages/ContactPage";
 import { FaqsPage } from "./pages/FaqsPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
@@ -288,6 +291,14 @@ export default function App() {
               element={
                 <AdminPage permission="about">
                   <DownloadsAdminPage />
+                </AdminPage>
+              }
+            />
+            <Route
+              path="/admin/blog"
+              element={
+                <AdminPage permission="about">
+                  <BlogAdminPage />
                 </AdminPage>
               }
             />

@@ -1,7 +1,8 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { usePageMeta } from "../hooks/usePageMeta";
-import { BLOG_POSTS } from "../constants/blogPosts";
+import { mergeBlogPosts } from "../constants/blog";
+import { fetchBlogPosts } from "../services/api";
 
 // One blog guide page. Article structured data is injected so
 // Google can index it as an article; the closing CTA links to
@@ -9,7 +10,13 @@ import { BLOG_POSTS } from "../constants/blogPosts";
 
 export const BlogPostPage = () => {
   const { slug } = useParams();
-  const post = BLOG_POSTS.find((p) => p.slug === slug);
+  const [posts, setPosts] = useState(() => mergeBlogPosts([]));
+  useEffect(() => {
+    fetchBlogPosts()
+      .then((rows) => setPosts(mergeBlogPosts(rows)))
+      .catch(() => {});
+  }, []);
+  const post = posts.find((p) => p.slug === slug);
 
   usePageMeta({
     title: post
@@ -66,7 +73,7 @@ export const BlogPostPage = () => {
     );
   }
 
-  const related = BLOG_POSTS.filter((p) => p.slug !== post.slug)
+  const related = posts.filter((p) => p.slug !== post.slug)
     .sort((a, b) =>
       a.category === post.category ? -1 : b.category === post.category ? 1 : 0,
     )

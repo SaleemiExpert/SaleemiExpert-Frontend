@@ -1,7 +1,9 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { SectionHeader } from "../components/SectionHeader";
-import { BLOG_POSTS } from "../constants/blogPosts";
+import { mergeBlogPosts } from "../constants/blog";
+import { fetchBlogPosts } from "../services/api";
 
 // Blog index — guides as indexable pages for Google ranking.
 // Content lives in src/constants/blogPosts.js (converted from the
@@ -10,6 +12,12 @@ import { BLOG_POSTS } from "../constants/blogPosts";
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
 export const BlogPage = () => {
+  const [posts, setPosts] = useState(() => mergeBlogPosts([]));
+  useEffect(() => {
+    fetchBlogPosts()
+      .then((rows) => setPosts(mergeBlogPosts(rows)))
+      .catch(() => {});
+  }, []);
   usePageMeta({
     title: "Blog — Shopify, WooCommerce & Freelancing Guides | SaleemiExpert",
     description:
@@ -33,7 +41,7 @@ export const BlogPage = () => {
               justifyContent: "center",
             }}
           >
-            {BLOG_POSTS.map((post) => (
+            {posts.map((post) => (
               <Link
                 key={post.slug}
                 to={`/blog/${post.slug}`}
