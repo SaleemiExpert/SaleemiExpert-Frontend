@@ -49,7 +49,7 @@ export const Navbar = () => {
         {/* Desktop links — spread across the full middle width and
             auto-adjust spacing to the screen width */}
         {!isMobile && (
-          <ul style={{ display: "flex", flex: 1, justifyContent: "space-evenly", gap: "clamp(0.75rem, 1.5vw, 2rem)", listStyle: "none", margin: 0, padding: "0 clamp(0.5rem, 2vw, 3rem)", alignItems: "center" }}>
+          <ul style={{ display: "flex", flex: 1, justifyContent: "center", gap: "clamp(1.25rem, 2.6vw, 2.75rem)", listStyle: "none", margin: 0, padding: "0 clamp(0.5rem, 2vw, 3rem)", alignItems: "center" }}>
             {navLinks.map(({ label, to }) => (
               <li key={to} style={{ whiteSpace: "nowrap" }}>
                 <NavLink to={to} end={to === "/"} style={({ isActive }) => ({ color: isActive ? "#1C9BEC" : "#d1d5db", textDecoration: "none", fontSize: "clamp(0.85rem, 1.05vw, 1.05rem)", fontWeight: 500, transition: "color 0.2s", whiteSpace: "nowrap" })}
