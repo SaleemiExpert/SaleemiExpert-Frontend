@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { NavLink, Link } from "react-router-dom";
+import { LOGO_SRC } from "../constants/logo";
 
 const navLinks = [
   { label: "Home",      to: "/"         },
@@ -38,9 +39,11 @@ export const Navbar = () => {
 
         {/* Logo */}
         <Link to="/" onClick={close} style={{ textDecoration: "none", flexShrink: 0 }}>
-          <span style={{ fontSize: "clamp(1.2rem, 2vw, 1.6rem)", fontWeight: 700, color: "#ffffff", letterSpacing: "0.04em" }}>
-            Saleemi<span style={{ color: "#22d3ee" }}>Expert</span>
-          </span>
+          <img
+            src={LOGO_SRC}
+            alt="SaleemiExpert"
+            style={{ height: "clamp(38px, 4vw, 48px)", width: "auto", display: "block" }}
+          />
         </Link>
 
         {/* Desktop links */}

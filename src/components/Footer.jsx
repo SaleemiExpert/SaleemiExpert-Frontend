@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useSiteData } from "../context/SiteDataContext";
 import { SocialIcon } from "./SocialIcon";
+import { LOGO_SRC } from "../constants/logo";
 
 const navLinks = [
   { label: "Home", to: "/" },
@@ -52,15 +53,11 @@ export const Footer = () => {
           {/* Brand */}
           <div style={{ textAlign: "center" }}>
             <Link to="/" style={{ textDecoration: "none" }}>
-              <span
-                style={{
-                  fontSize: "clamp(1.25rem, 2vw, 1.75rem)",
-                  fontWeight: 700,
-                  color: "#ffffff",
-                }}
-              >
-                Saleemi<span style={{ color: "#22d3ee" }}>Expert</span>
-              </span>
+              <img
+                src={LOGO_SRC}
+                alt="SaleemiExpert"
+                style={{ height: "56px", width: "auto", display: "block", margin: "0 auto" }}
+              />
             </Link>
             <p
               style={{
