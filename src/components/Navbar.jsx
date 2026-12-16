@@ -16,11 +16,11 @@ const navLinks = [
 export const Navbar = () => {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [isMobile, setIsMobile] = useState(window.innerWidth < 900);
+  const [isMobile, setIsMobile] = useState(window.innerWidth < 1024);
 
   useEffect(() => {
     const onScroll  = () => setScrolled(window.scrollY > 20);
-    const onResize  = () => { setIsMobile(window.innerWidth < 900); if (window.innerWidth >= 900) setMenuOpen(false); };
+    const onResize  = () => { setIsMobile(window.innerWidth < 1024); if (window.innerWidth >= 1024) setMenuOpen(false); };
     window.addEventListener("scroll",  onScroll);
     window.addEventListener("resize",  onResize);
     return () => { window.removeEventListener("scroll", onScroll); window.removeEventListener("resize", onResize); };
@@ -35,7 +35,7 @@ export const Navbar = () => {
       borderBottom: "1px solid rgba(255,255,255,0.08)",
       transition: "background-color 0.3s ease",
     }}>
-      <div style={{ width: "100%", padding: "14px clamp(1.5rem, 5vw, 6rem)", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+      <div style={{ width: "100%", padding: "14px clamp(1rem, 3vw, 4rem)", display: "flex", alignItems: "center", justifyContent: "space-between", gap: "1rem" }}>
 
         {/* Logo */}
         <Link to="/" onClick={close} style={{ textDecoration: "none", flexShrink: 0 }}>
@@ -46,12 +46,13 @@ export const Navbar = () => {
           />
         </Link>
 
-        {/* Desktop links */}
+        {/* Desktop links — spread across the full middle width and
+            auto-adjust spacing to the screen width */}
         {!isMobile && (
-          <ul style={{ display: "flex", gap: "clamp(1rem, 2.5vw, 2.5rem)", listStyle: "none", margin: 0, padding: 0, alignItems: "center" }}>
+          <ul style={{ display: "flex", flex: 1, justifyContent: "space-evenly", gap: "clamp(0.75rem, 1.5vw, 2rem)", listStyle: "none", margin: 0, padding: "0 clamp(0.5rem, 2vw, 3rem)", alignItems: "center" }}>
             {navLinks.map(({ label, to }) => (
-              <li key={to}>
-                <NavLink to={to} end={to === "/"} style={({ isActive }) => ({ color: isActive ? "#1C9BEC" : "#d1d5db", textDecoration: "none", fontSize: "clamp(0.8rem, 1vw, 1rem)", fontWeight: 500, transition: "color 0.2s" })}
+              <li key={to} style={{ whiteSpace: "nowrap" }}>
+                <NavLink to={to} end={to === "/"} style={({ isActive }) => ({ color: isActive ? "#1C9BEC" : "#d1d5db", textDecoration: "none", fontSize: "clamp(0.85rem, 1.05vw, 1.05rem)", fontWeight: 500, transition: "color 0.2s", whiteSpace: "nowrap" })}
                   onMouseEnter={e => e.currentTarget.style.color = "#1C9BEC"}
                   onMouseLeave={e => { if (!e.currentTarget.getAttribute("aria-current")) e.currentTarget.style.color = "#d1d5db"; }}
                 >{label}</NavLink>
