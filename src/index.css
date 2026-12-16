@@ -61,12 +61,11 @@ a {
   display: inline-block;
 }
 a, button {
-  transition:
-    transform 0.25s ease,
-    box-shadow 0.25s ease,
-    background-color 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease;
+  /* Transform-only transition keeps hover/click response instant;
+     colour changes apply immediately. */
+  transition: transform 0.18s ease;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 a:hover, button:not(:disabled):hover {
   transform: translateY(-2px) scale(1.06);

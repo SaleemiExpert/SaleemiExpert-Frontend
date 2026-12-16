@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
+import { lazy, Suspense } from "react";
 
 import { AuthProvider } from "./context/AuthContext";
 import { SiteDataProvider } from "./context/SiteDataContext";
@@ -28,24 +29,24 @@ import { NotFoundPage } from "./pages/NotFoundPage";
 import { LeaveReviewPage } from "./pages/LeaveReviewPage";
 
 // Admin pages
-import { LoginPage } from "./pages/admin/LoginPage";
-import { DashboardPage } from "./pages/admin/DashboardPage";
-import { VisitorsPage } from "./pages/admin/VisitorsPage";
-import { MessagesPage } from "./pages/admin/MessagesPage";
-import { MailboxPage } from "./pages/admin/MailboxPage";
-import { TestimonialsAdminPage } from "./pages/admin/TestimonialsAdminPage";
-import { ReviewsAdminPage } from "./pages/admin/ReviewsAdminPage";
-import { PortfolioAdminPage } from "./pages/admin/PortfolioAdminPage";
-import { ServicesAdminPage } from "./pages/admin/ServicesAdminPage";
-import { AboutAdminPage } from "./pages/admin/AboutAdminPage";
-import { OnlineClassesAdminPage } from "./pages/admin/OnlineClassesAdminPage";
-import { DownloadsAdminPage } from "./pages/admin/DownloadsAdminPage";
-import { ChatbotAdminPage } from "./pages/admin/ChatbotAdminPage";
-import { StatsAdminPage } from "./pages/admin/StatsAdminPage";
-import { PricingAdminPage } from "./pages/admin/PricingAdminPage";
-import { EmailSettingsPage } from "./pages/admin/EmailSettingsPage";
-import { SettingsPage } from "./pages/admin/SettingsPage";
-import { TeamPage } from "./pages/admin/TeamPage";
+const LoginPage = lazy(() => import("./pages/admin/LoginPage").then((m) => ({ default: m.LoginPage })));
+const DashboardPage = lazy(() => import("./pages/admin/DashboardPage").then((m) => ({ default: m.DashboardPage })));
+const VisitorsPage = lazy(() => import("./pages/admin/VisitorsPage").then((m) => ({ default: m.VisitorsPage })));
+const MessagesPage = lazy(() => import("./pages/admin/MessagesPage").then((m) => ({ default: m.MessagesPage })));
+const MailboxPage = lazy(() => import("./pages/admin/MailboxPage").then((m) => ({ default: m.MailboxPage })));
+const TestimonialsAdminPage = lazy(() => import("./pages/admin/TestimonialsAdminPage").then((m) => ({ default: m.TestimonialsAdminPage })));
+const ReviewsAdminPage = lazy(() => import("./pages/admin/ReviewsAdminPage").then((m) => ({ default: m.ReviewsAdminPage })));
+const PortfolioAdminPage = lazy(() => import("./pages/admin/PortfolioAdminPage").then((m) => ({ default: m.PortfolioAdminPage })));
+const ServicesAdminPage = lazy(() => import("./pages/admin/ServicesAdminPage").then((m) => ({ default: m.ServicesAdminPage })));
+const AboutAdminPage = lazy(() => import("./pages/admin/AboutAdminPage").then((m) => ({ default: m.AboutAdminPage })));
+const OnlineClassesAdminPage = lazy(() => import("./pages/admin/OnlineClassesAdminPage").then((m) => ({ default: m.OnlineClassesAdminPage })));
+const DownloadsAdminPage = lazy(() => import("./pages/admin/DownloadsAdminPage").then((m) => ({ default: m.DownloadsAdminPage })));
+const ChatbotAdminPage = lazy(() => import("./pages/admin/ChatbotAdminPage").then((m) => ({ default: m.ChatbotAdminPage })));
+const StatsAdminPage = lazy(() => import("./pages/admin/StatsAdminPage").then((m) => ({ default: m.StatsAdminPage })));
+const PricingAdminPage = lazy(() => import("./pages/admin/PricingAdminPage").then((m) => ({ default: m.PricingAdminPage })));
+const EmailSettingsPage = lazy(() => import("./pages/admin/EmailSettingsPage").then((m) => ({ default: m.EmailSettingsPage })));
+const SettingsPage = lazy(() => import("./pages/admin/SettingsPage").then((m) => ({ default: m.SettingsPage })));
+const TeamPage = lazy(() => import("./pages/admin/TeamPage").then((m) => ({ default: m.TeamPage })));
 
 // ── Layout wrappers ────────────────────────────────────────────
 const PublicLayout = ({ children }) => (
@@ -74,6 +75,7 @@ export default function App() {
         <Router>
           <ScrollToTop />
           <VisitorTracker />
+          <Suspense fallback={<div style={{ minHeight: "60vh" }} />}>
           <Routes>
             {/* ── Public pages ── */}
             <Route
@@ -341,6 +343,7 @@ export default function App() {
               }
             />
           </Routes>
+          </Suspense>
         </Router>
       </SiteDataProvider>
     </AuthProvider>

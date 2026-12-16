@@ -78,7 +78,7 @@ export const HeroSection = () => {
         {/* Right */}
         <div style={{ display: "flex", justifyContent: "center", position: "relative" }}>
           <div style={{ position: "absolute", width: "40%", height: "40%", borderRadius: "9999px", backgroundColor: "rgba(6,182,212,0.15)", filter: "blur(80px)", zIndex: 0 }} />
-          <div style={{ position: "relative", zIndex: 1, width: "100%", maxWidth: "520px", padding: "clamp(1.5rem, 2vw, 3rem)", borderRadius: "1.5rem", backgroundColor: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", backdropFilter: "blur(20px)", boxShadow: "0 25px 50px rgba(0,0,0,0.4)" }}>
+          <div style={{ position: "relative", zIndex: 1, width: "100%", maxWidth: "520px", padding: "clamp(1.5rem, 2vw, 3rem)", borderRadius: "1.5rem", backgroundColor: "rgba(13,18,36,0.85)", border: "1px solid rgba(255,255,255,0.1)", boxShadow: "0 25px 50px rgba(0,0,0,0.4)" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
               {HERO_CARDS.map(card => (
                 <div key={card.label} style={{ padding: "clamp(1rem, 1.5vw, 1.75rem)", borderRadius: "1rem", backgroundColor: "#0d1224", border: "1px solid rgba(255,255,255,0.1)" }}>

@@ -30,8 +30,7 @@ export const Navbar = () => {
   return (
     <nav style={{
       position: "fixed", top: 0, left: 0, width: "100%", zIndex: 50,
-      backdropFilter: "blur(16px)", WebkitBackdropFilter: "blur(16px)",
-      backgroundColor: scrolled ? "rgba(5,8,22,0.92)" : "rgba(5,8,22,0.6)",
+      backgroundColor: scrolled ? "rgba(5,8,22,0.97)" : "rgba(5,8,22,0.88)",
       borderBottom: "1px solid rgba(255,255,255,0.08)",
       transition: "background-color 0.3s ease",
     }}>
