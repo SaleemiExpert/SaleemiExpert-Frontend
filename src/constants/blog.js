@@ -80,6 +80,27 @@ export const blocksToText = (blocks) =>
     })
     .join("\n\n");
 
+// Content saved from the rich text editor is HTML; older content
+// is the plain-text guide format parsed above.
+export const isHtmlContent = (content) => /^\s*</.test(String(content || ""));
+
+const escapeHtml = (text) =>
+  String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+// Render blocks -> HTML (to open a built-in guide in the editor)
+export const blocksToHtml = (blocks) =>
+  (blocks || [])
+    .map((block) => {
+      if (block.type === "h2") return `<h2>${escapeHtml(block.text)}</h2>`;
+      if (block.type === "ul")
+        return `<ul>${block.items.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>`;
+      return `<p>${escapeHtml(block.text)}</p>`;
+    })
+    .join("\n");
+
+export const stripTags = (html) =>
+  String(html || "").replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim();
+
 export const readMinutesFor = (blocks) => {
   const words = (blocks || []).reduce(
     (sum, b) =>
@@ -103,7 +124,8 @@ export const mergeBlogPosts = (dbPosts) => {
       bySlug.delete(row.slug);
       continue;
     }
-    const blocks = parseGuideText(row.content);
+    const html = isHtmlContent(row.content) ? row.content : null;
+    const blocks = html ? [] : parseGuideText(row.content);
     bySlug.set(row.slug, {
       slug: row.slug,
       title: row.title,
@@ -111,8 +133,11 @@ export const mergeBlogPosts = (dbPosts) => {
       category: row.category || "Guides",
       date: row.date || "",
       content: row.content || "",
+      html,
       blocks,
-      readMinutes: readMinutesFor(blocks),
+      readMinutes: html
+        ? Math.max(2, Math.round(stripTags(html).split(/\s+/).length / 200))
+        : readMinutesFor(blocks),
       source: bySlug.has(row.slug) ? "edited" : "custom",
     });
   }

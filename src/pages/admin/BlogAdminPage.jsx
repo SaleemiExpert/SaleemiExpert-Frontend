@@ -8,9 +8,13 @@ import { BLOG_POSTS } from "../../constants/blogPosts";
 import {
   mergeBlogPosts,
   hiddenBuiltinSlugs,
-  blocksToText,
+  blocksToHtml,
+  isHtmlContent,
+  parseGuideText,
+  stripTags,
   slugify,
 } from "../../constants/blog";
+import { RichTextEditor } from "../../components/admin/RichTextEditor";
 
 // Admin → Blog: add, edit and delete blog guide pages.
 // Built-in guides live in code; editing one saves your version
@@ -97,7 +101,11 @@ export const BlogAdminPage = () => {
       title: post.title,
       category: post.category,
       description: post.description,
-      content: post.content || blocksToText(post.blocks),
+      content: post.html
+        ? post.html
+        : post.content && isHtmlContent(post.content)
+          ? post.content
+          : blocksToHtml(post.blocks?.length ? post.blocks : parseGuideText(post.content)),
     });
     setMessage("");
     setError("");
@@ -109,7 +117,7 @@ export const BlogAdminPage = () => {
       setError("Title is required.");
       return;
     }
-    if (!form.content.trim()) {
+    if (!stripTags(form.content)) {
       setError("Content is required.");
       return;
     }
@@ -262,24 +270,16 @@ export const BlogAdminPage = () => {
             </div>
             <div>
               <label style={labelStyle}>Content</label>
-              <textarea
-                style={{
-                  ...inputStyle,
-                  minHeight: "420px",
-                  resize: "vertical",
-                  fontFamily: "monospace",
-                  fontSize: "0.85rem",
-                  lineHeight: 1.6,
-                }}
+              <RichTextEditor
                 value={form.content}
-                onFocus={focus}
-                onBlur={blur}
-                onChange={(e) => setForm({ ...form, content: e.target.value })}
-                placeholder={"Write the guide here.\n\nFor a heading, write the heading line and put ==== under it:\n\nSTEP 1: PREPARE YOUR FILE\n=========================\n\nNormal paragraph text goes here.\n\n- Bullet points start with a dash\n- Like this"}
+                minHeight={420}
+                onChange={(html) => setForm((f) => ({ ...f, content: html }))}
               />
               <p style={{ color: "#6b7280", fontSize: "0.78rem", marginTop: "6px", lineHeight: 1.6 }}>
-                Format: heading line with <b>====</b> under it, bullet lines
-                starting with <b>- </b>, blank line between paragraphs.
+                Full formatting toolbar: bold, italic, underline, headings,
+                font, size, colours, highlight, lists, alignment, links,
+                images (URL or upload), icons, tables — or switch to
+                {" </> HTML"} mode to write raw HTML.
               </p>
             </div>
             <div style={{ display: "flex", gap: "0.8rem", flexWrap: "wrap" }}>
