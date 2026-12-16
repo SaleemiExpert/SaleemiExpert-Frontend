@@ -1345,6 +1345,18 @@ export const OnlineClassesPage = () => {
                   backgroundColor: "rgba(255,255,255,0.04)",
                   border: "1px solid rgba(255,255,255,0.08)",
                   textAlign: "center",
+                  transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.transform = "translateY(-8px)";
+                  e.currentTarget.style.boxShadow =
+                    "0 20px 60px rgba(34,211,238,0.19)";
+                  e.currentTarget.style.borderColor = "rgba(34,211,238,0.55)";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.transform = "translateY(0)";
+                  e.currentTarget.style.boxShadow = "none";
+                  e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)";
                 }}
               >
                 <div style={{ fontSize: "2rem", marginBottom: "0.75rem" }}>
