@@ -385,7 +385,7 @@ export const BLOG_POSTS = [
    },
    {
     "type": "p",
-    "text": "WHAT YOU NEED ------------- 1. A Shopify store (any plan). 2. Your products in a CSV file. A ready-made template is available free on the Downloads page: \"Shopify Product CSV Template\". 3. Product images hosted on public URLs (Shopify imports images from links — the image must open in a browser without login)."
+    "text": "WHAT YOU NEED ------------- 1. A Shopify store (any plan). 2. Your products in a CSV file. A free ready-made template is available here: saleemiexpert.com/downloads/shopify-product-csv-template.csv. 3. Product images hosted on public URLs (Shopify imports images from links — the image must open in a browser without login)."
    },
    {
     "type": "p",
