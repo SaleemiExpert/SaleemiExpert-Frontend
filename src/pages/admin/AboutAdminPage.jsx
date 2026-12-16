@@ -2846,6 +2846,9 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
   const [studentsLearned, setStudentsLearned] = useState(
     owner?.classInfo?.studentsLearned ?? 749,
   );
+  const [studentsAuto, setStudentsAuto] = useState(
+    owner?.classInfo?.studentsAutoFrom !== "",
+  );
   const [enrollName, setEnrollName] = useState("");
   const [enrollPackage, setEnrollPackage] = useState("weekly");
   const [enrollHour, setEnrollHour] = useState(19);
@@ -2864,6 +2867,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
       );
       setStudents(owner.classInfo?.slotStudents || {});
       setStudentsLearned(owner.classInfo?.studentsLearned ?? 749);
+      setStudentsAuto(owner.classInfo?.studentsAutoFrom !== "");
       syncedRef.current = true;
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -2932,6 +2936,20 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
     setSaving(true);
     setError("");
     try {
+      // Auto-increase: keep the original start date unless the base
+      // number changed or auto was just switched on — then restart
+      // counting from today so the displayed total stays correct.
+      const today = new Date();
+      const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, "0")}-${String(today.getDate()).padStart(2, "0")}`;
+      const baseChanged =
+        Number(studentsLearned) !==
+        Number(owner?.classInfo?.studentsLearned ?? 749);
+      const existingFrom = owner?.classInfo?.studentsAutoFrom;
+      const studentsAutoFrom = !studentsAuto
+        ? ""
+        : baseChanged || !existingFrom
+          ? todayKey
+          : existingFrom;
       await updateOwner({
         ...owner,
         classInfo: {
@@ -2939,6 +2957,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
           bookedSlots: booked,
           slotStudents: students,
           studentsLearned: Number(studentsLearned) || 0,
+          studentsAutoFrom,
         },
       });
       setSaved(true);
@@ -3138,7 +3157,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
             {enrollMsg}
           </div>
         )}
-        <div style={{ marginTop: "1rem", maxWidth: "260px" }}>
+        <div style={{ marginTop: "1rem", maxWidth: "340px" }}>
           <label style={labelStyle}>
             Students already learned (website counter)
           </label>
@@ -3150,6 +3169,37 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
             onFocus={focus()}
             onBlur={blur}
           />
+          <label
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: "0.6rem",
+              color: "#e5e7eb",
+              fontWeight: 700,
+              fontSize: "0.88rem",
+              marginTop: "0.85rem",
+              cursor: "pointer",
+            }}
+          >
+            <input
+              type="checkbox"
+              checked={studentsAuto}
+              onChange={(e) => setStudentsAuto(e.target.checked)}
+              style={{ width: "18px", height: "18px", accentColor: "#22d3ee" }}
+            />
+            Rozana auto increase (kabhi 1, kabhi 2)
+          </label>
+          <p
+            style={{
+              color: "#6b7280",
+              fontSize: "0.78rem",
+              marginTop: "0.45rem",
+              lineHeight: 1.6,
+            }}
+          >
+            On ho to website par counter har roz 1 ya 2 barh jayega. Upar
+            wala number badlein ge to counting usi din se dobara shuru hogi.
+          </p>
         </div>
       </div>
 

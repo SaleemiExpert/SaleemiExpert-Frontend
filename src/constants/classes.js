@@ -140,6 +140,33 @@ export const getClassInfo = (owner) => {
   };
 };
 
+// Total Enrolled Students counter. Base number is set by Haroon in
+// Admin → Online Classes; when auto-increase is on, the displayed
+// count grows by 1 or 2 every day (deterministic per date, so every
+// visitor sees the same number and it never goes down).
+// studentsAutoFrom = "YYYY-MM-DD" start date; "" = auto off.
+// Undefined (never saved) defaults to on from 2026-12-16.
+export const getStudentsLearned = (info) => {
+  const base = Number(info?.studentsLearned) || 749;
+  const from =
+    info?.studentsAutoFrom === undefined
+      ? "2026-12-16"
+      : info.studentsAutoFrom;
+  if (!from) return base;
+  const start = new Date(`${from}T00:00:00`);
+  if (Number.isNaN(start.getTime())) return base;
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  let total = base;
+  const d = new Date(start);
+  for (let i = 0; i < 3650 && d < today; i++) {
+    d.setDate(d.getDate() + 1);
+    const seed = d.getFullYear() * 372 + (d.getMonth() + 1) * 31 + d.getDate();
+    total += 1 + (((seed * 2654435761) >>> 0) % 2);
+  }
+  return total;
+};
+
 // Class slots run 8:00 AM to 10:00 PM, one hour each.
 // bookedSlots keys use the start hour, e.g. "Mon-8", "Sat-21".
 export const CLASS_SLOT_HOURS = [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21];

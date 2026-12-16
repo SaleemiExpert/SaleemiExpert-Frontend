@@ -5,6 +5,7 @@ import { SectionHeader } from "../components/SectionHeader";
 import {
   getClassPackages,
   getClassInfo,
+  getStudentsLearned,
   cacheClassData,
   CLASS_SLOT_HOURS,
   slotLabel,
@@ -1256,7 +1257,7 @@ export const OnlineClassesPage = () => {
                   lineHeight: 1.1,
                 }}
               >
-                {classInfo.studentsLearned ?? 749}+
+                {getStudentsLearned(classInfo)}+
               </div>
               <div
                 style={{

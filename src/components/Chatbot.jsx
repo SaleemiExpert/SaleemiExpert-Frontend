@@ -1,7 +1,11 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { useSiteData } from "../context/SiteDataContext";
-import { getClassPackages, getClassInfo } from "../constants/classes";
+import {
+  getClassPackages,
+  getClassInfo,
+  getStudentsLearned,
+} from "../constants/classes";
 
 // ── Website chatbot ────────────────────────────────────────────
 // Implements the approved chat script/flow: welcome menu →
@@ -83,9 +87,7 @@ export const Chatbot = () => {
   const showClasses = () => {
     const packages = getClassPackages(owner);
     const info = getClassInfo(owner);
-    const students = info?.studentsLearned
-      ? ` — ${Number(info.studentsLearned).toLocaleString("en-US")}+ students enrolled`
-      : "";
+    const students = ` — ${getStudentsLearned(info).toLocaleString("en-US")}+ students enrolled`;
     const lines = packages.map((pkg) => {
       const firstFeature = (pkg.features || "").split("\n")[0]?.trim();
       const price = formatRs(pkg.price);
