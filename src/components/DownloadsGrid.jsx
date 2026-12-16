@@ -2,34 +2,15 @@ import { useEffect, useState } from "react";
 import { DOWNLOAD_TYPE_ICONS } from "../constants/downloads";
 import { useSiteData } from "../context/SiteDataContext";
 
-// Facebook follow prompt shown before a download starts.
-// NOTE: Facebook does not let any website verify whether a visitor
-// actually follows a Page (the old "liked" check was removed in
-// 2014 and like-gating is against Meta policy), so this is a
-// friendly prompt, not a hard lock: visitors are asked to follow,
-// and can always continue to their download. Once they continue,
-// the prompt is not shown again for 24 hours on that browser.
+// Facebook follow prompt shown before EVERY download starts —
+// all files, all visitors (Haroon, 2026-12-16: follow step first,
+// then permission to download). NOTE: Facebook does not let any
+// website verify whether a visitor actually follows a Page (the
+// old "liked" check was removed in 2014 and like-gating is
+// against Meta policy), so this is a friendly prompt, not a hard
+// lock: visitors are asked to follow, then continue to download.
 const FACEBOOK_PAGE_URL =
   "https://www.facebook.com/people/Learn-With-Saleemi/100089109350658/";
-const FOLLOW_PROMPT_KEY = "saleemiexpert_fb_follow_prompt_done";
-const FOLLOW_PROMPT_HOURS = 24;
-
-const followPromptDone = (hours) => {
-  try {
-    const saved = Number(localStorage.getItem(FOLLOW_PROMPT_KEY));
-    return saved > 0 && Date.now() - saved < hours * 60 * 60 * 1000;
-  } catch {
-    return false;
-  }
-};
-
-const markFollowPromptDone = () => {
-  try {
-    localStorage.setItem(FOLLOW_PROMPT_KEY, String(Date.now()));
-  } catch {
-    // Private mode etc. — the prompt may show again next time.
-  }
-};
 
 const startDownload = (item) => {
   const isLocal = (item.fileUrl || "").startsWith("/");
@@ -52,10 +33,6 @@ export const DownloadsGrid = ({ items = [], limit }) => {
   // Admin → Downloads settings; defaults keep current behaviour.
   const promptSettings = owner?.followPrompt || {};
   const promptEnabled = promptSettings.enabled !== false;
-  const promptHours =
-    Number(promptSettings.hours) > 0
-      ? Number(promptSettings.hours)
-      : FOLLOW_PROMPT_HOURS;
   const facebookPageUrl = promptSettings.pageUrl || FACEBOOK_PAGE_URL;
   const shown = limit ? items.slice(0, limit) : items;
   const [pendingItem, setPendingItem] = useState(null);
@@ -70,14 +47,13 @@ export const DownloadsGrid = ({ items = [], limit }) => {
   }, [pendingItem]);
 
   const handleDownloadClick = (e, item) => {
-    if (!promptEnabled || followPromptDone(promptHours)) return;
+    if (!promptEnabled) return;
     e.preventDefault();
     setPendingItem(item);
   };
 
   const continueToDownload = () => {
     if (!pendingItem) return;
-    markFollowPromptDone();
     startDownload(pendingItem);
     setPendingItem(null);
   };

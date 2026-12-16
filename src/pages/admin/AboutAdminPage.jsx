@@ -1670,9 +1670,10 @@ export const FollowPromptSection = ({ owner, updateOwner }) => {
           lineHeight: 1.6,
         }}
       >
-        Download se pehle aane wala "Follow on Facebook" popup. Yahan se
-        on/off karein, kitne ghante yaad rakhe, aur Page ka link badlein —
-        phir Save Changes dabayein.
+        Download se pehle aane wala "Follow on Facebook" popup — har file,
+        har download par aayega, phir visitor ko download ki permission
+        milegi. Yahan se on/off karein aur Page ka link badlein — phir
+        Save Changes dabayein.
       </p>
       {saved && (
         <div
@@ -1734,22 +1735,6 @@ export const FollowPromptSection = ({ owner, updateOwner }) => {
           marginBottom: "1rem",
         }}
       >
-        <div>
-          <label style={labelStyle}>
-            Dobara na poochhe (ghante) — 24 = 1 din
-          </label>
-          <input
-            style={inputStyle}
-            type="number"
-            min="0"
-            value={settings.hours}
-            onChange={(e) =>
-              setSettings({ ...settings, hours: e.target.value })
-            }
-            onFocus={focus()}
-            onBlur={blur}
-          />
-        </div>
         <div>
           <label style={labelStyle}>Facebook Page link</label>
           <input
