@@ -43,7 +43,7 @@ export const usePageMeta = ({ title, description, robots }) => {
       const el = document.createElement("meta");
       el.setAttribute("property", "og:image");
       return el;
-    }).setAttribute("content", "https://www.saleemiexpert.com/og-image.png");
+    }).setAttribute("content", "https://www.saleemiexpert.com/images/Haroon%20Saleem.jpeg");
 
     setTag('meta[name="twitter:card"]', () => {
       const el = document.createElement("meta");

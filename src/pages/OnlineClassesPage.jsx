@@ -24,9 +24,9 @@ const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 // screenshot, and receives the class link.
 export const OnlineClassesPage = () => {
   usePageMeta({
-    title: "Online Classes — Excel, Shopify & E-commerce | SaleemiExpert",
+    title: "Online Classes — Shopify, WooCommerce & Freelancing | SaleemiExpert",
     description:
-      "1-on-1 live online classes with SaleemiExpert: Microsoft Excel, Shopify & WooCommerce and e-commerce. Daily, weekly and monthly packages, Monday to Saturday evening (Pakistan time). Enrol on WhatsApp.",
+      "Live 1-on-1 online classes with Haroon Saleemi: Shopify, WooCommerce, freelancing and e-commerce. 2 Days, Weekly and Monthly packages, Monday to Sunday 8 AM–10 PM (Pakistan time). Book your slot online.",
   });
 
   const { owner, services } = useSiteData();
