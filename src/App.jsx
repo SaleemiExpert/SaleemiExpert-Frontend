@@ -10,6 +10,7 @@ import { VisitorTracker } from "./components/VisitorTracker";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
+import { Chatbot } from "./components/Chatbot";
 
 // Public pages
 import { HomePage } from "./pages/HomePage";
@@ -39,6 +40,7 @@ import { ServicesAdminPage } from "./pages/admin/ServicesAdminPage";
 import { AboutAdminPage } from "./pages/admin/AboutAdminPage";
 import { OnlineClassesAdminPage } from "./pages/admin/OnlineClassesAdminPage";
 import { DownloadsAdminPage } from "./pages/admin/DownloadsAdminPage";
+import { ChatbotAdminPage } from "./pages/admin/ChatbotAdminPage";
 import { StatsAdminPage } from "./pages/admin/StatsAdminPage";
 import { PricingAdminPage } from "./pages/admin/PricingAdminPage";
 import { EmailSettingsPage } from "./pages/admin/EmailSettingsPage";
@@ -51,6 +53,7 @@ const PublicLayout = ({ children }) => (
     <Navbar />
     {children}
     <WhatsAppButton />
+    <Chatbot />
     <Footer />
   </>
 );
@@ -261,6 +264,14 @@ export default function App() {
               element={
                 <AdminPage permission="about">
                   <DownloadsAdminPage />
+                </AdminPage>
+              }
+            />
+            <Route
+              path="/admin/chatbot"
+              element={
+                <AdminPage permission="about">
+                  <ChatbotAdminPage />
                 </AdminPage>
               }
             />
