@@ -54,6 +54,24 @@ a, button {
   transition-timing-function: ease;
 }
 
+/* Hover lift + zoom on tabs, buttons and links across the site.
+   Cards with their own inline hover transform keep theirs
+   (inline styles win over this rule). */
+a {
+  display: inline-block;
+}
+a, button {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+a:hover, button:not(:disabled):hover {
+  transform: translateY(-2px) scale(1.06);
+}
+
 /* Input / textarea base reset */
 input, textarea {
   background: transparent;
