@@ -453,6 +453,20 @@ export const PricingPage = () => {
                   borderRadius: "12px",
                   backgroundColor: "rgba(255,255,255,0.04)",
                   cursor: "pointer",
+                  transition:
+                    "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.transform =
+                    "translateY(-4px) scale(1.02)";
+                  e.currentTarget.style.boxShadow =
+                    "0 16px 48px rgba(34,211,238,0.19)";
+                  e.currentTarget.style.borderColor = "rgba(34,211,238,0.55)";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.transform = "translateY(0) scale(1)";
+                  e.currentTarget.style.boxShadow = "none";
+                  e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)";
                 }}
               >
                 <summary

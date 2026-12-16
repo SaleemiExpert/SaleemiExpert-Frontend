@@ -49,9 +49,9 @@ export const ServicesPage = () => {
             <div style={{ display: "grid", gap: "clamp(1rem, 2vw, 2rem)", gridTemplateColumns: "repeat(auto-fit, minmax(clamp(260px, 25vw, 500px), 1fr))" }}>
               {(services ?? []).map(service => (
                 <div key={service.id}
-                  style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", borderRadius: "1.5rem", border: "1px solid rgba(255,255,255,0.1)", backgroundColor: "rgba(255,255,255,0.05)", transition: "border-color 0.3s" }}
-                  onMouseEnter={e => e.currentTarget.style.borderColor = "#22d3ee"}
-                  onMouseLeave={e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"}
+                  style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", borderRadius: "1.5rem", border: "1px solid rgba(255,255,255,0.1)", backgroundColor: "rgba(255,255,255,0.05)", transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s" }}
+                  onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-8px) scale(1.03)"; e.currentTarget.style.boxShadow = "0 20px 60px rgba(34,211,238,0.19)"; e.currentTarget.style.borderColor = "#22d3ee"; }}
+                  onMouseLeave={e => { e.currentTarget.style.transform = "translateY(0) scale(1)"; e.currentTarget.style.boxShadow = "none"; e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"; }}
                 >
                   <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.5rem" }}>
                     <div style={{ width: "clamp(48px, 4vw, 72px)", height: "clamp(48px, 4vw, 72px)", borderRadius: "1rem", backgroundColor: "rgba(6,182,212,0.2)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "clamp(1.25rem, 2vw, 2rem)", flexShrink: 0 }}>
@@ -82,7 +82,11 @@ export const ServicesPage = () => {
           <SectionHeader eyebrow="How It Works" title="My Work Process" subtitle="A streamlined process designed to deliver results efficiently." />
           <div style={{ display: "grid", gap: "clamp(1rem, 2vw, 2rem)", gridTemplateColumns: "repeat(auto-fit, minmax(clamp(200px, 20vw, 340px), 1fr))" }}>
             {steps.map(({ step, title, desc }) => (
-              <div key={step} style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "1.5rem", backgroundColor: "rgba(255,255,255,0.05)", position: "relative" }}>
+              <div key={step}
+                style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "1.5rem", backgroundColor: "rgba(255,255,255,0.05)", position: "relative", transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s" }}
+                onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-8px) scale(1.03)"; e.currentTarget.style.boxShadow = "0 20px 60px rgba(34,211,238,0.19)"; e.currentTarget.style.borderColor = "rgba(34,211,238,0.55)"; }}
+                onMouseLeave={e => { e.currentTarget.style.transform = "translateY(0) scale(1)"; e.currentTarget.style.boxShadow = "none"; e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"; }}
+              >
                 <span style={{ position: "absolute", top: "1rem", right: "1.5rem", fontSize: "clamp(2.5rem, 4vw, 5rem)", fontWeight: 900, color: "rgba(255,255,255,0.04)", lineHeight: 1 }}>{step}</span>
                 <div style={{ width: "clamp(36px, 3vw, 52px)", height: "clamp(36px, 3vw, 52px)", borderRadius: "9999px", backgroundColor: "#06b6d4", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 700, fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1.25rem", color: "#ffffff" }}>{step}</div>
                 <h3 style={{ color: "#ffffff", fontSize: "clamp(1.1rem, 1.4vw, 1.6rem)", fontWeight: 700, marginBottom: "0.75rem" }}>{title}</h3>
