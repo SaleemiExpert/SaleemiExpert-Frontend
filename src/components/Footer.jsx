@@ -52,7 +52,7 @@ export const Footer = () => {
           }}
         >
           {/* Brand */}
-          <div style={{ textAlign: "center" }}>
+          <div style={{ textAlign: "center", display: "flex", flexDirection: "column", height: "100%", alignItems: "center", justifyContent: "space-between", gap: "1rem" }}>
             <Link to="/" style={{ textDecoration: "none" }}>
               <img
                 src={LOGO_SRC}
@@ -160,7 +160,7 @@ export const Footer = () => {
           </div>
 
           {/* Quick links */}
-          <div style={{ textAlign: "center" }}>
+          <div style={{ textAlign: "center", display: "flex", flexDirection: "column", height: "100%" }}>
             <h4
               style={{
                 color: "#ffffff",
@@ -180,6 +180,8 @@ export const Footer = () => {
                 gridTemplateColumns: "1fr 1fr",
                 gap: "10px 32px",
                 justifyItems: "center",
+                flex: 1,
+                alignContent: "space-between",
                 margin: 0,
                 padding: 0,
               }}
@@ -209,7 +211,7 @@ export const Footer = () => {
           </div>
 
           {/* Services */}
-          <div style={{ textAlign: "center" }}>
+          <div style={{ textAlign: "center", display: "flex", flexDirection: "column", height: "100%" }}>
             <h4
               style={{
                 color: "#ffffff",
@@ -229,6 +231,10 @@ export const Footer = () => {
                 flexDirection: "column",
                 gap: "10px",
                 alignItems: "center",
+                flex: 1,
+                justifyContent: "space-between",
+                margin: 0,
+                padding: 0,
               }}
             >
               {displayServices.map((s, i) => (
@@ -256,7 +262,7 @@ export const Footer = () => {
           </div>
 
           {/* Contact */}
-          <div style={{ textAlign: "center" }}>
+          <div style={{ textAlign: "center", display: "flex", flexDirection: "column", height: "100%" }}>
             <h4
               style={{
                 color: "#ffffff",
@@ -275,6 +281,8 @@ export const Footer = () => {
                 flexDirection: "column",
                 gap: "12px",
                 alignItems: "center",
+                flex: 1,
+                justifyContent: "space-between",
               }}
             >
               {owner.email && (
