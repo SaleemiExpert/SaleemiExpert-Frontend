@@ -51,8 +51,8 @@ export const Navbar = () => {
           <ul style={{ display: "flex", gap: "clamp(1rem, 2.5vw, 2.5rem)", listStyle: "none", margin: 0, padding: 0, alignItems: "center" }}>
             {navLinks.map(({ label, to }) => (
               <li key={to}>
-                <NavLink to={to} end={to === "/"} style={({ isActive }) => ({ color: isActive ? "#22d3ee" : "#d1d5db", textDecoration: "none", fontSize: "clamp(0.8rem, 1vw, 1rem)", fontWeight: 500, transition: "color 0.2s" })}
-                  onMouseEnter={e => e.currentTarget.style.color = "#22d3ee"}
+                <NavLink to={to} end={to === "/"} style={({ isActive }) => ({ color: isActive ? "#1C9BEC" : "#d1d5db", textDecoration: "none", fontSize: "clamp(0.8rem, 1vw, 1rem)", fontWeight: 500, transition: "color 0.2s" })}
+                  onMouseEnter={e => e.currentTarget.style.color = "#1C9BEC"}
                   onMouseLeave={e => { if (!e.currentTarget.getAttribute("aria-current")) e.currentTarget.style.color = "#d1d5db"; }}
                 >{label}</NavLink>
               </li>
@@ -61,9 +61,9 @@ export const Navbar = () => {
         )}
 
         <div style={{ display: "flex", alignItems: "center", gap: "10px", flexShrink: 0 }}>
-          <Link to="/contact" onClick={close} style={{ padding: "clamp(8px, 0.8vw, 12px) clamp(16px, 1.5vw, 28px)", backgroundColor: "#06b6d4", color: "#ffffff", borderRadius: "9999px", fontWeight: 700, fontSize: "clamp(0.75rem, 0.9vw, 1rem)", textDecoration: "none", transition: "background-color 0.2s", whiteSpace: "nowrap" }}
-            onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"}
-            onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}
+          <Link to="/contact" onClick={close} style={{ padding: "clamp(8px, 0.8vw, 12px) clamp(16px, 1.5vw, 28px)", backgroundColor: "#0F7BC4", color: "#ffffff", borderRadius: "9999px", fontWeight: 700, fontSize: "clamp(0.75rem, 0.9vw, 1rem)", textDecoration: "none", transition: "background-color 0.2s", whiteSpace: "nowrap" }}
+            onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"}
+            onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}
           >Hire Me</Link>
 
           {isMobile && (
@@ -86,17 +86,17 @@ export const Navbar = () => {
             {navLinks.map(({ label, to }) => (
               <li key={to}>
                 <NavLink to={to} end={to==="/"} onClick={close}
-                  style={({ isActive }) => ({ display: "block", padding: "11px 14px", borderRadius: "8px", color: isActive ? "#22d3ee" : "#d1d5db", textDecoration: "none", fontSize: "1rem", fontWeight: 500, backgroundColor: isActive ? "rgba(34,211,238,0.08)" : "transparent", transition: "all 0.2s" })}
-                  onMouseEnter={e => { e.currentTarget.style.backgroundColor = "rgba(34,211,238,0.06)"; e.currentTarget.style.color = "#22d3ee"; }}
+                  style={({ isActive }) => ({ display: "block", padding: "11px 14px", borderRadius: "8px", color: isActive ? "#1C9BEC" : "#d1d5db", textDecoration: "none", fontSize: "1rem", fontWeight: 500, backgroundColor: isActive ? "rgba(28,155,236,0.08)" : "transparent", transition: "all 0.2s" })}
+                  onMouseEnter={e => { e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.06)"; e.currentTarget.style.color = "#1C9BEC"; }}
                   onMouseLeave={e => { if (!e.currentTarget.getAttribute("aria-current")) { e.currentTarget.style.backgroundColor = "transparent"; e.currentTarget.style.color = "#d1d5db"; } }}
                 >{label}</NavLink>
               </li>
             ))}
             <li style={{ borderTop: "1px solid rgba(255,255,255,0.08)", margin: "8px 0" }} />
             <li>
-              <Link to="/contact" onClick={close} style={{ display: "block", padding: "12px 14px", borderRadius: "8px", backgroundColor: "#06b6d4", color: "#ffffff", textDecoration: "none", fontSize: "1rem", fontWeight: 700, textAlign: "center", transition: "background-color 0.2s" }}
-                onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"}
-                onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}
+              <Link to="/contact" onClick={close} style={{ display: "block", padding: "12px 14px", borderRadius: "8px", backgroundColor: "#0F7BC4", color: "#ffffff", textDecoration: "none", fontSize: "1rem", fontWeight: 700, textAlign: "center", transition: "background-color 0.2s" }}
+                onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"}
+                onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}
               >Hire Me</Link>
             </li>
           </ul>

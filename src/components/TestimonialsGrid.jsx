@@ -27,8 +27,8 @@ export const TestimonialCard = ({ item }) => (
     }}
     onMouseEnter={(e) => {
       e.currentTarget.style.transform = "translateY(-8px) scale(1.03)";
-      e.currentTarget.style.boxShadow = "0 20px 60px rgba(34,211,238,0.19)";
-      e.currentTarget.style.borderColor = "rgba(34,211,238,0.55)";
+      e.currentTarget.style.boxShadow = "0 20px 60px rgba(28,155,236,0.19)";
+      e.currentTarget.style.borderColor = "rgba(28,155,236,0.55)";
     }}
     onMouseLeave={(e) => {
       e.currentTarget.style.transform = "translateY(0) scale(1)";

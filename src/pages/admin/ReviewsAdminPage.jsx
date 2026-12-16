@@ -160,7 +160,7 @@ export const ReviewsAdminPage = () => {
           {item.project && (
             <p
               style={{
-                color: "#22d3ee",
+                color: "#1C9BEC",
                 fontSize: "0.75rem",
                 marginTop: "4px",
               }}
@@ -335,8 +335,8 @@ export const ReviewsAdminPage = () => {
           style={{
             padding: "10px 16px",
             borderRadius: "10px",
-            backgroundColor: "rgba(34,211,238,0.06)",
-            border: "1px solid rgba(34,211,238,0.2)",
+            backgroundColor: "rgba(28,155,236,0.06)",
+            border: "1px solid rgba(28,155,236,0.2)",
           }}
         >
           <p
@@ -349,7 +349,7 @@ export const ReviewsAdminPage = () => {
             Share this link with clients:
           </p>
           <code
-            style={{ color: "#22d3ee", fontSize: "0.8rem", fontWeight: 600 }}
+            style={{ color: "#1C9BEC", fontSize: "0.8rem", fontWeight: 600 }}
           >
             {window.location.origin}/leave-review
           </code>
@@ -362,8 +362,8 @@ export const ReviewsAdminPage = () => {
             style={{
               marginLeft: "10px",
               padding: "3px 10px",
-              backgroundColor: "rgba(34,211,238,0.15)",
-              color: "#22d3ee",
+              backgroundColor: "rgba(28,155,236,0.15)",
+              color: "#1C9BEC",
               border: "none",
               borderRadius: "5px",
               cursor: "pointer",
@@ -396,11 +396,11 @@ export const ReviewsAdminPage = () => {
               fontWeight: 600,
               cursor: "pointer",
               transition: "all 0.2s",
-              backgroundColor: tab === key ? "#06b6d4" : "transparent",
+              backgroundColor: tab === key ? "#0F7BC4" : "transparent",
               color: tab === key ? "#ffffff" : "#9ca3af",
               border:
                 tab === key
-                  ? "1px solid #06b6d4"
+                  ? "1px solid #0F7BC4"
                   : "1px solid rgba(255,255,255,0.1)",
               display: "flex",
               alignItems: "center",
@@ -435,8 +435,8 @@ export const ReviewsAdminPage = () => {
             style={{
               width: "36px",
               height: "36px",
-              border: "3px solid rgba(34,211,238,0.15)",
-              borderTop: "3px solid #22d3ee",
+              border: "3px solid rgba(28,155,236,0.15)",
+              borderTop: "3px solid #1C9BEC",
               borderRadius: "9999px",
               animation: "spin 0.8s linear infinite",
               margin: "0 auto 1rem",

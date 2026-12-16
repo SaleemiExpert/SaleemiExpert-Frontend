@@ -33,7 +33,7 @@ export const PortfolioPage = () => {
         <div style={{ ...inner, textAlign: "center" }}>
           <p
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               textTransform: "uppercase",
               letterSpacing: "4px",
               fontSize: "clamp(0.75rem, 1vw, 1rem)",
@@ -50,7 +50,7 @@ export const PortfolioPage = () => {
               marginBottom: "1.5rem",
             }}
           >
-            Recent <span style={{ color: "#22d3ee" }}>Projects</span>
+            Recent <span style={{ color: "#1C9BEC" }}>Projects</span>
           </h1>
           <p
             style={{
@@ -92,17 +92,17 @@ export const PortfolioPage = () => {
                   cursor: "pointer",
                   transition: "all 0.2s",
                   backgroundColor:
-                    activeCategory === cat ? "#06b6d4" : "transparent",
+                    activeCategory === cat ? "#0F7BC4" : "transparent",
                   color: activeCategory === cat ? "#ffffff" : "#9ca3af",
                   border:
                     activeCategory === cat
-                      ? "1px solid #06b6d4"
+                      ? "1px solid #0F7BC4"
                       : "1px solid rgba(255,255,255,0.2)",
                 }}
                 onMouseEnter={(e) => {
                   if (activeCategory !== cat) {
-                    e.currentTarget.style.borderColor = "#22d3ee";
-                    e.currentTarget.style.color = "#22d3ee";
+                    e.currentTarget.style.borderColor = "#1C9BEC";
+                    e.currentTarget.style.color = "#1C9BEC";
                   }
                 }}
                 onMouseLeave={(e) => {
@@ -167,12 +167,12 @@ export const PortfolioPage = () => {
               textAlign: "center",
               padding: "2.5rem 1rem",
               borderRadius: "18px",
-              border: `1px solid ${statsHover ? "#22d3ee" : "rgba(34,211,238,0.4)"}`,
+              border: `1px solid ${statsHover ? "#1C9BEC" : "rgba(28,155,236,0.4)"}`,
               background: statsHover
-                ? "linear-gradient(135deg, rgba(34,211,238,0.28), rgba(34,211,238,0.08))"
-                : "linear-gradient(135deg, rgba(34,211,238,0.14), rgba(34,211,238,0.04))",
+                ? "linear-gradient(135deg, rgba(28,155,236,0.28), rgba(28,155,236,0.08))"
+                : "linear-gradient(135deg, rgba(28,155,236,0.14), rgba(28,155,236,0.04))",
               boxShadow: statsHover
-                ? "0 18px 50px rgba(34,211,238,0.35)"
+                ? "0 18px 50px rgba(28,155,236,0.35)"
                 : "0 6px 24px rgba(0,0,0,0.25)",
               transform: statsHover ? "translateY(-4px) scale(1.01)" : "none",
               transition: "all 0.35s ease",
@@ -191,13 +191,13 @@ export const PortfolioPage = () => {
               <div key={i}>
                 <h3
                   style={{
-                    color: "#22d3ee",
+                    color: "#1C9BEC",
                     fontSize: "clamp(2rem, 3.5vw, 5rem)",
                     fontWeight: 900,
                     marginBottom: "0.5rem",
                     transform: statsHover ? "scale(1.12)" : "none",
                     textShadow: statsHover
-                      ? "0 0 30px rgba(34,211,238,0.65)"
+                      ? "0 0 30px rgba(28,155,236,0.65)"
                       : "none",
                     transition: "all 0.35s ease",
                   }}
@@ -240,7 +240,7 @@ export const PortfolioPage = () => {
               marginBottom: "1.5rem",
             }}
           >
-            Have a Project in <span style={{ color: "#22d3ee" }}>Mind?</span>
+            Have a Project in <span style={{ color: "#1C9BEC" }}>Mind?</span>
           </h2>
           <p
             style={{
@@ -257,7 +257,7 @@ export const PortfolioPage = () => {
               display: "inline-block",
               padding: "clamp(12px, 1.2vw, 20px) clamp(32px, 3vw, 60px)",
               fontWeight: 700,
-              backgroundColor: "#06b6d4",
+              backgroundColor: "#0F7BC4",
               color: "#ffffff",
               borderRadius: "0.75rem",
               textDecoration: "none",
@@ -265,10 +265,10 @@ export const PortfolioPage = () => {
               fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)",
             }}
             onMouseEnter={(e) =>
-              (e.currentTarget.style.backgroundColor = "#22d3ee")
+              (e.currentTarget.style.backgroundColor = "#1C9BEC")
             }
             onMouseLeave={(e) =>
-              (e.currentTarget.style.backgroundColor = "#06b6d4")
+              (e.currentTarget.style.backgroundColor = "#0F7BC4")
             }
           >
             Get in Touch →

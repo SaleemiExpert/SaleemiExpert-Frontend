@@ -118,7 +118,7 @@ export const PRICING_PACKAGES = [
     name: "Standard",
     price: "$149",
     duration: "5–7 Days",
-    color: "#06b6d4",
+    color: "#0F7BC4",
     popular: true,
     desc: "Most popular — ideal for growing stores.",
     features: [

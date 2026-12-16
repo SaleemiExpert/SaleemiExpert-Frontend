@@ -145,8 +145,8 @@ export const OnlineClassesPage = () => {
                 style={{
                   padding: "9px 20px",
                   borderRadius: "9999px",
-                  border: "1px solid rgba(34,211,238,0.35)",
-                  backgroundColor: "rgba(34,211,238,0.08)",
+                  border: "1px solid rgba(28,155,236,0.35)",
+                  backgroundColor: "rgba(28,155,236,0.08)",
                   color: "#e5e7eb",
                   fontWeight: 600,
                   fontSize: "0.9rem",
@@ -188,17 +188,17 @@ export const OnlineClassesPage = () => {
                     padding: "clamp(1.5rem, 2vw, 2rem)",
                     borderRadius: "1.5rem",
                     backgroundColor: pkg.highlighted
-                      ? "rgba(34,211,238,0.08)"
+                      ? "rgba(28,155,236,0.08)"
                       : "rgba(255,255,255,0.04)",
                     border:
                       selectedPlan === pkg.name
-                        ? "2px solid #22d3ee"
+                        ? "2px solid #1C9BEC"
                         : pkg.highlighted
-                          ? "1px solid rgba(34,211,238,0.55)"
+                          ? "1px solid rgba(28,155,236,0.55)"
                           : "1px solid rgba(255,255,255,0.08)",
                     boxShadow:
                       selectedPlan === pkg.name
-                        ? "0 14px 44px rgba(34,211,238,0.35)"
+                        ? "0 14px 44px rgba(28,155,236,0.35)"
                         : "none",
                     position: "relative",
                     transition: "transform 0.3s, box-shadow 0.3s",
@@ -206,13 +206,13 @@ export const OnlineClassesPage = () => {
                   onMouseEnter={(e) => {
                     e.currentTarget.style.transform = "translateY(-8px)";
                     e.currentTarget.style.boxShadow =
-                      "0 20px 60px rgba(34,211,238,0.19)";
+                      "0 20px 60px rgba(28,155,236,0.19)";
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.transform = "translateY(0)";
                     e.currentTarget.style.boxShadow =
                       selectedPlan === pkg.name
-                        ? "0 14px 44px rgba(34,211,238,0.35)"
+                        ? "0 14px 44px rgba(28,155,236,0.35)"
                         : "none";
                   }}
                 >
@@ -225,7 +225,7 @@ export const OnlineClassesPage = () => {
                         transform: "translateX(-50%)",
                         padding: "4px 16px",
                         borderRadius: "9999px",
-                        backgroundColor: "#06b6d4",
+                        backgroundColor: "#0F7BC4",
                         color: "#ffffff",
                         fontSize: "0.72rem",
                         fontWeight: 800,
@@ -255,7 +255,7 @@ export const OnlineClassesPage = () => {
                       <>
                         <span
                           style={{
-                            color: "#22d3ee",
+                            color: "#1C9BEC",
                             fontSize: "2rem",
                             fontWeight: 900,
                           }}
@@ -269,7 +269,7 @@ export const OnlineClassesPage = () => {
                     ) : (
                       <span
                         style={{
-                          color: "#22d3ee",
+                          color: "#1C9BEC",
                           fontSize: "1.05rem",
                           fontWeight: 700,
                         }}
@@ -317,7 +317,7 @@ export const OnlineClassesPage = () => {
                             style={{
                               position: "absolute",
                               left: 0,
-                              color: "#22d3ee",
+                              color: "#1C9BEC",
                               fontWeight: 800,
                             }}
                           >
@@ -333,7 +333,7 @@ export const OnlineClassesPage = () => {
                     style={{
                       textAlign: "center",
                       color:
-                        selectedPlan === pkg.name ? "#22d3ee" : "#6b7280",
+                        selectedPlan === pkg.name ? "#1C9BEC" : "#6b7280",
                       fontSize: "0.85rem",
                       fontWeight: 700,
                       marginBottom: "0.75rem",
@@ -352,7 +352,7 @@ export const OnlineClassesPage = () => {
                       justifyContent: "center",
                       gap: "8px",
                       padding: "13px 24px",
-                      backgroundColor: "#06b6d4",
+                      backgroundColor: "#0F7BC4",
                       color: "#ffffff",
                       border: "none",
                       cursor: "pointer",
@@ -434,7 +434,7 @@ export const OnlineClassesPage = () => {
                 style={{
                   display: "block",
                   fontSize: "0.95rem",
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   marginTop: "0.25rem",
                 }}
               >
@@ -464,12 +464,12 @@ export const OnlineClassesPage = () => {
                     cursor: "pointer",
                     fontWeight: 800,
                     fontSize: "0.9rem",
-                    border: `1px solid ${monthOffset === tab.offset ? "#22d3ee" : "rgba(255,255,255,0.15)"}`,
+                    border: `1px solid ${monthOffset === tab.offset ? "#1C9BEC" : "rgba(255,255,255,0.15)"}`,
                     backgroundColor:
                       monthOffset === tab.offset
-                        ? "rgba(34,211,238,0.16)"
+                        ? "rgba(28,155,236,0.16)"
                         : "rgba(255,255,255,0.04)",
-                    color: monthOffset === tab.offset ? "#22d3ee" : "#9ca3af",
+                    color: monthOffset === tab.offset ? "#1C9BEC" : "#9ca3af",
                   }}
                 >
                   {tab.label}
@@ -578,9 +578,9 @@ export const OnlineClassesPage = () => {
                       borderRadius: "10px",
                       cursor: "pointer",
                       textAlign: "center",
-                      border: `1px solid ${selected ? "#22d3ee" : "rgba(255,255,255,0.1)"}`,
+                      border: `1px solid ${selected ? "#1C9BEC" : "rgba(255,255,255,0.1)"}`,
                       backgroundColor: selected
-                        ? "rgba(34,211,238,0.14)"
+                        ? "rgba(28,155,236,0.14)"
                         : "rgba(255,255,255,0.03)",
                       color: "#e5e7eb",
                     }}
@@ -744,15 +744,15 @@ export const OnlineClassesPage = () => {
                             ? "#f87171"
                             : "#34d399",
                       backgroundColor: isSelected
-                        ? "#22d3ee"
+                        ? "#1C9BEC"
                         : expired
                           ? "rgba(107,114,128,0.12)"
                           : booked
                             ? "rgba(239,68,68,0.12)"
                             : "rgba(16,185,129,0.12)",
-                      border: `1px solid ${isSelected ? "#22d3ee" : expired ? "rgba(107,114,128,0.35)" : booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
+                      border: `1px solid ${isSelected ? "#1C9BEC" : expired ? "rgba(107,114,128,0.35)" : booked ? "rgba(239,68,68,0.35)" : "rgba(16,185,129,0.35)"}`,
                       boxShadow: isSelected
-                        ? "0 8px 28px rgba(34,211,238,0.45)"
+                        ? "0 8px 28px rgba(28,155,236,0.45)"
                         : "none",
                       textDecoration:
                         booked || expired ? "line-through" : "none",
@@ -782,9 +782,9 @@ export const OnlineClassesPage = () => {
                     marginTop: "1.75rem",
                     padding: "1.5rem",
                     borderRadius: "16px",
-                    border: "1px solid rgba(34,211,238,0.5)",
+                    border: "1px solid rgba(28,155,236,0.5)",
                     background:
-                      "linear-gradient(135deg, rgba(34,211,238,0.16), rgba(34,211,238,0.04))",
+                      "linear-gradient(135deg, rgba(28,155,236,0.16), rgba(28,155,236,0.04))",
                     textAlign: "center",
                     scrollMarginTop: "110px",
                   }}
@@ -865,8 +865,8 @@ export const OnlineClassesPage = () => {
                                 color: d.taken ? "#f87171" : "#04202b",
                                 backgroundColor: d.taken
                                   ? "rgba(239,68,68,0.15)"
-                                  : "#22d3ee",
-                                border: `1px solid ${d.taken ? "rgba(239,68,68,0.5)" : "#22d3ee"}`,
+                                  : "#1C9BEC",
+                                border: `1px solid ${d.taken ? "rgba(239,68,68,0.5)" : "#1C9BEC"}`,
                               }}
                             >
                               Day {i + 1}: {d.text}
@@ -999,10 +999,10 @@ export const OnlineClassesPage = () => {
                                         padding: "6px 13px",
                                         borderRadius: "999px",
                                         border:
-                                          "1px solid rgba(34,211,238,0.55)",
+                                          "1px solid rgba(28,155,236,0.55)",
                                         backgroundColor:
-                                          "rgba(34,211,238,0.14)",
-                                        color: "#22d3ee",
+                                          "rgba(28,155,236,0.14)",
+                                        color: "#1C9BEC",
                                         fontWeight: 800,
                                         fontSize: "0.8rem",
                                         cursor: "pointer",
@@ -1039,7 +1039,7 @@ export const OnlineClassesPage = () => {
                             margin: "0 auto 1.25rem",
                             padding: "1rem 1.25rem",
                             borderRadius: "14px",
-                            border: "1px solid rgba(34,211,238,0.45)",
+                            border: "1px solid rgba(28,155,236,0.45)",
                             backgroundColor: "rgba(0,0,0,0.25)",
                           }}
                         >
@@ -1116,7 +1116,7 @@ export const OnlineClassesPage = () => {
                             <div style={{ textAlign: "left" }}>
                               <div
                                 style={{
-                                  color: "#22d3ee",
+                                  color: "#1C9BEC",
                                   fontSize: "1.7rem",
                                   fontWeight: 900,
                                   letterSpacing: "1px",
@@ -1127,7 +1127,7 @@ export const OnlineClassesPage = () => {
                               </div>
                               <div
                                 style={{
-                                  color: "#22d3ee",
+                                  color: "#1C9BEC",
                                   fontWeight: 900,
                                   fontSize: "1.45rem",
                                   letterSpacing: "1px",
@@ -1149,9 +1149,9 @@ export const OnlineClassesPage = () => {
                               style={{
                                 padding: "7px 14px",
                                 borderRadius: "9px",
-                                border: "1px solid rgba(34,211,238,0.5)",
-                                backgroundColor: "rgba(34,211,238,0.12)",
-                                color: "#22d3ee",
+                                border: "1px solid rgba(28,155,236,0.5)",
+                                backgroundColor: "rgba(28,155,236,0.12)",
+                                color: "#1C9BEC",
                                 fontWeight: 800,
                                 fontSize: "0.78rem",
                                 cursor: "pointer",
@@ -1228,11 +1228,11 @@ export const OnlineClassesPage = () => {
                 padding: "2.5rem 1rem",
                 borderRadius: "18px",
                 background: counterHover
-                  ? "linear-gradient(135deg, rgba(34,211,238,0.28), rgba(34,211,238,0.08))"
-                  : "linear-gradient(135deg, rgba(34,211,238,0.14), rgba(34,211,238,0.04))",
-                border: `1px solid ${counterHover ? "#22d3ee" : "rgba(34,211,238,0.4)"}`,
+                  ? "linear-gradient(135deg, rgba(28,155,236,0.28), rgba(28,155,236,0.08))"
+                  : "linear-gradient(135deg, rgba(28,155,236,0.14), rgba(28,155,236,0.04))",
+                border: `1px solid ${counterHover ? "#1C9BEC" : "rgba(28,155,236,0.4)"}`,
                 boxShadow: counterHover
-                  ? "0 18px 50px rgba(34,211,238,0.35)"
+                  ? "0 18px 50px rgba(28,155,236,0.35)"
                   : "0 6px 24px rgba(0,0,0,0.25)",
                 transform: counterHover ? "translateY(-4px) scale(1.01)" : "none",
                 transition: "all 0.35s ease",
@@ -1251,7 +1251,7 @@ export const OnlineClassesPage = () => {
               </div>
               <div
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   fontSize: "clamp(3.2rem, 8vw, 5rem)",
                   fontWeight: 900,
                   lineHeight: 1.1,
@@ -1301,11 +1301,11 @@ export const OnlineClassesPage = () => {
                       borderRadius: "999px",
                       fontSize: "0.78rem",
                       fontWeight: 700,
-                      color: counterHover ? "#ffffff" : "#a5f3fc",
+                      color: counterHover ? "#ffffff" : "#BFE3FB",
                       backgroundColor: counterHover
-                        ? "rgba(34,211,238,0.3)"
-                        : "rgba(34,211,238,0.12)",
-                      border: "1px solid rgba(34,211,238,0.4)",
+                        ? "rgba(28,155,236,0.3)"
+                        : "rgba(28,155,236,0.12)",
+                      border: "1px solid rgba(28,155,236,0.4)",
                       transition: "all 0.35s ease",
                     }}
                   >
@@ -1351,8 +1351,8 @@ export const OnlineClassesPage = () => {
                 onMouseEnter={(e) => {
                   e.currentTarget.style.transform = "translateY(-8px)";
                   e.currentTarget.style.boxShadow =
-                    "0 20px 60px rgba(34,211,238,0.19)";
-                  e.currentTarget.style.borderColor = "rgba(34,211,238,0.55)";
+                    "0 20px 60px rgba(28,155,236,0.19)";
+                  e.currentTarget.style.borderColor = "rgba(28,155,236,0.55)";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = "translateY(0)";

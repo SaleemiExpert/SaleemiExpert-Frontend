@@ -78,7 +78,7 @@ export const ContactPage = () => {
         <div style={{ ...inner, textAlign: "center" }}>
           <p
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               textTransform: "uppercase",
               letterSpacing: "4px",
               fontSize: "clamp(0.75rem, 1vw, 1rem)",
@@ -95,7 +95,7 @@ export const ContactPage = () => {
               marginBottom: "1.5rem",
             }}
           >
-            Let's Work <span style={{ color: "#22d3ee" }}>Together</span>
+            Let's Work <span style={{ color: "#1C9BEC" }}>Together</span>
           </h1>
           <p
             style={{
@@ -132,7 +132,7 @@ export const ContactPage = () => {
                   marginBottom: "1rem",
                 }}
               >
-                Send a <span style={{ color: "#22d3ee" }}>Message</span>
+                Send a <span style={{ color: "#1C9BEC" }}>Message</span>
               </h2>
               <p
                 style={{
@@ -172,7 +172,7 @@ export const ContactPage = () => {
                         width: "clamp(40px, 3.5vw, 60px)",
                         height: "clamp(40px, 3.5vw, 60px)",
                         borderRadius: "0.75rem",
-                        backgroundColor: "rgba(6,182,212,0.2)",
+                        backgroundColor: "rgba(15,123,196,0.2)",
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
@@ -204,7 +204,7 @@ export const ContactPage = () => {
                             transition: "color 0.2s",
                           }}
                           onMouseEnter={(e) =>
-                            (e.currentTarget.style.color = "#22d3ee")
+                            (e.currentTarget.style.color = "#1C9BEC")
                           }
                           onMouseLeave={(e) =>
                             (e.currentTarget.style.color = "#ffffff")
@@ -236,8 +236,8 @@ export const ContactPage = () => {
                   gap: "0.75rem",
                   padding: "clamp(10px, 1vw, 16px) clamp(16px, 1.5vw, 24px)",
                   borderRadius: "9999px",
-                  border: "1px solid rgba(34,211,238,0.3)",
-                  backgroundColor: "rgba(34,211,238,0.05)",
+                  border: "1px solid rgba(28,155,236,0.3)",
+                  backgroundColor: "rgba(28,155,236,0.05)",
                 }}
               >
                 <span
@@ -256,7 +256,7 @@ export const ContactPage = () => {
                   }}
                 >
                   Usually responds within{" "}
-                  <span style={{ color: "#22d3ee", fontWeight: 600 }}>
+                  <span style={{ color: "#1C9BEC", fontWeight: 600 }}>
                     {responseTime}
                   </span>
                 </span>
@@ -316,7 +316,7 @@ export const ContactPage = () => {
                   {q}{" "}
                   <span
                     style={{
-                      color: "#22d3ee",
+                      color: "#1C9BEC",
                       fontSize: "1.25rem",
                       marginLeft: "1rem",
                     }}

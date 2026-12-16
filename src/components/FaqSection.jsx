@@ -137,7 +137,7 @@ export const FaqSection = () => {
                     <span>{question}</span>
                     <span
                       style={{
-                        color: "#22d3ee",
+                        color: "#1C9BEC",
                         fontSize: "1.5rem",
                         fontWeight: 400,
                         flexShrink: 0,

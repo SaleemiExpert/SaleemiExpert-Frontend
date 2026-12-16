@@ -32,7 +32,7 @@ const SkillBar = memo(({ name, level }) => (
       </span>
       <span
         style={{
-          color: "#22d3ee",
+          color: "#1C9BEC",
           fontSize: "clamp(0.8rem, 1vw, 1rem)",
           fontWeight: 700,
         }}
@@ -53,7 +53,7 @@ const SkillBar = memo(({ name, level }) => (
           height: "100%",
           width: `${level}%`,
           borderRadius: "9999px",
-          background: "linear-gradient(90deg, #06b6d4, #22d3ee)",
+          background: "linear-gradient(90deg, #0F7BC4, #1C9BEC)",
           transition: "width 1s ease",
         }}
       />
@@ -78,8 +78,8 @@ const ExperienceCard = memo(({ item }) => (
         alignSelf: "flex-start",
         padding: "4px 12px",
         borderRadius: "9999px",
-        backgroundColor: "rgba(34,211,238,0.1)",
-        color: "#22d3ee",
+        backgroundColor: "rgba(28,155,236,0.1)",
+        color: "#1C9BEC",
         fontSize: "clamp(0.75rem, 1vw, 0.9rem)",
         fontWeight: 700,
         letterSpacing: "1px",
@@ -100,7 +100,7 @@ const ExperienceCard = memo(({ item }) => (
     </h4>
     <p
       style={{
-        color: "#06b6d4",
+        color: "#0F7BC4",
         fontSize: "clamp(0.8rem, 1vw, 1rem)",
         marginBottom: "12px",
         fontWeight: 500,
@@ -146,8 +146,8 @@ export const AboutPage = () => {
             style={{
               width: "44px",
               height: "44px",
-              border: "3px solid rgba(34,211,238,0.15)",
-              borderTop: "3px solid #22d3ee",
+              border: "3px solid rgba(28,155,236,0.15)",
+              borderTop: "3px solid #1C9BEC",
               borderRadius: "9999px",
               animation: "spin 0.8s linear infinite",
               margin: "0 auto 1rem",
@@ -191,7 +191,7 @@ export const AboutPage = () => {
             onClick={() => window.location.reload()}
             style={{
               padding: "10px 24px",
-              backgroundColor: "#06b6d4",
+              backgroundColor: "#0F7BC4",
               color: "#ffffff",
               border: "none",
               borderRadius: "10px",
@@ -227,7 +227,7 @@ export const AboutPage = () => {
                     inset: "-40px",
                     borderRadius: "9999px",
                     background:
-                      "radial-gradient(circle, rgba(6,182,212,0.3) 0%, transparent 70%)",
+                      "radial-gradient(circle, rgba(15,123,196,0.3) 0%, transparent 70%)",
                     filter: "blur(30px)",
                   }}
                 />
@@ -237,9 +237,9 @@ export const AboutPage = () => {
                     width: "clamp(260px, 28vw, 420px)",
                     height: "clamp(260px, 28vw, 420px)",
                     borderRadius: "9999px",
-                    border: "4px solid rgba(34,211,238,0.35)",
+                    border: "4px solid rgba(28,155,236,0.35)",
                     boxShadow:
-                      "0 0 80px rgba(6,182,212,0.25), 0 0 160px rgba(6,182,212,0.1)",
+                      "0 0 80px rgba(15,123,196,0.25), 0 0 160px rgba(15,123,196,0.1)",
                     overflow: "hidden",
                     backgroundColor: "#0d1224",
                     display: "flex",
@@ -273,7 +273,7 @@ export const AboutPage = () => {
                       height: "100%",
                       fontSize: "clamp(2.5rem, 5vw, 4rem)",
                       fontWeight: 900,
-                      color: "#22d3ee",
+                      color: "#1C9BEC",
                       background: "linear-gradient(135deg, #0d1224, #0a1628)",
                     }}
                   >
@@ -326,7 +326,7 @@ export const AboutPage = () => {
             <div>
               <p
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   textTransform: "uppercase",
                   letterSpacing: "4px",
                   fontSize: "clamp(0.75rem, 1vw, 0.9rem)",
@@ -348,7 +348,7 @@ export const AboutPage = () => {
               </h1>
               <p
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   fontSize: "clamp(1rem, 1.4vw, 1.4rem)",
                   fontWeight: 600,
                   marginBottom: "1.5rem",
@@ -395,7 +395,7 @@ export const AboutPage = () => {
                   style={{
                     padding:
                       "clamp(11px, 1.2vw, 16px) clamp(24px, 2.5vw, 40px)",
-                    backgroundColor: "#06b6d4",
+                    backgroundColor: "#0F7BC4",
                     color: "#ffffff",
                     borderRadius: "10px",
                     textDecoration: "none",
@@ -404,10 +404,10 @@ export const AboutPage = () => {
                     transition: "background-color 0.2s",
                   }}
                   onMouseEnter={(e) =>
-                    (e.currentTarget.style.backgroundColor = "#22d3ee")
+                    (e.currentTarget.style.backgroundColor = "#1C9BEC")
                   }
                   onMouseLeave={(e) =>
-                    (e.currentTarget.style.backgroundColor = "#06b6d4")
+                    (e.currentTarget.style.backgroundColor = "#0F7BC4")
                   }
                 >
                   Hire Me
@@ -432,8 +432,8 @@ export const AboutPage = () => {
                       backgroundColor: "transparent",
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.borderColor = "#22d3ee";
-                      e.currentTarget.style.color = "#22d3ee";
+                      e.currentTarget.style.borderColor = "#1C9BEC";
+                      e.currentTarget.style.color = "#1C9BEC";
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.borderColor =
@@ -499,7 +499,7 @@ export const AboutPage = () => {
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   textTransform: "uppercase",
                   letterSpacing: "3px",
                   fontSize: "clamp(0.75rem, 1vw, 1rem)",
@@ -537,7 +537,7 @@ export const AboutPage = () => {
                 >
                   <h3
                     style={{
-                      color: "#22d3ee",
+                      color: "#1C9BEC",
                       fontSize: "clamp(0.8rem, 1vw, 1rem)",
                       fontWeight: 700,
                       textTransform: "uppercase",
@@ -568,7 +568,7 @@ export const AboutPage = () => {
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   textTransform: "uppercase",
                   letterSpacing: "3px",
                   fontSize: "clamp(0.75rem, 1vw, 1rem)",
@@ -609,7 +609,7 @@ export const AboutPage = () => {
             <div style={{ textAlign: "center", marginBottom: "4rem" }}>
               <p
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   textTransform: "uppercase",
                   letterSpacing: "3px",
                   fontSize: "clamp(0.75rem, 1vw, 1rem)",
@@ -653,8 +653,8 @@ export const AboutPage = () => {
                     e.currentTarget.style.transform =
                       "translateY(-8px) scale(1.03)";
                     e.currentTarget.style.boxShadow =
-                      "0 20px 60px rgba(34,211,238,0.19)";
-                    e.currentTarget.style.borderColor = "#22d3ee";
+                      "0 20px 60px rgba(28,155,236,0.19)";
+                    e.currentTarget.style.borderColor = "#1C9BEC";
                   }}
                   onMouseLeave={(e) => {
                     e.currentTarget.style.transform = "translateY(0) scale(1)";
@@ -668,7 +668,7 @@ export const AboutPage = () => {
                       width: "48px",
                       height: "48px",
                       borderRadius: "10px",
-                      backgroundColor: "rgba(34,211,238,0.12)",
+                      backgroundColor: "rgba(28,155,236,0.12)",
                       display: "flex",
                       alignItems: "center",
                       justifyContent: "center",
@@ -715,7 +715,7 @@ export const AboutPage = () => {
               marginBottom: "1rem",
             }}
           >
-            Ready to Work <span style={{ color: "#22d3ee" }}>Together?</span>
+            Ready to Work <span style={{ color: "#1C9BEC" }}>Together?</span>
           </h2>
           <p
             style={{
@@ -738,7 +738,7 @@ export const AboutPage = () => {
               to="/contact"
               style={{
                 padding: "clamp(12px, 1.2vw, 18px) clamp(32px, 3vw, 56px)",
-                backgroundColor: "#06b6d4",
+                backgroundColor: "#0F7BC4",
                 color: "#ffffff",
                 borderRadius: "10px",
                 textDecoration: "none",
@@ -747,10 +747,10 @@ export const AboutPage = () => {
                 transition: "background-color 0.2s",
               }}
               onMouseEnter={(e) =>
-                (e.currentTarget.style.backgroundColor = "#22d3ee")
+                (e.currentTarget.style.backgroundColor = "#1C9BEC")
               }
               onMouseLeave={(e) =>
-                (e.currentTarget.style.backgroundColor = "#06b6d4")
+                (e.currentTarget.style.backgroundColor = "#0F7BC4")
               }
             >
               Get In Touch →
@@ -769,8 +769,8 @@ export const AboutPage = () => {
                 backgroundColor: "transparent",
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = "#22d3ee";
-                e.currentTarget.style.color = "#22d3ee";
+                e.currentTarget.style.borderColor = "#1C9BEC";
+                e.currentTarget.style.color = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)";

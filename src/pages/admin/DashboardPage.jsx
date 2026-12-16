@@ -34,7 +34,7 @@ const QuickLink = ({ to, icon, label, desc }) => (
       border: "1px solid rgba(255,255,255,0.08)",
       transition: "border-color 0.2s, transform 0.2s",
     }}
-      onMouseEnter={e => { e.currentTarget.style.borderColor = "#22d3ee"; e.currentTarget.style.transform = "translateY(-3px)"; }}
+      onMouseEnter={e => { e.currentTarget.style.borderColor = "#1C9BEC"; e.currentTarget.style.transform = "translateY(-3px)"; }}
       onMouseLeave={e => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)"; e.currentTarget.style.transform = "translateY(0)"; }}
     >
       <span style={{ fontSize: "1.75rem", display: "block", marginBottom: "0.75rem" }}>{icon}</span>
@@ -50,7 +50,7 @@ export const DashboardPage = () => {
 
 
   const stats = [
-    { icon: "⚡", label: "Total Services",     value: services?.length ?? "—",     color: "#06b6d4", to: "/admin/services"     },
+    { icon: "⚡", label: "Total Services",     value: services?.length ?? "—",     color: "#0F7BC4", to: "/admin/services"     },
     { icon: "🗂️", label: "Portfolio Projects", value: portfolio?.length ?? "—",    color: "#8b5cf6", to: "/admin/portfolio"    },
     { icon: "⭐", label: "Testimonials",       value: testimonials?.length ?? "—", color: "#f59e0b", to: "/admin/testimonials" },
     { icon: "✉️", label: "New Messages",       value: "3",                          color: "#10b981", to: "/admin/messages"    },
@@ -84,7 +84,7 @@ export const DashboardPage = () => {
         <div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "1rem" }}>
             <h3 style={{ color: "#ffffff", fontSize: "1.1rem", fontWeight: 700 }}>Recent Testimonials</h3>
-            <Link to="/admin/testimonials" style={{ color: "#22d3ee", fontSize: "0.875rem", textDecoration: "none" }}>View all →</Link>
+            <Link to="/admin/testimonials" style={{ color: "#1C9BEC", fontSize: "0.875rem", textDecoration: "none" }}>View all →</Link>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
             {testimonials.slice(0, 3).map(t => (

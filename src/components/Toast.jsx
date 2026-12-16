@@ -29,9 +29,9 @@ const TYPES = {
     icon: "⚠",
   },
   info: {
-    bg: "rgba(34,211,238,0.12)",
-    border: "rgba(34,211,238,0.3)",
-    color: "#22d3ee",
+    bg: "rgba(28,155,236,0.12)",
+    border: "rgba(28,155,236,0.3)",
+    color: "#1C9BEC",
     icon: "ℹ",
   },
 };

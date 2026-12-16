@@ -192,7 +192,7 @@ export const Footer = () => {
                       transition: "color 0.2s",
                     }}
                     onMouseEnter={(e) =>
-                      (e.currentTarget.style.color = "#22d3ee")
+                      (e.currentTarget.style.color = "#1C9BEC")
                     }
                     onMouseLeave={(e) =>
                       (e.currentTarget.style.color = "#6b7280")
@@ -239,7 +239,7 @@ export const Footer = () => {
                       transition: "color 0.2s",
                     }}
                     onMouseEnter={(e) =>
-                      (e.currentTarget.style.color = "#22d3ee")
+                      (e.currentTarget.style.color = "#1C9BEC")
                     }
                     onMouseLeave={(e) =>
                       (e.currentTarget.style.color = "#6b7280")
@@ -287,7 +287,7 @@ export const Footer = () => {
                     gap: "8px",
                   }}
                   onMouseEnter={(e) =>
-                    (e.currentTarget.style.color = "#22d3ee")
+                    (e.currentTarget.style.color = "#1C9BEC")
                   }
                   onMouseLeave={(e) =>
                     (e.currentTarget.style.color = "#6b7280")
@@ -426,8 +426,8 @@ export const Footer = () => {
               userSelect: "none",
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.color = "#22d3ee";
-              e.currentTarget.style.backgroundColor = "rgba(34,211,238,0.08)";
+              e.currentTarget.style.color = "#1C9BEC";
+              e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.08)";
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.color = "#374151";

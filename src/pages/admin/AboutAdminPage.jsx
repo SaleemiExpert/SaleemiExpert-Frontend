@@ -40,7 +40,7 @@ const sectionCard = {
   marginBottom: "2rem",
 };
 const focus = (color) => (e) =>
-  (e.currentTarget.style.borderColor = color || "#22d3ee");
+  (e.currentTarget.style.borderColor = color || "#1C9BEC");
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 
@@ -57,7 +57,7 @@ const DarkSelect = ({ value, options, onChange }) => {
           textAlign: "left",
           padding: "10px 14px",
           borderRadius: "10px",
-          border: `1px solid ${open ? "#22d3ee" : "rgba(255,255,255,0.15)"}`,
+          border: `1px solid ${open ? "#1C9BEC" : "rgba(255,255,255,0.15)"}`,
           backgroundColor: "rgba(255,255,255,0.05)",
           color: "#e5e7eb",
           fontSize: "0.92rem",
@@ -68,7 +68,7 @@ const DarkSelect = ({ value, options, onChange }) => {
         }}
       >
         <span>{current ? current.label : value}</span>
-        <span style={{ color: "#22d3ee", fontSize: "0.75rem" }}>▼</span>
+        <span style={{ color: "#1C9BEC", fontSize: "0.75rem" }}>▼</span>
       </button>
       {open && (
         <div
@@ -81,7 +81,7 @@ const DarkSelect = ({ value, options, onChange }) => {
             maxHeight: "260px",
             overflowY: "auto",
             borderRadius: "12px",
-            border: "1px solid rgba(34,211,238,0.45)",
+            border: "1px solid rgba(28,155,236,0.45)",
             backgroundColor: "#0b1622",
             boxShadow: "0 18px 44px rgba(0,0,0,0.6)",
             padding: "6px",
@@ -105,9 +105,9 @@ const DarkSelect = ({ value, options, onChange }) => {
                   borderRadius: "8px",
                   border: "none",
                   backgroundColor: active
-                    ? "rgba(34,211,238,0.22)"
+                    ? "rgba(28,155,236,0.22)"
                     : "transparent",
-                  color: active ? "#22d3ee" : "#e5e7eb",
+                  color: active ? "#1C9BEC" : "#e5e7eb",
                   fontWeight: active ? 800 : 500,
                   fontSize: "0.92rem",
                   cursor: "pointer",
@@ -139,7 +139,7 @@ const SaveBtn = ({ onClick, saved, saving }) => (
     disabled={saving}
     style={{
       padding: "10px 28px",
-      backgroundColor: saved ? "#10b981" : saving ? "#0e7490" : "#06b6d4",
+      backgroundColor: saved ? "#10b981" : saving ? "#0B6BAE" : "#0F7BC4",
       color: "#ffffff",
       border: "none",
       borderRadius: "10px",
@@ -149,10 +149,10 @@ const SaveBtn = ({ onClick, saved, saving }) => (
       transition: "all 0.3s",
     }}
     onMouseEnter={(e) => {
-      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#22d3ee";
+      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#1C9BEC";
     }}
     onMouseLeave={(e) => {
-      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#06b6d4";
+      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#0F7BC4";
     }}
   >
     {saved ? "✓ Saved!" : saving ? "Saving..." : "Save Changes"}
@@ -406,14 +406,14 @@ export const AboutAdminPage = () => {
                 height: "44px",
                 borderRadius: "9999px",
                 flexShrink: 0,
-                border: "2px solid rgba(34,211,238,0.35)",
+                border: "2px solid rgba(28,155,236,0.35)",
                 overflow: "hidden",
                 backgroundColor: "#0d1224",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
                 fontSize: "0.75rem",
-                color: "#22d3ee",
+                color: "#1C9BEC",
                 fontWeight: 700,
               }}
             >
@@ -569,7 +569,7 @@ export const AboutAdminPage = () => {
             >
               <h4
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   fontSize: "0.85rem",
                   fontWeight: 700,
                   textTransform: "uppercase",
@@ -582,9 +582,9 @@ export const AboutAdminPage = () => {
                 onClick={() => addSkill(ci)}
                 style={{
                   padding: "5px 14px",
-                  backgroundColor: "rgba(34,211,238,0.1)",
-                  color: "#22d3ee",
-                  border: "1px solid rgba(34,211,238,0.25)",
+                  backgroundColor: "rgba(28,155,236,0.1)",
+                  color: "#1C9BEC",
+                  border: "1px solid rgba(28,155,236,0.25)",
                   borderRadius: "8px",
                   cursor: "pointer",
                   fontSize: "0.75rem",
@@ -669,7 +669,7 @@ export const AboutAdminPage = () => {
             onClick={addTl}
             style={{
               padding: "8px 18px",
-              backgroundColor: "#06b6d4",
+              backgroundColor: "#0F7BC4",
               color: "#ffffff",
               border: "none",
               borderRadius: "8px",
@@ -768,14 +768,14 @@ export const AboutAdminPage = () => {
           style={{
             padding: "1.25rem",
             borderRadius: "12px",
-            border: "1px solid rgba(34,211,238,0.2)",
-            backgroundColor: "rgba(34,211,238,0.03)",
+            border: "1px solid rgba(28,155,236,0.2)",
+            backgroundColor: "rgba(28,155,236,0.03)",
             marginBottom: "1.5rem",
           }}
         >
           <p
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               fontSize: "0.8rem",
               fontWeight: 700,
               marginBottom: "1rem",
@@ -884,9 +884,9 @@ export const AboutAdminPage = () => {
                     fontSize: "0.75rem",
                     fontWeight: 600,
                     cursor: "pointer",
-                    backgroundColor: "rgba(34,211,238,0.1)",
-                    color: "#22d3ee",
-                    border: "1px solid rgba(34,211,238,0.2)",
+                    backgroundColor: "rgba(28,155,236,0.1)",
+                    color: "#1C9BEC",
+                    border: "1px solid rgba(28,155,236,0.2)",
                   }}
                 >
                   Edit
@@ -916,7 +916,7 @@ export const AboutAdminPage = () => {
 };
 
 // ── Social Links Manager ───────────────────────────────────────
-const emptyLink = { label: "", url: "", icon: "🔗", color: "#22d3ee" };
+const emptyLink = { label: "", url: "", icon: "🔗", color: "#1C9BEC" };
 
 const SocialLinksSection = ({ owner, updateOwner }) => {
   // Safely convert to array — handles object format, array format, null, undefined
@@ -931,7 +931,7 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
           label: key.charAt(0).toUpperCase() + key.slice(1),
           url,
           icon: "🔗",
-          color: "#22d3ee",
+          color: "#1C9BEC",
         }));
     }
     return [];
@@ -1069,7 +1069,7 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
           }}
           style={{
             padding: "9px 20px",
-            backgroundColor: "#06b6d4",
+            backgroundColor: "#0F7BC4",
             color: "#ffffff",
             border: "none",
             borderRadius: "10px",
@@ -1080,10 +1080,10 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
             flexShrink: 0,
           }}
           onMouseEnter={(e) =>
-            (e.currentTarget.style.backgroundColor = "#22d3ee")
+            (e.currentTarget.style.backgroundColor = "#1C9BEC")
           }
           onMouseLeave={(e) =>
-            (e.currentTarget.style.backgroundColor = "#06b6d4")
+            (e.currentTarget.style.backgroundColor = "#0F7BC4")
           }
         >
           + Add Link
@@ -1127,14 +1127,14 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
           style={{
             padding: "1.25rem",
             borderRadius: "12px",
-            border: "1px solid rgba(34,211,238,0.25)",
-            backgroundColor: "rgba(34,211,238,0.04)",
+            border: "1px solid rgba(28,155,236,0.25)",
+            backgroundColor: "rgba(28,155,236,0.04)",
             marginBottom: "1.25rem",
           }}
         >
           <p
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               fontSize: "0.85rem",
               fontWeight: 700,
               marginBottom: "1rem",
@@ -1169,7 +1169,7 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
                 }
                 placeholder="e.g. Fiverr, Upwork, Twitter..."
                 style={inputStyle}
-                onFocus={(e) => (e.currentTarget.style.borderColor = "#22d3ee")}
+                onFocus={(e) => (e.currentTarget.style.borderColor = "#1C9BEC")}
                 onBlur={(e) =>
                   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)")
                 }
@@ -1199,7 +1199,7 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
                   fontSize: "1.4rem",
                   textAlign: "center",
                 }}
-                onFocus={(e) => (e.currentTarget.style.borderColor = "#22d3ee")}
+                onFocus={(e) => (e.currentTarget.style.borderColor = "#1C9BEC")}
                 onBlur={(e) =>
                   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)")
                 }
@@ -1242,10 +1242,10 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
                   onChange={(e) =>
                     setForm((p) => ({ ...p, color: e.target.value }))
                   }
-                  placeholder="#22d3ee"
+                  placeholder="#1C9BEC"
                   style={{ ...inputStyle, flex: 1 }}
                   onFocus={(e) =>
-                    (e.currentTarget.style.borderColor = "#22d3ee")
+                    (e.currentTarget.style.borderColor = "#1C9BEC")
                   }
                   onBlur={(e) =>
                     (e.currentTarget.style.borderColor =
@@ -1278,7 +1278,7 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
                 placeholder="https://fiverr.com/your_username"
                 style={{ ...inputStyle, flex: 1 }}
                 onFocus={(e) =>
-                  (e.currentTarget.style.borderColor = form.color || "#22d3ee")
+                  (e.currentTarget.style.borderColor = form.color || "#1C9BEC")
                 }
                 onBlur={(e) =>
                   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)")
@@ -1346,7 +1346,7 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
               disabled={saving}
               style={{
                 padding: "9px 24px",
-                backgroundColor: saving ? "#0e7490" : "#06b6d4",
+                backgroundColor: saving ? "#0B6BAE" : "#0F7BC4",
                 color: "#ffffff",
                 border: "none",
                 borderRadius: "10px",
@@ -1356,10 +1356,10 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
                 transition: "background-color 0.2s",
               }}
               onMouseEnter={(e) => {
-                if (!saving) e.currentTarget.style.backgroundColor = "#22d3ee";
+                if (!saving) e.currentTarget.style.backgroundColor = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
-                if (!saving) e.currentTarget.style.backgroundColor = "#06b6d4";
+                if (!saving) e.currentTarget.style.backgroundColor = "#0F7BC4";
               }}
             >
               {saving
@@ -1405,7 +1405,7 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
           }}
         >
           No links yet — click{" "}
-          <strong style={{ color: "#22d3ee" }}>+ Add Link</strong> to get
+          <strong style={{ color: "#1C9BEC" }}>+ Add Link</strong> to get
           started
         </div>
       ) : (
@@ -1560,9 +1560,9 @@ const SocialLinksSection = ({ owner, updateOwner }) => {
                   fontSize: "0.75rem",
                   fontWeight: 600,
                   cursor: "pointer",
-                  backgroundColor: "rgba(34,211,238,0.1)",
-                  color: "#22d3ee",
-                  border: "1px solid rgba(34,211,238,0.2)",
+                  backgroundColor: "rgba(28,155,236,0.1)",
+                  color: "#1C9BEC",
+                  border: "1px solid rgba(28,155,236,0.2)",
                   flexShrink: 0,
                 }}
               >
@@ -1723,7 +1723,7 @@ export const FollowPromptSection = ({ owner, updateOwner }) => {
           onChange={(e) =>
             setSettings({ ...settings, enabled: e.target.checked })
           }
-          style={{ width: "18px", height: "18px", accentColor: "#22d3ee" }}
+          style={{ width: "18px", height: "18px", accentColor: "#1C9BEC" }}
         />
         Show follow popup before download
       </label>
@@ -1872,7 +1872,7 @@ export const DownloadsSection = ({ owner, updateOwner }) => {
           }}
           style={{
             padding: "9px 20px",
-            backgroundColor: "#06b6d4",
+            backgroundColor: "#0F7BC4",
             color: "#ffffff",
             border: "none",
             borderRadius: "10px",
@@ -1883,10 +1883,10 @@ export const DownloadsSection = ({ owner, updateOwner }) => {
             flexShrink: 0,
           }}
           onMouseEnter={(e) =>
-            (e.currentTarget.style.backgroundColor = "#22d3ee")
+            (e.currentTarget.style.backgroundColor = "#1C9BEC")
           }
           onMouseLeave={(e) =>
-            (e.currentTarget.style.backgroundColor = "#06b6d4")
+            (e.currentTarget.style.backgroundColor = "#0F7BC4")
           }
         >
           + Add Download
@@ -1945,7 +1945,7 @@ export const DownloadsSection = ({ owner, updateOwner }) => {
             padding: "1.25rem",
             borderRadius: "12px",
             backgroundColor: "rgba(255,255,255,0.03)",
-            border: "1px solid rgba(34,211,238,0.25)",
+            border: "1px solid rgba(28,155,236,0.25)",
             marginBottom: "1.25rem",
             display: "flex",
             flexDirection: "column",
@@ -2030,7 +2030,7 @@ export const DownloadsSection = ({ owner, updateOwner }) => {
               onClick={handleAddOrEdit}
               style={{
                 padding: "10px 24px",
-                backgroundColor: "#06b6d4",
+                backgroundColor: "#0F7BC4",
                 color: "#ffffff",
                 border: "none",
                 borderRadius: "10px",
@@ -2088,7 +2088,7 @@ export const DownloadsSection = ({ owner, updateOwner }) => {
             <div style={{ flex: 1, minWidth: "180px" }}>
               <p style={{ color: "#ffffff", fontWeight: 600, fontSize: "0.9rem", margin: 0 }}>
                 {d.title}
-                <span style={{ color: "#22d3ee", fontSize: "0.75rem", fontWeight: 700, marginLeft: "8px" }}>
+                <span style={{ color: "#1C9BEC", fontSize: "0.75rem", fontWeight: 700, marginLeft: "8px" }}>
                   {d.fileType}
                 </span>
                 {d.size ? (
@@ -2235,8 +2235,8 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
           padding: "12px 14px",
           marginBottom: "1rem",
           borderRadius: "10px",
-          border: "1px solid rgba(34,211,238,0.35)",
-          backgroundColor: "rgba(34,211,238,0.06)",
+          border: "1px solid rgba(28,155,236,0.35)",
+          backgroundColor: "rgba(28,155,236,0.06)",
           color: "#e5e7eb",
           fontSize: "0.9rem",
           fontWeight: 600,
@@ -2247,7 +2247,7 @@ export const ClassPackagesSection = ({ owner, updateOwner }) => {
           type="checkbox"
           checked={showPrices}
           onChange={(e) => setShowPrices(e.target.checked)}
-          style={{ width: "18px", height: "18px", accentColor: "#22d3ee" }}
+          style={{ width: "18px", height: "18px", accentColor: "#1C9BEC" }}
         />
         Show prices on the website
         <span style={{ color: "#6b7280", fontWeight: 400 }}>
@@ -2579,9 +2579,9 @@ export const ClassSubjectsSection = ({ owner, updateOwner }) => {
           style={{
             padding: "9px 16px",
             borderRadius: "10px",
-            border: "1px solid rgba(34,211,238,0.5)",
-            backgroundColor: "rgba(34,211,238,0.12)",
-            color: "#22d3ee",
+            border: "1px solid rgba(28,155,236,0.5)",
+            backgroundColor: "rgba(28,155,236,0.12)",
+            color: "#1C9BEC",
             fontWeight: 800,
             fontSize: "0.85rem",
             cursor: "pointer",
@@ -2981,12 +2981,12 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
               cursor: "pointer",
               fontWeight: 800,
               fontSize: "0.9rem",
-              border: `1px solid ${monthOffset === tab.offset ? "#22d3ee" : "rgba(255,255,255,0.15)"}`,
+              border: `1px solid ${monthOffset === tab.offset ? "#1C9BEC" : "rgba(255,255,255,0.15)"}`,
               backgroundColor:
                 monthOffset === tab.offset
-                  ? "rgba(34,211,238,0.16)"
+                  ? "rgba(28,155,236,0.16)"
                   : "rgba(255,255,255,0.04)",
-              color: monthOffset === tab.offset ? "#22d3ee" : "#9ca3af",
+              color: monthOffset === tab.offset ? "#1C9BEC" : "#9ca3af",
             }}
           >
             {tab.label}
@@ -3040,8 +3040,8 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
 
       <div
         style={{
-          border: "1px solid rgba(34,211,238,0.35)",
-          backgroundColor: "rgba(34,211,238,0.06)",
+          border: "1px solid rgba(28,155,236,0.35)",
+          backgroundColor: "rgba(28,155,236,0.06)",
           borderRadius: "12px",
           padding: "1rem",
           marginBottom: "1rem",
@@ -3123,7 +3123,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
               cursor: "pointer",
               fontWeight: 800,
               fontSize: "0.9rem",
-              backgroundColor: "#22d3ee",
+              backgroundColor: "#1C9BEC",
               color: "#04202b",
             }}
           >
@@ -3170,7 +3170,7 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
               type="checkbox"
               checked={studentsAuto}
               onChange={(e) => setStudentsAuto(e.target.checked)}
-              style={{ width: "18px", height: "18px", accentColor: "#22d3ee" }}
+              style={{ width: "18px", height: "18px", accentColor: "#1C9BEC" }}
             />
             Rozana auto increase (kabhi 1, kabhi 2)
           </label>
@@ -3244,9 +3244,9 @@ export const BookedSlotsSection = ({ owner, updateOwner }) => {
                 borderRadius: "9px",
                 cursor: "pointer",
                 textAlign: "center",
-                border: `1px solid ${selected ? "#22d3ee" : "rgba(255,255,255,0.1)"}`,
+                border: `1px solid ${selected ? "#1C9BEC" : "rgba(255,255,255,0.1)"}`,
                 backgroundColor: selected
-                  ? "rgba(34,211,238,0.14)"
+                  ? "rgba(28,155,236,0.14)"
                   : "rgba(255,255,255,0.03)",
                 color: "#e5e7eb",
               }}

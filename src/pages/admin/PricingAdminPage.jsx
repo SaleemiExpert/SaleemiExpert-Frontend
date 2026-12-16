@@ -20,7 +20,7 @@ const labelStyle = {
   display: "block",
   marginBottom: "6px",
 };
-const focus = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+const focus = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 const empty = {
@@ -29,7 +29,7 @@ const empty = {
   duration: "",
   desc: "",
   popular: false,
-  color: "#06b6d4",
+  color: "#0F7BC4",
   features: "",
   notIncluded: "",
 };
@@ -82,7 +82,7 @@ export const PricingAdminPage = () => {
       duration: pkg.duration || "",
       desc: pkg.desc || "",
       popular: pkg.popular || false,
-      color: pkg.color || "#06b6d4",
+      color: pkg.color || "#0F7BC4",
       features: (pkg.features || []).join("\n"),
       notIncluded: (pkg.notIncluded || []).join("\n"),
     });
@@ -233,7 +233,7 @@ export const PricingAdminPage = () => {
             }}
             style={{
               padding: "10px 24px",
-              backgroundColor: "#06b6d4",
+              backgroundColor: "#0F7BC4",
               color: "#fff",
               border: "none",
               borderRadius: "10px",
@@ -242,10 +242,10 @@ export const PricingAdminPage = () => {
               fontSize: "0.875rem",
             }}
             onMouseEnter={(e) =>
-              (e.currentTarget.style.backgroundColor = "#22d3ee")
+              (e.currentTarget.style.backgroundColor = "#1C9BEC")
             }
             onMouseLeave={(e) =>
-              (e.currentTarget.style.backgroundColor = "#06b6d4")
+              (e.currentTarget.style.backgroundColor = "#0F7BC4")
             }
           >
             + Add Package
@@ -256,7 +256,7 @@ export const PricingAdminPage = () => {
             onClick={addFaq}
             style={{
               padding: "10px 24px",
-              backgroundColor: "#06b6d4",
+              backgroundColor: "#0F7BC4",
               color: "#fff",
               border: "none",
               borderRadius: "10px",
@@ -265,10 +265,10 @@ export const PricingAdminPage = () => {
               fontSize: "0.875rem",
             }}
             onMouseEnter={(e) =>
-              (e.currentTarget.style.backgroundColor = "#22d3ee")
+              (e.currentTarget.style.backgroundColor = "#1C9BEC")
             }
             onMouseLeave={(e) =>
-              (e.currentTarget.style.backgroundColor = "#06b6d4")
+              (e.currentTarget.style.backgroundColor = "#0F7BC4")
             }
           >
             + Add FAQ
@@ -292,11 +292,11 @@ export const PricingAdminPage = () => {
               fontWeight: 600,
               cursor: "pointer",
               transition: "all 0.2s",
-              backgroundColor: tab === t.key ? "#06b6d4" : "transparent",
+              backgroundColor: tab === t.key ? "#0F7BC4" : "transparent",
               color: tab === t.key ? "#fff" : "#9ca3af",
               border:
                 tab === t.key
-                  ? "1px solid #06b6d4"
+                  ? "1px solid #0F7BC4"
                   : "1px solid rgba(255,255,255,0.1)",
             }}
           >
@@ -330,7 +330,7 @@ export const PricingAdminPage = () => {
                 padding: "1.75rem",
                 borderRadius: "16px",
                 backgroundColor: "rgba(255,255,255,0.04)",
-                border: "1px solid rgba(34,211,238,0.25)",
+                border: "1px solid rgba(28,155,236,0.25)",
                 marginBottom: "2rem",
               }}
             >
@@ -419,7 +419,7 @@ export const PricingAdminPage = () => {
                       height: "24px",
                       borderRadius: "9999px",
                       backgroundColor: form.popular
-                        ? "#06b6d4"
+                        ? "#0F7BC4"
                         : "rgba(255,255,255,0.1)",
                       position: "relative",
                       cursor: "pointer",
@@ -442,7 +442,7 @@ export const PricingAdminPage = () => {
                   </div>
                   <span
                     style={{
-                      color: form.popular ? "#22d3ee" : "#9ca3af",
+                      color: form.popular ? "#1C9BEC" : "#9ca3af",
                       fontSize: "0.875rem",
                       fontWeight: 600,
                     }}
@@ -507,7 +507,7 @@ export const PricingAdminPage = () => {
                   disabled={saving}
                   style={{
                     padding: "10px 28px",
-                    backgroundColor: saving ? "#0e7490" : "#06b6d4",
+                    backgroundColor: saving ? "#0B6BAE" : "#0F7BC4",
                     color: "#fff",
                     border: "none",
                     borderRadius: "10px",
@@ -516,13 +516,13 @@ export const PricingAdminPage = () => {
                   }}
                   onMouseEnter={(e) => {
                     if (!saving)
-                      e.currentTarget.style.backgroundColor = "#22d3ee";
+                      e.currentTarget.style.backgroundColor = "#1C9BEC";
                   }}
                   onMouseLeave={(e) => {
                     if (!saving)
                       e.currentTarget.style.backgroundColor = saving
-                        ? "#0e7490"
-                        : "#06b6d4";
+                        ? "#0B6BAE"
+                        : "#0F7BC4";
                   }}
                 >
                   {saving
@@ -638,9 +638,9 @@ export const PricingAdminPage = () => {
                         fontSize: "0.75rem",
                         fontWeight: 600,
                         cursor: "pointer",
-                        backgroundColor: "rgba(34,211,238,0.1)",
-                        color: "#22d3ee",
-                        border: "1px solid rgba(34,211,238,0.2)",
+                        backgroundColor: "rgba(28,155,236,0.1)",
+                        color: "#1C9BEC",
+                        border: "1px solid rgba(28,155,236,0.2)",
                       }}
                     >
                       Edit
@@ -697,7 +697,7 @@ export const PricingAdminPage = () => {
                         gap: "6px",
                       }}
                     >
-                      <span style={{ color: "#22d3ee" }}>✓</span>
+                      <span style={{ color: "#1C9BEC" }}>✓</span>
                       {f}
                     </li>
                   ))}
@@ -720,8 +720,8 @@ export const PricingAdminPage = () => {
             style={{
               padding: "12px 16px",
               borderRadius: "10px",
-              backgroundColor: "rgba(34,211,238,0.05)",
-              border: "1px solid rgba(34,211,238,0.15)",
+              backgroundColor: "rgba(28,155,236,0.05)",
+              border: "1px solid rgba(28,155,236,0.15)",
               marginBottom: "1.5rem",
             }}
           >
@@ -793,7 +793,7 @@ export const PricingAdminPage = () => {
                 >
                   <span
                     style={{
-                      color: "#22d3ee",
+                      color: "#1C9BEC",
                       fontSize: "0.8rem",
                       fontWeight: 700,
                     }}
@@ -907,8 +907,8 @@ export const PricingAdminPage = () => {
                 backgroundColor: faqSaved
                   ? "#10b981"
                   : faqSaving
-                    ? "#0e7490"
-                    : "#06b6d4",
+                    ? "#0B6BAE"
+                    : "#0F7BC4",
                 color: "#fff",
                 border: "none",
                 borderRadius: "10px",
@@ -918,11 +918,11 @@ export const PricingAdminPage = () => {
               }}
               onMouseEnter={(e) => {
                 if (!faqSaving && !faqSaved)
-                  e.currentTarget.style.backgroundColor = "#22d3ee";
+                  e.currentTarget.style.backgroundColor = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
                 if (!faqSaving && !faqSaved)
-                  e.currentTarget.style.backgroundColor = "#06b6d4";
+                  e.currentTarget.style.backgroundColor = "#0F7BC4";
               }}
             >
               {faqSaved ? "✓ Saved!" : faqSaving ? "Saving..." : "Save FAQs"}

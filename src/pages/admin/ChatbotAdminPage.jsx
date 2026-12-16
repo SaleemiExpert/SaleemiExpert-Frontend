@@ -32,7 +32,7 @@ const sectionCard = {
   border: "1px solid rgba(255,255,255,0.08)",
   marginBottom: "2rem",
 };
-const focus = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+const focus = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 
@@ -159,7 +159,7 @@ export const ChatbotAdminPage = () => {
             onChange={(e) =>
               setSettings({ ...settings, enabled: e.target.checked })
             }
-            style={{ width: "18px", height: "18px", accentColor: "#22d3ee" }}
+            style={{ width: "18px", height: "18px", accentColor: "#1C9BEC" }}
           />
           Show chatbot on the website
         </label>
@@ -198,7 +198,7 @@ export const ChatbotAdminPage = () => {
             borderRadius: "10px",
             border: "none",
             cursor: saving ? "wait" : "pointer",
-            background: "linear-gradient(135deg, #06b6d4, #22d3ee)",
+            background: "linear-gradient(135deg, #0F7BC4, #1C9BEC)",
             color: "#ffffff",
             fontWeight: 800,
             fontSize: "0.92rem",

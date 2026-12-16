@@ -106,7 +106,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
             onMouseEnter={(e) => {
               e.currentTarget.style.transform = "translateY(-8px)";
               e.currentTarget.style.boxShadow =
-                "0 20px 60px rgba(34,211,238,0.19)";
+                "0 20px 60px rgba(28,155,236,0.19)";
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.transform = "translateY(0)";
@@ -126,7 +126,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
                   width: "52px",
                   height: "52px",
                   borderRadius: "14px",
-                  backgroundColor: "rgba(34,211,238,0.12)",
+                  backgroundColor: "rgba(28,155,236,0.12)",
                   display: "flex",
                   alignItems: "center",
                   justifyContent: "center",
@@ -140,8 +140,8 @@ export const DownloadsGrid = ({ items = [], limit }) => {
                 style={{
                   padding: "4px 12px",
                   borderRadius: "9999px",
-                  backgroundColor: "rgba(34,211,238,0.1)",
-                  color: "#22d3ee",
+                  backgroundColor: "rgba(28,155,236,0.1)",
+                  color: "#1C9BEC",
                   fontSize: "0.75rem",
                   fontWeight: 700,
                   textTransform: "uppercase",
@@ -195,7 +195,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
                 justifyContent: "center",
                 gap: "8px",
                 padding: "12px 24px",
-                backgroundColor: "#06b6d4",
+                backgroundColor: "#0F7BC4",
                 color: "#ffffff",
                 borderRadius: "10px",
                 textDecoration: "none",
@@ -204,10 +204,10 @@ export const DownloadsGrid = ({ items = [], limit }) => {
                 transition: "background-color 0.2s",
               }}
               onMouseEnter={(e) =>
-                (e.currentTarget.style.backgroundColor = "#22d3ee")
+                (e.currentTarget.style.backgroundColor = "#1C9BEC")
               }
               onMouseLeave={(e) =>
-                (e.currentTarget.style.backgroundColor = "#06b6d4")
+                (e.currentTarget.style.backgroundColor = "#0F7BC4")
               }
             >
               ⬇ Download Free
@@ -242,7 +242,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
             padding: "2rem",
             borderRadius: "1.25rem",
             backgroundColor: "#0b1226",
-            border: "1px solid rgba(34,211,238,0.35)",
+            border: "1px solid rgba(28,155,236,0.35)",
             textAlign: "center",
             boxShadow: "0 24px 60px rgba(0,0,0,0.5)",
           }}
@@ -317,7 +317,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
               display: "block",
               width: "100%",
               padding: "13px 24px",
-              backgroundColor: followClicked ? "#06b6d4" : "rgba(255,255,255,0.08)",
+              backgroundColor: followClicked ? "#0F7BC4" : "rgba(255,255,255,0.08)",
               color: followClicked ? "#ffffff" : "#6b7280",
               border: "none",
               borderRadius: "10px",

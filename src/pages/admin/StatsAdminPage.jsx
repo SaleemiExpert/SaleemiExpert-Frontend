@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { useSiteData } from "../../context/SiteDataContext";
 
 const inputStyle = { width: "100%", padding: "10px 14px", backgroundColor: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", color: "#ffffff", fontSize: "0.875rem", outline: "none", transition: "border-color 0.2s" };
-const focus = e => e.currentTarget.style.borderColor = "#22d3ee";
+const focus = e => e.currentTarget.style.borderColor = "#1C9BEC";
 const blur  = e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
 
 const DEFAULT = [
@@ -68,19 +68,19 @@ export const StatsAdminPage = () => {
           </p>
         </div>
         <button onClick={addStat}
-          style={{ padding: "9px 20px", backgroundColor: "#06b6d4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: "pointer", fontSize: "0.875rem", flexShrink: 0 }}
-          onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"}
-          onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}
+          style={{ padding: "9px 20px", backgroundColor: "#0F7BC4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: "pointer", fontSize: "0.875rem", flexShrink: 0 }}
+          onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"}
+          onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}
         >+ Add Stat</button>
       </div>
 
       {/* Preview */}
-      <div style={{ padding: "1.5rem", borderRadius: "14px", backgroundColor: "rgba(34,211,238,0.05)", border: "1px solid rgba(34,211,238,0.15)", marginBottom: "2rem" }}>
-        <p style={{ color: "#22d3ee", fontSize: "0.8rem", fontWeight: 700, marginBottom: "1rem", textTransform: "uppercase", letterSpacing: "1px" }}>Live Preview</p>
+      <div style={{ padding: "1.5rem", borderRadius: "14px", backgroundColor: "rgba(28,155,236,0.05)", border: "1px solid rgba(28,155,236,0.15)", marginBottom: "2rem" }}>
+        <p style={{ color: "#1C9BEC", fontSize: "0.8rem", fontWeight: 700, marginBottom: "1rem", textTransform: "uppercase", letterSpacing: "1px" }}>Live Preview</p>
         <div style={{ display: "flex", gap: "2rem", flexWrap: "wrap" }}>
           {items.map((stat, i) => (
             <div key={i} style={{ textAlign: "center" }}>
-              <p style={{ color: "#22d3ee", fontSize: "2rem", fontWeight: 900, lineHeight: 1 }}>
+              <p style={{ color: "#1C9BEC", fontSize: "2rem", fontWeight: 900, lineHeight: 1 }}>
                 {stat.icon} {stat.value}{stat.suffix}
               </p>
               <p style={{ color: "#9ca3af", fontSize: "0.8rem", marginTop: "4px" }}>{stat.label}</p>
@@ -146,9 +146,9 @@ export const StatsAdminPage = () => {
       {error && <p style={{ color: "#f87171", fontSize: "0.8rem", marginBottom: "1rem" }}>⚠️ {error}</p>}
 
       <button onClick={save} disabled={saving}
-        style={{ padding: "11px 32px", backgroundColor: saved ? "#10b981" : saving ? "#0e7490" : "#06b6d4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: saving ? "not-allowed" : "pointer", fontSize: "0.9rem", transition: "all 0.3s" }}
-        onMouseEnter={e => { if (!saving && !saved) e.currentTarget.style.backgroundColor = "#22d3ee"; }}
-        onMouseLeave={e => { if (!saving && !saved) e.currentTarget.style.backgroundColor = "#06b6d4"; }}
+        style={{ padding: "11px 32px", backgroundColor: saved ? "#10b981" : saving ? "#0B6BAE" : "#0F7BC4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: saving ? "not-allowed" : "pointer", fontSize: "0.9rem", transition: "all 0.3s" }}
+        onMouseEnter={e => { if (!saving && !saved) e.currentTarget.style.backgroundColor = "#1C9BEC"; }}
+        onMouseLeave={e => { if (!saving && !saved) e.currentTarget.style.backgroundColor = "#0F7BC4"; }}
       >{saved ? "✓ Saved!" : saving ? "Saving..." : "Save Stats"}</button>
     </div>
   );

@@ -19,7 +19,7 @@ const StyledInput = ({ type = "text", name, placeholder, value, onChange }) => (
   <input
     type={type} name={name} placeholder={placeholder} value={value} onChange={onChange}
     style={inputStyle}
-    onFocus={e => e.currentTarget.style.borderColor = "#22d3ee"}
+    onFocus={e => e.currentTarget.style.borderColor = "#1C9BEC"}
     onBlur={e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"}
   />
 );
@@ -55,7 +55,7 @@ export const ContactForm = () => {
         name="message" rows="6" placeholder="Your Message"
         value={formData.message} onChange={handleChange}
         style={{ ...inputStyle, resize: "none" }}
-        onFocus={e => e.currentTarget.style.borderColor = "#22d3ee"}
+        onFocus={e => e.currentTarget.style.borderColor = "#1C9BEC"}
         onBlur={e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"}
       />
 
@@ -86,13 +86,13 @@ export const ContactForm = () => {
           padding: "clamp(12px, 1.2vw, 20px) clamp(24px, 2.5vw, 48px)",
           fontWeight: 700, borderRadius: "1rem", border: "none",
           cursor: (status === "loading" || !captchaToken || captchaMissing) ? "not-allowed" : "pointer",
-          backgroundColor: status === "loading" ? "#0e7490" : "#06b6d4",
+          backgroundColor: status === "loading" ? "#0B6BAE" : "#0F7BC4",
           color: "#ffffff", fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)",
           transition: "background-color 0.2s", width: "fit-content",
           opacity: (!captchaToken || captchaMissing) ? 0.55 : 1,
         }}
-        onMouseEnter={e => { if (status !== "loading" && captchaToken) e.currentTarget.style.backgroundColor = "#22d3ee"; }}
-        onMouseLeave={e => { if (status !== "loading" && captchaToken) e.currentTarget.style.backgroundColor = "#06b6d4"; }}
+        onMouseEnter={e => { if (status !== "loading" && captchaToken) e.currentTarget.style.backgroundColor = "#1C9BEC"; }}
+        onMouseLeave={e => { if (status !== "loading" && captchaToken) e.currentTarget.style.backgroundColor = "#0F7BC4"; }}
       >
         {status === "loading" ? "Sending…" : "Send Message"}
       </button>

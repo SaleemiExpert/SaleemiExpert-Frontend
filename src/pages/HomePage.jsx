@@ -56,8 +56,8 @@ export const HomePage = () => {
               to="/services"
               style={S.ctaBtn}
               onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = "#22d3ee";
-                e.currentTarget.style.color = "#22d3ee";
+                e.currentTarget.style.borderColor = "#1C9BEC";
+                e.currentTarget.style.color = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)";
@@ -91,8 +91,8 @@ export const HomePage = () => {
               to="/portfolio"
               style={S.ctaBtn}
               onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = "#22d3ee";
-                e.currentTarget.style.color = "#22d3ee";
+                e.currentTarget.style.borderColor = "#1C9BEC";
+                e.currentTarget.style.color = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)";
@@ -118,8 +118,8 @@ export const HomePage = () => {
               to="/downloads"
               style={S.ctaBtn}
               onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = "#22d3ee";
-                e.currentTarget.style.color = "#22d3ee";
+                e.currentTarget.style.borderColor = "#1C9BEC";
+                e.currentTarget.style.color = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)";
@@ -157,8 +157,8 @@ export const HomePage = () => {
                   cursor: "pointer",
                 }}
                 onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = "#22d3ee";
-                  e.currentTarget.style.color = "#22d3ee";
+                  e.currentTarget.style.borderColor = "#1C9BEC";
+                  e.currentTarget.style.color = "#1C9BEC";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)";
@@ -178,7 +178,7 @@ export const HomePage = () => {
           <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
             <p
               style={{
-                color: "#22d3ee",
+                color: "#1C9BEC",
                 textTransform: "uppercase",
                 letterSpacing: "3px",
                 fontSize: "clamp(0.75rem, 1vw, 1rem)",

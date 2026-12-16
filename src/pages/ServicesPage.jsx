@@ -28,9 +28,9 @@ export const ServicesPage = () => {
       {/* Header */}
       <section style={{ width: "100%", padding: "1.5rem 0 2rem", backgroundColor: "#070b1d" }}>
         <div style={{ ...inner, textAlign: "center" }}>
-          <p style={{ color: "#22d3ee", textTransform: "uppercase", letterSpacing: "4px", fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1rem" }}>What I Offer</p>
+          <p style={{ color: "#1C9BEC", textTransform: "uppercase", letterSpacing: "4px", fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1rem" }}>What I Offer</p>
           <h1 style={{ color: "#ffffff", fontSize: "clamp(2.5rem, 4vw, 6rem)", fontWeight: 900, marginBottom: "1.5rem" }}>
-            My <span style={{ color: "#22d3ee" }}>Services</span>
+            My <span style={{ color: "#1C9BEC" }}>Services</span>
           </h1>
           <p style={{ color: "#9ca3af", fontSize: "clamp(1rem, 1.3vw, 1.4rem)", lineHeight: 1.7 }}>
             From web development to digital solutions — professional services tailored to help your business grow online.
@@ -50,11 +50,11 @@ export const ServicesPage = () => {
               {(services ?? []).map(service => (
                 <div key={service.id}
                   style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", borderRadius: "1.5rem", border: "1px solid rgba(255,255,255,0.1)", backgroundColor: "rgba(255,255,255,0.05)", transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s" }}
-                  onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-8px) scale(1.03)"; e.currentTarget.style.boxShadow = "0 20px 60px rgba(34,211,238,0.19)"; e.currentTarget.style.borderColor = "#22d3ee"; }}
+                  onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-8px) scale(1.03)"; e.currentTarget.style.boxShadow = "0 20px 60px rgba(28,155,236,0.19)"; e.currentTarget.style.borderColor = "#1C9BEC"; }}
                   onMouseLeave={e => { e.currentTarget.style.transform = "translateY(0) scale(1)"; e.currentTarget.style.boxShadow = "none"; e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"; }}
                 >
                   <div style={{ display: "flex", alignItems: "center", gap: "1rem", marginBottom: "1.5rem" }}>
-                    <div style={{ width: "clamp(48px, 4vw, 72px)", height: "clamp(48px, 4vw, 72px)", borderRadius: "1rem", backgroundColor: "rgba(6,182,212,0.2)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "clamp(1.25rem, 2vw, 2rem)", flexShrink: 0 }}>
+                    <div style={{ width: "clamp(48px, 4vw, 72px)", height: "clamp(48px, 4vw, 72px)", borderRadius: "1rem", backgroundColor: "rgba(15,123,196,0.2)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "clamp(1.25rem, 2vw, 2rem)", flexShrink: 0 }}>
                       {service.icon}
                     </div>
                     <h3 style={{ color: "#ffffff", fontSize: "clamp(1.1rem, 1.5vw, 1.75rem)", fontWeight: 700 }}>{service.title}</h3>
@@ -64,7 +64,7 @@ export const ServicesPage = () => {
                     <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "0.75rem" }}>
                       {service.features.map(f => (
                         <li key={f} style={{ display: "flex", alignItems: "center", gap: "0.75rem", color: "#d1d5db", fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)" }}>
-                          <span style={{ color: "#22d3ee", flexShrink: 0 }}>✓</span>{f}
+                          <span style={{ color: "#1C9BEC", flexShrink: 0 }}>✓</span>{f}
                         </li>
                       ))}
                     </ul>
@@ -84,11 +84,11 @@ export const ServicesPage = () => {
             {steps.map(({ step, title, desc }) => (
               <div key={step}
                 style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "1.5rem", backgroundColor: "rgba(255,255,255,0.05)", position: "relative", transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s" }}
-                onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-8px) scale(1.03)"; e.currentTarget.style.boxShadow = "0 20px 60px rgba(34,211,238,0.19)"; e.currentTarget.style.borderColor = "rgba(34,211,238,0.55)"; }}
+                onMouseEnter={e => { e.currentTarget.style.transform = "translateY(-8px) scale(1.03)"; e.currentTarget.style.boxShadow = "0 20px 60px rgba(28,155,236,0.19)"; e.currentTarget.style.borderColor = "rgba(28,155,236,0.55)"; }}
                 onMouseLeave={e => { e.currentTarget.style.transform = "translateY(0) scale(1)"; e.currentTarget.style.boxShadow = "none"; e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"; }}
               >
                 <span style={{ position: "absolute", top: "1rem", right: "1.5rem", fontSize: "clamp(2.5rem, 4vw, 5rem)", fontWeight: 900, color: "rgba(255,255,255,0.04)", lineHeight: 1 }}>{step}</span>
-                <div style={{ width: "clamp(36px, 3vw, 52px)", height: "clamp(36px, 3vw, 52px)", borderRadius: "9999px", backgroundColor: "#06b6d4", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 700, fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1.25rem", color: "#ffffff" }}>{step}</div>
+                <div style={{ width: "clamp(36px, 3vw, 52px)", height: "clamp(36px, 3vw, 52px)", borderRadius: "9999px", backgroundColor: "#0F7BC4", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 700, fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1.25rem", color: "#ffffff" }}>{step}</div>
                 <h3 style={{ color: "#ffffff", fontSize: "clamp(1.1rem, 1.4vw, 1.6rem)", fontWeight: 700, marginBottom: "0.75rem" }}>{title}</h3>
                 <p style={{ color: "#9ca3af", lineHeight: 1.7, fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)" }}>{desc}</p>
               </div>
@@ -101,12 +101,12 @@ export const ServicesPage = () => {
       <section style={{ width: "100%", padding: "3rem 0", backgroundColor: "#050816", textAlign: "center" }}>
         <div style={inner}>
           <h2 style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 5rem)", fontWeight: 900, marginBottom: "1.5rem" }}>
-            Ready to Get <span style={{ color: "#22d3ee" }}>Started?</span>
+            Ready to Get <span style={{ color: "#1C9BEC" }}>Started?</span>
           </h2>
           <p style={{ color: "#9ca3af", marginBottom: "2.5rem", fontSize: "clamp(1rem, 1.3vw, 1.4rem)" }}>Let's discuss your project and create something amazing together.</p>
-          <Link to="/contact" style={{ display: "inline-block", padding: "clamp(12px, 1.2vw, 20px) clamp(32px, 3vw, 60px)", fontWeight: 700, backgroundColor: "#06b6d4", color: "#ffffff", borderRadius: "0.75rem", textDecoration: "none", transition: "background-color 0.2s", fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)" }}
-            onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"}
-            onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}
+          <Link to="/contact" style={{ display: "inline-block", padding: "clamp(12px, 1.2vw, 20px) clamp(32px, 3vw, 60px)", fontWeight: 700, backgroundColor: "#0F7BC4", color: "#ffffff", borderRadius: "0.75rem", textDecoration: "none", transition: "background-color 0.2s", fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)" }}
+            onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"}
+            onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}
           >Start a Project →</Link>
         </div>
       </section>

@@ -31,13 +31,13 @@ export const HeroSection = () => {
       }}>
         {/* Left */}
         <div>
-          <p style={{ color: "#22d3ee", textTransform: "uppercase", letterSpacing: "4px", fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1rem" }}>
+          <p style={{ color: "#1C9BEC", textTransform: "uppercase", letterSpacing: "4px", fontSize: "clamp(0.75rem, 1vw, 1rem)", marginBottom: "1rem" }}>
             Professional Digital Services
           </p>
 
           <h1 style={{ color: "#ffffff", fontSize: "clamp(2.5rem, 4vw, 6rem)", fontWeight: 900, lineHeight: 1.15, marginBottom: "1.5rem" }}>
             Professional Digital
-            <span style={{ display: "block", color: "#22d3ee" }}>Solutions & Services</span>
+            <span style={{ display: "block", color: "#1C9BEC" }}>Solutions & Services</span>
           </h1>
 
           <p style={{ color: "#d1d5db", fontSize: "clamp(1rem, 1.5vw, 1.5rem)", lineHeight: 1.8, marginBottom: "2rem" }}>
@@ -47,13 +47,13 @@ export const HeroSection = () => {
           </p>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "1rem" }}>
-            <Link to="/contact" style={{ padding: "clamp(12px, 1.2vw, 20px) clamp(24px, 2.5vw, 48px)", fontWeight: 600, borderRadius: "0.75rem", backgroundColor: "#06b6d4", color: "#ffffff", textDecoration: "none", transition: "background-color 0.2s", fontSize: "clamp(0.875rem, 1.2vw, 1.25rem)" }}
-              onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"}
-              onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}
+            <Link to="/contact" style={{ padding: "clamp(12px, 1.2vw, 20px) clamp(24px, 2.5vw, 48px)", fontWeight: 600, borderRadius: "0.75rem", backgroundColor: "#0F7BC4", color: "#ffffff", textDecoration: "none", transition: "background-color 0.2s", fontSize: "clamp(0.875rem, 1.2vw, 1.25rem)" }}
+              onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"}
+              onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}
             >Get Started</Link>
 
             <Link to="/portfolio" style={{ padding: "clamp(12px, 1.2vw, 20px) clamp(24px, 2.5vw, 48px)", fontWeight: 600, borderRadius: "0.75rem", border: "1px solid rgba(255,255,255,0.2)", color: "#ffffff", textDecoration: "none", backgroundColor: "transparent", transition: "border-color 0.2s, color 0.2s", fontSize: "clamp(0.875rem, 1.2vw, 1.25rem)" }}
-              onMouseEnter={e => { e.currentTarget.style.borderColor = "#22d3ee"; e.currentTarget.style.color = "#22d3ee"; }}
+              onMouseEnter={e => { e.currentTarget.style.borderColor = "#1C9BEC"; e.currentTarget.style.color = "#1C9BEC"; }}
               onMouseLeave={e => { e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)"; e.currentTarget.style.color = "#ffffff"; }}
             >View Portfolio</Link>
           </div>
@@ -62,7 +62,7 @@ export const HeroSection = () => {
           <div style={{ display: "grid", gridTemplateColumns: `repeat(${Math.min(displayStats.length, 4)}, 1fr)`, gap: "1.5rem", marginTop: "3.5rem" }}>
             {displayStats.map((stat, i) => (
               <div key={i}>
-                <h2 style={{ color: "#22d3ee", fontSize: "clamp(1.5rem, 2.5vw, 3rem)", fontWeight: 700, lineHeight: 1 }}>
+                <h2 style={{ color: "#1C9BEC", fontSize: "clamp(1.5rem, 2.5vw, 3rem)", fontWeight: 700, lineHeight: 1 }}>
                   <AnimatedCounter
                     target={Number(stat.value) || 0}
                     suffix={stat.suffix || "+"}
@@ -77,7 +77,7 @@ export const HeroSection = () => {
 
         {/* Right */}
         <div style={{ display: "flex", justifyContent: "center", position: "relative" }}>
-          <div style={{ position: "absolute", width: "40%", height: "40%", borderRadius: "9999px", backgroundColor: "rgba(6,182,212,0.15)", filter: "blur(80px)", zIndex: 0 }} />
+          <div style={{ position: "absolute", width: "40%", height: "40%", borderRadius: "9999px", backgroundColor: "rgba(15,123,196,0.15)", filter: "blur(80px)", zIndex: 0 }} />
           <div style={{ position: "relative", zIndex: 1, width: "100%", maxWidth: "520px", padding: "clamp(1.5rem, 2vw, 3rem)", borderRadius: "1.5rem", backgroundColor: "rgba(13,18,36,0.85)", border: "1px solid rgba(255,255,255,0.1)", boxShadow: "0 25px 50px rgba(0,0,0,0.4)" }}>
             <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
               {HERO_CARDS.map(card => (

@@ -270,20 +270,20 @@ export const Chatbot = () => {
           borderRadius: "9999px",
           border: "none",
           cursor: "pointer",
-          background: "linear-gradient(135deg, #06b6d4, #22d3ee)",
+          background: "linear-gradient(135deg, #0F7BC4, #1C9BEC)",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          boxShadow: "0 4px 24px rgba(34,211,238,0.45)",
+          boxShadow: "0 4px 24px rgba(28,155,236,0.45)",
           transition: "transform 0.2s, box-shadow 0.2s",
         }}
         onMouseEnter={(e) => {
           e.currentTarget.style.transform = "scale(1.12)";
-          e.currentTarget.style.boxShadow = "0 8px 36px rgba(34,211,238,0.65)";
+          e.currentTarget.style.boxShadow = "0 8px 36px rgba(28,155,236,0.65)";
         }}
         onMouseLeave={(e) => {
           e.currentTarget.style.transform = "scale(1)";
-          e.currentTarget.style.boxShadow = "0 4px 24px rgba(34,211,238,0.45)";
+          e.currentTarget.style.boxShadow = "0 4px 24px rgba(28,155,236,0.45)";
         }}
       >
         {open ? (
@@ -316,7 +316,7 @@ export const Chatbot = () => {
             display: "flex",
             flexDirection: "column",
             backgroundColor: "#0a1128",
-            border: "1px solid rgba(34,211,238,0.35)",
+            border: "1px solid rgba(28,155,236,0.35)",
             borderRadius: "1.25rem",
             boxShadow: "0 24px 70px rgba(0,0,0,0.6)",
             overflow: "hidden",
@@ -326,7 +326,7 @@ export const Chatbot = () => {
           <div
             style={{
               padding: "0.9rem 1.1rem",
-              background: "linear-gradient(135deg, #0e7490, #06b6d4)",
+              background: "linear-gradient(135deg, #0B6BAE, #0F7BC4)",
               display: "flex",
               alignItems: "center",
               gap: "0.7rem",
@@ -386,7 +386,7 @@ export const Chatbot = () => {
                         : "1rem 1rem 1rem 0.25rem",
                     backgroundColor:
                       msg.from === "user"
-                        ? "#06b6d4"
+                        ? "#0F7BC4"
                         : "rgba(255,255,255,0.07)",
                     color: "#ffffff",
                     fontSize: "0.88rem",
@@ -465,21 +465,21 @@ export const Chatbot = () => {
                   style={{
                     padding: "0.45rem 0.8rem",
                     borderRadius: "999px",
-                    border: "1px solid rgba(34,211,238,0.55)",
-                    backgroundColor: "rgba(34,211,238,0.1)",
-                    color: "#a5f3fc",
+                    border: "1px solid rgba(28,155,236,0.55)",
+                    backgroundColor: "rgba(28,155,236,0.1)",
+                    color: "#BFE3FB",
                     fontSize: "0.8rem",
                     fontWeight: 700,
                     cursor: "pointer",
                     transition: "all 0.2s",
                   }}
                   onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = "rgba(34,211,238,0.28)";
+                    e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.28)";
                     e.currentTarget.style.color = "#ffffff";
                   }}
                   onMouseLeave={(e) => {
-                    e.currentTarget.style.backgroundColor = "rgba(34,211,238,0.1)";
-                    e.currentTarget.style.color = "#a5f3fc";
+                    e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.1)";
+                    e.currentTarget.style.color = "#BFE3FB";
                   }}
                 >
                   {chip.label}
@@ -527,7 +527,7 @@ export const Chatbot = () => {
                 borderRadius: "999px",
                 border: "none",
                 cursor: "pointer",
-                background: "linear-gradient(135deg, #06b6d4, #22d3ee)",
+                background: "linear-gradient(135deg, #0F7BC4, #1C9BEC)",
                 color: "#ffffff",
                 fontSize: "1rem",
                 flexShrink: 0,
@@ -547,7 +547,7 @@ const actionButtonStyle = {
   textAlign: "center",
   padding: "0.6rem 0.9rem",
   borderRadius: "0.75rem",
-  background: "linear-gradient(135deg, #06b6d4, #22d3ee)",
+  background: "linear-gradient(135deg, #0F7BC4, #1C9BEC)",
   color: "#ffffff",
   fontSize: "0.85rem",
   fontWeight: 800,

@@ -39,7 +39,7 @@ const normalizeSocialLinks = (raw) => {
         label: key.charAt(0).toUpperCase() + key.slice(1),
         url,
         icon: "🔗",
-        color: "#22d3ee",
+        color: "#1C9BEC",
       }));
   }
   return [];

@@ -13,7 +13,7 @@ const inputStyle = {
   outline: "none",
   transition: "border-color 0.2s",
 };
-const focus = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+const focus = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 
@@ -222,11 +222,11 @@ export const MailboxPage = () => {
               fontWeight: 600,
               cursor: "pointer",
               transition: "all 0.2s",
-              backgroundColor: tab === t.key ? "#06b6d4" : "transparent",
+              backgroundColor: tab === t.key ? "#0F7BC4" : "transparent",
               color: tab === t.key ? "#ffffff" : "#9ca3af",
               border:
                 tab === t.key
-                  ? "1px solid #06b6d4"
+                  ? "1px solid #0F7BC4"
                   : "1px solid rgba(255,255,255,0.1)",
             }}
           >
@@ -291,9 +291,9 @@ export const MailboxPage = () => {
                         gap: "6px",
                         padding: "4px 10px",
                         borderRadius: "9999px",
-                        backgroundColor: "rgba(34,211,238,0.1)",
-                        border: "1px solid rgba(34,211,238,0.25)",
-                        color: "#22d3ee",
+                        backgroundColor: "rgba(28,155,236,0.1)",
+                        border: "1px solid rgba(28,155,236,0.25)",
+                        color: "#1C9BEC",
                         fontSize: "0.8rem",
                       }}
                     >
@@ -303,7 +303,7 @@ export const MailboxPage = () => {
                         style={{
                           background: "none",
                           border: "none",
-                          color: "#22d3ee",
+                          color: "#1C9BEC",
                           cursor: "pointer",
                           padding: 0,
                           fontSize: "1rem",
@@ -331,9 +331,9 @@ export const MailboxPage = () => {
                   onClick={addRecipient}
                   style={{
                     padding: "11px 16px",
-                    backgroundColor: "rgba(34,211,238,0.1)",
-                    color: "#22d3ee",
-                    border: "1px solid rgba(34,211,238,0.25)",
+                    backgroundColor: "rgba(28,155,236,0.1)",
+                    color: "#1C9BEC",
+                    border: "1px solid rgba(28,155,236,0.25)",
                     borderRadius: "10px",
                     cursor: "pointer",
                     fontWeight: 600,
@@ -442,7 +442,7 @@ export const MailboxPage = () => {
                       style={{
                         background: "none",
                         border: "none",
-                        color: "#22d3ee",
+                        color: "#1C9BEC",
                         cursor: "pointer",
                         fontSize: "0.78rem",
                         marginLeft: "4px",
@@ -462,7 +462,7 @@ export const MailboxPage = () => {
               disabled={sending}
               style={{
                 padding: "13px",
-                backgroundColor: sending ? "#0e7490" : "#06b6d4",
+                backgroundColor: sending ? "#0B6BAE" : "#0F7BC4",
                 color: "#ffffff",
                 border: "none",
                 borderRadius: "10px",
@@ -476,10 +476,10 @@ export const MailboxPage = () => {
                 gap: "8px",
               }}
               onMouseEnter={(e) => {
-                if (!sending) e.currentTarget.style.backgroundColor = "#22d3ee";
+                if (!sending) e.currentTarget.style.backgroundColor = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
-                if (!sending) e.currentTarget.style.backgroundColor = "#06b6d4";
+                if (!sending) e.currentTarget.style.backgroundColor = "#0F7BC4";
               }}
             >
               {sending ? (
@@ -556,10 +556,10 @@ export const MailboxPage = () => {
                     }}
                     onMouseEnter={(e) => {
                       e.currentTarget.style.backgroundColor =
-                        "rgba(34,211,238,0.08)";
+                        "rgba(28,155,236,0.08)";
                       e.currentTarget.style.borderColor =
-                        "rgba(34,211,238,0.25)";
-                      e.currentTarget.style.color = "#22d3ee";
+                        "rgba(28,155,236,0.25)";
+                      e.currentTarget.style.color = "#1C9BEC";
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.backgroundColor =
@@ -623,8 +623,8 @@ export const MailboxPage = () => {
               style={{
                 padding: "10px 16px",
                 borderRadius: "10px",
-                backgroundColor: "rgba(34,211,238,0.06)",
-                border: "1px solid rgba(34,211,238,0.15)",
+                backgroundColor: "rgba(28,155,236,0.06)",
+                border: "1px solid rgba(28,155,236,0.15)",
                 marginBottom: "1.25rem",
                 display: "flex",
                 alignItems: "center",
@@ -634,7 +634,7 @@ export const MailboxPage = () => {
               <span style={{ fontSize: "1.1rem" }}>🔒</span>
               <p style={{ color: "#9ca3af", fontSize: "0.82rem" }}>
                 You are viewing{" "}
-                <strong style={{ color: "#22d3ee" }}>
+                <strong style={{ color: "#1C9BEC" }}>
                   your sent emails only
                 </strong>
                 . Super admin can see all emails from all team members.
@@ -679,8 +679,8 @@ export const MailboxPage = () => {
                 style={{
                   width: "32px",
                   height: "32px",
-                  border: "3px solid rgba(34,211,238,0.15)",
-                  borderTop: "3px solid #22d3ee",
+                  border: "3px solid rgba(28,155,236,0.15)",
+                  borderTop: "3px solid #1C9BEC",
                   borderRadius: "9999px",
                   animation: "spin 0.8s linear infinite",
                   margin: "0 auto 1rem",
@@ -754,7 +754,7 @@ export const MailboxPage = () => {
                         }}
                       >
                         To:{" "}
-                        <span style={{ color: "#22d3ee" }}>
+                        <span style={{ color: "#1C9BEC" }}>
                           {email.recipients?.join(", ")}
                         </span>
                       </p>
@@ -808,9 +808,9 @@ export const MailboxPage = () => {
                           fontSize: "0.78rem",
                           fontWeight: 600,
                           cursor: "pointer",
-                          backgroundColor: "rgba(34,211,238,0.08)",
-                          color: "#22d3ee",
-                          border: "1px solid rgba(34,211,238,0.2)",
+                          backgroundColor: "rgba(28,155,236,0.08)",
+                          color: "#1C9BEC",
+                          border: "1px solid rgba(28,155,236,0.2)",
                         }}
                       >
                         👁 Full Email

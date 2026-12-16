@@ -23,7 +23,7 @@ const renderDescription = (text) => {
         if (l.startsWith("✅")) {
           return (
             <div key={i} style={{ display: "flex", gap: "12px", alignItems: "flex-start", marginBottom: "0.85rem" }}>
-              <span style={{ flexShrink: 0, width: "24px", height: "24px", borderRadius: "50%", backgroundColor: "rgba(34,211,238,0.15)", color: "#22d3ee", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "0.8rem", fontWeight: 700, marginTop: "2px" }}>✓</span>
+              <span style={{ flexShrink: 0, width: "24px", height: "24px", borderRadius: "50%", backgroundColor: "rgba(28,155,236,0.15)", color: "#1C9BEC", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "0.8rem", fontWeight: 700, marginTop: "2px" }}>✓</span>
               <p style={{ color: "#d1d5db", fontSize: "clamp(0.95rem, 1.2vw, 1.15rem)", lineHeight: 1.7, margin: 0 }}>{l.replace(/^✅\s*/, "")}</p>
             </div>
           );
@@ -70,7 +70,7 @@ export const PortfolioDetailPage = () => {
     return (
       <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", backgroundColor: "#050816", textAlign: "center", padding: "2rem", paddingTop: "8rem" }}>
         <h1 style={{ color: "#ffffff", fontSize: "2rem", fontWeight: 900, marginBottom: "1rem" }}>Loading project…</h1>
-        <Link to="/portfolio" style={{ color: "#22d3ee", textDecoration: "none", fontWeight: 600 }}>← Back to Portfolio</Link>
+        <Link to="/portfolio" style={{ color: "#1C9BEC", textDecoration: "none", fontWeight: 600 }}>← Back to Portfolio</Link>
       </div>
     );
   }
@@ -79,7 +79,7 @@ export const PortfolioDetailPage = () => {
     return (
       <div style={{ minHeight: "100vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", backgroundColor: "#050816", textAlign: "center", padding: "2rem", paddingTop: "8rem" }}>
         <h1 style={{ color: "#ffffff", fontSize: "2rem", fontWeight: 900, marginBottom: "1rem" }}>Project Not Found</h1>
-        <Link to="/portfolio" style={{ color: "#22d3ee", textDecoration: "none", fontWeight: 600 }}>← Back to Portfolio</Link>
+        <Link to="/portfolio" style={{ color: "#1C9BEC", textDecoration: "none", fontWeight: 600 }}>← Back to Portfolio</Link>
       </div>
     );
   }
@@ -95,7 +95,7 @@ export const PortfolioDetailPage = () => {
       {/* Back button */}
       <div style={{ ...inner, paddingTop: "2rem", paddingBottom: "1rem" }}>
         <button onClick={() => navigate(-1)} style={{ display: "flex", alignItems: "center", gap: "8px", background: "none", border: "none", color: "#9ca3af", cursor: "pointer", fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)", transition: "color 0.2s", padding: 0 }}
-          onMouseEnter={e => e.currentTarget.style.color = "#22d3ee"}
+          onMouseEnter={e => e.currentTarget.style.color = "#1C9BEC"}
           onMouseLeave={e => e.currentTarget.style.color = "#9ca3af"}
         >← Back to Portfolio</button>
       </div>
@@ -105,7 +105,7 @@ export const PortfolioDetailPage = () => {
         <div style={inner}>
           {/* Full-width title over both columns */}
           <div style={{ marginBottom: "2.5rem" }}>
-            <span style={{ display: "inline-block", padding: "4px 14px", borderRadius: "9999px", backgroundColor: "rgba(34,211,238,0.1)", color: "#22d3ee", fontSize: "clamp(0.75rem, 0.9vw, 0.9rem)", fontWeight: 700, textTransform: "uppercase", letterSpacing: "2px", marginBottom: "1rem" }}>
+            <span style={{ display: "inline-block", padding: "4px 14px", borderRadius: "9999px", backgroundColor: "rgba(28,155,236,0.1)", color: "#1C9BEC", fontSize: "clamp(0.75rem, 0.9vw, 0.9rem)", fontWeight: 700, textTransform: "uppercase", letterSpacing: "2px", marginBottom: "1rem" }}>
               {item.category}
             </span>
             <h1 style={{ color: "#ffffff", fontSize: "clamp(2rem, 3.5vw, 4.5rem)", fontWeight: 900, lineHeight: 1.15, margin: 0 }}>{item.title}</h1>
@@ -121,9 +121,9 @@ export const PortfolioDetailPage = () => {
                 ))}
               </div>
 
-              <Link to="/contact" style={{ display: "inline-block", padding: "clamp(12px, 1.2vw, 18px) clamp(28px, 3vw, 48px)", backgroundColor: "#06b6d4", color: "#ffffff", borderRadius: "10px", textDecoration: "none", fontWeight: 700, fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)", transition: "background-color 0.2s" }}
-                onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"}
-                onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}
+              <Link to="/contact" style={{ display: "inline-block", padding: "clamp(12px, 1.2vw, 18px) clamp(28px, 3vw, 48px)", backgroundColor: "#0F7BC4", color: "#ffffff", borderRadius: "10px", textDecoration: "none", fontWeight: 700, fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)", transition: "background-color 0.2s" }}
+                onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"}
+                onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}
               >Start Similar Project →</Link>
             </div>
 
@@ -132,7 +132,7 @@ export const PortfolioDetailPage = () => {
               position: "relative",
               minHeight: "clamp(280px, 25vw, 400px)",
               borderRadius: "1.5rem",
-              background: "linear-gradient(135deg, rgba(6,182,212,0.25), rgba(99,102,241,0.2))",
+              background: "linear-gradient(135deg, rgba(15,123,196,0.25), rgba(99,102,241,0.2))",
               border: "1px solid rgba(255,255,255,0.12)",
               overflow: "hidden",
               display: "flex",
@@ -142,11 +142,11 @@ export const PortfolioDetailPage = () => {
               textAlign: "center",
               padding: "2.5rem",
             }}>
-              <div style={{ position: "absolute", top: "-60px", right: "-60px", width: "220px", height: "220px", borderRadius: "50%", background: "rgba(34,211,238,0.25)", filter: "blur(60px)" }} />
+              <div style={{ position: "absolute", top: "-60px", right: "-60px", width: "220px", height: "220px", borderRadius: "50%", background: "rgba(28,155,236,0.25)", filter: "blur(60px)" }} />
               <div style={{ position: "absolute", bottom: "-80px", left: "-40px", width: "240px", height: "240px", borderRadius: "50%", background: "rgba(99,102,241,0.3)", filter: "blur(70px)" }} />
               <div style={{ position: "relative", zIndex: 1, display: "flex", flexDirection: "column", alignItems: "center" }}>
-                <span style={{ width: "84px", height: "84px", borderRadius: "50%", backgroundColor: "#06b6d4", color: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "2.4rem", fontWeight: 700, marginBottom: "1.25rem" }}>✓</span>
-                <p style={{ color: "#22d3ee", fontSize: "0.95rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "3px", marginBottom: "0.75rem" }}>Project Delivered</p>
+                <span style={{ width: "84px", height: "84px", borderRadius: "50%", backgroundColor: "#0F7BC4", color: "#ffffff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "2.4rem", fontWeight: 700, marginBottom: "1.25rem" }}>✓</span>
+                <p style={{ color: "#1C9BEC", fontSize: "0.95rem", fontWeight: 700, textTransform: "uppercase", letterSpacing: "3px", marginBottom: "0.75rem" }}>Project Delivered</p>
                 <p style={{ color: "#ffffff", fontSize: "clamp(1.4rem, 2.2vw, 2rem)", fontWeight: 700, lineHeight: 1.4, maxWidth: "26rem", marginBottom: "1.75rem" }}>{item.result || "Delivered on time"}</p>
                 <div style={{ display: "flex", gap: "2.5rem" }}>
                   <div>
@@ -174,7 +174,7 @@ export const PortfolioDetailPage = () => {
               { num: "03", title: "The Result",     text: item.result ? `${item.result}. The client was extremely satisfied with the quality and turnaround time.` : "Delivered on time, within budget, and to the exact specifications provided by the client." },
             ].map(({ num, title, text }) => (
               <div key={title} style={{ padding: "clamp(1.5rem, 2vw, 2.5rem)", borderRadius: "1.5rem", backgroundColor: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
-                <div style={{ fontSize: "2rem", fontWeight: 900, color: "#22d3ee", marginBottom: "1rem" }}>{num}</div>
+                <div style={{ fontSize: "2rem", fontWeight: 900, color: "#1C9BEC", marginBottom: "1rem" }}>{num}</div>
                 <h3 style={{ color: "#ffffff", fontSize: "clamp(1.1rem, 1.5vw, 1.5rem)", fontWeight: 700, marginBottom: "0.75rem" }}>{title}</h3>
                 <p style={{ color: "#9ca3af", fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)", lineHeight: 1.8 }}>{text}</p>
               </div>
@@ -189,7 +189,7 @@ export const PortfolioDetailPage = () => {
           <div style={{ display: "flex", justifyContent: "space-between", gap: "1rem", flexWrap: "wrap" }}>
             {prev ? (
               <Link to={`/portfolio/${prev._id}`} style={{ padding: "1.25rem 2rem", borderRadius: "1rem", border: "1px solid rgba(255,255,255,0.1)", textDecoration: "none", backgroundColor: "rgba(255,255,255,0.04)", transition: "border-color 0.2s", maxWidth: "45%" }}
-                onMouseEnter={e => e.currentTarget.style.borderColor = "#22d3ee"}
+                onMouseEnter={e => e.currentTarget.style.borderColor = "#1C9BEC"}
                 onMouseLeave={e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"}
               >
                 <p style={{ color: "#9ca3af", fontSize: "0.75rem", marginBottom: "4px" }}>← Previous</p>
@@ -199,7 +199,7 @@ export const PortfolioDetailPage = () => {
 
             {next && (
               <Link to={`/portfolio/${next._id}`} style={{ padding: "1.25rem 2rem", borderRadius: "1rem", border: "1px solid rgba(255,255,255,0.1)", textDecoration: "none", backgroundColor: "rgba(255,255,255,0.04)", transition: "border-color 0.2s", textAlign: "right", maxWidth: "45%" }}
-                onMouseEnter={e => e.currentTarget.style.borderColor = "#22d3ee"}
+                onMouseEnter={e => e.currentTarget.style.borderColor = "#1C9BEC"}
                 onMouseLeave={e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)"}
               >
                 <p style={{ color: "#9ca3af", fontSize: "0.75rem", marginBottom: "4px" }}>Next →</p>

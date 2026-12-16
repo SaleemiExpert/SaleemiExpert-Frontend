@@ -76,7 +76,7 @@ export class ErrorBoundary extends Component {
               onClick={() => this.setState({ hasError: false, error: null })}
               style={{
                 padding: "10px 24px",
-                backgroundColor: "#06b6d4",
+                backgroundColor: "#0F7BC4",
                 color: "#ffffff",
                 border: "none",
                 borderRadius: "10px",

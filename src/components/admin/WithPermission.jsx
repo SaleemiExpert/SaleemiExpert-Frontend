@@ -41,14 +41,14 @@ export const WithPermission = ({ permission, children }) => {
             marginBottom: "2rem",
           }}
         >
-          Contact <span style={{ color: "#22d3ee" }}>Haroon Saleem</span> (Super
+          Contact <span style={{ color: "#1C9BEC" }}>Haroon Saleem</span> (Super
           Admin) to request access.
         </p>
         <Link
           to="/admin"
           style={{
             padding: "10px 24px",
-            backgroundColor: "#06b6d4",
+            backgroundColor: "#0F7BC4",
             color: "#fff",
             borderRadius: "10px",
             textDecoration: "none",

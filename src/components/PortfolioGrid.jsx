@@ -19,13 +19,13 @@ export const PortfolioCard = ({ item }) => (
         borderRadius: "1.5rem",
         border: "1px solid rgba(255,255,255,0.1)",
         background:
-          "linear-gradient(135deg, rgba(6,182,212,0.22), rgba(99,102,241,0.1))",
+          "linear-gradient(135deg, rgba(15,123,196,0.22), rgba(99,102,241,0.1))",
         transition: "transform 0.3s, border-color 0.3s",
         cursor: "pointer",
       }}
       onMouseEnter={(e) => {
         e.currentTarget.style.transform = "scale(1.03)";
-        e.currentTarget.style.borderColor = "rgba(34,211,238,0.5)";
+        e.currentTarget.style.borderColor = "rgba(28,155,236,0.5)";
       }}
       onMouseLeave={(e) => {
         e.currentTarget.style.transform = "scale(1)";
@@ -43,7 +43,7 @@ export const PortfolioCard = ({ item }) => (
       <div style={{ position: "relative", zIndex: 1 }}>
         <span
           style={{
-            color: "#22d3ee",
+            color: "#1C9BEC",
             fontSize: "clamp(0.7rem, 0.9vw, 0.9rem)",
             textTransform: "uppercase",
             letterSpacing: "0.1em",
@@ -66,7 +66,7 @@ export const PortfolioCard = ({ item }) => (
         {item.result && (
           <p
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               fontSize: "clamp(0.75rem, 0.9vw, 0.9rem)",
               marginBottom: "0.75rem",
             }}
@@ -92,7 +92,7 @@ export const PortfolioCard = ({ item }) => (
         </div>
         <p
           style={{
-            color: "#22d3ee",
+            color: "#1C9BEC",
             fontSize: "clamp(0.8rem, 1vw, 0.95rem)",
             marginTop: "0.75rem",
             fontWeight: 600,

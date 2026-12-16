@@ -22,8 +22,8 @@ export const ProtectedRoute = ({ children }) => {
           style={{
             width: "44px",
             height: "44px",
-            border: "3px solid rgba(34,211,238,0.15)",
-            borderTop: "3px solid #22d3ee",
+            border: "3px solid rgba(28,155,236,0.15)",
+            borderTop: "3px solid #1C9BEC",
             borderRadius: "9999px",
             animation: "spin 0.8s linear infinite",
           }}

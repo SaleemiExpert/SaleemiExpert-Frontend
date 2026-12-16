@@ -63,7 +63,7 @@ export const LoginPage = () => {
           transform: "translateX(-50%)",
           width: "500px",
           height: "300px",
-          background: "rgba(6,182,212,0.08)",
+          background: "rgba(15,123,196,0.08)",
           borderRadius: "9999px",
           filter: "blur(100px)",
           pointerEvents: "none",
@@ -88,7 +88,7 @@ export const LoginPage = () => {
               marginBottom: "4px",
             }}
           >
-            Saleemi<span style={{ color: "#22d3ee" }}>Expert</span>
+            Saleemi<span style={{ color: "#1C9BEC" }}>Expert</span>
           </h1>
           <p style={{ color: "#6b7280", fontSize: "0.875rem" }}>Admin Panel</p>
         </div>
@@ -133,7 +133,7 @@ export const LoginPage = () => {
               onKeyDown={(e) => e.key === "Enter" && handleLogin()}
               placeholder="admin@saleemiexpert.com"
               style={inp}
-              onFocus={(e) => (e.target.style.borderColor = "#22d3ee")}
+              onFocus={(e) => (e.target.style.borderColor = "#1C9BEC")}
               onBlur={(e) =>
                 (e.target.style.borderColor = "rgba(255,255,255,0.12)")
               }
@@ -160,7 +160,7 @@ export const LoginPage = () => {
                 onKeyDown={(e) => e.key === "Enter" && handleLogin()}
                 placeholder="••••••••"
                 style={{ ...inp, paddingRight: "48px" }}
-                onFocus={(e) => (e.target.style.borderColor = "#22d3ee")}
+                onFocus={(e) => (e.target.style.borderColor = "#1C9BEC")}
                 onBlur={(e) =>
                   (e.target.style.borderColor = "rgba(255,255,255,0.12)")
                 }
@@ -209,7 +209,7 @@ export const LoginPage = () => {
             style={{
               width: "100%",
               padding: "13px",
-              background: loading ? "#0e7490" : "#06b6d4",
+              background: loading ? "#0B6BAE" : "#0F7BC4",
               color: "#fff",
               border: "none",
               borderRadius: "10px",
@@ -223,10 +223,10 @@ export const LoginPage = () => {
               transition: "background 0.2s",
             }}
             onMouseEnter={(e) => {
-              if (!loading) e.currentTarget.style.background = "#22d3ee";
+              if (!loading) e.currentTarget.style.background = "#1C9BEC";
             }}
             onMouseLeave={(e) => {
-              if (!loading) e.currentTarget.style.background = "#06b6d4";
+              if (!loading) e.currentTarget.style.background = "#0F7BC4";
             }}
           >
             {loading ? (

@@ -13,7 +13,7 @@ const inputStyle = {
   outline: "none",
   transition: "border-color 0.2s",
 };
-const focusOn = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+const focusOn = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 const focusOff = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 const cardStyle = {
@@ -150,8 +150,8 @@ export const SettingsPage = () => {
         style={{
           padding: "1rem 1.5rem",
           borderRadius: "12px",
-          backgroundColor: "rgba(34,211,238,0.05)",
-          border: "1px solid rgba(34,211,238,0.15)",
+          backgroundColor: "rgba(28,155,236,0.05)",
+          border: "1px solid rgba(28,155,236,0.15)",
           marginBottom: "2rem",
           display: "flex",
           alignItems: "center",
@@ -163,7 +163,7 @@ export const SettingsPage = () => {
             width: "44px",
             height: "44px",
             borderRadius: "9999px",
-            backgroundColor: "rgba(34,211,238,0.15)",
+            backgroundColor: "rgba(28,155,236,0.15)",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
@@ -179,7 +179,7 @@ export const SettingsPage = () => {
           </p>
           <p style={{ color: "#9ca3af", fontSize: "0.8rem" }}>
             Logged in as:{" "}
-            <span style={{ color: "#22d3ee" }}>{admin?.email}</span>
+            <span style={{ color: "#1C9BEC" }}>{admin?.email}</span>
           </p>
         </div>
       </div>
@@ -230,7 +230,7 @@ export const SettingsPage = () => {
             disabled={emailSaving}
             style={{
               padding: "12px 28px",
-              backgroundColor: emailSaving ? "#0e7490" : "#06b6d4",
+              backgroundColor: emailSaving ? "#0B6BAE" : "#0F7BC4",
               color: "#fff",
               border: "none",
               borderRadius: "10px",
@@ -242,11 +242,11 @@ export const SettingsPage = () => {
             }}
             onMouseEnter={(e) => {
               if (!emailSaving)
-                e.currentTarget.style.backgroundColor = "#22d3ee";
+                e.currentTarget.style.backgroundColor = "#1C9BEC";
             }}
             onMouseLeave={(e) => {
               if (!emailSaving)
-                e.currentTarget.style.backgroundColor = "#06b6d4";
+                e.currentTarget.style.backgroundColor = "#0F7BC4";
             }}
           >
             {emailSaving ? "Saving..." : "Update Email"}
@@ -369,7 +369,7 @@ export const SettingsPage = () => {
           style={{
             marginTop: "1.25rem",
             padding: "12px 28px",
-            backgroundColor: pwSaving ? "#0e7490" : "#06b6d4",
+            backgroundColor: pwSaving ? "#0B6BAE" : "#0F7BC4",
             color: "#fff",
             border: "none",
             borderRadius: "10px",
@@ -379,10 +379,10 @@ export const SettingsPage = () => {
             transition: "background-color 0.2s",
           }}
           onMouseEnter={(e) => {
-            if (!pwSaving) e.currentTarget.style.backgroundColor = "#22d3ee";
+            if (!pwSaving) e.currentTarget.style.backgroundColor = "#1C9BEC";
           }}
           onMouseLeave={(e) => {
-            if (!pwSaving) e.currentTarget.style.backgroundColor = "#06b6d4";
+            if (!pwSaving) e.currentTarget.style.backgroundColor = "#0F7BC4";
           }}
         >
           {pwSaving ? "Changing..." : "Change Password"}
@@ -436,7 +436,7 @@ export const SettingsPage = () => {
             borderRadius: "8px",
             fontFamily: "monospace",
             fontSize: "0.8rem",
-            color: "#22d3ee",
+            color: "#1C9BEC",
             lineHeight: 1.8,
           }}
         >

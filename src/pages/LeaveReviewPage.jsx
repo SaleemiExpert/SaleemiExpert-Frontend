@@ -13,7 +13,7 @@ const inputStyle = {
   outline: "none",
   transition: "border-color 0.2s",
 };
-const focus = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+const focus = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.12)");
 const label = {
@@ -162,7 +162,7 @@ export const LeaveReviewPage = () => {
             }}
           >
             Your review has been submitted successfully and is{" "}
-            <strong style={{ color: "#22d3ee" }}>pending approval</strong>.
+            <strong style={{ color: "#1C9BEC" }}>pending approval</strong>.
           </p>
           <p
             style={{
@@ -186,7 +186,7 @@ export const LeaveReviewPage = () => {
               to="/"
               style={{
                 padding: "12px 28px",
-                backgroundColor: "#06b6d4",
+                backgroundColor: "#0F7BC4",
                 color: "#ffffff",
                 borderRadius: "10px",
                 textDecoration: "none",
@@ -195,10 +195,10 @@ export const LeaveReviewPage = () => {
                 transition: "background-color 0.2s",
               }}
               onMouseEnter={(e) =>
-                (e.currentTarget.style.backgroundColor = "#22d3ee")
+                (e.currentTarget.style.backgroundColor = "#1C9BEC")
               }
               onMouseLeave={(e) =>
-                (e.currentTarget.style.backgroundColor = "#06b6d4")
+                (e.currentTarget.style.backgroundColor = "#0F7BC4")
               }
             >
               Back to Home
@@ -251,7 +251,7 @@ export const LeaveReviewPage = () => {
           transform: "translateX(-50%)",
           width: "700px",
           height: "400px",
-          backgroundColor: "rgba(6,182,212,0.06)",
+          backgroundColor: "rgba(15,123,196,0.06)",
           borderRadius: "9999px",
           filter: "blur(120px)",
           pointerEvents: "none",
@@ -272,7 +272,7 @@ export const LeaveReviewPage = () => {
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
             <p
               style={{
-                color: "#22d3ee",
+                color: "#1C9BEC",
                 textTransform: "uppercase",
                 letterSpacing: "4px",
                 fontSize: "clamp(0.75rem, 1vw, 0.9rem)",
@@ -290,7 +290,7 @@ export const LeaveReviewPage = () => {
                 marginBottom: "1rem",
               }}
             >
-              Leave a <span style={{ color: "#22d3ee" }}>Review</span>
+              Leave a <span style={{ color: "#1C9BEC" }}>Review</span>
             </h1>
             <p
               style={{
@@ -479,7 +479,7 @@ export const LeaveReviewPage = () => {
                 style={{
                   width: "100%",
                   padding: "14px",
-                  backgroundColor: submitting ? "#0e7490" : "#06b6d4",
+                  backgroundColor: submitting ? "#0B6BAE" : "#0F7BC4",
                   color: "#ffffff",
                   border: "none",
                   borderRadius: "12px",
@@ -494,11 +494,11 @@ export const LeaveReviewPage = () => {
                 }}
                 onMouseEnter={(e) => {
                   if (!submitting)
-                    e.currentTarget.style.backgroundColor = "#22d3ee";
+                    e.currentTarget.style.backgroundColor = "#1C9BEC";
                 }}
                 onMouseLeave={(e) => {
                   if (!submitting)
-                    e.currentTarget.style.backgroundColor = "#06b6d4";
+                    e.currentTarget.style.backgroundColor = "#0F7BC4";
                 }}
               >
                 {submitting ? (
@@ -544,7 +544,7 @@ export const LeaveReviewPage = () => {
                 fontSize: "0.875rem",
                 transition: "color 0.2s",
               }}
-              onMouseEnter={(e) => (e.currentTarget.style.color = "#22d3ee")}
+              onMouseEnter={(e) => (e.currentTarget.style.color = "#1C9BEC")}
               onMouseLeave={(e) => (e.currentTarget.style.color = "#6b7280")}
             >
               ← Back to Website

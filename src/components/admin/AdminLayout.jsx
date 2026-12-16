@@ -125,9 +125,9 @@ export const AdminLayout = ({ children }) => {
     fontWeight: 500,
     fontSize: "0.9rem",
     transition: "all 0.2s",
-    backgroundColor: isActive ? "rgba(34,211,238,0.12)" : "transparent",
-    color: isActive ? "#22d3ee" : "#9ca3af",
-    borderLeft: isActive ? "3px solid #22d3ee" : "3px solid transparent",
+    backgroundColor: isActive ? "rgba(28,155,236,0.12)" : "transparent",
+    color: isActive ? "#1C9BEC" : "#9ca3af",
+    borderLeft: isActive ? "3px solid #1C9BEC" : "3px solid transparent",
   });
 
   // ── Sidebar content ──────────────────────────────────────
@@ -145,7 +145,7 @@ export const AdminLayout = ({ children }) => {
           <span
             style={{ fontSize: "1.25rem", fontWeight: 700, color: "#ffffff" }}
           >
-            Saleemi<span style={{ color: "#22d3ee" }}>Admin</span>
+            Saleemi<span style={{ color: "#1C9BEC" }}>Admin</span>
           </span>
         </Link>
         <p style={{ color: "#6b7280", fontSize: "0.7rem", marginTop: "3px" }}>
@@ -405,7 +405,7 @@ export const AdminLayout = ({ children }) => {
                 }}
               >
                 Welcome,{" "}
-                <span style={{ color: "#22d3ee" }}>
+                <span style={{ color: "#1C9BEC" }}>
                   {admin?.name?.split(" ")[0] || "Admin"}
                 </span>
               </h1>
@@ -435,8 +435,8 @@ export const AdminLayout = ({ children }) => {
                 whiteSpace: "nowrap",
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = "#22d3ee";
-                e.currentTarget.style.borderColor = "#22d3ee";
+                e.currentTarget.style.color = "#1C9BEC";
+                e.currentTarget.style.borderColor = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.color = "#9ca3af";

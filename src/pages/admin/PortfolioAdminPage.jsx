@@ -2,7 +2,7 @@
 // // import { useSiteData } from "../../context/SiteDataContext";
 
 // // const inputStyle = { width: "100%", padding: "11px 16px", backgroundColor: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", color: "#ffffff", fontSize: "0.9rem", outline: "none", transition: "border-color 0.2s" };
-// // const focus = e => e.currentTarget.style.borderColor = "#22d3ee";
+// // const focus = e => e.currentTarget.style.borderColor = "#1C9BEC";
 // // const blur  = e => e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
 // // const empty = { title: "", category: "E-commerce", description: "", tags: "", result: "", duration: "" };
 // // const CATS  = ["E-commerce", "Automation", "Web Development"];
@@ -45,16 +45,16 @@
 // //           <h2 style={{ color: "#ffffff", fontSize: "clamp(1.5rem, 2.5vw, 2rem)", fontWeight: 900, marginBottom: "4px" }}>Portfolio</h2>
 // //           <p style={{ color: "#6b7280", fontSize: "0.875rem" }}>{portfolio.length} projects — changes reflect on site instantly.</p>
 // //         </div>
-// //         <button onClick={() => { setShowForm(true); setEditing(null); setForm(empty); }} style={{ padding: "10px 24px", backgroundColor: "#06b6d4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: "pointer", fontSize: "0.875rem" }}
-// //           onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"}
-// //           onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}
+// //         <button onClick={() => { setShowForm(true); setEditing(null); setForm(empty); }} style={{ padding: "10px 24px", backgroundColor: "#0F7BC4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: "pointer", fontSize: "0.875rem" }}
+// //           onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"}
+// //           onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}
 // //         >+ Add Project</button>
 // //       </div>
 
 // //       {saved && <div style={{ padding: "12px 16px", backgroundColor: "rgba(16,185,129,0.1)", border: "1px solid rgba(16,185,129,0.25)", borderRadius: "10px", color: "#10b981", marginBottom: "1.5rem", fontSize: "0.875rem" }}>✓ Portfolio updated successfully!</div>}
 
 // //       {showForm && (
-// //         <div style={{ padding: "1.75rem", borderRadius: "16px", backgroundColor: "rgba(255,255,255,0.04)", border: "1px solid rgba(34,211,238,0.25)", marginBottom: "2rem" }}>
+// //         <div style={{ padding: "1.75rem", borderRadius: "16px", backgroundColor: "rgba(255,255,255,0.04)", border: "1px solid rgba(28,155,236,0.25)", marginBottom: "2rem" }}>
 // //           <h3 style={{ color: "#ffffff", fontWeight: 700, marginBottom: "1.25rem" }}>{editing ? "Edit" : "Add"} Project</h3>
 // //           <div style={{ display: "grid", gap: "1rem", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", marginBottom: "1rem" }}>
 // //             <div><label style={{ color: "#9ca3af", fontSize: "0.8rem", display: "block", marginBottom: "6px" }}>Project Title *</label><input name="title" value={form.title} onChange={handleChange} style={inputStyle} onFocus={focus} onBlur={blur} /></div>
@@ -66,7 +66,7 @@
 // //           <div style={{ marginBottom: "1rem" }}><label style={{ color: "#9ca3af", fontSize: "0.8rem", display: "block", marginBottom: "6px" }}>Description *</label><textarea name="description" rows="4" value={form.description} onChange={handleChange} style={{ ...inputStyle, resize: "none" }} onFocus={focus} onBlur={blur} /></div>
 // //           {error && <p style={{ color: "#f87171", fontSize: "0.8rem", marginBottom: "1rem" }}>⚠️ {error}</p>}
 // //           <div style={{ display: "flex", gap: "10px" }}>
-// //             <button onClick={handleSave} style={{ padding: "10px 28px", backgroundColor: "#06b6d4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: "pointer" }} onMouseEnter={e => e.currentTarget.style.backgroundColor = "#22d3ee"} onMouseLeave={e => e.currentTarget.style.backgroundColor = "#06b6d4"}>{editing ? "Update" : "Save"}</button>
+// //             <button onClick={handleSave} style={{ padding: "10px 28px", backgroundColor: "#0F7BC4", color: "#ffffff", border: "none", borderRadius: "10px", fontWeight: 700, cursor: "pointer" }} onMouseEnter={e => e.currentTarget.style.backgroundColor = "#1C9BEC"} onMouseLeave={e => e.currentTarget.style.backgroundColor = "#0F7BC4"}>{editing ? "Update" : "Save"}</button>
 // //             <button onClick={() => { setShowForm(false); setForm(empty); setEditing(null); setError(""); }} style={{ padding: "10px 20px", backgroundColor: "transparent", color: "#9ca3af", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "10px", fontWeight: 600, cursor: "pointer" }}>Cancel</button>
 // //           </div>
 // //         </div>
@@ -74,21 +74,21 @@
 
 // //       {/* Filter */}
 // //       <div style={{ display: "flex", gap: "8px", marginBottom: "1.5rem", flexWrap: "wrap" }}>
-// //         {["All", ...CATS].map(f => <button key={f} onClick={() => setFilter(f)} style={{ padding: "7px 16px", borderRadius: "8px", fontSize: "0.8rem", fontWeight: 600, cursor: "pointer", backgroundColor: filter === f ? "#06b6d4" : "transparent", color: filter === f ? "#ffffff" : "#9ca3af", border: filter === f ? "1px solid #06b6d4" : "1px solid rgba(255,255,255,0.1)", transition: "all 0.2s" }}>{f}</button>)}
+// //         {["All", ...CATS].map(f => <button key={f} onClick={() => setFilter(f)} style={{ padding: "7px 16px", borderRadius: "8px", fontSize: "0.8rem", fontWeight: 600, cursor: "pointer", backgroundColor: filter === f ? "#0F7BC4" : "transparent", color: filter === f ? "#ffffff" : "#9ca3af", border: filter === f ? "1px solid #0F7BC4" : "1px solid rgba(255,255,255,0.1)", transition: "all 0.2s" }}>{f}</button>)}
 // //       </div>
 
 // //       <div style={{ display: "grid", gap: "1rem", gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))" }}>
 // //         {filtered.map(item => (
 // //           <div key={item.id} style={{ padding: "1.5rem", borderRadius: "14px", backgroundColor: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.08)" }}>
 // //             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: "0.75rem" }}>
-// //               <span style={{ padding: "3px 12px", borderRadius: "9999px", fontSize: "0.7rem", fontWeight: 600, color: "#22d3ee", backgroundColor: "rgba(34,211,238,0.1)" }}>{item.category}</span>
+// //               <span style={{ padding: "3px 12px", borderRadius: "9999px", fontSize: "0.7rem", fontWeight: 600, color: "#1C9BEC", backgroundColor: "rgba(28,155,236,0.1)" }}>{item.category}</span>
 // //             </div>
 // //             <h4 style={{ color: "#ffffff", fontWeight: 700, marginBottom: "0.4rem" }}>{item.title}</h4>
-// //             {item.result && <p style={{ color: "#22d3ee", fontSize: "0.78rem", marginBottom: "0.5rem" }}>✓ {item.result}</p>}
+// //             {item.result && <p style={{ color: "#1C9BEC", fontSize: "0.78rem", marginBottom: "0.5rem" }}>✓ {item.result}</p>}
 // //             <p style={{ color: "#9ca3af", fontSize: "0.8rem", lineHeight: 1.6, marginBottom: "0.75rem" }}>{item.description?.slice(0, 100)}...</p>
 // //             <div style={{ display: "flex", flexWrap: "wrap", gap: "6px", marginBottom: "1rem" }}>{item.tags.map(tag => <span key={tag} style={{ padding: "2px 10px", borderRadius: "9999px", fontSize: "0.7rem", backgroundColor: "rgba(255,255,255,0.08)", color: "#9ca3af" }}>{tag}</span>)}</div>
 // //             <div style={{ display: "flex", gap: "8px" }}>
-// //               <button onClick={() => handleEdit(item)} style={{ padding: "7px 18px", borderRadius: "8px", fontSize: "0.8rem", fontWeight: 600, cursor: "pointer", backgroundColor: "rgba(34,211,238,0.1)", color: "#22d3ee", border: "1px solid rgba(34,211,238,0.2)" }}>Edit</button>
+// //               <button onClick={() => handleEdit(item)} style={{ padding: "7px 18px", borderRadius: "8px", fontSize: "0.8rem", fontWeight: 600, cursor: "pointer", backgroundColor: "rgba(28,155,236,0.1)", color: "#1C9BEC", border: "1px solid rgba(28,155,236,0.2)" }}>Edit</button>
 // //               <button onClick={() => portfolioOps.remove(item.id)} style={{ padding: "7px 18px", borderRadius: "8px", fontSize: "0.8rem", fontWeight: 600, cursor: "pointer", backgroundColor: "rgba(239,68,68,0.1)", color: "#f87171", border: "1px solid rgba(239,68,68,0.2)" }}>Delete</button>
 // //             </div>
 // //           </div>
@@ -119,7 +119,7 @@
 //   display: "block",
 //   marginBottom: "6px",
 // };
-// const focus = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+// const focus = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 // const blur = (e) =>
 //   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 // const empty = {
@@ -128,7 +128,7 @@
 //   duration: "",
 //   desc: "",
 //   popular: false,
-//   color: "#06b6d4",
+//   color: "#0F7BC4",
 //   features: "",
 //   notIncluded: "",
 // };
@@ -157,7 +157,7 @@
 //       duration: pkg.duration || "",
 //       desc: pkg.desc || "",
 //       popular: pkg.popular || false,
-//       color: pkg.color || "#06b6d4",
+//       color: pkg.color || "#0F7BC4",
 //       features: (pkg.features || []).join("\n"),
 //       notIncluded: (pkg.notIncluded || []).join("\n"),
 //     });
@@ -274,7 +274,7 @@
 //           }}
 //           style={{
 //             padding: "10px 24px",
-//             backgroundColor: "#06b6d4",
+//             backgroundColor: "#0F7BC4",
 //             color: "#ffffff",
 //             border: "none",
 //             borderRadius: "10px",
@@ -284,10 +284,10 @@
 //             transition: "background-color 0.2s",
 //           }}
 //           onMouseEnter={(e) =>
-//             (e.currentTarget.style.backgroundColor = "#22d3ee")
+//             (e.currentTarget.style.backgroundColor = "#1C9BEC")
 //           }
 //           onMouseLeave={(e) =>
-//             (e.currentTarget.style.backgroundColor = "#06b6d4")
+//             (e.currentTarget.style.backgroundColor = "#0F7BC4")
 //           }
 //         >
 //           + Add Package
@@ -318,7 +318,7 @@
 //             padding: "1.75rem",
 //             borderRadius: "16px",
 //             backgroundColor: "rgba(255,255,255,0.04)",
-//             border: "1px solid rgba(34,211,238,0.25)",
+//             border: "1px solid rgba(28,155,236,0.25)",
 //             marginBottom: "2rem",
 //           }}
 //         >
@@ -407,7 +407,7 @@
 //                   height: "24px",
 //                   borderRadius: "9999px",
 //                   backgroundColor: form.popular
-//                     ? "#06b6d4"
+//                     ? "#0F7BC4"
 //                     : "rgba(255,255,255,0.1)",
 //                   position: "relative",
 //                   cursor: "pointer",
@@ -430,7 +430,7 @@
 //               </div>
 //               <span
 //                 style={{
-//                   color: form.popular ? "#22d3ee" : "#9ca3af",
+//                   color: form.popular ? "#1C9BEC" : "#9ca3af",
 //                   fontSize: "0.875rem",
 //                   fontWeight: 600,
 //                 }}
@@ -497,7 +497,7 @@
 //               disabled={saving}
 //               style={{
 //                 padding: "10px 28px",
-//                 backgroundColor: saving ? "#0e7490" : "#06b6d4",
+//                 backgroundColor: saving ? "#0B6BAE" : "#0F7BC4",
 //                 color: "#ffffff",
 //                 border: "none",
 //                 borderRadius: "10px",
@@ -506,13 +506,13 @@
 //                 transition: "background-color 0.2s",
 //               }}
 //               onMouseEnter={(e) => {
-//                 if (!saving) e.currentTarget.style.backgroundColor = "#22d3ee";
+//                 if (!saving) e.currentTarget.style.backgroundColor = "#1C9BEC";
 //               }}
 //               onMouseLeave={(e) => {
 //                 if (!saving)
 //                   e.currentTarget.style.backgroundColor = saving
-//                     ? "#0e7490"
-//                     : "#06b6d4";
+//                     ? "#0B6BAE"
+//                     : "#0F7BC4";
 //               }}
 //             >
 //               {saving
@@ -627,9 +627,9 @@
 //                     fontSize: "0.75rem",
 //                     fontWeight: 600,
 //                     cursor: "pointer",
-//                     backgroundColor: "rgba(34,211,238,0.1)",
-//                     color: "#22d3ee",
-//                     border: "1px solid rgba(34,211,238,0.2)",
+//                     backgroundColor: "rgba(28,155,236,0.1)",
+//                     color: "#1C9BEC",
+//                     border: "1px solid rgba(28,155,236,0.2)",
 //                   }}
 //                 >
 //                   Edit
@@ -688,7 +688,7 @@
 //                     gap: "6px",
 //                   }}
 //                 >
-//                   <span style={{ color: "#22d3ee" }}>✓</span>
+//                   <span style={{ color: "#1C9BEC" }}>✓</span>
 //                   {f}
 //                 </li>
 //               ))}
@@ -720,7 +720,7 @@ const inputStyle = {
   outline: "none",
   transition: "border-color 0.2s",
 };
-const focus = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+const focus = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 const empty = {
@@ -842,7 +842,7 @@ export const PortfolioAdminPage = () => {
           }}
           style={{
             padding: "10px 24px",
-            backgroundColor: "#06b6d4",
+            backgroundColor: "#0F7BC4",
             color: "#ffffff",
             border: "none",
             borderRadius: "10px",
@@ -851,10 +851,10 @@ export const PortfolioAdminPage = () => {
             fontSize: "0.875rem",
           }}
           onMouseEnter={(e) =>
-            (e.currentTarget.style.backgroundColor = "#22d3ee")
+            (e.currentTarget.style.backgroundColor = "#1C9BEC")
           }
           onMouseLeave={(e) =>
-            (e.currentTarget.style.backgroundColor = "#06b6d4")
+            (e.currentTarget.style.backgroundColor = "#0F7BC4")
           }
         >
           + Add Project
@@ -883,7 +883,7 @@ export const PortfolioAdminPage = () => {
             padding: "1.75rem",
             borderRadius: "16px",
             backgroundColor: "rgba(255,255,255,0.04)",
-            border: "1px solid rgba(34,211,238,0.25)",
+            border: "1px solid rgba(28,155,236,0.25)",
             marginBottom: "2rem",
           }}
         >
@@ -1054,7 +1054,7 @@ export const PortfolioAdminPage = () => {
               disabled={saving}
               style={{
                 padding: "10px 28px",
-                backgroundColor: saving ? "#0e7490" : "#06b6d4",
+                backgroundColor: saving ? "#0B6BAE" : "#0F7BC4",
                 color: "#ffffff",
                 border: "none",
                 borderRadius: "10px",
@@ -1062,10 +1062,10 @@ export const PortfolioAdminPage = () => {
                 cursor: saving ? "not-allowed" : "pointer",
               }}
               onMouseEnter={(e) => {
-                if (!saving) e.currentTarget.style.backgroundColor = "#22d3ee";
+                if (!saving) e.currentTarget.style.backgroundColor = "#1C9BEC";
               }}
               onMouseLeave={(e) => {
-                if (!saving) e.currentTarget.style.backgroundColor = "#06b6d4";
+                if (!saving) e.currentTarget.style.backgroundColor = "#0F7BC4";
               }}
             >
               {saving ? "Saving..." : editing ? "Update" : "Save"}
@@ -1112,11 +1112,11 @@ export const PortfolioAdminPage = () => {
               fontSize: "0.8rem",
               fontWeight: 600,
               cursor: "pointer",
-              backgroundColor: filter === f ? "#06b6d4" : "transparent",
+              backgroundColor: filter === f ? "#0F7BC4" : "transparent",
               color: filter === f ? "#ffffff" : "#9ca3af",
               border:
                 filter === f
-                  ? "1px solid #06b6d4"
+                  ? "1px solid #0F7BC4"
                   : "1px solid rgba(255,255,255,0.1)",
               transition: "all 0.2s",
             }}
@@ -1157,8 +1157,8 @@ export const PortfolioAdminPage = () => {
                   borderRadius: "9999px",
                   fontSize: "0.7rem",
                   fontWeight: 600,
-                  color: "#22d3ee",
-                  backgroundColor: "rgba(34,211,238,0.1)",
+                  color: "#1C9BEC",
+                  backgroundColor: "rgba(28,155,236,0.1)",
                 }}
               >
                 {item.category}
@@ -1176,7 +1176,7 @@ export const PortfolioAdminPage = () => {
             {item.result && (
               <p
                 style={{
-                  color: "#22d3ee",
+                  color: "#1C9BEC",
                   fontSize: "0.78rem",
                   marginBottom: "0.5rem",
                 }}
@@ -1226,9 +1226,9 @@ export const PortfolioAdminPage = () => {
                   fontSize: "0.8rem",
                   fontWeight: 600,
                   cursor: "pointer",
-                  backgroundColor: "rgba(34,211,238,0.1)",
-                  color: "#22d3ee",
-                  border: "1px solid rgba(34,211,238,0.2)",
+                  backgroundColor: "rgba(28,155,236,0.1)",
+                  color: "#1C9BEC",
+                  border: "1px solid rgba(28,155,236,0.2)",
                 }}
               >
                 Edit

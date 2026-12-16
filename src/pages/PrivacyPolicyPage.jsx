@@ -110,7 +110,7 @@ export const PrivacyPolicyPage = () => {
             marginBottom: "0.75rem",
           }}
         >
-          Privacy <span style={{ color: "#22d3ee" }}>Policy</span>
+          Privacy <span style={{ color: "#1C9BEC" }}>Policy</span>
         </h1>
         <p
           style={{

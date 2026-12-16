@@ -46,7 +46,7 @@ const apiCall = async (path, options = {}) => {
 
 const ROLE_COLORS = {
   superadmin: "#f59e0b",
-  admin: "#22d3ee",
+  admin: "#1C9BEC",
   member: "#a78bfa",
 };
 const ROLE_LABELS = {
@@ -210,9 +210,9 @@ export const TeamPage = () => {
               padding: "8px 12px",
               borderRadius: "8px",
               cursor: "pointer",
-              border: `1px solid ${active ? "rgba(34,211,238,0.4)" : "rgba(255,255,255,0.08)"}`,
+              border: `1px solid ${active ? "rgba(28,155,236,0.4)" : "rgba(255,255,255,0.08)"}`,
               backgroundColor: active
-                ? "rgba(34,211,238,0.08)"
+                ? "rgba(28,155,236,0.08)"
                 : "rgba(255,255,255,0.03)",
               display: "flex",
               alignItems: "center",
@@ -224,8 +224,8 @@ export const TeamPage = () => {
                 width: "16px",
                 height: "16px",
                 borderRadius: "4px",
-                border: `2px solid ${active ? "#22d3ee" : "rgba(255,255,255,0.2)"}`,
-                backgroundColor: active ? "#22d3ee" : "transparent",
+                border: `2px solid ${active ? "#1C9BEC" : "rgba(255,255,255,0.2)"}`,
+                backgroundColor: active ? "#1C9BEC" : "transparent",
                 display: "flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -242,7 +242,7 @@ export const TeamPage = () => {
             </span>
             <span
               style={{
-                color: active ? "#22d3ee" : "#9ca3af",
+                color: active ? "#1C9BEC" : "#9ca3af",
                 fontSize: "0.8rem",
                 fontWeight: active ? 600 : 400,
               }}
@@ -304,7 +304,7 @@ export const TeamPage = () => {
           }}
           style={{
             padding: "10px 22px",
-            backgroundColor: "#06b6d4",
+            backgroundColor: "#0F7BC4",
             color: "#fff",
             border: "none",
             borderRadius: "10px",
@@ -401,14 +401,14 @@ export const TeamPage = () => {
           style={{
             padding: "1.5rem",
             borderRadius: "16px",
-            backgroundColor: "rgba(34,211,238,0.04)",
-            border: "1px solid rgba(34,211,238,0.2)",
+            backgroundColor: "rgba(28,155,236,0.04)",
+            border: "1px solid rgba(28,155,236,0.2)",
             marginBottom: "1.5rem",
           }}
         >
           <h3
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               fontWeight: 700,
               fontSize: "1rem",
               marginBottom: "1.25rem",
@@ -602,7 +602,7 @@ export const TeamPage = () => {
               disabled={saving}
               style={{
                 padding: "10px 24px",
-                backgroundColor: saving ? "#0e7490" : "#06b6d4",
+                backgroundColor: saving ? "#0B6BAE" : "#0F7BC4",
                 color: "#fff",
                 border: "none",
                 borderRadius: "10px",
@@ -754,11 +754,11 @@ export const TeamPage = () => {
                       cursor: "pointer",
                       backgroundColor:
                         editing?._id === member._id
-                          ? "rgba(34,211,238,0.15)"
+                          ? "rgba(28,155,236,0.15)"
                           : "transparent",
                       color:
-                        editing?._id === member._id ? "#22d3ee" : "#9ca3af",
-                      border: `1px solid ${editing?._id === member._id ? "rgba(34,211,238,0.3)" : "rgba(255,255,255,0.1)"}`,
+                        editing?._id === member._id ? "#1C9BEC" : "#9ca3af",
+                      border: `1px solid ${editing?._id === member._id ? "rgba(28,155,236,0.3)" : "rgba(255,255,255,0.1)"}`,
                     }}
                   >
                     {editing?._id === member._id ? "✕ Close" : "✏️ Edit"}
@@ -873,7 +873,7 @@ export const TeamPage = () => {
                             height: "24px",
                             borderRadius: "9999px",
                             backgroundColor: editing.isActive
-                              ? "#06b6d4"
+                              ? "#0F7BC4"
                               : "rgba(255,255,255,0.1)",
                             position: "relative",
                             transition: "background-color 0.3s",
@@ -894,7 +894,7 @@ export const TeamPage = () => {
                         </div>
                         <span
                           style={{
-                            color: editing.isActive ? "#22d3ee" : "#6b7280",
+                            color: editing.isActive ? "#1C9BEC" : "#6b7280",
                             fontSize: "0.85rem",
                           }}
                         >
@@ -1008,7 +1008,7 @@ export const TeamPage = () => {
                         }}
                       >
                         Add{" "}
-                        <code style={{ color: "#22d3ee" }}>
+                        <code style={{ color: "#1C9BEC" }}>
                           {editing.smtpPassEnvKey || "EMAIL_PASS_ASIF"}
                         </code>{" "}
                         to Vercel env vars with this member's Zoho app password.
@@ -1050,7 +1050,7 @@ export const TeamPage = () => {
                       disabled={saving}
                       style={{
                         padding: "10px 24px",
-                        backgroundColor: saving ? "#0e7490" : "#06b6d4",
+                        backgroundColor: saving ? "#0B6BAE" : "#0F7BC4",
                         color: "#fff",
                         border: "none",
                         borderRadius: "10px",

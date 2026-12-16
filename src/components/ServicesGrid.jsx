@@ -14,8 +14,8 @@ export const ServiceCard = ({ service, showLink = false }) => (
     }}
     onMouseEnter={(e) => {
       e.currentTarget.style.transform = "translateY(-8px) scale(1.03)";
-      e.currentTarget.style.boxShadow = "0 20px 60px rgba(34,211,238,0.19)";
-      e.currentTarget.style.borderColor = "#22d3ee";
+      e.currentTarget.style.boxShadow = "0 20px 60px rgba(28,155,236,0.19)";
+      e.currentTarget.style.borderColor = "#1C9BEC";
     }}
     onMouseLeave={(e) => {
       e.currentTarget.style.transform = "translateY(0) scale(1)";
@@ -36,7 +36,7 @@ export const ServiceCard = ({ service, showLink = false }) => (
           width: "clamp(48px, 4vw, 72px)",
           height: "clamp(48px, 4vw, 72px)",
           borderRadius: "1rem",
-          backgroundColor: "rgba(6,182,212,0.2)",
+          backgroundColor: "rgba(15,123,196,0.2)",
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
@@ -71,7 +71,7 @@ export const ServiceCard = ({ service, showLink = false }) => (
         to="/services"
         style={{
           marginTop: "1.5rem",
-          color: "#22d3ee",
+          color: "#1C9BEC",
           fontWeight: 600,
           textDecoration: "none",
           display: "inline-block",

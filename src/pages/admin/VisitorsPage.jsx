@@ -119,7 +119,7 @@ const BarList = ({ title, items, total, iconFor }) => (
                     height: "100%",
                     width: `${Math.max(pct, 2)}%`,
                     borderRadius: "9999px",
-                    backgroundColor: "#06b6d4",
+                    backgroundColor: "#0F7BC4",
                   }}
                 />
               </div>
@@ -198,7 +198,7 @@ export const VisitorsPage = () => {
           onClick={load}
           style={{
             padding: "9px 20px",
-            backgroundColor: "#06b6d4",
+            backgroundColor: "#0F7BC4",
             color: "#ffffff",
             border: "none",
             borderRadius: "10px",
@@ -207,10 +207,10 @@ export const VisitorsPage = () => {
             fontSize: "0.85rem",
           }}
           onMouseEnter={(e) =>
-            (e.currentTarget.style.backgroundColor = "#22d3ee")
+            (e.currentTarget.style.backgroundColor = "#1C9BEC")
           }
           onMouseLeave={(e) =>
-            (e.currentTarget.style.backgroundColor = "#06b6d4")
+            (e.currentTarget.style.backgroundColor = "#0F7BC4")
           }
         >
           ↻ Refresh
@@ -358,7 +358,7 @@ export const VisitorsPage = () => {
                           </td>
                           <td
                             style={{
-                              color: "#22d3ee",
+                              color: "#1C9BEC",
                               fontWeight: 600,
                               padding: "9px 12px",
                               borderBottom: "1px solid rgba(255,255,255,0.05)",

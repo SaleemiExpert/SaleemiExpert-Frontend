@@ -45,9 +45,9 @@ const PricingCard = ({ pkg }) => (
       padding: "clamp(1.75rem, 2.5vw, 3rem)",
       borderRadius: "1.5rem",
       backgroundColor: pkg.popular
-        ? "rgba(6,182,212,0.06)"
+        ? "rgba(15,123,196,0.06)"
         : "rgba(255,255,255,0.04)",
-      border: `2px solid ${pkg.popular ? "#06b6d4" : "rgba(255,255,255,0.08)"}`,
+      border: `2px solid ${pkg.popular ? "#0F7BC4" : "rgba(255,255,255,0.08)"}`,
       display: "flex",
       flexDirection: "column",
       transition: "transform 0.3s, box-shadow 0.3s",
@@ -71,7 +71,7 @@ const PricingCard = ({ pkg }) => (
           transform: "translateX(-50%)",
           padding: "4px 20px",
           borderRadius: "9999px",
-          backgroundColor: "#06b6d4",
+          backgroundColor: "#0F7BC4",
           color: "#ffffff",
           fontSize: "0.75rem",
           fontWeight: 700,
@@ -122,7 +122,7 @@ const PricingCard = ({ pkg }) => (
       >
         <span
           style={{
-            color: pkg.popular ? "#22d3ee" : "#ffffff",
+            color: pkg.popular ? "#1C9BEC" : "#ffffff",
             fontSize: "clamp(2.5rem, 4vw, 4rem)",
             fontWeight: 900,
             lineHeight: 1,
@@ -139,7 +139,7 @@ const PricingCard = ({ pkg }) => (
           marginTop: "8px",
         }}
       >
-        <span style={{ color: "#22d3ee", fontSize: "1rem" }}>⏱</span>
+        <span style={{ color: "#1C9BEC", fontSize: "1rem" }}>⏱</span>
         <span
           style={{ color: "#9ca3af", fontSize: "clamp(0.8rem, 1vw, 0.95rem)" }}
         >
@@ -183,7 +183,7 @@ const PricingCard = ({ pkg }) => (
           >
             <span
               style={{
-                color: "#22d3ee",
+                color: "#1C9BEC",
                 fontWeight: 700,
                 flexShrink: 0,
                 marginTop: "2px",
@@ -251,26 +251,26 @@ const PricingCard = ({ pkg }) => (
         fontWeight: 700,
         fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)",
         transition: "all 0.2s",
-        backgroundColor: pkg.popular ? "#06b6d4" : "transparent",
-        color: pkg.popular ? "#ffffff" : "#22d3ee",
+        backgroundColor: pkg.popular ? "#0F7BC4" : "transparent",
+        color: pkg.popular ? "#ffffff" : "#1C9BEC",
         border: pkg.popular
-          ? "2px solid #06b6d4"
-          : "2px solid rgba(34,211,238,0.3)",
+          ? "2px solid #0F7BC4"
+          : "2px solid rgba(28,155,236,0.3)",
       }}
       onMouseEnter={(e) => {
-        e.currentTarget.style.backgroundColor = "#22d3ee";
-        e.currentTarget.style.borderColor = "#22d3ee";
+        e.currentTarget.style.backgroundColor = "#1C9BEC";
+        e.currentTarget.style.borderColor = "#1C9BEC";
         e.currentTarget.style.color = "#ffffff";
       }}
       onMouseLeave={(e) => {
         if (pkg.popular) {
-          e.currentTarget.style.backgroundColor = "#06b6d4";
-          e.currentTarget.style.borderColor = "#06b6d4";
+          e.currentTarget.style.backgroundColor = "#0F7BC4";
+          e.currentTarget.style.borderColor = "#0F7BC4";
           e.currentTarget.style.color = "#ffffff";
         } else {
           e.currentTarget.style.backgroundColor = "transparent";
-          e.currentTarget.style.borderColor = "rgba(34,211,238,0.3)";
-          e.currentTarget.style.color = "#22d3ee";
+          e.currentTarget.style.borderColor = "rgba(28,155,236,0.3)";
+          e.currentTarget.style.color = "#1C9BEC";
         }
       }}
     >
@@ -302,7 +302,7 @@ export const PricingPage = () => {
         <div style={{ ...inner, textAlign: "center" }}>
           <p
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               textTransform: "uppercase",
               letterSpacing: "4px",
               fontSize: "clamp(0.75rem, 1vw, 1rem)",
@@ -319,7 +319,7 @@ export const PricingPage = () => {
               marginBottom: "1.25rem",
             }}
           >
-            Simple, Clear <span style={{ color: "#22d3ee" }}>Pricing</span>
+            Simple, Clear <span style={{ color: "#1C9BEC" }}>Pricing</span>
           </h1>
           <p
             style={{
@@ -359,8 +359,8 @@ export const PricingPage = () => {
               marginTop: "3rem",
               padding: "2rem",
               borderRadius: "1.25rem",
-              backgroundColor: "rgba(34,211,238,0.05)",
-              border: "1px solid rgba(34,211,238,0.15)",
+              backgroundColor: "rgba(28,155,236,0.05)",
+              border: "1px solid rgba(28,155,236,0.15)",
               textAlign: "center",
             }}
           >
@@ -389,7 +389,7 @@ export const PricingPage = () => {
               style={{
                 display: "inline-block",
                 padding: "clamp(10px, 1vw, 14px) clamp(24px, 2.5vw, 40px)",
-                backgroundColor: "#06b6d4",
+                backgroundColor: "#0F7BC4",
                 color: "#ffffff",
                 borderRadius: "10px",
                 textDecoration: "none",
@@ -398,10 +398,10 @@ export const PricingPage = () => {
                 transition: "background-color 0.2s",
               }}
               onMouseEnter={(e) =>
-                (e.currentTarget.style.backgroundColor = "#22d3ee")
+                (e.currentTarget.style.backgroundColor = "#1C9BEC")
               }
               onMouseLeave={(e) =>
-                (e.currentTarget.style.backgroundColor = "#06b6d4")
+                (e.currentTarget.style.backgroundColor = "#0F7BC4")
               }
             >
               Get a Custom Quote
@@ -416,7 +416,7 @@ export const PricingPage = () => {
           <div style={{ textAlign: "center", marginBottom: "3.5rem" }}>
             <p
               style={{
-                color: "#22d3ee",
+                color: "#1C9BEC",
                 textTransform: "uppercase",
                 letterSpacing: "3px",
                 fontSize: "clamp(0.75rem, 1vw, 1rem)",
@@ -460,8 +460,8 @@ export const PricingPage = () => {
                   e.currentTarget.style.transform =
                     "translateY(-4px) scale(1.02)";
                   e.currentTarget.style.boxShadow =
-                    "0 16px 48px rgba(34,211,238,0.19)";
-                  e.currentTarget.style.borderColor = "rgba(34,211,238,0.55)";
+                    "0 16px 48px rgba(28,155,236,0.19)";
+                  e.currentTarget.style.borderColor = "rgba(28,155,236,0.55)";
                 }}
                 onMouseLeave={(e) => {
                   e.currentTarget.style.transform = "translateY(0) scale(1)";
@@ -480,7 +480,7 @@ export const PricingPage = () => {
                     alignItems: "center",
                   }}
                 >
-                  {question || q} <span style={{ color: "#22d3ee" }}>+</span>
+                  {question || q} <span style={{ color: "#1C9BEC" }}>+</span>
                 </summary>
                 <p
                   style={{
@@ -541,7 +541,7 @@ export const PricingPage = () => {
                   transition: "border-color 0.2s",
                 }}
                 onMouseEnter={(e) =>
-                  (e.currentTarget.style.borderColor = "#22d3ee")
+                  (e.currentTarget.style.borderColor = "#1C9BEC")
                 }
                 onMouseLeave={(e) =>
                   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.08)")
@@ -579,7 +579,7 @@ export const PricingPage = () => {
               marginBottom: "1rem",
             }}
           >
-            Ready to <span style={{ color: "#22d3ee" }}>Get Started?</span>
+            Ready to <span style={{ color: "#1C9BEC" }}>Get Started?</span>
           </h2>
           <p
             style={{
@@ -595,7 +595,7 @@ export const PricingPage = () => {
             style={{
               display: "inline-block",
               padding: "clamp(14px, 1.4vw, 20px) clamp(40px, 4vw, 70px)",
-              backgroundColor: "#06b6d4",
+              backgroundColor: "#0F7BC4",
               color: "#ffffff",
               borderRadius: "10px",
               textDecoration: "none",
@@ -604,10 +604,10 @@ export const PricingPage = () => {
               transition: "background-color 0.2s",
             }}
             onMouseEnter={(e) =>
-              (e.currentTarget.style.backgroundColor = "#22d3ee")
+              (e.currentTarget.style.backgroundColor = "#1C9BEC")
             }
             onMouseLeave={(e) =>
-              (e.currentTarget.style.backgroundColor = "#06b6d4")
+              (e.currentTarget.style.backgroundColor = "#0F7BC4")
             }
           >
             Contact Me Now →

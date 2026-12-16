@@ -60,14 +60,14 @@ export const DownloadsPage = () => {
                     borderRadius: "9999px",
                     border: `1px solid ${
                       filter === t
-                        ? "rgba(34,211,238,0.6)"
+                        ? "rgba(28,155,236,0.6)"
                         : "rgba(255,255,255,0.15)"
                     }`,
                     backgroundColor:
                       filter === t
-                        ? "rgba(34,211,238,0.15)"
+                        ? "rgba(28,155,236,0.15)"
                         : "rgba(255,255,255,0.04)",
-                    color: filter === t ? "#22d3ee" : "#d1d5db",
+                    color: filter === t ? "#1C9BEC" : "#d1d5db",
                     fontWeight: 600,
                     fontSize: "0.9rem",
                     cursor: "pointer",
@@ -103,7 +103,7 @@ export const DownloadsPage = () => {
               style={{
                 display: "inline-block",
                 padding: "14px 36px",
-                backgroundColor: "#06b6d4",
+                backgroundColor: "#0F7BC4",
                 color: "#ffffff",
                 borderRadius: "10px",
                 textDecoration: "none",
@@ -111,10 +111,10 @@ export const DownloadsPage = () => {
                 transition: "background-color 0.2s",
               }}
               onMouseEnter={(e) =>
-                (e.currentTarget.style.backgroundColor = "#22d3ee")
+                (e.currentTarget.style.backgroundColor = "#1C9BEC")
               }
               onMouseLeave={(e) =>
-                (e.currentTarget.style.backgroundColor = "#06b6d4")
+                (e.currentTarget.style.backgroundColor = "#0F7BC4")
               }
             >
               Get a Free Quote →

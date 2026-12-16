@@ -138,11 +138,11 @@ export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
           style={{
             ...toolbarBtn,
             backgroundColor: showSymbols
-              ? "rgba(34,211,238,0.2)"
+              ? "rgba(28,155,236,0.2)"
               : toolbarBtn.backgroundColor,
-            color: showSymbols ? "#22d3ee" : toolbarBtn.color,
+            color: showSymbols ? "#1C9BEC" : toolbarBtn.color,
             borderColor: showSymbols
-              ? "rgba(34,211,238,0.4)"
+              ? "rgba(28,155,236,0.4)"
               : toolbarBtn.border,
           }}
         >
@@ -160,11 +160,11 @@ export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
             ...toolbarBtn,
             marginLeft: "auto",
             backgroundColor: showHtml
-              ? "rgba(34,211,238,0.2)"
+              ? "rgba(28,155,236,0.2)"
               : toolbarBtn.backgroundColor,
-            color: showHtml ? "#22d3ee" : toolbarBtn.color,
+            color: showHtml ? "#1C9BEC" : toolbarBtn.color,
             borderColor: showHtml
-              ? "rgba(34,211,238,0.4)"
+              ? "rgba(28,155,236,0.4)"
               : toolbarBtn.border,
           }}
         >
@@ -224,7 +224,7 @@ export const RichTextEditor = ({ value, onChange, minHeight = 96 }) => {
             backgroundColor: "rgba(255,255,255,0.05)",
             border: "1px solid rgba(255,255,255,0.1)",
             borderRadius: "0 0 10px 10px",
-            color: "#22d3ee",
+            color: "#1C9BEC",
             fontSize: "0.8rem",
             fontFamily: "monospace",
             resize: "vertical",

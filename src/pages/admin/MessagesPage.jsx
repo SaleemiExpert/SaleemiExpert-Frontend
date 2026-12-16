@@ -8,9 +8,9 @@ import {
 import { useAuth } from "../../context/AuthContext";
 import api from "../../services/httpClient.js";
 
-const statusColor = { unread: "#22d3ee", read: "#6b7280", replied: "#10b981" };
+const statusColor = { unread: "#1C9BEC", read: "#6b7280", replied: "#10b981" };
 const statusBg = {
-  unread: "rgba(34,211,238,0.1)",
+  unread: "rgba(28,155,236,0.1)",
   read: "rgba(107,114,128,0.1)",
   replied: "rgba(16,185,129,0.1)",
 };
@@ -233,11 +233,11 @@ export const MessagesPage = () => {
                 fontWeight: 600,
                 cursor: "pointer",
                 textTransform: "capitalize",
-                backgroundColor: filter === f ? "#06b6d4" : "transparent",
+                backgroundColor: filter === f ? "#0F7BC4" : "transparent",
                 color: filter === f ? "#fff" : "#9ca3af",
                 border:
                   filter === f
-                    ? "1px solid #06b6d4"
+                    ? "1px solid #0F7BC4"
                     : "1px solid rgba(255,255,255,0.1)",
               }}
             >
@@ -278,7 +278,7 @@ export const MessagesPage = () => {
               width: "18px",
               height: "18px",
               cursor: "pointer",
-              accentColor: "#06b6d4",
+              accentColor: "#0F7BC4",
             }}
           />
           Select all
@@ -286,7 +286,7 @@ export const MessagesPage = () => {
         {selectedIds.size > 0 && (
           <>
             <span
-              style={{ color: "#22d3ee", fontSize: "0.85rem", fontWeight: 600 }}
+              style={{ color: "#1C9BEC", fontSize: "0.85rem", fontWeight: 600 }}
             >
               {selectedIds.size} selected
             </span>
@@ -330,8 +330,8 @@ export const MessagesPage = () => {
           style={{
             padding: "10px 16px",
             borderRadius: "10px",
-            backgroundColor: "rgba(34,211,238,0.06)",
-            border: "1px solid rgba(34,211,238,0.15)",
+            backgroundColor: "rgba(28,155,236,0.06)",
+            border: "1px solid rgba(28,155,236,0.15)",
             marginBottom: "1.5rem",
             display: "flex",
             alignItems: "center",
@@ -341,7 +341,7 @@ export const MessagesPage = () => {
           <span>🔒</span>
           <p style={{ color: "#9ca3af", fontSize: "0.82rem" }}>
             You are viewing{" "}
-            <strong style={{ color: "#22d3ee" }}>
+            <strong style={{ color: "#1C9BEC" }}>
               messages assigned to you only
             </strong>
             . Ask super admin to assign messages to you.
@@ -399,12 +399,12 @@ export const MessagesPage = () => {
                   minWidth: 0,
                   backgroundColor:
                     selected?._id === msg._id
-                      ? "rgba(34,211,238,0.08)"
+                      ? "rgba(28,155,236,0.08)"
                       : "rgba(255,255,255,0.04)",
                   border:
                     "1px solid " +
                     (selected?._id === msg._id
-                      ? "#22d3ee"
+                      ? "#1C9BEC"
                       : "rgba(255,255,255,0.08)"),
                   transition: "all 0.2s",
                 }}
@@ -443,7 +443,7 @@ export const MessagesPage = () => {
                         width: "18px",
                         height: "18px",
                         cursor: "pointer",
-                        accentColor: "#06b6d4",
+                        accentColor: "#0F7BC4",
                         flexShrink: 0,
                       }}
                     />
@@ -452,11 +452,11 @@ export const MessagesPage = () => {
                         width: "36px",
                         height: "36px",
                         borderRadius: "9999px",
-                        backgroundColor: "rgba(34,211,238,0.15)",
+                        backgroundColor: "rgba(28,155,236,0.15)",
                         display: "flex",
                         alignItems: "center",
                         justifyContent: "center",
-                        color: "#22d3ee",
+                        color: "#1C9BEC",
                         fontWeight: 700,
                         fontSize: "0.9rem",
                         flexShrink: 0,
@@ -637,7 +637,7 @@ export const MessagesPage = () => {
                 </p>
                 <p style={{ color: "#9ca3af", fontSize: "0.8rem" }}>
                   Email:{" "}
-                  <span style={{ color: "#22d3ee" }}>{selected.email}</span>
+                  <span style={{ color: "#1C9BEC" }}>{selected.email}</span>
                 </p>
                 <p style={{ color: "#9ca3af", fontSize: "0.8rem" }}>
                   Date:{" "}
@@ -702,9 +702,9 @@ export const MessagesPage = () => {
                           borderRadius: "10px",
                           backgroundColor:
                             r.direction === "outgoing"
-                              ? "rgba(34,211,238,0.06)"
+                              ? "rgba(28,155,236,0.06)"
                               : "rgba(255,255,255,0.04)",
-                          border: `1px solid ${r.direction === "outgoing" ? "rgba(34,211,238,0.15)" : "rgba(255,255,255,0.08)"}`,
+                          border: `1px solid ${r.direction === "outgoing" ? "rgba(28,155,236,0.15)" : "rgba(255,255,255,0.08)"}`,
                         }}
                       >
                         <div
@@ -718,7 +718,7 @@ export const MessagesPage = () => {
                             style={{
                               color:
                                 r.direction === "outgoing"
-                                  ? "#22d3ee"
+                                  ? "#1C9BEC"
                                   : "#9ca3af",
                               fontSize: "0.75rem",
                               fontWeight: 600,
@@ -757,14 +757,14 @@ export const MessagesPage = () => {
                   style={{
                     padding: "8px 14px",
                     borderRadius: "8px",
-                    backgroundColor: "rgba(34,211,238,0.06)",
-                    border: "1px solid rgba(34,211,238,0.12)",
+                    backgroundColor: "rgba(28,155,236,0.06)",
+                    border: "1px solid rgba(28,155,236,0.12)",
                     fontSize: "0.78rem",
                     color: "#9ca3af",
                   }}
                 >
                   📧 Client replies will go to:{" "}
-                  <strong style={{ color: "#22d3ee" }}>
+                  <strong style={{ color: "#1C9BEC" }}>
                     {selected.assignedToEmail}
                   </strong>
                 </div>
@@ -841,10 +841,10 @@ export const MessagesPage = () => {
                       disabled={assigning}
                       style={{
                         padding: "6px 10px",
-                        backgroundColor: "rgba(34,211,238,0.08)",
-                        border: "1px solid rgba(34,211,238,0.25)",
+                        backgroundColor: "rgba(28,155,236,0.08)",
+                        border: "1px solid rgba(28,155,236,0.25)",
                         borderRadius: "8px",
-                        color: "#22d3ee",
+                        color: "#1C9BEC",
                         fontSize: "0.78rem",
                         cursor: "pointer",
                         outline: "none",
@@ -903,7 +903,7 @@ export const MessagesPage = () => {
                     outline: "none",
                   }}
                   onFocus={(e) =>
-                    (e.currentTarget.style.borderColor = "#22d3ee")
+                    (e.currentTarget.style.borderColor = "#1C9BEC")
                   }
                   onBlur={(e) =>
                     (e.currentTarget.style.borderColor =
@@ -916,7 +916,7 @@ export const MessagesPage = () => {
                   style={{
                     marginTop: "10px",
                     padding: "10px 24px",
-                    backgroundColor: sending ? "#0e7490" : "#06b6d4",
+                    backgroundColor: sending ? "#0B6BAE" : "#0F7BC4",
                     color: "#fff",
                     border: "none",
                     borderRadius: "10px",
@@ -926,11 +926,11 @@ export const MessagesPage = () => {
                   }}
                   onMouseEnter={(e) => {
                     if (!sending)
-                      e.currentTarget.style.backgroundColor = "#22d3ee";
+                      e.currentTarget.style.backgroundColor = "#1C9BEC";
                   }}
                   onMouseLeave={(e) => {
                     if (!sending)
-                      e.currentTarget.style.backgroundColor = "#06b6d4";
+                      e.currentTarget.style.backgroundColor = "#0F7BC4";
                   }}
                 >
                   {sending ? "Sending..." : "Send Reply ✉️"}

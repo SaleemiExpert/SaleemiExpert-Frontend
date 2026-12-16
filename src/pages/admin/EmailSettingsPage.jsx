@@ -26,7 +26,7 @@ const cardStyle = {
   border: "1px solid rgba(255,255,255,0.08)",
   marginBottom: "2rem",
 };
-const focus = (e) => (e.currentTarget.style.borderColor = "#22d3ee");
+const focus = (e) => (e.currentTarget.style.borderColor = "#1C9BEC");
 const blur = (e) =>
   (e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)");
 
@@ -65,7 +65,7 @@ const SaveBtn = ({ onClick, saving, saved, label = "Save Changes" }) => (
     disabled={saving}
     style={{
       padding: "10px 28px",
-      backgroundColor: saved ? "#10b981" : saving ? "#0e7490" : "#06b6d4",
+      backgroundColor: saved ? "#10b981" : saving ? "#0B6BAE" : "#0F7BC4",
       color: "#fff",
       border: "none",
       borderRadius: "10px",
@@ -75,10 +75,10 @@ const SaveBtn = ({ onClick, saving, saved, label = "Save Changes" }) => (
       transition: "all 0.3s",
     }}
     onMouseEnter={(e) => {
-      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#22d3ee";
+      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#1C9BEC";
     }}
     onMouseLeave={(e) => {
-      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#06b6d4";
+      if (!saving && !saved) e.currentTarget.style.backgroundColor = "#0F7BC4";
     }}
   >
     {saved ? "✓ Saved!" : saving ? "Saving..." : label}
@@ -252,14 +252,14 @@ export const EmailSettingsPage = () => {
         style={{
           padding: "1rem 1.5rem",
           borderRadius: "12px",
-          backgroundColor: "rgba(34,211,238,0.05)",
-          border: "1px solid rgba(34,211,238,0.15)",
+          backgroundColor: "rgba(28,155,236,0.05)",
+          border: "1px solid rgba(28,155,236,0.15)",
           marginBottom: "2rem",
         }}
       >
         <h4
           style={{
-            color: "#22d3ee",
+            color: "#1C9BEC",
             fontWeight: 700,
             fontSize: "0.9rem",
             marginBottom: "6px",
@@ -334,8 +334,8 @@ export const EmailSettingsPage = () => {
                   gap: "12px",
                   padding: "12px 16px",
                   borderRadius: "10px",
-                  backgroundColor: "rgba(34,211,238,0.05)",
-                  border: "1px solid rgba(34,211,238,0.15)",
+                  backgroundColor: "rgba(28,155,236,0.05)",
+                  border: "1px solid rgba(28,155,236,0.15)",
                 }}
               >
                 <div
@@ -343,7 +343,7 @@ export const EmailSettingsPage = () => {
                     width: "36px",
                     height: "36px",
                     borderRadius: "8px",
-                    backgroundColor: "rgba(34,211,238,0.12)",
+                    backgroundColor: "rgba(28,155,236,0.12)",
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
@@ -356,7 +356,7 @@ export const EmailSettingsPage = () => {
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <p
                     style={{
-                      color: "#22d3ee",
+                      color: "#1C9BEC",
                       fontWeight: 600,
                       fontSize: "0.875rem",
                       marginBottom: "2px",
@@ -410,13 +410,13 @@ export const EmailSettingsPage = () => {
           style={{
             padding: "1.25rem",
             borderRadius: "12px",
-            border: "1px solid rgba(34,211,238,0.2)",
-            backgroundColor: "rgba(34,211,238,0.03)",
+            border: "1px solid rgba(28,155,236,0.2)",
+            backgroundColor: "rgba(28,155,236,0.03)",
           }}
         >
           <p
             style={{
-              color: "#22d3ee",
+              color: "#1C9BEC",
               fontSize: "0.82rem",
               fontWeight: 700,
               marginBottom: "1rem",
@@ -522,17 +522,17 @@ export const EmailSettingsPage = () => {
                 transition: "all 0.2s",
                 border:
                   smtp.service === svc.value
-                    ? "1px solid #22d3ee"
+                    ? "1px solid #1C9BEC"
                     : "1px solid rgba(255,255,255,0.08)",
                 backgroundColor:
                   smtp.service === svc.value
-                    ? "rgba(34,211,238,0.1)"
+                    ? "rgba(28,155,236,0.1)"
                     : "rgba(255,255,255,0.03)",
               }}
             >
               <p
                 style={{
-                  color: smtp.service === svc.value ? "#22d3ee" : "#ffffff",
+                  color: smtp.service === svc.value ? "#1C9BEC" : "#ffffff",
                   fontWeight: 600,
                   fontSize: "0.85rem",
                   marginBottom: "2px",
@@ -634,7 +634,7 @@ export const EmailSettingsPage = () => {
                   height: "24px",
                   borderRadius: "9999px",
                   backgroundColor: smtp.secure
-                    ? "#06b6d4"
+                    ? "#0F7BC4"
                     : "rgba(255,255,255,0.1)",
                   position: "relative",
                   cursor: "pointer",
@@ -708,7 +708,7 @@ export const EmailSettingsPage = () => {
             style={{
               fontFamily: "monospace",
               fontSize: "0.75rem",
-              color: "#22d3ee",
+              color: "#1C9BEC",
               marginTop: "8px",
               lineHeight: 1.8,
             }}
@@ -766,8 +766,8 @@ export const EmailSettingsPage = () => {
               transition: "all 0.2s",
             }}
             onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = "#22d3ee";
-              e.currentTarget.style.color = "#22d3ee";
+              e.currentTarget.style.borderColor = "#1C9BEC";
+              e.currentTarget.style.color = "#1C9BEC";
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.borderColor = "rgba(255,255,255,0.15)";
