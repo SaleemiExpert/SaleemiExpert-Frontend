@@ -36,6 +36,10 @@ export const DownloadsGrid = ({ items = [], limit }) => {
   const facebookPageUrl = promptSettings.pageUrl || FACEBOOK_PAGE_URL;
   const shown = limit ? items.slice(0, limit) : items;
   const [pendingItem, setPendingItem] = useState(null);
+  // Download stays locked until the visitor clicks the Follow
+  // button (Step 1). Facebook cannot verify an actual follow, so
+  // the click is the gate: no click, no download permission.
+  const [followClicked, setFollowClicked] = useState(false);
 
   useEffect(() => {
     if (!pendingItem) return undefined;
@@ -49,13 +53,15 @@ export const DownloadsGrid = ({ items = [], limit }) => {
   const handleDownloadClick = (e, item) => {
     if (!promptEnabled) return;
     e.preventDefault();
+    setFollowClicked(false);
     setPendingItem(item);
   };
 
   const continueToDownload = () => {
-    if (!pendingItem) return;
+    if (!pendingItem || !followClicked) return;
     startDownload(pendingItem);
     setPendingItem(null);
+    setFollowClicked(false);
   };
 
   if (!shown.length) {
@@ -286,11 +292,12 @@ export const DownloadsGrid = ({ items = [], limit }) => {
             href={facebookPageUrl}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => setFollowClicked(true)}
             style={{
               display: "block",
               padding: "13px 24px",
               marginBottom: "0.75rem",
-              backgroundColor: "#1877f2",
+              backgroundColor: followClicked ? "#16a34a" : "#1877f2",
               color: "#ffffff",
               borderRadius: "10px",
               textDecoration: "none",
@@ -298,26 +305,44 @@ export const DownloadsGrid = ({ items = [], limit }) => {
               fontSize: "0.95rem",
             }}
           >
-            1. Follow on Facebook
+            {followClicked
+              ? "✓ Step 1 Done — Thank You!"
+              : "1. Follow on Facebook"}
           </a>
           <button
             type="button"
             onClick={continueToDownload}
+            disabled={!followClicked}
             style={{
               display: "block",
               width: "100%",
               padding: "13px 24px",
-              backgroundColor: "#06b6d4",
-              color: "#ffffff",
+              backgroundColor: followClicked ? "#06b6d4" : "rgba(255,255,255,0.08)",
+              color: followClicked ? "#ffffff" : "#6b7280",
               border: "none",
               borderRadius: "10px",
               fontWeight: 700,
               fontSize: "0.95rem",
-              cursor: "pointer",
+              cursor: followClicked ? "pointer" : "not-allowed",
             }}
           >
-            2. Continue to Download ⬇
+            {followClicked
+              ? "2. Continue to Download ⬇"
+              : "🔒 2. Continue to Download"}
           </button>
+          {!followClicked && (
+            <p
+              style={{
+                color: "#6b7280",
+                fontSize: "0.82rem",
+                marginTop: "0.7rem",
+                lineHeight: 1.55,
+              }}
+            >
+              Please complete Step 1 first — follow the Page on Facebook,
+              then the download button will unlock.
+            </p>
+          )}
           <button
             type="button"
             onClick={() => setPendingItem(null)}
