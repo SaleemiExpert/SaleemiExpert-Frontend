@@ -2,6 +2,268 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+ "slug": "shopify-website-problems-and-fixes",
+ "title": "Shopify Website Not Working? 15 Common Shopify Problems & How to Fix Them (2026)",
+ "description": "Shopify store not loading, products not showing, checkout broken, domain not connecting or sales suddenly stopped? Here are the 15 most common Shopify website issues store owners face in 2026 — with simple step-by-step fixes for each one.",
+ "category": "Shopify",
+ "date": "2026-12-18",
+ "readMinutes": 9,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Is your Shopify website not working properly? Maybe your Shopify store is not loading, products are not showing, checkout is broken, or sales suddenly stopped for no clear reason. You are not alone — these are the most common Shopify problems store owners search for every day."
+  },
+  {
+   "type": "p",
+   "text": "In this guide, we explain the 15 most common Shopify website issues in 2026 and exactly how to fix each one, step by step. Most fixes take less than 10 minutes and need no coding."
+  },
+  {
+   "type": "h2",
+   "text": "🌐 1. Shopify Website Not Loading (Store Down or Blank Page)"
+  },
+  {
+   "type": "p",
+   "text": "If your Shopify store shows a blank page or does not open at all, first check whether Shopify itself is down at shopifystatus.com. If Shopify is fine, the problem is usually your theme or a recently installed app."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Go to Online Store > Themes and preview a fresh free theme. If it loads, your current theme has broken code.",
+    "Remove or disable the last app you installed before the problem started.",
+    "Clear your browser cache and test in an incognito window.",
+    "Check Settings > Domains — a disconnected domain makes the store unreachable."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "👀 2. Shopify Products Not Showing on Website"
+  },
+  {
+   "type": "p",
+   "text": "Products uploaded but not visible on the storefront is one of the most searched Shopify issues. The usual causes are product status, sales channel, or collection conditions."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Open the product and confirm Status is Active, not Draft.",
+    "Under Publishing, make sure Online Store is ticked as a sales channel.",
+    "If the product belongs to an automated collection, check the collection conditions (tag, type, vendor) match the product exactly.",
+    "Confirm the product has inventory or 'Continue selling when out of stock' enabled."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "🛒 3. Shopify Checkout Not Working"
+  },
+  {
+   "type": "p",
+   "text": "A broken checkout means lost sales every hour. Test your checkout yourself with a real order flow up to the payment step."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Check Settings > Payments — at least one payment gateway must be active and fully set up.",
+    "Check Settings > Shipping and delivery — if no shipping zone covers the customer's country, checkout stops with an error.",
+    "Remove checkout customisation apps one by one to find the conflicting app.",
+    "Make sure your plan is paid and active; a frozen store disables checkout."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "🔗 4. Shopify Domain Not Connecting"
+  },
+  {
+   "type": "p",
+   "text": "Domain connection problems usually come from wrong DNS records. In Settings > Domains, Shopify tells you exactly which record is wrong."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Your A record should point to Shopify's IP address shown in the domain settings.",
+    "Your CNAME for www should point to shops.myshopify.com.",
+    "Remove old AAAA records — they often block the connection.",
+    "DNS changes can take up to 48 hours; SSL certificate activation can take up to 24 hours after that."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "🐌 5. Shopify Website Very Slow (Speed Issues)"
+  },
+  {
+   "type": "p",
+   "text": "Slow Shopify stores lose customers and Google rankings. The biggest speed killers are oversized images and too many apps."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Compress product images before uploading; keep each image under 300 KB where possible.",
+    "Delete apps you no longer use — leftover app code keeps loading even after uninstall in some themes.",
+    "Avoid heavy sliders and auto-playing videos on the homepage.",
+    "Use a fast, modern theme (Shopify's free Dawn-based themes are a good benchmark).",
+    "Check your speed report in Online Store > Themes > Theme settings / speed score."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "💳 6. Shopify Payment Gateway Issues (Payments Declined or On Hold)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Complete identity verification in Settings > Payments if Shopify Payments asks for documents.",
+    "Check that your bank account details are correct for payouts.",
+    "If payments are on hold, read the email from Shopify — it states the exact reason and deadline.",
+    "Add a backup payment method such as PayPal so customers can still pay."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "📤 7. Shopify Products Not Uploading (CSV Import Errors)"
+  },
+  {
+   "type": "p",
+   "text": "CSV import errors stop bulk uploading completely. The most common messages are 'Title is required', 'Image URL is invalid', and variant errors."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Keep the exact Shopify CSV column headers — do not rename them.",
+    "Every product needs a unique Handle in lowercase with hyphens.",
+    "Image links must be public URLs that open in a browser without login.",
+    "Save the file as CSV UTF-8, and keep it under 15 MB.",
+    "Test with 5–10 products before importing thousands."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A free ready-made template is available here: saleemiexpert.com/downloads/shopify-product-csv-template.csv — and our complete Shopify bulk uploading guide on this blog explains every column."
+  },
+  {
+   "type": "h2",
+   "text": "🎨 8. Shopify Variants Not Working (Size/Colour Options Missing)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Shopify allows a maximum of 3 options (for example Size, Colour, Material) and 2,048 variants per product.",
+    "If variant options do not show, check the theme's product template includes the variant picker block.",
+    "Sold-out variants may be hidden by theme settings — check 'Hide sold out variants' options.",
+    "Duplicate variant combinations cause import errors; every combination must be unique."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "🏷️ 9. Shopify Discount Code Not Working"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Check the discount's start and end dates in Discounts.",
+    "Confirm minimum purchase amount or quantity requirements are met.",
+    "Check whether the discount applies to the products in the cart, or only specific collections.",
+    "Automatic discounts and code discounts may not combine unless combinations are enabled."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "📉 10. Shopify Store Not Getting Sales (Traffic but No Orders)"
+  },
+  {
+   "type": "p",
+   "text": "Traffic without sales usually means a trust, price, or checkout problem — not a traffic problem."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Show shipping costs and delivery times on the product page, not only at checkout.",
+    "Add real reviews, a clear returns policy, and contact details.",
+    "Test the full buying journey on a mobile phone — most customers shop on mobile.",
+    "Check Analytics > Sessions over time and conversion rate to see where visitors drop off."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "📧 11. Shopify Email Notifications Not Sending"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Verify your sender email domain in Settings > Store details / Notifications to stop emails going to spam.",
+    "Check Settings > Notifications for the correct customer and staff email addresses.",
+    "Ask customers to check spam/promotions folders for order confirmations."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "🎭 12. Shopify Theme Issues After Update"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Always duplicate your theme before updating, so you can roll back.",
+    "Custom code added to the old theme does not move automatically — re-add it carefully.",
+    "Test homepage, collection, product, cart and checkout pages after every theme change."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "🧩 13. Shopify App Conflicts Breaking the Store"
+  },
+  {
+   "type": "p",
+   "text": "Two apps editing the same part of your store (cart drawer, product page, checkout) is a classic cause of strange bugs. Disable apps one at a time, starting with the most recently installed, and test after each change. Remove apps you do not actively use."
+  },
+  {
+   "type": "h2",
+   "text": "🔒 14. Shopify Store Password Page Still On"
+  },
+  {
+   "type": "p",
+   "text": "New stores sometimes stay hidden behind the password page for weeks. Go to Online Store > Preferences and untick 'Restrict access to visitors with the password'. Note: trial stores cannot remove the password until a paid plan is selected."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 15. Shopify SEO Issues (Store Not Ranking on Google)"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Write unique product titles and descriptions — copied supplier text rarely ranks.",
+    "Add alt text to product images with relevant keywords.",
+    "Submit your sitemap (yourstore.com/sitemap.xml) in Google Search Console.",
+    "Keep URLs short and readable; avoid changing handles after products are indexed.",
+    "Publish helpful blog guides that answer what your customers search for."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "✅ Shopify Website Issues Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "[ ] Store loads on mobile and desktop",
+    "[ ] Products active, published to Online Store, visible in collections",
+    "[ ] Checkout tested with a real order flow",
+    "[ ] Domain connected and SSL active",
+    "[ ] Images compressed, unused apps removed",
+    "[ ] Payment gateway verified, backup method added",
+    "[ ] Discount codes tested",
+    "[ ] Password page removed",
+    "[ ] Sitemap submitted to Google Search Console"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "🙋 Get Help Fixing Your Shopify Store"
+  },
+  {
+   "type": "p",
+   "text": "Most Shopify website problems are fixable in minutes once you know where to look. If your store has product upload errors, CSV import problems, broken variants, or you need a complete store setup done professionally, visit www.saleemiexpert.com and request a free quote. You can also learn Shopify step by step in 1-on-1 live Online Classes, or contact us on WhatsApp with your store problem."
+  }
+ ]
+},
+ {
   "slug": "ai-tools-guide",
   "title": "AI Tools Guide: Best Free AI Tools for Freelancers & Store Owners",
   "description": "This guide is for freelancers and store owners who want to work faster with AI without many subscriptions. You will learn which free tools help, how to…",
