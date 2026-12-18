@@ -41,6 +41,60 @@ export const DownloadsGrid = ({ items = [], limit }) => {
   // the click is the gate: no click, no download permission.
   const [followClicked, setFollowClicked] = useState(false);
 
+  // Haroon (2026-12-18): clicking Follow opens Facebook in a
+  // separate window, and Step 2 must unlock automatically when the
+  // visitor comes back. On mobile the Facebook app can cause the
+  // browser tab to reload, wiping React state — so the pending
+  // download + follow click are kept in sessionStorage and restored
+  // on load, and returning to the tab auto-starts the download.
+  const STORAGE_KEY = "se-follow-download";
+
+  useEffect(() => {
+    try {
+      const saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || "null");
+      if (saved?.item && saved.followClicked) {
+        setPendingItem(saved.item);
+        setFollowClicked(true);
+      }
+    } catch {
+      // storage unavailable — popup still works in-memory
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  useEffect(() => {
+    if (!pendingItem || !followClicked) return undefined;
+    let done = false;
+    const autoDownload = () => {
+      if (done || document.visibilityState !== "visible") return;
+      done = true;
+      setTimeout(() => {
+        startDownload(pendingItem);
+        sessionStorage.removeItem(STORAGE_KEY);
+        setPendingItem(null);
+        setFollowClicked(false);
+      }, 700);
+    };
+    window.addEventListener("focus", autoDownload);
+    document.addEventListener("visibilitychange", autoDownload);
+    return () => {
+      window.removeEventListener("focus", autoDownload);
+      document.removeEventListener("visibilitychange", autoDownload);
+    };
+  }, [pendingItem, followClicked]);
+
+  const handleFollowClick = () => {
+    setFollowClicked(true);
+    try {
+      sessionStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify({ item: pendingItem, followClicked: true }),
+      );
+    } catch {
+      // ignore
+    }
+  };
+
   useEffect(() => {
     if (!pendingItem) return undefined;
     const onKey = (e) => {
@@ -55,11 +109,21 @@ export const DownloadsGrid = ({ items = [], limit }) => {
     e.preventDefault();
     setFollowClicked(false);
     setPendingItem(item);
+    try {
+      sessionStorage.removeItem(STORAGE_KEY);
+    } catch {
+      // ignore
+    }
   };
 
   const continueToDownload = () => {
     if (!pendingItem || !followClicked) return;
     startDownload(pendingItem);
+    try {
+      sessionStorage.removeItem(STORAGE_KEY);
+    } catch {
+      // ignore
+    }
     setPendingItem(null);
     setFollowClicked(false);
   };
@@ -292,7 +356,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
             href={facebookPageUrl}
             target="_blank"
             rel="noopener noreferrer"
-            onClick={() => setFollowClicked(true)}
+            onClick={handleFollowClick}
             style={{
               display: "block",
               padding: "13px 24px",
@@ -327,7 +391,7 @@ export const DownloadsGrid = ({ items = [], limit }) => {
             }}
           >
             {followClicked
-              ? "2. Continue to Download ⬇"
+              ? "2. Download will start automatically ⬇"
               : "🔒 2. Continue to Download"}
           </button>
           {!followClicked && (
