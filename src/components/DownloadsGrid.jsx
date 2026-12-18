@@ -104,7 +104,23 @@ export const DownloadsGrid = ({ items = [], limit }) => {
     };
   }, [pendingItem, followClicked]);
 
-  const handleFollowClick = () => {
+  const handleFollowClick = (e) => {
+    // Haroon (2026-12-18): Facebook opens in a SMALL popup window
+    // while the download page stays full-size behind it.
+    e.preventDefault();
+    const w = 560;
+    const h = 720;
+    const left = Math.max(0, (window.screen.width - w) / 2);
+    const top = Math.max(0, (window.screen.height - h) / 2);
+    const popup = window.open(
+      facebookPageUrl,
+      "saleemiexpert-facebook",
+      `popup=yes,width=${w},height=${h},left=${left},top=${top},resizable=yes,scrollbars=yes`,
+    );
+    if (!popup) {
+      // Popup blocked — fall back to a normal new tab.
+      window.open(facebookPageUrl, "_blank", "noopener,noreferrer");
+    }
     setFollowClicked(true);
     try {
       sessionStorage.setItem(
