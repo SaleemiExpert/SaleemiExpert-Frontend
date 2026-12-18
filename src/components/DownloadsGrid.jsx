@@ -64,22 +64,43 @@ export const DownloadsGrid = ({ items = [], limit }) => {
 
   useEffect(() => {
     if (!pendingItem || !followClicked) return undefined;
+    // Only auto-download after the visitor actually LEFT for
+    // Facebook (tab hidden / window blurred) and came back.
+    // Firing on the first focus event made the popup vanish the
+    // moment Follow was clicked (Haroon's test, 2026-12-18).
     let done = false;
+    let leftPage = false;
+    const startedAt = Date.now();
+    const markLeft = () => {
+      leftPage = true;
+    };
     const autoDownload = () => {
-      if (done || document.visibilityState !== "visible") return;
+      if (done || !leftPage) return;
+      if (document.visibilityState !== "visible") return;
+      if (Date.now() - startedAt < 3000) return;
       done = true;
       setTimeout(() => {
         startDownload(pendingItem);
-        sessionStorage.removeItem(STORAGE_KEY);
+        try {
+          sessionStorage.removeItem(STORAGE_KEY);
+        } catch {
+          // ignore
+        }
         setPendingItem(null);
         setFollowClicked(false);
       }, 700);
     };
+    const onVisibility = () => {
+      if (document.visibilityState === "hidden") markLeft();
+      else autoDownload();
+    };
+    window.addEventListener("blur", markLeft);
     window.addEventListener("focus", autoDownload);
-    document.addEventListener("visibilitychange", autoDownload);
+    document.addEventListener("visibilitychange", onVisibility);
     return () => {
+      window.removeEventListener("blur", markLeft);
       window.removeEventListener("focus", autoDownload);
-      document.removeEventListener("visibilitychange", autoDownload);
+      document.removeEventListener("visibilitychange", onVisibility);
     };
   }, [pendingItem, followClicked]);
 
