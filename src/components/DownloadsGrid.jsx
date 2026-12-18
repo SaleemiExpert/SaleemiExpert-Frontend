@@ -143,13 +143,21 @@ export const DownloadsGrid = ({ items = [], limit }) => {
 
   const handleDownloadClick = (e, item) => {
     if (!promptEnabled) return;
+    // Haroon (2026-12-18): clicking Download starts the download
+    // DIRECTLY, and Facebook opens in a small window at the side.
     e.preventDefault();
-    setFollowClicked(false);
-    setPendingItem(item);
-    try {
-      sessionStorage.removeItem(STORAGE_KEY);
-    } catch {
-      // ignore
+    startDownload(item);
+    const w = 420;
+    const h = 640;
+    const left = Math.max(0, window.screen.width - w - 16);
+    const top = Math.max(0, (window.screen.height - h) / 2);
+    const popup = window.open(
+      facebookPageUrl,
+      "saleemiexpert-facebook",
+      `popup=yes,width=${w},height=${h},left=${left},top=${top},resizable=yes,scrollbars=yes`,
+    );
+    if (!popup) {
+      window.open(facebookPageUrl, "_blank", "noopener,noreferrer");
     }
   };
 
