@@ -182,7 +182,7 @@ export const FiverrReviewCard = ({ review }) => {
       backgroundColor: "rgba(255,255,255,0.05)",
       display: "flex",
       flexDirection: "column",
-      height: expanded ? "auto" : "258px",
+      height: expanded ? "auto" : "232px",
       overflow: expanded ? "visible" : "hidden",
       boxSizing: "border-box",
       transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
@@ -198,7 +198,14 @@ export const FiverrReviewCard = ({ review }) => {
       e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
     }}
   >
-    <Stars rating={review.rating} />
+    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
+      <Stars rating={review.rating} />
+      {isRepeatBuyer(review) && (
+        <span style={{ flexShrink: 0, backgroundColor: "rgba(29,191,115,0.15)", color: "#34d399", border: "1px solid rgba(29,191,115,0.45)", fontWeight: 700, fontSize: "0.72rem", padding: "0.2rem 0.55rem", borderRadius: "999px", whiteSpace: "nowrap" }}>
+          🔁 Repeat buyer · {BUYER_ORDER_COUNTS[buyerKey(review.name)]} orders
+        </span>
+      )}
+    </div>
     <p
       ref={textRef}
       style={{
