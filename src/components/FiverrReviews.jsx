@@ -182,7 +182,7 @@ export const FiverrReviewCard = ({ review }) => {
       backgroundColor: "rgba(255,255,255,0.05)",
       display: "flex",
       flexDirection: "column",
-      height: expanded ? "auto" : "305px",
+      height: expanded ? "auto" : "258px",
       overflow: expanded ? "visible" : "hidden",
       boxSizing: "border-box",
       transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
