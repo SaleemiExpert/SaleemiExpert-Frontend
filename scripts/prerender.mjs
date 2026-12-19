@@ -11,6 +11,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { BLOG_POSTS } from "../src/constants/blogPosts.js";
 import { cleanBlocks, cleanDescription } from "../src/constants/blog.js";
+import { FIVERR_PROFILE, FIVERR_REVIEWS } from "../src/constants/fiverrReviews.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
@@ -129,6 +130,24 @@ const STATIC_ROUTES = [
     h1: "Privacy Policy",
     intro:
       "How SaleemiExpert collects and uses information from the contact form, cookies and visitor statistics.",
+  },
+  {
+    path: "/fiverr-reviews",
+    title: `Fiverr Reviews — ${FIVERR_PROFILE.rating.toFixed(1)}★ from ${FIVERR_PROFILE.totalReviews} Clients | SaleemiExpert`,
+    description: `Read all ${FIVERR_PROFILE.totalReviews} Fiverr reviews for SaleemiExpert (@${FIVERR_PROFILE.username}), Level 2 Shopify & WooCommerce product upload specialist rated ${FIVERR_PROFILE.rating.toFixed(1)} out of 5.`,
+    h1: "What Clients Say on Fiverr",
+    intro: `SaleemiExpert is a Level 2 Fiverr seller (@${FIVERR_PROFILE.username}) rated ${FIVERR_PROFILE.rating.toFixed(1)} out of 5 from ${FIVERR_PROFILE.totalReviews} client reviews for Shopify, WooCommerce and bulk product upload work.`,
+    body: FIVERR_REVIEWS.slice(0, 30)
+      .map(
+        (r) =>
+          `<p>★ ${Number(r.rating).toFixed(1)} — “${esc(r.text)}” — ${esc(r.name)}, ${esc(r.country)} (${esc(r.when)})</p>`,
+      )
+      .join("\n"),
+    links: [
+      ["/services", "E-Commerce Services"],
+      ["/contact", "Contact"],
+      ["/blog", "Blog"],
+    ],
   },
   {
     path: "/blog",

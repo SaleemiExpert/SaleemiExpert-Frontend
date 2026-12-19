@@ -28,6 +28,9 @@ const BlogPage = lazy(() =>
 const BlogPostPage = lazy(() =>
   import("./pages/BlogPostPage").then((m) => ({ default: m.BlogPostPage })),
 );
+const FiverrReviewsPage = lazy(() =>
+  import("./pages/FiverrReviewsPage").then((m) => ({ default: m.FiverrReviewsPage })),
+);
 const BlogAdminPage = lazy(() =>
   import("./pages/admin/BlogAdminPage").then((m) => ({ default: m.BlogAdminPage })),
 );
@@ -156,6 +159,14 @@ export default function App() {
               element={
                 <PublicLayout>
                   <BlogPostPage />
+                </PublicLayout>
+              }
+            />
+            <Route
+              path="/fiverr-reviews"
+              element={
+                <PublicLayout>
+                  <FiverrReviewsPage />
                 </PublicLayout>
               }
             />

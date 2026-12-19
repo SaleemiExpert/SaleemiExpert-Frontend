@@ -5,6 +5,7 @@ import { SectionHeader } from "../components/SectionHeader";
 import { ServicesGrid } from "../components/ServicesGrid";
 import { PortfolioCard } from "../components/PortfolioGrid";
 import { TestimonialsGrid } from "../components/TestimonialsGrid";
+import { FiverrReviewsHome } from "../components/FiverrReviews";
 import { DownloadsGrid } from "../components/DownloadsGrid";
 import { getDownloads } from "../constants/downloads";
 import { ContactForm } from "../components/ContactForm";
@@ -169,6 +170,14 @@ export const HomePage = () => {
               </button>
             </div>
           )}
+        </div>
+      </section>
+
+      {/* Fiverr Reviews */}
+      <section style={S.section()}>
+        <div style={S.inner}>
+          <SectionHeader eyebrow="⭐ Fiverr Reviews" title="Rated 4.9 on Fiverr" />
+          <FiverrReviewsHome />
         </div>
       </section>
 

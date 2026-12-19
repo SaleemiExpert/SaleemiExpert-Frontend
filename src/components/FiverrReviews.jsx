@@ -1,0 +1,198 @@
+import { Link } from "react-router-dom";
+import { FIVERR_PROFILE, FIVERR_REVIEWS } from "../constants/fiverrReviews";
+
+export const Stars = ({ rating, size = "1.05rem" }) => (
+  <span style={{ display: "inline-flex", gap: "2px", alignItems: "center" }}>
+    {[1, 2, 3, 4, 5].map((star) => (
+      <span
+        key={star}
+        style={{
+          fontSize: size,
+          lineHeight: 1,
+          color: star <= Math.round(rating) ? "#facc15" : "#374151",
+        }}
+      >
+        ★
+      </span>
+    ))}
+    <span style={{ color: "#facc15", fontWeight: 700, marginLeft: "6px", fontSize: "0.95rem" }}>
+      {Number(rating).toFixed(1)}
+    </span>
+  </span>
+);
+
+export const FiverrSummary = () => {
+  const p = FIVERR_PROFILE;
+  const rows = [5, 4, 3, 2, 1].map((star) => ({
+    star,
+    count: p.breakdown[String(star)] || 0,
+  }));
+  return (
+    <div
+      style={{
+        display: "flex",
+        flexWrap: "wrap",
+        gap: "2rem",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "1.75rem clamp(1.25rem, 3vw, 2.5rem)",
+        border: "1px solid rgba(28,155,236,0.35)",
+        borderRadius: "1.5rem",
+        backgroundColor: "rgba(28,155,236,0.06)",
+        marginBottom: "2.5rem",
+      }}
+    >
+      <div style={{ textAlign: "center", minWidth: "170px" }}>
+        <div style={{ fontSize: "3.2rem", fontWeight: 800, color: "#ffffff", lineHeight: 1 }}>
+          {p.rating.toFixed(1)}
+        </div>
+        <div style={{ margin: "0.5rem 0" }}>
+          <Stars rating={p.rating} size="1.3rem" />
+        </div>
+        <div style={{ color: "#d1d5db", fontSize: "0.95rem" }}>
+          {p.totalReviews} reviews on Fiverr
+        </div>
+        <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.25rem" }}>
+          {p.level} seller · @{p.username} · since {p.memberSince}
+        </div>
+      </div>
+      <div style={{ minWidth: "min(320px, 100%)", flex: "1 1 280px", maxWidth: "420px" }}>
+        {rows.map(({ star, count }) => (
+          <div
+            key={star}
+            style={{ display: "flex", alignItems: "center", gap: "0.6rem", marginBottom: "0.35rem" }}
+          >
+            <span style={{ color: "#d1d5db", fontSize: "0.85rem", width: "42px" }}>{star} ★</span>
+            <div
+              style={{
+                flex: 1,
+                height: "8px",
+                borderRadius: "999px",
+                backgroundColor: "rgba(255,255,255,0.1)",
+                overflow: "hidden",
+              }}
+            >
+              <div
+                style={{
+                  width: `${p.totalReviews ? (count / p.totalReviews) * 100 : 0}%`,
+                  height: "100%",
+                  backgroundColor: "#facc15",
+                }}
+              />
+            </div>
+            <span style={{ color: "#9ca3af", fontSize: "0.85rem", width: "34px", textAlign: "right" }}>
+              {count}
+            </span>
+          </div>
+        ))}
+      </div>
+      <div style={{ textAlign: "center" }}>
+        <a
+          href={p.profileUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            display: "inline-block",
+            padding: "0.85rem 1.6rem",
+            borderRadius: "0.75rem",
+            backgroundColor: "#1dbf73",
+            color: "#ffffff",
+            fontWeight: 700,
+            textDecoration: "none",
+            fontSize: "1rem",
+          }}
+        >
+          View Profile on Fiverr ↗
+        </a>
+        <div style={{ color: "#9ca3af", fontSize: "0.8rem", marginTop: "0.6rem" }}>
+          Reviews update weekly from Fiverr
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export const FiverrReviewCard = ({ review }) => (
+  <div
+    style={{
+      padding: "1.5rem",
+      border: "1px solid rgba(255,255,255,0.1)",
+      borderRadius: "1.25rem",
+      backgroundColor: "rgba(255,255,255,0.05)",
+      display: "flex",
+      flexDirection: "column",
+      transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
+    }}
+    onMouseEnter={(e) => {
+      e.currentTarget.style.transform = "translateY(-6px)";
+      e.currentTarget.style.boxShadow = "0 18px 50px rgba(28,155,236,0.18)";
+      e.currentTarget.style.borderColor = "rgba(28,155,236,0.55)";
+    }}
+    onMouseLeave={(e) => {
+      e.currentTarget.style.transform = "translateY(0)";
+      e.currentTarget.style.boxShadow = "none";
+      e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
+    }}
+  >
+    <Stars rating={review.rating} />
+    <p
+      style={{
+        color: "#d1d5db",
+        lineHeight: 1.7,
+        flex: 1,
+        margin: "1rem 0 1.25rem",
+        fontSize: "1rem",
+        overflowWrap: "anywhere",
+      }}
+    >
+      “{review.text}”
+    </p>
+    <div>
+      <div style={{ color: "#ffffff", fontWeight: 700, fontSize: "1rem", overflowWrap: "anywhere" }}>
+        {review.name}
+      </div>
+      <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.15rem" }}>
+        {review.country} · {review.when} · via Fiverr
+      </div>
+    </div>
+  </div>
+);
+
+export const FiverrReviewsGrid = ({ reviews }) => (
+  <div
+    style={{
+      display: "grid",
+      gap: "1.25rem",
+      gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))",
+    }}
+  >
+    {reviews.map((review, i) => (
+      <FiverrReviewCard key={`${review.name}-${i}`} review={review} />
+    ))}
+  </div>
+);
+
+// Compact homepage block: summary + latest reviews + link to the full page.
+export const FiverrReviewsHome = () => (
+  <>
+    <FiverrSummary />
+    <FiverrReviewsGrid reviews={FIVERR_REVIEWS.slice(0, 6)} />
+    <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
+      <Link
+        to="/fiverr-reviews"
+        style={{
+          display: "inline-block",
+          padding: "clamp(12px, 1.2vw, 18px) clamp(24px, 2.5vw, 44px)",
+          fontWeight: 600,
+          borderRadius: "0.75rem",
+          border: "1px solid rgba(255,255,255,0.2)",
+          color: "#ffffff",
+          textDecoration: "none",
+          fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)",
+        }}
+      >
+        ⭐ Read All {FIVERR_PROFILE.totalReviews} Fiverr Reviews
+      </Link>
+    </div>
+  </>
+);
