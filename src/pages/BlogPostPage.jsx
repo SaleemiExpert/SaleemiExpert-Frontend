@@ -39,7 +39,7 @@ const blogContentCss = `
 .blog-content ul, .blog-content ol { margin:0 0 1.2rem 1.4rem; display:flex; flex-direction:column; gap:0.5rem; }
 .blog-content blockquote { border-left:4px solid #1C9BEC; padding:0.4rem 1.1rem; margin:1.4rem 0; color:#e5e7eb; background:rgba(28,155,236,0.07); border-radius:0 12px 12px 0; }
 .blog-content img { max-width:100%; height:auto; border-radius:12px; margin:0.6rem 0; }
-.blog-content table { width:100%; border-collapse:collapse; margin:1.2rem 0; font-size:0.95rem; }
+.blog-content table { width:100%; border-collapse:collapse; margin:1.2rem 0; font-size:0.95rem; display:block; overflow-x:auto; }
 .blog-content td, .blog-content th { border:1px solid rgba(255,255,255,0.2); padding:10px; }
 .blog-content hr { border:none; border-top:1px solid rgba(255,255,255,0.15); margin:2rem 0; }
 .blog-content a { color:#1C9BEC; }
@@ -120,10 +120,12 @@ export const BlogPostPage = () => {
     <div style={{ backgroundColor: "#050816", paddingTop: "7rem" }}>
       <article
         style={{
-          width: "100%",
-          maxWidth: "820px",
+          // Fill the screen width on every device instead of leaving
+          // large empty bands at the sides on wide monitors.
+          width: "min(96vw, 1600px)",
+          boxSizing: "border-box",
           margin: "0 auto",
-          padding: "2rem clamp(1.25rem, 5vw, 2rem) 4rem",
+          padding: "2rem clamp(1rem, 3vw, 3rem) 4rem",
         }}
       >
         <Link
@@ -306,7 +308,11 @@ export const BlogPostPage = () => {
           More free guides
         </h2>
         <div
-          style={{ display: "flex", flexDirection: "column", gap: "0.8rem" }}
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))",
+            gap: "0.8rem",
+          }}
         >
           {related.map((rel) => (
             <Link
