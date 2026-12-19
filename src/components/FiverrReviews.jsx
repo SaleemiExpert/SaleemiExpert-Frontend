@@ -24,7 +24,21 @@ export const REPEAT_BUYERS = Object.values(
   .sort((a, b) => b.orders - a.orders || a.name.localeCompare(b.name));
 export const isRepeatBuyer = (review) => (BUYER_ORDER_COUNTS[buyerKey(review.name)] || 0) > 1;
 
-export const RepeatBuyersSection = () => (
+export const RepeatBuyersSection = () => {
+  const [expanded, setExpanded] = useState(false);
+  const [perRow, setPerRow] = useState(3);
+  const gridRef = useRef(null);
+  useEffect(() => {
+    const measure = () => {
+      const el = gridRef.current;
+      if (el) setPerRow(Math.max(1, Math.floor((el.clientWidth + 16) / 276)));
+    };
+    measure();
+    window.addEventListener("resize", measure);
+    return () => window.removeEventListener("resize", measure);
+  }, []);
+  const visible = expanded ? REPEAT_BUYERS : REPEAT_BUYERS.slice(0, perRow * 2);
+  return (
   <div style={{ marginBottom: "2.5rem" }}>
     <h2 style={{ color: "#ffffff", textAlign: "center", fontSize: "clamp(1.6rem, 2.6vw, 2.4rem)", fontWeight: 800, margin: "0 0 0.5rem" }}>
       🔁 Repeat Buyers
@@ -33,8 +47,8 @@ export const RepeatBuyersSection = () => (
       {REPEAT_BUYERS.length} clients came back and ordered again and again. Orders below are
       counted from each client&apos;s reviews on Fiverr.
     </p>
-    <div style={{ display: "grid", gap: "1rem", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px, 100%), 1fr))" }}>
-      {REPEAT_BUYERS.map((b) => (
+    <div ref={gridRef} style={{ display: "grid", gap: "1rem", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px, 100%), 1fr))" }}>
+      {visible.map((b) => (
         <div key={b.name} style={{ padding: "1.1rem 1.25rem", border: "1px solid rgba(29,191,115,0.4)", borderRadius: "1rem", backgroundColor: "rgba(29,191,115,0.06)" }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "0.75rem" }}>
             <div style={{ color: "#ffffff", fontWeight: 700, overflowWrap: "anywhere" }}>{b.name}</div>
@@ -48,8 +62,18 @@ export const RepeatBuyersSection = () => (
         </div>
       ))}
     </div>
+    <div style={{ textAlign: "center", marginTop: "1.75rem" }}>
+      <button
+        type="button"
+        onClick={() => setExpanded((v) => !v)}
+        style={{ padding: "0.8rem 2rem", fontWeight: 700, borderRadius: "0.75rem", border: "1px solid rgba(29,191,115,0.5)", color: "#34d399", backgroundColor: "transparent", fontSize: "1rem", cursor: "pointer" }}
+      >
+        {expanded ? "Show Less ▲" : `Show More Repeat Buyers (${REPEAT_BUYERS.length}) ▼`}
+      </button>
+    </div>
   </div>
-);
+  );
+};
 
 export const Stars = ({ rating, size = "1.05rem" }) => (
   <span style={{ display: "inline-flex", gap: "2px", alignItems: "center" }}>
@@ -263,6 +287,7 @@ export const FiverrReviewsGrid = ({ reviews }) => (
 export const FiverrReviewsHome = () => (
   <>
     <FiverrSummary />
+    <RepeatBuyersSection />
     <FiverrReviewsGrid reviews={FIVERR_REVIEWS.slice(0, 6)} />
     <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
       <Link
