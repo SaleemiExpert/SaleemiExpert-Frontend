@@ -2,6 +2,9 @@ import { useState } from "react";
 import { useSiteData } from "../context/SiteDataContext";
 import { Link } from "react-router-dom";
 import { PortfolioGrid } from "../components/PortfolioGrid";
+import { SectionHeader } from "../components/SectionHeader";
+import { TestimonialsGrid } from "../components/TestimonialsGrid";
+import { FiverrReviewsHome } from "../components/FiverrReviews";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { AnimatedCounter } from "../components/AnimatedCounter";
 
@@ -14,7 +17,7 @@ export const PortfolioPage = () => {
     description:
       "See recent Shopify & WooCommerce work: bulk uploads, CSV imports, store setups and automation projects by SaleemiExpert.",
   });
-  const { portfolio, stats } = useSiteData();
+  const { portfolio, stats, testimonials } = useSiteData();
   const loading = false;
   const [activeCategory, setActiveCategory] = useState("All");
   const [statsHover, setStatsHover] = useState(false);
@@ -219,6 +222,26 @@ export const PortfolioPage = () => {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Client Reviews */}
+      <section
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#070b1d" }}
+      >
+        <div style={inner}>
+          <SectionHeader eyebrow="Testimonials" title="Client Reviews" />
+          <TestimonialsGrid testimonials={testimonials || []} />
+        </div>
+      </section>
+
+      {/* Fiverr Reviews */}
+      <section
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#050816" }}
+      >
+        <div style={inner}>
+          <SectionHeader eyebrow="⭐ Fiverr Reviews" title="Rated 4.9 on Fiverr" />
+          <FiverrReviewsHome />
         </div>
       </section>
 
