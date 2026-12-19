@@ -129,12 +129,11 @@ export const OnlineClassesPage = () => {
           {/* Subjects */}
           <div
             style={{
-              display: "flex",
-              flexWrap: "wrap",
-              gap: "10px",
-              justifyContent: "center",
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(min(300px, 100%), 1fr))",
+              gap: "14px",
               marginBottom: "3rem",
-              maxWidth: "920px",
+              maxWidth: "1000px",
               marginLeft: "auto",
               marginRight: "auto",
             }}
@@ -143,13 +142,28 @@ export const OnlineClassesPage = () => {
               <span
                 key={subject}
                 style={{
-                  padding: "9px 20px",
+                  padding: "14px 20px",
                   borderRadius: "9999px",
                   border: "1px solid rgba(28,155,236,0.35)",
                   backgroundColor: "rgba(28,155,236,0.08)",
                   color: "#e5e7eb",
                   fontWeight: 600,
-                  fontSize: "0.9rem",
+                  fontSize: "0.95rem",
+                  textAlign: "center",
+                  cursor: "default",
+                  transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s, background-color 0.3s",
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.transform = "translateY(-6px) scale(1.05)";
+                  e.currentTarget.style.boxShadow = "0 18px 50px rgba(28,155,236,0.25)";
+                  e.currentTarget.style.borderColor = "rgba(28,155,236,0.7)";
+                  e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.16)";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.transform = "translateY(0) scale(1)";
+                  e.currentTarget.style.boxShadow = "none";
+                  e.currentTarget.style.borderColor = "rgba(28,155,236,0.35)";
+                  e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.08)";
                 }}
               >
                 {subject}
