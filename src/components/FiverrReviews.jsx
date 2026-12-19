@@ -203,7 +203,7 @@ export const FiverrReviewCard = ({ review }) => {
         overflowWrap: "anywhere",
         overflow: "hidden",
         display: "-webkit-box",
-        WebkitLineClamp: expanded ? "unset" : 5,
+        WebkitLineClamp: expanded ? "unset" : 4,
         WebkitBoxOrient: "vertical",
       }}
     >
