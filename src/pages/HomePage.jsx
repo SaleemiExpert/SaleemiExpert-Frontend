@@ -4,7 +4,6 @@ import { HeroSection } from "../components/HeroSection";
 import { SectionHeader } from "../components/SectionHeader";
 import { ServicesGrid } from "../components/ServicesGrid";
 import { PortfolioCard } from "../components/PortfolioGrid";
-import { TestimonialsGrid } from "../components/TestimonialsGrid";
 import { FiverrReviewsHome } from "../components/FiverrReviews";
 import { DownloadsGrid } from "../components/DownloadsGrid";
 import { getDownloads } from "../constants/downloads";
@@ -40,8 +39,7 @@ export const HomePage = () => {
     description:
       "Bulk product uploads, CSV import & store setup for Shopify and WooCommerce. Fast, accurate, affordable — get a free quote within 1 hour.",
   });
-  const { services, portfolio, testimonials, owner } = useSiteData();
-  const [showAllReviews, setShowAllReviews] = useState(false);
+  const { services, portfolio, owner } = useSiteData();
 
   return (
     <>
@@ -130,46 +128,6 @@ export const HomePage = () => {
               View All Downloads →
             </Link>
           </div>
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section style={S.section("#070b1d")}>
-        <div style={S.inner}>
-          <SectionHeader eyebrow="Testimonials" title="Client Reviews" />
-          <TestimonialsGrid
-            testimonials={
-              showAllReviews ? testimonials : testimonials.slice(0, 3)
-            }
-          />
-          {testimonials.length > 3 && (
-            <div style={{ textAlign: "center", marginTop: "2.5rem" }}>
-              <button
-                type="button"
-                onClick={() => setShowAllReviews((v) => !v)}
-                style={{
-                  padding: "clamp(12px, 1.2vw, 18px) clamp(24px, 2.5vw, 44px)",
-                  fontWeight: 600,
-                  borderRadius: "0.75rem",
-                  border: "1px solid rgba(255,255,255,0.2)",
-                  color: "#ffffff",
-                  backgroundColor: "transparent",
-                  fontSize: "clamp(0.875rem, 1.1vw, 1.1rem)",
-                  cursor: "pointer",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = "#1C9BEC";
-                  e.currentTarget.style.color = "#1C9BEC";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = "rgba(255,255,255,0.2)";
-                  e.currentTarget.style.color = "#ffffff";
-                }}
-              >
-                {showAllReviews ? "Show Less Reviews" : "Show More Reviews"}
-              </button>
-            </div>
-          )}
         </div>
       </section>
 
