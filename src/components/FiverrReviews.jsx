@@ -197,7 +197,7 @@ export const FiverrReviewCard = ({ review }) => {
       style={{
         color: "#d1d5db",
         lineHeight: 1.7,
-        flex: 1,
+        height: expanded ? "auto" : "5.1em",
         margin: "1rem 0 0.5rem",
         fontSize: "1rem",
         overflowWrap: "anywhere",
@@ -209,6 +209,7 @@ export const FiverrReviewCard = ({ review }) => {
     >
       “{review.text}”
     </p>
+    <div style={{ flex: 1 }} />
     {isLong && (
       <button
         type="button"
