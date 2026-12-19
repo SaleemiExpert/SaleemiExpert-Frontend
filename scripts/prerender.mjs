@@ -287,7 +287,7 @@ const renderRoute = (route) => {
   const links = (route.links || [])
     .map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`)
     .join("");
-  const fallback = `<div style="background:#050816;color:#d1d5db;font-family:Inter,Arial,sans-serif;padding:2rem;max-width:900px;margin:0 auto;line-height:1.7">${navHtml}<h1 style="color:#fff">${esc(route.h1)}</h1><p>${esc(route.intro)}</p>${route.body || ""}${links ? `<ul>${links}</ul>` : ""}<p>SaleemiExpert — Shopify &amp; WooCommerce product upload specialist. WhatsApp +92 334 7167040.</p></div>`;
+  const fallback = `<div aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">${navHtml}<h1 style="color:#fff">${esc(route.h1)}</h1><p>${esc(route.intro)}</p>${route.body || ""}${links ? `<ul>${links}</ul>` : ""}<p>SaleemiExpert — Shopify &amp; WooCommerce product upload specialist. WhatsApp +92 334 7167040.</p></div>`;
   html = html.replace('<div id="root"></div>', `<div id="root">${fallback}</div>`);
   return html;
 };
