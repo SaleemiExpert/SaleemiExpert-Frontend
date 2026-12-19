@@ -3,7 +3,7 @@ import { useSiteData } from "../context/SiteDataContext";
 import { Link } from "react-router-dom";
 import { PortfolioGrid } from "../components/PortfolioGrid";
 import { SectionHeader } from "../components/SectionHeader";
-import { FiverrReviewsHome } from "../components/FiverrReviews";
+import { FiverrReviewsHome, RepeatBuyersSection } from "../components/FiverrReviews";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { AnimatedCounter } from "../components/AnimatedCounter";
 
@@ -231,6 +231,9 @@ export const PortfolioPage = () => {
         <div style={inner}>
           <SectionHeader eyebrow="⭐ Fiverr Reviews" title="Rated 4.9 on Fiverr" />
           <FiverrReviewsHome />
+          <div style={{ marginTop: "3rem" }}>
+            <RepeatBuyersSection />
+          </div>
         </div>
       </section>
 
