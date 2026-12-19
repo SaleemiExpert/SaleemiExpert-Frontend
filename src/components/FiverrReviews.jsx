@@ -177,8 +177,7 @@ export const FiverrReviewCard = ({ review }) => {
       backgroundColor: "rgba(255,255,255,0.05)",
       display: "flex",
       flexDirection: "column",
-      height: expanded ? "auto" : "320px",
-      overflow: expanded ? "visible" : "hidden",
+      height: "auto",
       boxSizing: "border-box",
       transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
     }}
@@ -198,7 +197,7 @@ export const FiverrReviewCard = ({ review }) => {
       style={{
         color: "#d1d5db",
         lineHeight: "24px",
-        height: expanded ? "auto" : "72px",
+        maxHeight: expanded ? "none" : "72px",
         margin: "1rem 0 0.5rem",
         fontSize: "16px",
         overflowWrap: "anywhere",
@@ -210,7 +209,6 @@ export const FiverrReviewCard = ({ review }) => {
     >
       “{review.text}”
     </p>
-    <div style={{ flex: 1 }} />
     {isLong && (
       <button
         type="button"
@@ -243,6 +241,7 @@ export const FiverrReviewsGrid = ({ reviews }) => (
       display: "grid",
       gap: "1.25rem",
       gridTemplateColumns: "repeat(auto-fit, minmax(min(320px, 100%), 1fr))",
+      alignItems: "start",
     }}
   >
     {reviews.map((review, i) => (
