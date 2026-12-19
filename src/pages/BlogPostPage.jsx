@@ -31,7 +31,7 @@ const sanitizeHtml = (html) => {
 };
 
 const blogContentCss = `
-.blog-content { color:#d1d5db; font-size:1.02rem; line-height:1.8; overflow-wrap:anywhere; }
+.blog-content { color:#d1d5db; font-size:1.16rem; line-height:1.85; overflow-wrap:anywhere; }
 .blog-content h1 { color:#fff; font-size:2rem; font-weight:900; line-height:1.25; margin:2.2rem 0 1rem; }
 .blog-content h2 { color:#fff; font-size:1.45rem; font-weight:800; line-height:1.3; margin:2.4rem 0 0.9rem; }
 .blog-content h3 { color:#fff; font-size:1.2rem; font-weight:800; margin:1.8rem 0 0.7rem; }
@@ -39,7 +39,7 @@ const blogContentCss = `
 .blog-content ul, .blog-content ol { margin:0 0 1.2rem 1.4rem; display:flex; flex-direction:column; gap:0.5rem; }
 .blog-content blockquote { border-left:4px solid #1C9BEC; padding:0.4rem 1.1rem; margin:1.4rem 0; color:#e5e7eb; background:rgba(28,155,236,0.07); border-radius:0 12px 12px 0; }
 .blog-content img { max-width:100%; height:auto; border-radius:12px; margin:0.6rem 0; }
-.blog-content table { width:100%; border-collapse:collapse; margin:1.2rem 0; font-size:0.95rem; display:block; overflow-x:auto; }
+.blog-content table { width:100%; border-collapse:collapse; margin:1.2rem 0; font-size:1.05rem; display:block; overflow-x:auto; }
 .blog-content td, .blog-content th { border:1px solid rgba(255,255,255,0.2); padding:10px; }
 .blog-content hr { border:none; border-top:1px solid rgba(255,255,255,0.15); margin:2rem 0; }
 .blog-content a { color:#1C9BEC; }
@@ -218,8 +218,8 @@ export const BlogPostPage = () => {
                       display: "flex",
                       gap: "0.7rem",
                       color: "#d1d5db",
-                      fontSize: "1.02rem",
-                      lineHeight: 1.7,
+                      fontSize: "1.16rem",
+                      lineHeight: 1.8,
                     }}
                   >
                     <span style={{ color: "#1C9BEC", flexShrink: 0 }}>✓</span>
@@ -234,8 +234,8 @@ export const BlogPostPage = () => {
               key={i}
               style={{
                 color: "#d1d5db",
-                fontSize: "1.02rem",
-                lineHeight: 1.8,
+                fontSize: "1.16rem",
+                lineHeight: 1.85,
                 marginBottom: "1.2rem",
               }}
             >
