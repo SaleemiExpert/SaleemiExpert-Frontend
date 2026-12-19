@@ -238,13 +238,6 @@ export const FiverrReviewCard = ({ review }) => {
       <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.15rem" }}>
         {review.country} · {review.when} · via Fiverr
       </div>
-      <div style={{ height: "38px" }}>
-      {isRepeatBuyer(review) && (
-        <span style={{ display: "inline-block", marginTop: "0.6rem", backgroundColor: "rgba(29,191,115,0.15)", color: "#34d399", border: "1px solid rgba(29,191,115,0.45)", fontWeight: 700, fontSize: "0.8rem", padding: "0.25rem 0.65rem", borderRadius: "999px" }}>
-          🔁 Repeat buyer · {BUYER_ORDER_COUNTS[buyerKey(review.name)]} orders
-        </span>
-      )}
-      </div>
     </div>
   </div>
   );
