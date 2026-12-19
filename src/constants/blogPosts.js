@@ -2,6 +2,871 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+  "slug": "shopify-store-not-getting-sales",
+  "title": "Shopify Store Not Getting Sales? 17 Reasons Visitors Don't Buy and How to Fix Them (2026)",
+  "description": "Shopify store not getting sales? Find 17 reasons visitors leave without buying and fix trust, pricing, shipping, product pages and checkout step by step.",
+  "category": "Shopify",
+  "date": "2026-12-19",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Getting visitors but no orders is one of the most frustrating stages of running a Shopify store. The good news is that a store with traffic and no sales is usually not broken in one big way."
+   },
+   {
+    "type": "p",
+    "text": "Work through the 17 reasons below in order. Fix the basics first, then test your store like a real customer on your phone."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 1. You Are Getting the Wrong Traffic"
+   },
+   {
+    "type": "p",
+    "text": "Traffic is not the same as buyers."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Match each landing page to one clear intent. A person searching for a specific product should land on that product, not your homepage."
+   },
+   {
+    "type": "h2",
+    "text": "📱 2. Your Store Is Slow or Hard to Use on Mobile"
+   },
+   {
+    "type": "p",
+    "text": "Most shoppers will meet your store on a phone."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Open your best product on a mid-range phone using mobile data, not office Wi-Fi. Compress large images, remove apps and popups you do not need, and make sure the title, price, variant selector and Add to Cart button are easy to see and tap. If something in the store itself is behaving strangely, start with our guide to [common Shopify problems and fixes](/blog/shopify-website-problems-and-fixes)."
+   },
+   {
+    "type": "h2",
+    "text": "🖼️ 3. Product Photos Do Not Answer the Buyer's Questions"
+   },
+   {
+    "type": "p",
+    "text": "One supplier photo on a white background rarely sells a product."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Use clear images from several angles, one scale or in-use photo, and a close-up of important details. Keep the first image clean and honest."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 4. The Product Title and Description Are Copied or Vague"
+   },
+   {
+    "type": "p",
+    "text": "Supplier descriptions are written for resellers, not customers."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Rewrite the title so a shopper understands the product in seconds. In the first two lines of the description, say who it is for and what problem it solves. Our [Shopify dropshipping beginner guide](/blog/shopify-dropshipping-store-guide) explains how to clean up imported products before publishing."
+   },
+   {
+    "type": "h2",
+    "text": "💰 5. The Price Looks Wrong for the Value Shown"
+   },
+   {
+    "type": "p",
+    "text": "A product can be too expensive for the trust and presentation around it, or so cheap that buyers suspect poor quality."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Check the full delivered price against similar products, including shipping and taxes. If you charge more, show why: better photos, clearer warranty or returns, faster delivery, a bundle, or better support."
+   },
+   {
+    "type": "h2",
+    "text": "🚚 6. Shipping Cost or Delivery Time Appears Too Late"
+   },
+   {
+    "type": "p",
+    "text": "A surprise shipping fee at checkout is a classic reason for abandonment."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Show the delivery estimate and shipping cost, or a free-shipping threshold, on the product page. Make the estimate match your shipping policy and order emails."
+   },
+   {
+    "type": "h2",
+    "text": "🔒 7. Buyers Do Not Trust the Store Yet"
+   },
+   {
+    "type": "p",
+    "text": "New stores ask strangers for card details."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Publish refund, shipping, privacy and terms pages with details that match how you actually operate. Add a contact page with a working email, an About page that explains who you are, and clear business information in the footer."
+   },
+   {
+    "type": "h2",
+    "text": "🧭 8. Navigation Makes Products Hard to Find"
+   },
+   {
+    "type": "p",
+    "text": "If visitors cannot find the right category, size or product quickly, they leave."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Keep the main menu short and named in words customers use. Group products into logical collections, remove empty collections from menus, and test your store search with the words a buyer would type, including common misspellings where possible."
+   },
+   {
+    "type": "h2",
+    "text": "🎨 9. Variants Are Confusing or Incomplete"
+   },
+   {
+    "type": "p",
+    "text": "Size and colour options that do not change the image, missing prices on some variants, or sold-out combinations that still look available all create doubt at the exact moment of buying."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Check every variant: name, price, stock, SKU and image. Make unavailable combinations clearly unavailable. Clean variant data is also essential in bulk; see [how to bulk upload products to Shopify](/blog/how-to-bulk-upload-shopify-products)."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 10. Add to Cart Is Hidden or Broken"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes the problem is embarrassingly simple: the button is below several screens of text, covered by a popup or chat widget, or an app script stops it working on some phones."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Place a clear Add to Cart button near the price and variant selector, and consider a sticky button on mobile product pages. Then test the full journey yourself: product, cart, checkout, payment options and confirmation."
+   },
+   {
+    "type": "h2",
+    "text": "🎁 11. There Is No Reason to Buy Now"
+   },
+   {
+    "type": "p",
+    "text": "Visitors who like a product may still plan to \"come back later\" and never return."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Use honest urgency only: a real sale end date, real low stock, a bundle that saves money, or free shipping over a threshold. Do not use fake countdowns or invented stock warnings."
+   },
+   {
+    "type": "h2",
+    "text": "⭐ 12. There Is No Social Proof"
+   },
+   {
+    "type": "p",
+    "text": "Buyers look for evidence that other people bought and were happy."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Email past buyers and politely ask for a review, make reviewing easy, and reply to reviews and questions. Show recent, genuine reviews near the product details."
+   },
+   {
+    "type": "h2",
+    "text": "📧 13. You Let Abandoned Carts Die"
+   },
+   {
+    "type": "p",
+    "text": "Many buyers get distracted, compare prices or wait for payday."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Turn on Shopify's abandoned checkout emails and write them in a helpful tone: remind them what they left, answer the most common objection, and link straight back to checkout. A small, genuine incentive can help, but do not train every visitor to abandon for a discount."
+   },
+   {
+    "type": "h2",
+    "text": "🔎 14. Google and Social Previews Look Unfinished"
+   },
+   {
+    "type": "p",
+    "text": "When your product is shared or found in search, a missing image, a title cut off mid-word or a description copied from a supplier makes the store look low quality before the click."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Set a clear SEO title and meta description for key products and collections, and check the social sharing image. Write for the searcher's intent first, then include the keyword naturally."
+   },
+   {
+    "type": "h2",
+    "text": "🌍 15. Currency, Language or Payment Options Do Not Match the Buyer"
+   },
+   {
+    "type": "p",
+    "text": "Selling to another country while showing unfamiliar currency, no local payment method and delivery terms written for a different market quietly kills conversion."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Decide which countries you truly serve. Show prices in a currency buyers understand where your plan and markets setup allow, offer payment methods those buyers trust, and make shipping zones match the countries in your ads."
+   },
+   {
+    "type": "h2",
+    "text": "📦 16. Stock and Product Data Are Out of Date"
+   },
+   {
+    "type": "p",
+    "text": "Products that are out of stock, priced at zero, missing images or duplicated with slightly different titles make a catalogue look abandoned."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Audit your catalogue regularly: active status, price, compare-at price, stock, images, tags and collections. Pause ads for unavailable products."
+   },
+   {
+    "type": "h2",
+    "text": "📊 17. You Are Guessing Instead of Reading the Funnel"
+   },
+   {
+    "type": "p",
+    "text": "Without numbers, every fix is an opinion."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Review sessions, conversion rate, top landing pages, add-to-cart rate and reached-checkout rate in Shopify analytics. Compare mobile with desktop and one traffic source with another."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Why Your Shopify Store Is Not Getting Sales"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Traffic matches the product and buying intent",
+     "Product pages load fast and work well on mobile",
+     "Photos show size, detail, colour and real use",
+     "Titles and descriptions are rewritten for customers",
+     "Total delivered price makes sense for the value shown",
+     "Shipping cost and delivery time are visible early",
+     "Policies, contact details and About page build trust",
+     "Menus, collections and search are easy to use",
+     "Every variant has the right price, stock and image",
+     "Add to Cart and checkout tested end to end",
+     "Genuine reviews and abandoned-checkout emails are active",
+     "Analytics reviewed before and after each change"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help Fixing Your Shopify Store"
+   },
+   {
+    "type": "p",
+    "text": "If visitors are reaching your store but not buying, the fix is usually a combination of product data, presentation, trust and checkout basics."
+   },
+   {
+    "type": "p",
+    "text": "Explore our [Shopify and WooCommerce services](/services), pick up practical guides from [Free Downloads](/downloads), or learn the process step by step in [Online Classes](/online-classes). Want a second pair of eyes on your store, product uploads or catalogue cleanup? Contact SaleemiExpert through the website or WhatsApp with your store link and tell us where buyers seem to drop off."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce-website-slow",
+  "title": "WooCommerce Website Slow? 15 Causes and Fixes to Speed Up Your Store (2026)",
+  "description": "WooCommerce website slow? Fix 15 common causes including hosting, plugins, images, caching, database bloat and checkout delays with practical steps.",
+  "category": "WooCommerce",
+  "date": "2026-12-19",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A slow WooCommerce store loses sales quietly. Visitors wait for a product page, tap Add to Cart, wait again at checkout, and then leave for a faster competitor."
+   },
+   {
+    "type": "p",
+    "text": "The good news: most slow WooCommerce websites are slow for ordinary, fixable reasons."
+   },
+   {
+    "type": "h2",
+    "text": "🖥️ 1. Weak or Overcrowded Hosting"
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce needs more resources than a simple blog."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Use hosting that is suitable for WooCommerce, with a current PHP version, SSL, enough memory and server-level caching where available. Ask your host what PHP version and memory limit your site is really running. Our [WooCommerce dropshipping guide](/blog/woocommerce-dropshipping-store-guide) also explains why hosting choices matter from day one."
+   },
+   {
+    "type": "h2",
+    "text": "🐘 2. Outdated PHP, WordPress, WooCommerce or Theme"
+   },
+   {
+    "type": "p",
+    "text": "Old software is slower and less secure."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Back up first. Update WordPress, WooCommerce, your theme and plugins in a controlled order, then test product pages, cart and checkout."
+   },
+   {
+    "type": "h2",
+    "text": "🧩 3. Too Many Plugins, or One Very Heavy Plugin"
+   },
+   {
+    "type": "p",
+    "text": "Every plugin can add database queries, scripts and admin tasks."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** List your plugins and ask what each one earns. Delete inactive plugins instead of leaving them installed."
+   },
+   {
+    "type": "h2",
+    "text": "🎨 4. A Heavy Theme or Page-Builder Product Pages"
+   },
+   {
+    "type": "p",
+    "text": "Themes packed with animations, sliders and bundled features may look impressive in a demo and still load slowly on a real phone."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Prefer a lightweight, well-maintained WooCommerce theme and use the standard product layout where possible. Reduce sliders and auto-playing sections on the homepage."
+   },
+   {
+    "type": "h2",
+    "text": "🖼️ 5. Oversized Product Images"
+   },
+   {
+    "type": "p",
+    "text": "Supplier images are often huge."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Resize images to the largest size your theme actually displays, compress them, and use modern formats such as WebP where your setup supports them. Keep quality high enough to sell the product, but do not upload print-sized files for a phone screen. Clean image URLs and sensible file sizes also matter during imports; see our [WooCommerce bulk uploading guide](/blog/woocommerce-bulk-uploading-guide)."
+   },
+   {
+    "type": "h2",
+    "text": "⚡ 6. No Page Caching"
+   },
+   {
+    "type": "p",
+    "text": "Without caching, WordPress rebuilds pages from PHP and database queries for every visitor."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Use your host's caching or one reputable caching plugin, not several at once. Enable page caching carefully and exclude cart, checkout and my-account pages, which must stay dynamic."
+   },
+   {
+    "type": "h2",
+    "text": "🗄️ 7. Database Bloat From Revisions, Transients and Old Data"
+   },
+   {
+    "type": "p",
+    "text": "Years of post revisions, expired transients, spam comments, old order notes, plugin leftovers and huge option tables can slow down queries."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Back up, then clean revisions, spam, trashed items and expired transients with a trusted tool or your host's utilities. Be conservative: do not delete order, customer or product data to chase speed."
+   },
+   {
+    "type": "h2",
+    "text": "🔎 8. Slow Product Search and Filters"
+   },
+   {
+    "type": "p",
+    "text": "Stores with thousands of products often feel fine on the homepage and painfully slow when shoppers search or filter by size, colour, brand or price."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Use global attributes consistently instead of creating near-duplicate custom attributes for every product. Keep category structures tidy, remove empty categories, and test your most common filters on mobile."
+   },
+   {
+    "type": "h2",
+    "text": "📦 9. Too Many Products, Variations or Images on One Page"
+   },
+   {
+    "type": "p",
+    "text": "Showing 100 products with large images, badges, ratings and quick-view buttons on one category page is heavy work for both server and phone."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Show a sensible number of products per page, use pagination or well-implemented load-more, and lazy-load images below the first screen. Make sure variation images are not all loading at full size before the shopper chooses an option."
+   },
+   {
+    "type": "h2",
+    "text": "🌐 10. No CDN for Distant Customers"
+   },
+   {
+    "type": "p",
+    "text": "If your server is in one country and most buyers are in another, every image and script travels a long way."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Consider a content delivery network for static files such as images, CSS and JavaScript. Configure it carefully so logged-in, cart and checkout pages are not cached incorrectly."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 11. Cart Fragments and AJAX Refreshes"
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce cart fragments keep the cart count updated, but on some themes and hosting they add requests to every page and can make the whole site feel sluggish."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** First confirm with a speed test whether admin-ajax requests are a real bottleneck. Update your theme and WooCommerce, remove plugins that constantly refresh cart data, and only disable fragments with a method you can test and reverse."
+   },
+   {
+    "type": "h2",
+    "text": "📧 12. Background Tasks, Emails and Cron Problems"
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce and WordPress run scheduled tasks for emails, stock, subscriptions, imports and cleanup."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Check WooCommerce status and scheduled actions for failed or overdue jobs. Fix the cause rather than deleting queues blindly."
+   },
+   {
+    "type": "h2",
+    "text": "🔐 13. Security Scans, Bots and Login Attacks"
+   },
+   {
+    "type": "p",
+    "text": "Constant bot traffic, comment spam and login attempts consume the same resources your customers need."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Use strong passwords, limit login attempts, keep software updated and use one good security tool or host-level protection. Block obvious abuse at the hosting or firewall level where possible, and check access logs before blaming WooCommerce itself."
+   },
+   {
+    "type": "h2",
+    "text": "📱 14. Mobile Pages Loaded With Popups and Widgets"
+   },
+   {
+    "type": "p",
+    "text": "Desktop speed tests can hide the real problem."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Test on a real phone. Delay or reduce popups, make chat easy to dismiss, and keep price, options and Add to Cart reachable without closing three overlays."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 15. No Measurement, So Fixes Are Guesswork"
+   },
+   {
+    "type": "p",
+    "text": "Installing five \"speed plugins\" at once can make a store slower and checkout unstable."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Measure the homepage, a category page, a best-selling product and checkout before changes. Note the date, tool, location and device type."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Speed Up a Slow WooCommerce Website"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Full backup taken before changes",
+     "Hosting, PHP version and memory limit checked",
+     "WordPress, WooCommerce, theme and plugins updated",
+     "Unused and overlapping plugins deleted",
+     "Product images resized, compressed and lazy-loaded",
+     "One caching solution enabled, cart and checkout excluded",
+     "Database cleaned conservatively",
+     "Search, filters and category pages tested with real products",
+     "CDN considered for distant customers",
+     "Cart, checkout and order emails tested after every major fix",
+     "Speed measured on mobile from the customer country"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help With a Faster WooCommerce Store"
+   },
+   {
+    "type": "p",
+    "text": "A faster store is not about installing more plugins. It is about clean product data, sensible hosting, a light theme and careful testing, because each fix should make the next page easier for a real shopper to use. Explore our [Shopify and WooCommerce services](/services), download practical guides from [Free Downloads](/downloads), or learn WooCommerce step by step in [Online Classes](/online-classes)."
+   },
+   {
+    "type": "p",
+    "text": "If your WooCommerce website is slow and you are not sure whether the problem is hosting, plugins, images or product data, contact SaleemiExpert through the website or WhatsApp with your store link and tell us which page feels slowest, so we can help you fix the cause instead of guessing."
+   }
+  ]
+ },
+ {
+  "slug": "excel-file-not-opening-or-corrupted",
+  "title": "Excel File Not Opening or Corrupted? 11 Fixes to Recover Your Workbook (2026)",
+  "description": "Excel file not opening or corrupted? Try 11 safe fixes to recover your workbook, from Open and Repair to backup copies, without losing data.",
+  "category": "Excel",
+  "date": "2026-12-19",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You double-click an important workbook and Excel says the file is corrupted, cannot be opened, or shows a blank screen. Do not panic, and do not keep saving over the same file. In many cases the data is still inside the workbook and one of the fixes below will recover it."
+   },
+   {
+    "type": "p",
+    "text": "Work through these 11 fixes in order, safest first. Stop as soon as your workbook opens, then save a fresh copy with a new name."
+   },
+   {
+    "type": "h2",
+    "text": "🛑 1. Stop and Make a Copy Before You Try Anything"
+   },
+   {
+    "type": "p",
+    "text": "Every repair attempt can change the file. If the first attempt makes things worse, you need the original untouched."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Copy the file and rename the copy, for example `sales-report-RECOVERY.xlsx`. Try every fix on the copy, never your only original. Also check the size: a 0 KB workbook usually did not finish downloading or saving, so copy it again from the source instead of repairing an empty file."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 2. Check the File Extension Is Correct"
+   },
+   {
+    "type": "p",
+    "text": "A common cause is a wrong extension. Someone renames `report.xlsx` to `report.xls`, or a download arrives as `report.xlsx.zip`, and Excel refuses to open it."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Turn on file extensions to see the full name. Modern workbooks end in `.xlsx`, macro workbooks in `.xlsm`, very old files in `.xls`. If it looks wrong, rename only the extension on your recovery copy and retry. Never rename a PDF or CSV to `.xlsx` to force it open."
+   },
+   {
+    "type": "h2",
+    "text": "🔧 3. Use Excel's Built-In Open and Repair"
+   },
+   {
+    "type": "p",
+    "text": "Excel has a repair tool most people never notice, and it should be your first real recovery attempt."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Open Excel first, without opening the broken file. Go to **File > Open > Browse**, select your recovery copy, then click the small arrow next to the **Open** button and choose **Open and Repair**. Choose **Repair** first. If Excel recovers the workbook, immediately use **Save As** to save it under a new name, then check the sheets carefully before you trust the numbers."
+   },
+   {
+    "type": "h2",
+    "text": "📤 4. Extract Data When Repair Fails"
+   },
+   {
+    "type": "p",
+    "text": "If Repair cannot open the workbook, Excel offers a second option that focuses on getting your values and formulas out."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Repeat **File > Open > Browse**, select the copy, click the arrow next to **Open**, choose **Open and Repair**, then **Extract Data**. Choose **Convert to Values** for numbers, or **Recover Formulas** if calculations matter. Formatting and charts may be lost, but the data is what counts. Clean source data matters before an upload too; see our [Shopify bulk uploading guide](/blog/shopify-bulk-uploading-guide)."
+   },
+   {
+    "type": "h2",
+    "text": "🛡️ 5. Start Excel in Safe Mode and Disable Add-Ins"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes the workbook is fine and Excel itself is the problem. A broken add-in can stop files opening or make Excel freeze on one specific workbook."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Close Excel. Press **Windows + R**, type `excel /safe`, and press Enter. Then open your recovery copy from inside Excel. If it opens in Safe Mode, go to **File > Options > Add-ins**, disable add-ins one group at a time, restart Excel normally, and test again until you find the one causing the failure."
+   },
+   {
+    "type": "h2",
+    "text": "🔒 6. Check Protected View and Blocked Files"
+   },
+   {
+    "type": "p",
+    "text": "Files downloaded from email or the internet are often blocked by Windows or opened in Protected View. Occasionally that protection looks like corruption."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Right-click the recovery copy, choose **Properties**, and if you see an **Unblock** checkbox near the bottom, tick it and click **OK** — only if you trust where the file came from. Inside Excel, also check **File > Options > Trust Center > Trust Center Settings > Protected View**. Do not switch off protection for files from strangers; unblocking a file you do not trust is how malware gets in."
+   },
+   {
+    "type": "h2",
+    "text": "☁️ 7. Recover an Older Version From OneDrive or Backup"
+   },
+   {
+    "type": "p",
+    "text": "If the file lives in OneDrive, SharePoint or Google Drive, an earlier healthy version may already be saved for you."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Right-click the file in OneDrive, open **Version history**, and restore or download the version from before the problem. Check your Recycle Bin, sent emails and backup folders too. A clean version from yesterday beats a corrupted file from today; verify its totals with Fix 11 before continuing."
+   },
+   {
+    "type": "h2",
+    "text": "📁 8. Move the File to a Short Local Path"
+   },
+   {
+    "type": "p",
+    "text": "Very long folder paths, special characters in names, and network drives can all stop a workbook opening, especially with older Excel versions."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Copy the file to a simple local folder such as `C:\\Recovery\\` and rename it with plain letters, for example `workbook1.xlsx`. Then open it from there. If it opens, the problem was the path or the network location, not the workbook. Also confirm you actually have permission to open the folder where the original file sits."
+   },
+   {
+    "type": "h2",
+    "text": "💻 9. Try Another Device or Excel on the Web"
+   },
+   {
+    "type": "p",
+    "text": "Testing the same copy somewhere else tells you whether the file or your Excel installation is at fault."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Open the recovery copy on another computer, or in Excel on the web if you have access. If it opens elsewhere, repair Excel on your machine instead of changing the workbook. If it fails everywhere, the file is damaged; return to Fixes 3, 4 and 7. The same test-small principle applies to store files in our [WooCommerce bulk uploading guide](/blog/woocommerce-bulk-uploading-guide)."
+   },
+   {
+    "type": "h2",
+    "text": "🩺 10. Repair Microsoft Office and Check the Default App"
+   },
+   {
+    "type": "p",
+    "text": "A damaged Office installation can report perfectly healthy files as corrupted."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** First confirm that `.xlsx` files are actually set to open with Excel and not another program. Then run an Office repair: **Settings > Apps > Microsoft 365 (or Office) > Modify**, and try **Quick Repair** before **Online Repair**. Restart the computer afterwards and test with your recovery copy, then with a brand-new blank workbook to confirm Excel itself is healthy."
+   },
+   {
+    "type": "h2",
+    "text": "🧰 11. Advanced: Look Inside the File and Verify Recovered Data"
+   },
+   {
+    "type": "p",
+    "text": "An `.xlsx` file is really a zip folder. As a last resort, you can look inside a copy to rescue sheet data."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** On a second copy, rename `.xlsx` to `.zip` and open it. Inside `xl/worksheets`, opening a sheet file in a text editor can reveal values even when Excel cannot rebuild the workbook. Formatting will be lost, so treat this as data rescue, not a full repair."
+   },
+   {
+    "type": "p",
+    "text": "Whichever fix worked, verify the recovered workbook before trusting it. Suppose quantities are in `B2:B6` and your expected total is typed in `C2`:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Count recovered rows: `=COUNTA(A2:A100)`",
+     "Add the quantities: `=SUM(B2:B6)`",
+     "Check the total matches: `=IF(SUM(B2:B6)=C2,\"OK\",\"Check totals\")`"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If the check says \"Check totals\", compare against your backup or source report row by row instead of guessing which number is right."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Recover a Corrupted Excel File"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Original file copied; all fixes tried on the copy only",
+     "File size checked — not 0 KB or an unfinished download",
+     "Extension checked: `.xlsx`, `.xlsm` or `.xls` as appropriate",
+     "Open and Repair tried, then Extract Data if needed",
+     "Excel Safe Mode tested and add-ins checked",
+     "Unblock and Protected View checked for trusted files only",
+     "OneDrive version history and backups checked",
+     "Short local path and simple file name tested",
+     "File tested on another device or Excel on the web",
+     "Office repaired if healthy files also fail",
+     "Recovered totals verified with COUNTA, SUM and IF checks",
+     "Recovered workbook saved under a new name"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help With Excel and Product Data"
+   },
+   {
+    "type": "p",
+    "text": "The bigger lesson is prevention: keep dated backups, never edit your only copy, and verify totals after every recovery. Explore our [Shopify and WooCommerce services](/services), pick up guides from [Free Downloads](/downloads), or learn Excel step by step in [Online Classes](/online-classes)."
+   },
+   {
+    "type": "p",
+    "text": "If your product file, price list or sales report will not open and you are not sure which fix is safe, contact SaleemiExpert through the website or WhatsApp and tell us the exact error message Excel shows. That one message usually points straight to the right fix."
+   }
+  ]
+ },
+ {
+  "slug": "ai-for-fiverr-sellers",
+  "title": "AI for Fiverr Sellers in 2026: Gig Titles, Descriptions and FAQs That Sell",
+  "description": "AI for Fiverr sellers: write clearer gig titles, descriptions, packages and FAQs with honest prompts, examples and checks before you publish.",
+  "category": "AI",
+  "date": "2026-12-19",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "AI can help you write a clearer Fiverr gig in an afternoon instead of a week. It cannot do the work, invent your experience, or guarantee orders. Used honestly, it is a drafting assistant: you bring the real skill, the real process and the real proof, and AI helps you say it in words a buyer understands in seconds."
+   },
+   {
+    "type": "p",
+    "text": "This guide shows how to use AI for gig titles, descriptions, packages, FAQs and buyer messages — with copy-paste prompts and the checks that keep your gig truthful."
+   },
+   {
+    "type": "h2",
+    "text": "🧭 1. Start With What AI Can and Cannot Do"
+   },
+   {
+    "type": "p",
+    "text": "AI is good at structure, wording options and spotting unclear sentences. It is bad at facts about you. Left alone, it will happily invent years of experience, client numbers, tools you do not use and results you never achieved."
+   },
+   {
+    "type": "p",
+    "text": "**Do this first:** Write a short fact sheet before any prompt: your service, who it is for, what exactly you deliver, your process, what you need from the buyer, delivery time you can honestly meet, and proof you can really show. Paste that fact sheet into every prompt and instruct the AI to use only those facts. Our [AI tools guide for freelancers](/blog/ai-tools-guide) explains how to choose tools for this kind of writing work without overspending."
+   },
+   {
+    "type": "h2",
+    "text": "🔎 2. Research Buyer Words Before You Write"
+   },
+   {
+    "type": "p",
+    "text": "A gig title works when it matches the words buyers type. AI does not know today's searches, so collect the words yourself first."
+   },
+   {
+    "type": "p",
+    "text": "**Do this:** Type your service into Fiverr search and note the suggested phrases. Open a few gigs in your category and note the words buyers would recognise — the service, the platform, the outcome. Do not copy another seller's title or description; note patterns, then write your own. Give AI your keyword list and ask it to use the strongest phrase naturally, not stuffed into every line. For how visibility works more broadly, read our [Fiverr algorithm guide](/blog/fiverr-algorithm-guide)."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 3. Write a Gig Title Buyers Understand Instantly"
+   },
+   {
+    "type": "p",
+    "text": "A strong title names the service, the platform or niche, and the result. Vague titles like \"I will do data entry professionally\" force the buyer to guess."
+   },
+   {
+    "type": "p",
+    "text": "**Prompt to try:** \"Using only my fact sheet, write 10 Fiverr gig titles under 80 characters. Each title must name the service, the platform, and one clear buyer outcome. Do not invent experience, numbers or guarantees. Then rank the 3 clearest and explain why in one line each.\""
+   },
+   {
+    "type": "p",
+    "text": "For example, a product-upload seller might compare \"I will upload products to Shopify\" with \"I will bulk upload Shopify products with variants and images\". The second tells the buyer exactly what they get. Pick the title that is accurate for your real offer, even if another option sounds bigger."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 4. Structure the Description Around the Buyer's Problem"
+   },
+   {
+    "type": "p",
+    "text": "Most weak descriptions start with the seller's biography. Buyers care about their problem first."
+   },
+   {
+    "type": "p",
+    "text": "**Prompt to try:** \"Write a Fiverr gig description from my fact sheet with these sections: the problem I solve, what you receive, how the process works in numbered steps, what I need from you to start, and why choose me using only my real proof. Short paragraphs, plain English, no invented claims, no keyword stuffing.\""
+   },
+   {
+    "type": "p",
+    "text": "Then edit hard. Delete any sentence you could not defend if a buyer asked about it. Replace general claims like \"high quality work\" with specifics from your process, such as how you check variants, images or file formats before delivery. Specifics sell because they sound like someone who has actually done the work."
+   },
+   {
+    "type": "h2",
+    "text": "📦 5. Make Packages Easy to Compare"
+   },
+   {
+    "type": "p",
+    "text": "Buyers abandon gigs when packages differ in ways they cannot understand. AI is useful for turning your offer into a clean comparison."
+   },
+   {
+    "type": "p",
+    "text": "**Prompt to try:** \"Turn my fact sheet into three packages: Basic, Standard and Premium. Each package needs a short name, one-line summary, exact deliverables, delivery time and revision terms. Make the difference between packages obvious. Do not invent prices or add services I did not list.\""
+   },
+   {
+    "type": "p",
+    "text": "Set the prices yourself, based on your time and market. Check that every deliverable is something you can actually produce at that tier, and that delivery times still work on your busiest week, not your quietest."
+   },
+   {
+    "type": "h2",
+    "text": "❓ 6. Answer FAQs Before Buyers Have to Ask"
+   },
+   {
+    "type": "p",
+    "text": "Good FAQs remove the doubts that stop orders: what you need to start, file formats, revisions, and what is not included."
+   },
+   {
+    "type": "p",
+    "text": "**Prompt to try:** \"From my fact sheet, write 6 buyer FAQs with short answers. Cover: what you need from me, delivery time, revisions, file formats, what is not included, and how to order correctly. Use only my facts. Flag any question my fact sheet does not answer instead of guessing.\""
+   },
+   {
+    "type": "p",
+    "text": "That last instruction matters. When AI flags a gap, you decide the real answer once, add it to your fact sheet, and your gig, FAQs and messages all stay consistent."
+   },
+   {
+    "type": "h2",
+    "text": "🖼️ 7. Plan Gig Images Without Faking Proof"
+   },
+   {
+    "type": "p",
+    "text": "AI can help you brief a gig image: headline text, layout and what to show. It must not create fake screenshots, fake reviews or fake results."
+   },
+   {
+    "type": "p",
+    "text": "**Do this:** Ask AI for five short headline options for your gig image, each under six words, naming the service and outcome. Show real examples of your work where you have permission, or clean sample work you created yourself and label it honestly. A clear, truthful image beats a dramatic one that promises what the gig does not deliver."
+   },
+   {
+    "type": "h2",
+    "text": "💬 8. Draft Buyer Messages, Then Personalise Them"
+   },
+   {
+    "type": "p",
+    "text": "AI templates save time on common replies, but buyers can smell a copy-paste answer that ignores their question."
+   },
+   {
+    "type": "p",
+    "text": "**Prompt to try:** \"Write three short reply templates from my fact sheet: one asking for the files I need to start, one confirming an order and next steps, and one politely explaining a delay. Friendly, professional, under 80 words each, with [brackets] where I must personalise.\""
+   },
+   {
+    "type": "p",
+    "text": "Always replace the bracketed parts, answer the buyer's actual question first, and never let a template promise a deadline or extra you have not agreed."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 9. Run the Honesty and Clarity Check Before Publishing"
+   },
+   {
+    "type": "p",
+    "text": "Before you publish, paste your finished gig text back into AI with a checking prompt."
+   },
+   {
+    "type": "p",
+    "text": "**Prompt to try:** \"Review this gig text against my fact sheet. List every claim that is not in the fact sheet, every vague sentence, and every place a first-time buyer might be confused. Do not rewrite yet, just list the problems.\""
+   },
+   {
+    "type": "p",
+    "text": "Fix each point yourself. Also check Fiverr's current rules for your category, because platform policies change and AI may describe them wrongly. If AI suggests fake reviews, copied descriptions, misleading before-and-after claims or guaranteed rankings, refuse that suggestion every time. One dishonest gig can cost you the account you are trying to build."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: AI for Fiverr Sellers"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Fact sheet written first: service, buyer, deliverables, process, proof",
+     "Buyer keywords collected from real Fiverr searches, nothing copied",
+     "Title names service, platform and outcome in under 80 characters",
+     "Description starts with the buyer's problem, not your biography",
+     "Every claim checked against the fact sheet; invented claims deleted",
+     "Packages differ clearly; prices and delivery times set by you",
+     "FAQs answer start requirements, revisions and exclusions",
+     "Gig images show real or honestly labelled sample work only",
+     "Message templates personalised before sending",
+     "Final honesty check run and Fiverr's current rules confirmed"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help Growing as a Freelancer"
+   },
+   {
+    "type": "p",
+    "text": "AI makes the writing faster, but the gig still sells on a real skill, clear deliverables and honest proof. Explore our [e-commerce services](/services) to see how a service offer is structured, download practical guides from [Free Downloads](/downloads), or learn freelancing and store skills step by step in [Online Classes](/online-classes)."
+   },
+   {
+    "type": "p",
+    "text": "If you want a second pair of eyes on your gig title, description or FAQs before you publish, contact SaleemiExpert through the website or WhatsApp with your draft. Clear words will not replace good work, but they make sure buyers can actually find and understand it."
+   }
+  ]
+ },
+ {
  "slug": "shopify-website-problems-and-fixes",
  "title": "Shopify Website Not Working? 15 Common Shopify Problems & How to Fix Them (2026)",
  "description": "Shopify store not loading, products not showing, checkout broken, domain not connecting or sales suddenly stopped? Here are the 15 most common Shopify website issues store owners face in 2026 — with simple step-by-step fixes for each one.",

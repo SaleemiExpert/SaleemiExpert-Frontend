@@ -45,6 +45,37 @@ const blogContentCss = `
 .blog-content a { color:#1C9BEC; }
 `;
 
+
+// Inline markdown used by built-in blog posts: [label](/path),
+// **bold** and `code`. Only internal paths and https links render.
+const renderInline = (text) => {
+  const parts = String(text || "").split(
+    /(\[[^\]]+\]\((?:\/[^)\s]+|https:\/\/[^)\s]+)\)|\*\*[^*]+\*\*|`[^`]+`)/g,
+  );
+  return parts.map((part, i) => {
+    const link = part.match(/^\[([^\]]+)\]\((\/[^)\s]+|https:\/\/[^)\s]+)\)$/);
+    if (link) {
+      const style = { color: "#1C9BEC", fontWeight: 700 };
+      return link[2].startsWith("/") ? (
+        <Link key={i} to={link[2]} style={style}>{link[1]}</Link>
+      ) : (
+        <a key={i} href={link[2]} style={style} target="_blank" rel="noreferrer">{link[1]}</a>
+      );
+    }
+    if (part.startsWith("**") && part.endsWith("**")) {
+      return <strong key={i} style={{ color: "#ffffff" }}>{part.slice(2, -2)}</strong>;
+    }
+    if (part.startsWith("`") && part.endsWith("`") && part.length > 2) {
+      return (
+        <code key={i} style={{ background: "rgba(28,155,236,0.12)", padding: "1px 6px", borderRadius: "6px", fontSize: "0.92em" }}>
+          {part.slice(1, -1)}
+        </code>
+      );
+    }
+    return part;
+  });
+};
+
 export const BlogPostPage = () => {
   const { slug } = useParams();
   const [posts, setPosts] = useState(() => mergeBlogPosts([]));
@@ -195,7 +226,7 @@ export const BlogPostPage = () => {
                   marginBottom: "0.9rem",
                 }}
               >
-                {block.text}
+                {renderInline(block.text)}
               </h2>
             );
           }
@@ -223,7 +254,7 @@ export const BlogPostPage = () => {
                     }}
                   >
                     <span style={{ color: "#1C9BEC", flexShrink: 0 }}>✓</span>
-                    <span>{item}</span>
+                    <span>{renderInline(item)}</span>
                   </li>
                 ))}
               </ul>
@@ -239,7 +270,7 @@ export const BlogPostPage = () => {
                 marginBottom: "1.2rem",
               }}
             >
-              {block.text}
+              {renderInline(block.text)}
             </p>
           );
         })}

@@ -10,7 +10,6 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { BLOG_POSTS } from "../src/constants/blogPosts.js";
-import { cleanBlocks, cleanDescription } from "../src/constants/blog.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
@@ -142,20 +141,27 @@ const STATIC_ROUTES = [
   },
 ];
 
+// Inline markdown in built-in posts: [label](/path), **bold**, `code`.
+const inlineHtml = (text) =>
+  esc(text)
+    .replace(/\[([^\]]+)\]\((\/[^)\s]+|https:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`]+)`/g, "<code>$1</code>");
+
 const blockHtml = (block) => {
-  if (block.type === "h2") return `<h2>${esc(block.text)}</h2>`;
+  if (block.type === "h2") return `<h2>${inlineHtml(block.text)}</h2>`;
   if (block.type === "ul")
-    return `<ul>${block.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
-  return `<p>${esc(block.text)}</p>`;
+    return `<ul>${block.items.map((item) => `<li>${inlineHtml(item)}</li>`).join("")}</ul>`;
+  return `<p>${inlineHtml(block.text)}</p>`;
 };
 
 const blogRoutes = BLOG_POSTS.map((post) => ({
   path: `/blog/${post.slug}`,
   title: `${post.title} | SaleemiExpert`,
-  description: cleanDescription(post.description),
+  description: post.description,
   h1: post.title,
-  intro: cleanDescription(post.description),
-  body: cleanBlocks(post.blocks).map(blockHtml).join("\n"),
+  intro: post.description,
+  body: post.blocks.map(blockHtml).join("\n"),
   links: [
     ["/online-classes", "Online Classes"],
     ["/downloads", "Free Downloads"],
@@ -168,7 +174,7 @@ const blogRoutes = BLOG_POSTS.map((post) => ({
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
-    description: cleanDescription(post.description),
+    description: post.description,
     datePublished: post.date,
     dateModified: post.date,
     author: {
