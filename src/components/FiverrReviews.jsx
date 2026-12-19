@@ -1,6 +1,55 @@
 import { Link } from "react-router-dom";
 import { FIVERR_PROFILE, FIVERR_REVIEWS } from "../constants/fiverrReviews";
 
+// Repeat buyers: clients with more than one reviewed Fiverr order.
+// Order counts are counted from their reviews on the public profile.
+export const buyerKey = (name) => name.split(" (")[0].trim().toLowerCase();
+export const BUYER_ORDER_COUNTS = FIVERR_REVIEWS.reduce((acc, r) => {
+  const k = buyerKey(r.name);
+  acc[k] = (acc[k] || 0) + 1;
+  return acc;
+}, {});
+export const REPEAT_BUYERS = Object.values(
+  FIVERR_REVIEWS.reduce((acc, r) => {
+    const k = buyerKey(r.name);
+    if (!acc[k]) acc[k] = { name: r.name, country: r.country, orders: 0, ratingSum: 0 };
+    acc[k].orders += 1;
+    acc[k].ratingSum += r.rating;
+    return acc;
+  }, {}),
+)
+  .filter((b) => b.orders > 1)
+  .map((b) => ({ ...b, avgRating: b.ratingSum / b.orders }))
+  .sort((a, b) => b.orders - a.orders || a.name.localeCompare(b.name));
+export const isRepeatBuyer = (review) => (BUYER_ORDER_COUNTS[buyerKey(review.name)] || 0) > 1;
+
+export const RepeatBuyersSection = () => (
+  <div style={{ marginBottom: "2.5rem" }}>
+    <h2 style={{ color: "#ffffff", textAlign: "center", fontSize: "clamp(1.6rem, 2.6vw, 2.4rem)", fontWeight: 800, margin: "0 0 0.5rem" }}>
+      🔁 Repeat Buyers
+    </h2>
+    <p style={{ color: "#9ca3af", textAlign: "center", margin: "0 auto 1.75rem", maxWidth: "820px", lineHeight: 1.7 }}>
+      {REPEAT_BUYERS.length} clients came back and ordered again and again. Orders below are
+      counted from each client&apos;s reviews on Fiverr.
+    </p>
+    <div style={{ display: "grid", gap: "1rem", gridTemplateColumns: "repeat(auto-fit, minmax(min(260px, 100%), 1fr))" }}>
+      {REPEAT_BUYERS.map((b) => (
+        <div key={b.name} style={{ padding: "1.1rem 1.25rem", border: "1px solid rgba(29,191,115,0.4)", borderRadius: "1rem", backgroundColor: "rgba(29,191,115,0.06)" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: "0.75rem" }}>
+            <div style={{ color: "#ffffff", fontWeight: 700, overflowWrap: "anywhere" }}>{b.name}</div>
+            <span style={{ flexShrink: 0, backgroundColor: "#1dbf73", color: "#ffffff", fontWeight: 700, fontSize: "0.8rem", padding: "0.25rem 0.65rem", borderRadius: "999px" }}>
+              {b.orders} orders
+            </span>
+          </div>
+          <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.35rem" }}>
+            {b.country} · avg {b.avgRating.toFixed(1)} ★
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
 export const Stars = ({ rating, size = "1.05rem" }) => (
   <span style={{ display: "inline-flex", gap: "2px", alignItems: "center" }}>
     {[1, 2, 3, 4, 5].map((star) => (
@@ -54,6 +103,9 @@ export const FiverrSummary = () => {
         </div>
         <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.25rem" }}>
           {p.level} seller · @{p.username} · since {p.memberSince}
+        </div>
+        <div style={{ color: "#34d399", fontSize: "0.9rem", fontWeight: 700, marginTop: "0.35rem" }}>
+          🔁 {REPEAT_BUYERS.length} repeat buyers
         </div>
       </div>
       <div style={{ minWidth: "min(320px, 100%)", flex: "1 1 280px", maxWidth: "420px" }}>
@@ -154,6 +206,11 @@ export const FiverrReviewCard = ({ review }) => (
       <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.15rem" }}>
         {review.country} · {review.when} · via Fiverr
       </div>
+      {isRepeatBuyer(review) && (
+        <span style={{ display: "inline-block", marginTop: "0.6rem", backgroundColor: "rgba(29,191,115,0.15)", color: "#34d399", border: "1px solid rgba(29,191,115,0.45)", fontWeight: 700, fontSize: "0.8rem", padding: "0.25rem 0.65rem", borderRadius: "999px" }}>
+          🔁 Repeat buyer · {BUYER_ORDER_COUNTS[buyerKey(review.name)]} orders
+        </span>
+      )}
     </div>
   </div>
 );

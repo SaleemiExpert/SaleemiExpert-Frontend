@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { usePageMeta } from "../hooks/usePageMeta";
 import { SectionHeader } from "../components/SectionHeader";
-import { FiverrSummary, FiverrReviewsGrid } from "../components/FiverrReviews";
+import { FiverrSummary, FiverrReviewsGrid, RepeatBuyersSection, isRepeatBuyer } from "../components/FiverrReviews";
 import { FIVERR_PROFILE, FIVERR_REVIEWS } from "../constants/fiverrReviews";
 
 const PAGE_SIZE = 24;
@@ -10,6 +10,7 @@ const FILTERS = [
   { label: "5 ★", test: (r) => r.rating >= 4.5 },
   { label: "4 ★", test: (r) => r.rating >= 3.5 && r.rating < 4.5 },
   { label: "Below 4 ★", test: (r) => r.rating < 3.5 },
+  { label: "🔁 Repeat Buyers", test: (r) => isRepeatBuyer(r) },
 ];
 
 export const FiverrReviewsPage = () => {
@@ -51,6 +52,7 @@ export const FiverrReviewsPage = () => {
           bulk product upload work — shown exactly as the client wrote it, newest first.
         </p>
         <FiverrSummary />
+        <RepeatBuyersSection />
 
         <div
           style={{
