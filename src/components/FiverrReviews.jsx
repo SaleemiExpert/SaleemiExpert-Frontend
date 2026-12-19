@@ -182,7 +182,8 @@ export const FiverrReviewCard = ({ review }) => {
       backgroundColor: "rgba(255,255,255,0.05)",
       display: "flex",
       flexDirection: "column",
-      height: "auto",
+      height: expanded ? "auto" : "305px",
+      overflow: expanded ? "visible" : "hidden",
       boxSizing: "border-box",
       transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
     }}
@@ -212,6 +213,7 @@ export const FiverrReviewCard = ({ review }) => {
     >
       “{review.text}”
     </p>
+    <div style={{ height: "32px" }}>
     {isLong && (
       <button
         type="button"
@@ -221,6 +223,7 @@ export const FiverrReviewCard = ({ review }) => {
         {expanded ? "Read less ▲" : "Read more ▼"}
       </button>
     )}
+    </div>
     <div>
       <div style={{ color: "#ffffff", fontWeight: 700, fontSize: "1rem", overflowWrap: "anywhere" }}>
         {review.name}
@@ -228,11 +231,13 @@ export const FiverrReviewCard = ({ review }) => {
       <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.15rem" }}>
         {review.country} · {review.when} · via Fiverr
       </div>
+      <div style={{ height: "38px" }}>
       {isRepeatBuyer(review) && (
         <span style={{ display: "inline-block", marginTop: "0.6rem", backgroundColor: "rgba(29,191,115,0.15)", color: "#34d399", border: "1px solid rgba(29,191,115,0.45)", fontWeight: 700, fontSize: "0.8rem", padding: "0.25rem 0.65rem", borderRadius: "999px" }}>
           🔁 Repeat buyer · {BUYER_ORDER_COUNTS[buyerKey(review.name)]} orders
         </span>
       )}
+      </div>
     </div>
   </div>
   );
