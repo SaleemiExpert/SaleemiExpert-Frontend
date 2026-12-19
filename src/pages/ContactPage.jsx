@@ -1,6 +1,30 @@
 import { ContactForm } from "../components/ContactForm";
+import { SectionHeader } from "../components/SectionHeader";
 import { useSiteData } from "../context/SiteDataContext";
 import { usePageMeta } from "../hooks/usePageMeta";
+
+const faqs = [
+  {
+    q: "How long does a typical project take?",
+    a: "It depends on the scope. A simple website can be done in 3–5 days, while complex e-commerce or automation projects may take 1–3 weeks.",
+  },
+  {
+    q: "Do you offer revisions?",
+    a: "Yes! I offer revisions based on the agreed scope and work closely with clients to ensure the final result meets expectations.",
+  },
+  {
+    q: "What platforms do you work with?",
+    a: "I specialize in Shopify, WooCommerce, WordPress, and custom web applications built with modern frameworks like React.",
+  },
+  {
+    q: "Can you handle large product catalogs?",
+    a: "Absolutely. I've successfully managed and uploaded 5,000+ product listings with complex variants, images, and metadata.",
+  },
+  {
+    q: "Do you provide ongoing support?",
+    a: "Yes, I offer 24/7 support for ongoing maintenance, updates, and troubleshooting after project delivery.",
+  },
+];
 
 const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
 
@@ -249,6 +273,68 @@ export const ContactPage = () => {
             >
               <ContactForm />
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section
+        style={{ width: "100%", padding: "3rem 0", backgroundColor: "#070b1d" }}
+      >
+        <div style={inner}>
+          <SectionHeader
+            eyebrow="FAQ"
+            title="Frequently Asked Questions"
+            subtitle="Answers to the most common questions about working with me."
+          />
+          <div
+            style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}
+          >
+            {faqs.map(({ q, a }) => (
+              <details
+                key={q}
+                style={{
+                  padding: "clamp(1.25rem, 1.5vw, 2rem)",
+                  border: "1px solid rgba(255,255,255,0.1)",
+                  borderRadius: "1rem",
+                  backgroundColor: "rgba(255,255,255,0.05)",
+                  cursor: "pointer",
+                }}
+              >
+                <summary
+                  style={{
+                    fontWeight: 700,
+                    fontSize: "clamp(1rem, 1.3vw, 1.5rem)",
+                    color: "#ffffff",
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                    listStyle: "none",
+                  }}
+                >
+                  {q}{" "}
+                  <span
+                    style={{
+                      color: "#1C9BEC",
+                      fontSize: "1.25rem",
+                      marginLeft: "1rem",
+                    }}
+                  >
+                    +
+                  </span>
+                </summary>
+                <p
+                  style={{
+                    marginTop: "1rem",
+                    color: "#9ca3af",
+                    lineHeight: 1.7,
+                    fontSize: "clamp(0.875rem, 1.1vw, 1.2rem)",
+                  }}
+                >
+                  {a}
+                </p>
+              </details>
+            ))}
           </div>
         </div>
       </section>
