@@ -126,12 +126,6 @@ export const FiverrSummary = () => {
         <div style={{ color: "#d1d5db", fontSize: "0.95rem" }}>
           {p.totalReviews} reviews on Fiverr
         </div>
-        <div style={{ color: "#9ca3af", fontSize: "0.85rem", marginTop: "0.25rem" }}>
-          {p.level} seller · @{p.username} · since {p.memberSince}
-        </div>
-        <div style={{ color: "#34d399", fontSize: "0.9rem", fontWeight: 700, marginTop: "0.35rem" }}>
-          🔁 {REPEAT_BUYERS.length} repeat buyers
-        </div>
       </div>
       <div style={{ minWidth: "min(320px, 100%)", flex: "1 1 280px", maxWidth: "420px" }}>
         {rows.map(({ star, count }) => (
@@ -181,9 +175,6 @@ export const FiverrSummary = () => {
         >
           View Profile on Fiverr ↗
         </a>
-        <div style={{ color: "#9ca3af", fontSize: "0.8rem", marginTop: "0.6rem" }}>
-          Reviews update weekly from Fiverr
-        </div>
       </div>
     </div>
   );
