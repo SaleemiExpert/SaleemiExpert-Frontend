@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { FIVERR_PROFILE, FIVERR_REVIEWS } from "../constants/fiverrReviews";
 
@@ -164,7 +165,10 @@ export const FiverrSummary = () => {
   );
 };
 
-export const FiverrReviewCard = ({ review }) => (
+export const FiverrReviewCard = ({ review }) => {
+  const [expanded, setExpanded] = useState(false);
+  const isLong = review.text.length > 180;
+  return (
   <div
     style={{
       padding: "1.5rem",
@@ -173,6 +177,8 @@ export const FiverrReviewCard = ({ review }) => (
       backgroundColor: "rgba(255,255,255,0.05)",
       display: "flex",
       flexDirection: "column",
+      height: expanded ? "auto" : "300px",
+      boxSizing: "border-box",
       transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
     }}
     onMouseEnter={(e) => {
@@ -192,13 +198,26 @@ export const FiverrReviewCard = ({ review }) => (
         color: "#d1d5db",
         lineHeight: 1.7,
         flex: 1,
-        margin: "1rem 0 1.25rem",
+        margin: "1rem 0 0.5rem",
         fontSize: "1rem",
         overflowWrap: "anywhere",
+        overflow: "hidden",
+        display: "-webkit-box",
+        WebkitLineClamp: expanded ? "unset" : 5,
+        WebkitBoxOrient: "vertical",
       }}
     >
       “{review.text}”
     </p>
+    {isLong && (
+      <button
+        type="button"
+        onClick={() => setExpanded((v) => !v)}
+        style={{ alignSelf: "flex-start", background: "none", border: "none", padding: 0, marginBottom: "0.75rem", color: "#1C9BEC", fontWeight: 700, fontSize: "0.9rem", cursor: "pointer" }}
+      >
+        {expanded ? "Read less ▲" : "Read more ▼"}
+      </button>
+    )}
     <div>
       <div style={{ color: "#ffffff", fontWeight: 700, fontSize: "1rem", overflowWrap: "anywhere" }}>
         {review.name}
@@ -213,7 +232,8 @@ export const FiverrReviewCard = ({ review }) => (
       )}
     </div>
   </div>
-);
+  );
+};
 
 export const FiverrReviewsGrid = ({ reviews }) => (
   <div
