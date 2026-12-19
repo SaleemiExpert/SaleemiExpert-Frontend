@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { BLOG_POSTS } from "../src/constants/blogPosts.js";
+import { cleanBlocks, cleanDescription } from "../src/constants/blog.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
@@ -151,10 +152,10 @@ const blockHtml = (block) => {
 const blogRoutes = BLOG_POSTS.map((post) => ({
   path: `/blog/${post.slug}`,
   title: `${post.title} | SaleemiExpert`,
-  description: post.description,
+  description: cleanDescription(post.description),
   h1: post.title,
-  intro: post.description,
-  body: post.blocks.map(blockHtml).join("\n"),
+  intro: cleanDescription(post.description),
+  body: cleanBlocks(post.blocks).map(blockHtml).join("\n"),
   links: [
     ["/online-classes", "Online Classes"],
     ["/downloads", "Free Downloads"],
@@ -167,7 +168,7 @@ const blogRoutes = BLOG_POSTS.map((post) => ({
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
-    description: post.description,
+    description: cleanDescription(post.description),
     datePublished: post.date,
     dateModified: post.date,
     author: {
