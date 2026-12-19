@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link } from "react-router-dom";
 import { FIVERR_PROFILE, FIVERR_REVIEWS } from "../constants/fiverrReviews";
 
@@ -167,7 +167,12 @@ export const FiverrSummary = () => {
 
 export const FiverrReviewCard = ({ review }) => {
   const [expanded, setExpanded] = useState(false);
-  const isLong = true; // Read more on every card, text clamped to 3 rows
+  const [isLong, setIsLong] = useState(false);
+  const textRef = useRef(null);
+  useEffect(() => {
+    const el = textRef.current;
+    if (el) setIsLong(el.scrollHeight > 74); // more than 3 rows (72px)
+  }, [review.text]);
   return (
   <div
     style={{
@@ -194,17 +199,15 @@ export const FiverrReviewCard = ({ review }) => {
   >
     <Stars rating={review.rating} />
     <p
+      ref={textRef}
       style={{
         color: "#d1d5db",
         lineHeight: "24px",
-        maxHeight: expanded ? "none" : "72px",
+        height: expanded ? "auto" : "72px",
         margin: "1rem 0 0.5rem",
         fontSize: "16px",
         overflowWrap: "anywhere",
         overflow: "hidden",
-        display: "-webkit-box",
-        WebkitLineClamp: expanded ? "unset" : 3,
-        WebkitBoxOrient: "vertical",
       }}
     >
       “{review.text}”
