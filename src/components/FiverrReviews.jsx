@@ -167,7 +167,7 @@ export const FiverrSummary = () => {
 
 export const FiverrReviewCard = ({ review }) => {
   const [expanded, setExpanded] = useState(false);
-  const isLong = review.text.length > 180;
+  const isLong = true; // Read more on every card, text clamped to 3 rows
   return (
   <div
     style={{
@@ -177,7 +177,7 @@ export const FiverrReviewCard = ({ review }) => {
       backgroundColor: "rgba(255,255,255,0.05)",
       display: "flex",
       flexDirection: "column",
-      height: expanded ? "auto" : "300px",
+      height: expanded ? "auto" : "280px",
       boxSizing: "border-box",
       transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s",
     }}
@@ -203,7 +203,7 @@ export const FiverrReviewCard = ({ review }) => {
         overflowWrap: "anywhere",
         overflow: "hidden",
         display: "-webkit-box",
-        WebkitLineClamp: expanded ? "unset" : 4,
+        WebkitLineClamp: expanded ? "unset" : 3,
         WebkitBoxOrient: "vertical",
       }}
     >
