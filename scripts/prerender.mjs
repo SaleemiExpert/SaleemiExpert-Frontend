@@ -251,30 +251,30 @@ const portfolioRoutes = async () => {
 const renderRoute = (route) => {
   const canonical = `${SITE}${route.path === "/" ? "/" : route.path}`;
   let html = shell;
-  html = html.replace(/<title>.*?<\/title>/, `<title>${esc(route.title)}</title>`);
+  html = html.replace(/<title>.*?<\/title>/, () => `<title>${esc(route.title)}</title>`);
   html = html.replace(
     /(<meta\s+name="description"\s+content=")[^"]*(")/,
-    `$1${esc(route.description)}$2`,
+    (_m, a, b) => `${a}${esc(route.description)}${b}`,
   );
   html = html.replace(
     /(<meta property="og:title" content=")[^"]*(")/,
-    `$1${esc(route.title)}$2`,
+    (_m, a, b) => `${a}${esc(route.title)}${b}`,
   );
   html = html.replace(
     /(<meta\s+property="og:description"\s+content=")[^"]*(")/,
-    `$1${esc(route.description)}$2`,
+    (_m, a, b) => `${a}${esc(route.description)}${b}`,
   );
   html = html.replace(
     /(<meta property="og:url" content=")[^"]*(")/,
-    `$1${canonical}$2`,
+    (_m, a, b) => `${a}${canonical}${b}`,
   );
   html = html.replace(
     /(<meta name="twitter:title" content=")[^"]*(")/,
-    `$1${esc(route.title)}$2`,
+    (_m, a, b) => `${a}${esc(route.title)}${b}`,
   );
   html = html.replace(
     /(<meta\s+name="twitter:description"\s+content=")[^"]*(")/,
-    `$1${esc(route.description)}$2`,
+    (_m, a, b) => `${a}${esc(route.description)}${b}`,
   );
   const headExtra = [
     `<link rel="canonical" href="${canonical}" />`,
@@ -282,13 +282,13 @@ const renderRoute = (route) => {
       ? `<script type="application/ld+json">${JSON.stringify(route.jsonLd)}</script>`
       : "",
   ].join("\n    ");
-  html = html.replace("</head>", `    ${headExtra}\n  </head>`);
+  html = html.replace("</head>", () => `    ${headExtra}\n  </head>`);
 
   const links = (route.links || [])
     .map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`)
     .join("");
   const fallback = `<div aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">${navHtml}<h1 style="color:#fff">${esc(route.h1)}</h1><p>${esc(route.intro)}</p>${route.body || ""}${links ? `<ul>${links}</ul>` : ""}<p>SaleemiExpert — Shopify &amp; WooCommerce product upload specialist. WhatsApp +92 334 7167040.</p></div>`;
-  html = html.replace('<div id="root"></div>', `<div id="root">${fallback}</div>`);
+  html = html.replace('<div id="root"></div>', () => `<div id="root">${fallback}</div>`);
   return html;
 };
 
