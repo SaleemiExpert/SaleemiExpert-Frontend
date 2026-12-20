@@ -140,7 +140,7 @@ export const Chatbot = () => {
       ? titles.map((t) => `• ${t}`).join("\n")
       : "• Shopify / WooCommerce product upload\n• CSV import & bulk automation\n• Website development";
     botSay(
-      `🛍️ E-Commerce Services by SaleemiExpert\n${list}\n\nPackages start from $299. For an exact quote, send your store link and the work you need on WhatsApp — Haroon will reply personally with price and time.`,
+      `🛍️ E-Commerce Services by SaleemiExpert\n${list}\n\nPackages start from $199. For an exact quote, send your store link and the work you need on WhatsApp — Haroon will reply personally with price and time.`,
       [
         { label: "🎓 Online Classes", action: "classes" },
         { label: "🏠 Main menu", action: "menu" },

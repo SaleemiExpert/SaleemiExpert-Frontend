@@ -81,10 +81,10 @@ const STATIC_ROUTES = [
     path: "/pricing",
     title: "Pricing — Product Upload & Store Services | SaleemiExpert",
     description:
-      "Transparent pricing for Shopify and WooCommerce product uploads, CSV imports and store setup. Packages from $299 — get a free quote within 1 hour.",
+      "Transparent pricing for Shopify and WooCommerce product uploads, CSV imports and store setup. Packages from $199 — get a free quote within 1 hour.",
     h1: "Pricing",
     intro:
-      "Product upload and e-commerce service packages from $299. Every package includes accurate listings, image handling and revisions until the work is right.",
+      "Product upload and e-commerce service packages from $199. Every package includes accurate listings, image handling and revisions until the work is right.",
   },
   {
     path: "/contact",
