@@ -2,6 +2,692 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+  "slug": "shopify-csv-import-failed",
+  "title": "Shopify CSV Import Failed? Fix Product Upload Errors, Variants and Images (2026)",
+  "description": "Shopify CSV import failed? Fix product upload errors, variant and image problems, duplicate handles and rejected rows with this step-by-step 2026 guide.",
+  "category": "Shopify",
+  "date": "2026-12-20",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A Shopify CSV import that fails halfway is worse than one that never starts: some products appear, variants lose prices, and images quietly disappear. Almost every failure comes down to the file format, a broken handle, a mismatched variant row, or an unreachable image link. Work through these fixes in order, testing on five products before importing the full catalogue."
+   },
+   {
+    "type": "h2",
+    "text": "📄 1. Start From a Fresh Shopify Export, Not a Supplier Sheet"
+   },
+   {
+    "type": "p",
+    "text": "The most common reason a Shopify CSV import fails is that the file was never a Shopify file. Supplier sheets, Amazon exports and WooCommerce exports all use different column names, and Shopify rejects or misreads them."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** In Shopify, go to Products and export a few existing products, or download Shopify's sample product CSV. Use that file as your template and paste your data into its columns. Keep the header row exactly as Shopify wrote it, including capitalisation. If you are building the file from scratch, our guide on [how to bulk upload products to Shopify](/blog/how-to-bulk-upload-shopify-products) walks through the full process."
+   },
+   {
+    "type": "h2",
+    "text": "🔤 2. Save the File as UTF-8 CSV, Not Excel or ANSI"
+   },
+   {
+    "type": "p",
+    "text": "A file saved as .xlsx, or as a CSV in a legacy encoding, can break special characters, currency symbols and accented product names. Shopify may reject the whole file or import garbled titles."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** In Excel, use Save As and choose \"CSV UTF-8 (Comma delimited)\". In Google Sheets, use File, Download, Comma Separated Values. Never rename an .xlsx file to .csv by changing the extension. If product names contain commas, keep them inside the cell and let the spreadsheet add the quoting for you; do not type quote marks by hand."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 3. Every Product Needs a Unique Handle"
+   },
+   {
+    "type": "p",
+    "text": "The Handle column is Shopify's internal ID for a product. Two different products with the same handle are treated as one product, so the second silently overwrites or merges into the first. Blank handles cause rejected rows."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Give every product a unique, lowercase handle with hyphens instead of spaces, for example `mens-cotton-hoodie-black`. Variant rows and extra image rows for the same product repeat that product's handle. Before importing, sort the Handle column and look for accidental duplicates across different products."
+   },
+   {
+    "type": "h2",
+    "text": "🧩 4. Variant Rows Must Match the Parent Product"
+   },
+   {
+    "type": "p",
+    "text": "Variants are where most imports break. Each variant is its own row with the same handle, and the Option1 Name, Option1 Value, Option2 Name and Option2 Value columns must line up across all rows of that product. If one row says Option1 Name is \"Size\" and another says \"Sizes\", Shopify can reject the product or create a broken option."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Keep option names identical on every row of a product, fill in every option value, and never leave a variant row with a blank price or SKU if you track stock by SKU. Do not exceed three options per product. If variants import as separate products, the handles almost certainly do not match."
+   },
+   {
+    "type": "h2",
+    "text": "💰 5. Prices Must Be Plain Numbers"
+   },
+   {
+    "type": "p",
+    "text": "Prices like \"$29.99\", \"29,99\" or \"29.99 USD\" frequently cause rows to be skipped or prices to import as zero. The same applies to compare-at prices, weights and inventory quantities."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Format Variant Price, Variant Compare At Price and Variant Inventory Qty as plain numbers with a dot for decimals: `29.99`, not `$29.99`. Remove thousands separators. If your supplier sheet uses commas as decimal marks, convert the column before importing. A product that imports with a price of zero is a warning sign worth searching for after every import."
+   },
+   {
+    "type": "h2",
+    "text": "🖼️ 6. Image Links Must Be Public and Direct"
+   },
+   {
+    "type": "p",
+    "text": "Shopify downloads each image from the URL in the Image Src column during import. If the link needs a login, points to a web page instead of an image file, or the host blocks outside downloads, the product imports without its photo and you may only notice weeks later."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Open a few image URLs in a private browser window. The image itself should load, with no login and no redirect to a gallery page. Prefer direct links ending in .jpg or .png from a host you control. For extra images, add extra rows with the same handle, the Image Src filled in, and Image Position set to 2, 3 and so on, leaving the title and variant columns blank on those rows."
+   },
+   {
+    "type": "h2",
+    "text": "📦 7. Inventory Columns Need a Location That Exists"
+   },
+   {
+    "type": "p",
+    "text": "If Variant Inventory Tracker is set to \"shopify\" but quantity columns do not match a store location, stock can import as zero. **Fix it:** Check Settings, Locations, and copy the inventory column headers from a product exported from your own store. Spot-check stock after importing."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 8. Status, Published and Tags Decide What Customers See"
+   },
+   {
+    "type": "p",
+    "text": "A product can import perfectly and still be invisible. If Status is \"draft\", or the Published column is FALSE, the product will not appear on your storefront even though it exists in admin."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Decide before importing: set Status to \"active\" and Published to TRUE for products that are ready to sell, and leave unfinished products as drafts on purpose. Keep tags consistent, separated by commas inside the cell, and avoid inventing a new tag spelling for every product, or your collections will never group them correctly."
+   },
+   {
+    "type": "h2",
+    "text": "🔁 9. Overwrite or Skip: Choose Before You Import"
+   },
+   {
+    "type": "p",
+    "text": "When Shopify detects handles that already exist, it asks whether to overwrite products with matching handles. Overwriting updates those products with the file's data, which is powerful for price updates and dangerous if the file is an old copy. Skipping keeps existing products untouched and only adds new ones."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** For a first import of new products, skip existing handles so nothing live is disturbed. For a deliberate price or stock update, overwrite, but only from a file you have just exported and edited. Never overwrite from a months-old backup unless you want old prices and descriptions back."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 10. Import Five Products First, Then the Catalogue"
+   },
+   {
+    "type": "p",
+    "text": "Importing 2,000 products to discover one broken column wastes hours and leaves a half-broken catalogue to clean up. Shopify's error email tells you which rows failed, but fixing 400 scattered rows is slow work."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Save a test file with five representative products: one simple product, one with variants, one with several images, one with a sale price and one with tracked stock. Import it, check the products on the storefront, and only then import the full file. When an import does report errors, read the error email row by row; Shopify usually names the exact column that caused the rejection."
+   },
+   {
+    "type": "h2",
+    "text": "🧹 11. Clean the Data Before It Reaches Shopify"
+   },
+   {
+    "type": "p",
+    "text": "Most import errors are data errors: duplicate SKUs, empty rows, or HTML copied from another platform. Shopify imports the mess you give it; our [WooCommerce bulk uploading guide](/blog/woocommerce-bulk-uploading-guide) covers the equivalent checks there. **Fix it:** Filter each column for blanks, remove empty rows, and standardise capitalisation, because \"Red\", \"red\" and \"RED\" become three variant values. Fix the source file and re-import rather than patching by hand."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Before You Import Again"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "File built from a Shopify export or Shopify's sample CSV",
+     "Saved as CSV UTF-8, not .xlsx or renamed",
+     "Every product has a unique lowercase handle",
+     "Variant option names and values match across rows",
+     "Prices, weights and quantities are plain numbers",
+     "Image URLs open publicly as direct image files",
+     "Inventory columns match a real store location",
+     "Status and Published set deliberately",
+     "Overwrite versus skip chosen on purpose",
+     "Five-product test import checked on the storefront"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help With Shopify Product Uploads"
+   },
+   {
+    "type": "p",
+    "text": "If your catalogue is large, your supplier data is messy, or imports keep failing in ways the error email does not explain, a careful bulk upload setup saves days of manual fixing. Clean handles, variants, images and prices are also what make products sell once they are live, as our guide to [Shopify stores not getting sales](/blog/shopify-store-not-getting-sales) explains."
+   },
+   {
+    "type": "p",
+    "text": "Explore our [Shopify and WooCommerce services](/services), pick up practical guides from [Free Downloads](/downloads), or learn the upload process step by step in [Online Classes](/online-classes). Want your products imported correctly the first time? Contact SaleemiExpert through the website or WhatsApp with your file size and product count, and tell us where the import is failing."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce-checkout-not-working",
+  "title": "WooCommerce Checkout Not Working? 13 Common Errors and How to Fix Them (2026)",
+  "description": "WooCommerce checkout not working? Fix 13 common errors, from payment failures and broken fields to shipping, AJAX and plugin conflicts, step by step.",
+  "category": "WooCommerce",
+  "date": "2026-12-20",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Nothing costs a WooCommerce store money faster than a broken checkout: the Place Order button spins forever, payment fails without explanation, or the form empties itself. Every one of those shoppers was ready to pay. Work through the 13 causes below in order, testing with a real order after each fix, and note the exact error before changing anything."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 1. Reproduce the Error and Read the Message"
+   },
+   {
+    "type": "p",
+    "text": "\"Checkout is broken\" can mean ten different things, each pointing to a different cause. **Fix it:** Place a test order in a private window, logged out. Note the exact message and step, check WooCommerce, Status, Logs for fatal errors, and enable gateway logging if offered."
+   },
+   {
+    "type": "h2",
+    "text": "💳 2. The Payment Gateway Is in Test Mode or Missing Keys"
+   },
+   {
+    "type": "p",
+    "text": "A gateway left in test mode, or live mode with test keys, is one of the most common reasons real payments fail while everything looks fine in admin. Expired or revoked API keys produce the same symptom."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Open WooCommerce, Settings, Payments and open each enabled gateway. Confirm it is in live mode with live keys copied completely, with no extra spaces. For Stripe and PayPal, confirm the connected account is the one you expect and that webhooks are enabled, because orders that stay \"pending payment\" often mean the webhook never arrived."
+   },
+   {
+    "type": "h2",
+    "text": "🔒 3. SSL Problems Block the Payment Step"
+   },
+   {
+    "type": "p",
+    "text": "Checkout pages must load over HTTPS with a valid certificate. Mixed content, an expired certificate or a checkout forced to HTTP can make browsers block the payment scripts silently."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Open your checkout page and check the padlock in the address bar. In WooCommerce, Settings, Advanced, make sure \"Force secure checkout\" behaviour matches your setup, and fix any mixed-content warnings by updating old http:// image and script URLs. If the certificate expired, renew it with your host first; no plugin setting can compensate."
+   },
+   {
+    "type": "h2",
+    "text": "🧩 4. A Plugin or Theme Conflict Breaks Checkout Scripts"
+   },
+   {
+    "type": "p",
+    "text": "Checkout depends on JavaScript for totals, validation and payment. A plugin or theme change can break that chain, leaving a button that does nothing. **Fix it:** On staging if possible, switch to a default theme such as Storefront, deactivate non-essential plugins, then reactivate one by one until the error returns. Keep WooCommerce, gateways and theme updated together. Speed and plugin problems often travel together, as our [WooCommerce website slow guide](/blog/woocommerce-website-slow) explains."
+   },
+   {
+    "type": "h2",
+    "text": "🚚 5. No Shipping Method Is Available for the Address"
+   },
+   {
+    "type": "p",
+    "text": "\"There are no shipping options available\" stops checkout completely, and it usually means the customer's country or postcode is not covered by any shipping zone, or a method's conditions exclude the cart."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Go to WooCommerce, Settings, Shipping and check every zone. Make sure the countries you sell to are in a zone, each zone has at least one enabled method, and flat rates or free shipping thresholds match your intention. Test with an address in each country you serve. Also check that products have weights and dimensions if your rates are calculated from them."
+   },
+   {
+    "type": "h2",
+    "text": "🌍 6. Selling Locations and Tax Settings Reject the Order"
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** In WooCommerce, Settings, General, confirm Selling and Shipping locations match where you deliver. If you charge tax, check Settings, Tax for rates covering your regions; if not, make sure tax calculation is fully off, not partly on."
+   },
+   {
+    "type": "h2",
+    "text": "📝 7. Required Checkout Fields Are Hidden or Invalid"
+   },
+   {
+    "type": "p",
+    "text": "A required field that is hidden by customisation, or a postcode field validating against the wrong country format, creates the maddening error where checkout refuses to proceed but shows nothing to fix."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Review any checkout field editor plugin and your theme's checkout customisations. Every required field must be visible and fillable. Test with real addresses from your main markets, including postcodes with letters and spaces where relevant. If you removed fields such as company or address line 2, confirm they were also removed from validation, not just hidden with CSS."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 8. The Cart or Checkout Page Is Missing or Misassigned"
+   },
+   {
+    "type": "p",
+    "text": "If the cart or checkout page was deleted, unpublished, or its shortcode or block removed, buttons lead to a blank page or loop back to the shop. This often happens after a redesign or a page-builder change."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Go to WooCommerce, Settings, Advanced and confirm the Cart and Checkout pages are assigned to published pages. Open each page and confirm it contains the WooCommerce cart or checkout block or shortcode, not a copied layout. Then click through from a product to payment exactly as a customer does."
+   },
+   {
+    "type": "h2",
+    "text": "⚡ 9. Caching Serves a Stale Checkout Page"
+   },
+   {
+    "type": "p",
+    "text": "Page caching is excellent for product pages and dangerous for cart and checkout, which are personal and change with every visitor. A cached checkout can show another session's totals, reject valid orders, or fail nonce checks."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Exclude the cart, checkout and my-account pages from page caching in your cache plugin and at your host or CDN level. WooCommerce sets cookies that most cache plugins respect, but aggressive settings override them. After changing cache rules, clear all caches and place a fresh test order logged out."
+   },
+   {
+    "type": "h2",
+    "text": "🔄 10. AJAX Errors Stop Totals Updating"
+   },
+   {
+    "type": "p",
+    "text": "When changing quantity or coupon does nothing, checkout's AJAX requests are failing, often because a security plugin blocks admin-ajax.php or site URLs are inconsistent. **Fix it:** Check WordPress and Site Address use the same https domain, relax any rule blocking admin-ajax.php for guests, and check the host error log; a 403 or 500 names the blocker."
+   },
+   {
+    "type": "h2",
+    "text": "🎟️ 11. Coupons, Fees or Minimum Orders Block Completion"
+   },
+   {
+    "type": "p",
+    "text": "A coupon that applies a discount larger than the cart, a minimum order rule with no clear message, or a payment method restricted by amount or country can all leave customers unable to finish, especially when the only payment option disappears."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Test checkout with and without your active coupons. In WooCommerce, Settings, Payments, check each gateway's availability rules. If you use a minimum order plugin, make sure its message tells customers exactly how much more they need to add. At least one payment method should remain available for every cart you accept."
+   },
+   {
+    "type": "h2",
+    "text": "📦 12. Products Cannot Be Purchased"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes the product is the problem: out of stock, draft, missing a price, or a variation with no price. **Fix it:** Confirm price and stock for every product and variation in failing orders. After bulk imports, audit a sample; our [WooCommerce bulk uploading guide](/blog/woocommerce-bulk-uploading-guide) covers the checks."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 13. Test Like a Customer After Every Fix"
+   },
+   {
+    "type": "p",
+    "text": "Checkout fixes are only proven by a completed order; logged-in tests hide guest problems. **Fix it:** After each change, place a small real order logged out using each payment method. Confirm order status, customer email and stock reduction, then refund the test order and note what you changed."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: WooCommerce Checkout Fixes"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Exact error message reproduced and noted",
+     "Payment gateway live, with live keys and webhooks",
+     "Checkout loads over valid HTTPS with no mixed content",
+     "Plugin and theme conflicts tested one by one",
+     "Shipping zones cover every country you sell to",
+     "Selling locations and tax settings consistent",
+     "All required fields visible and valid for real addresses",
+     "Cart and checkout pages assigned and published",
+     "Cart, checkout and account excluded from caching",
+     "AJAX requests succeed for logged-out visitors",
+     "Coupons and payment rules never remove every option",
+     "Test order completed logged out after each fix"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help Fixing Your WooCommerce Checkout"
+   },
+   {
+    "type": "p",
+    "text": "A checkout that fails even occasionally is losing ready buyers every day. If you have worked through this list and orders still fail, the cause is usually a conflict or server rule that needs hands-on diagnosis with logs and a staging test."
+   },
+   {
+    "type": "p",
+    "text": "Explore our [Shopify and WooCommerce services](/services), pick up practical guides from [Free Downloads](/downloads), or learn store management step by step in [Online Classes](/online-classes). Want your checkout tested and fixed properly? Contact SaleemiExpert through the website or WhatsApp with your store link and the exact error your customers see."
+   }
+  ]
+ },
+ {
+  "slug": "excel-formulas-not-calculating",
+  "title": "Excel Formulas Not Calculating? Fix Manual Calculation and Broken References (2026)",
+  "description": "Excel formulas not calculating? Fix manual calculation, text-formatted cells, broken references and circular errors with worked examples in Excel today.",
+  "category": "Excel",
+  "date": "2026-12-20",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You type a formula and Excel shows the formula itself, an old answer, or zero. Excel formulas not calculating almost always has a simple cause: manual calculation, a text-formatted cell, or wrong references. Work through these fixes in order, testing each example in a blank sheet first. If the file will not open at all, start with [Excel files not opening or corrupted](/blog/excel-file-not-opening-or-corrupted)."
+   },
+   {
+    "type": "h2",
+    "text": "⚙️ 1. Calculation Is Set to Manual"
+   },
+   {
+    "type": "p",
+    "text": "This is the number one cause. When calculation is manual, Excel only recalculates when you press F9, so totals look frozen while you edit. Large workbooks are often switched to manual on purpose, and the setting can travel with the file."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Go to Formulas, Calculation Options, and choose Automatic. Then press F9 once to force a full recalculation. Test it: put 10 in A1 and 20 in A2, then `=SUM(A1:A2)` in A3. Change A1 to 15. With automatic calculation, A3 updates to 35 immediately. If it stays at 30 until you press F9, manual calculation was your problem."
+   },
+   {
+    "type": "h2",
+    "text": "🔤 2. The Cell Is Formatted as Text"
+   },
+   {
+    "type": "p",
+    "text": "If a cell was formatted as Text before you typed the formula, Excel treats `=SUM(A1:A2)` as plain words and displays it literally. Changing the format afterwards does not always wake the formula up on its own."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Select the cell, set its number format to General or Number on the Home tab, then click into the formula bar and press Enter again. A quick test: type `=2+3` in a suspect cell. If it displays `=2+3` instead of 5, the cell is text. For a whole column of text formulas, format the column as General, then use Data, Text to Columns, Finish, which forces Excel to reinterpret every cell."
+   },
+   {
+    "type": "h2",
+    "text": "👁️ 3. Show Formulas Is Turned On"
+   },
+   {
+    "type": "p",
+    "text": "Pressing Ctrl and the backtick key (`) toggles Show Formulas mode, which displays every formula instead of its result. It is easy to hit by accident and makes the whole sheet look broken."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Go to Formulas and check whether Show Formulas is highlighted. Click it, or press Ctrl+` again, to return to results. This view is actually useful for auditing: it lets you scan a column and confirm every row uses the same pattern before you switch back."
+   },
+   {
+    "type": "h2",
+    "text": "🧮 4. The Numbers Themselves Are Stored as Text"
+   },
+   {
+    "type": "p",
+    "text": "A formula can be perfect and still return zero if the cells it reads contain numbers stored as text, often after importing a CSV or pasting from a website. Text numbers usually sit left-aligned and may show a small green triangle in the corner."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Test with `=ISNUMBER(A1)`. If it returns FALSE for a cell that looks numeric, the value is text. Convert a single value inside a formula with `=VALUE(A1)`, so `=SUM(VALUE(A1),VALUE(A2))` works even with text inputs. For a whole column, select it and use Data, Text to Columns, Finish, or multiply by 1 using Paste Special. SUM ignores text in a range, which is why totals quietly come out too low rather than showing an error."
+   },
+   {
+    "type": "h2",
+    "text": "🔗 5. Broken References Show #REF!"
+   },
+   {
+    "type": "p",
+    "text": "When you delete a row, column or sheet that a formula points to, Excel replaces that reference with #REF! and the formula can no longer calculate. Copying a formula too far, so a relative reference falls off the edge of the sheet, does the same."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Click the cell and read the formula in the formula bar. Replace each #REF! with the correct cell or range. For example, `=SUM(#REF!)` might need to become `=SUM(B2:B10)`. If many formulas broke at once, undo the deletion if you still can, or restore from a backup copy and delete more carefully, checking dependents first with Formulas, Trace Dependents."
+   },
+   {
+    "type": "h2",
+    "text": "🔄 6. Circular References Stop Calculation"
+   },
+   {
+    "type": "p",
+    "text": "A circular reference happens when a formula depends on its own result, directly or through a chain. Excel warns you and may show 0 in the cell, and calculation of the whole workbook can stall."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Read the warning and note the cell it names. A classic example is typing `=SUM(B2:B10)` into B10 itself, so the total includes itself; the total belongs in B11. Use Formulas, Error Checking, Circular References to jump to each offending cell. Break the circle by moving the total outside the range it sums, or by pointing the formula at the input cells instead of the result cell."
+   },
+   {
+    "type": "h2",
+    "text": "📌 7. Relative References Moved When You Copied"
+   },
+   {
+    "type": "p",
+    "text": "Formulas that calculate correctly in the first row and wrongly everywhere else usually have a reference problem. When you copy `=B2*C2` down, Excel helpfully changes it to `=B3*C3`, which is what you want. But a fixed value such as a tax rate in F1 must not move."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Lock fixed references with dollar signs: `=B2*C2*$F$1`. The $F$1 stays fixed wherever the formula is copied, while B2 and C2 move row by row. Use F4 while editing a reference to cycle through locking options. After copying a formula down a column, check the first, middle and last rows by hand with a calculator."
+   },
+   {
+    "type": "h2",
+    "text": "🧾 8. A Leading Apostrophe or Space Hides the Formula"
+   },
+   {
+    "type": "p",
+    "text": "Cells that display `' =SUM(A1:A2)` or start with a space before the equals sign are text, not formulas. This often happens when data is exported from another system that prefixes values with an apostrophe to preserve formatting."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Click the cell and look at the formula bar. Delete any leading apostrophe or space so the cell begins exactly with `=`. For many cells, use Find and Replace carefully, or clean the column with a helper formula such as `=TRIM(A1)` for spaces, then paste the results back as values and re-enter the formulas."
+   },
+   {
+    "type": "h2",
+    "text": "🌍 9. List Separators Differ by Region"
+   },
+   {
+    "type": "p",
+    "text": "On systems where a comma is the decimal mark, Excel expects semicolons between arguments: `=SUM(A1;A2)` instead of `=SUM(A1,A2)`. A formula copied from a tutorial may be rejected or misread if your regional settings differ."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Type the formula and let Excel's own autocomplete insert the separator it expects. If a pasted formula errors immediately, try replacing commas between arguments with semicolons, or the reverse. Decimal points inside numbers follow the same regional rule, so `=1.5*2` and `=1,5*2` belong to different settings."
+   },
+   {
+    "type": "h2",
+    "text": "🗂️ 10. The Formula Points at Another Sheet or Workbook"
+   },
+   {
+    "type": "p",
+    "text": "Formulas linked to a sheet that was renamed, or to an external workbook that moved, return errors or stale values. Links like `='Sales 2025'!B2` break if the sheet name changes outside Excel's control, and external links show a path that may no longer exist."
+   },
+   {
+    "type": "p",
+    "text": "**Fix it:** Go to Data, Edit Links to see external workbooks and update or break links you no longer need. For sheet references, click into the formula and check each sheet name exists in the tab bar. When you must rename a sheet, rename it inside the workbook so Excel updates formulas automatically. Keep linked files together in the same folder to avoid broken paths."
+   },
+   {
+    "type": "h2",
+    "text": "🐌 11. The Workbook Is Too Heavy to Recalculate Quickly"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes formulas calculate, just slowly. Volatile functions such as NOW, TODAY and INDIRECT, or whole-column references like `=SUM(B:B)`, force huge recalculations after every edit. **Fix it:** Limit ranges to your data, for example `=SUM(B2:B5000)`, replace volatile functions where possible, and switch back to automatic calculation before sharing the file."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Formulas Calculating Again"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Formulas, Calculation Options set to Automatic",
+     "F9 pressed once to force recalculation",
+     "Formula cells formatted as General or Number, not Text",
+     "Show Formulas view turned off",
+     "Input numbers confirmed with ISNUMBER",
+     "No #REF! left in any formula",
+     "No circular reference warnings",
+     "Fixed references locked with dollar signs",
+     "No leading apostrophe or space before the equals sign",
+     "Argument separators match your regional settings"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help With Excel and Product Data"
+   },
+   {
+    "type": "p",
+    "text": "Clean formulas are the backbone of product lists, price calculations and stock sheets. If your workbook feeds a Shopify or WooCommerce catalogue, small formula errors become wrong prices in a live store, so it is worth fixing them properly. Our [AI tools guide for freelancers](/blog/ai-tools-guide) also shows how to get formula help faster, and our [Free Downloads](/downloads) include practical guides you can keep beside your keyboard."
+   },
+   {
+    "type": "p",
+    "text": "Explore our [Shopify and WooCommerce services](/services), or learn Excel and e-commerce data skills step by step in [Online Classes](/online-classes). Stuck on a workbook that will not calculate? Contact SaleemiExpert through the website or WhatsApp and describe what the formula should do and what it shows instead."
+   }
+  ]
+ },
+ {
+  "slug": "ai-upwork-proposals",
+  "title": "AI for Upwork Proposals: Write Winning Bids Without Sounding Robotic (2026)",
+  "description": "Use AI for Upwork proposals that win replies without sounding robotic. Prompts, structure and editing checks for honest, client-focused bids in 2026.",
+  "category": "AI",
+  "date": "2026-12-20",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A perfect Upwork job appears, fifty proposals land within the hour, and yours has about ten seconds to earn a click. AI can help you write a sharper proposal faster, but used lazily it produces robotic text clients ignore. The difference is feeding it real details and editing like a human: read the job, give AI your real experience, draft to a proven structure, then cut everything generic. No invented results. If you also sell on Fiverr, pair this with [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers)."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 1. Read the Job Post Like a Client Wrote It"
+   },
+   {
+    "type": "p",
+    "text": "AI cannot save a proposal that answers the wrong job. Before opening any tool, read the post twice and note four things: the exact outcome the client wants, any tools or platforms named, the deadline or budget signals, and any question the client asked applicants to answer. That last one is a filter; clients hide questions to catch people who did not read."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Write those four points in your own words first. If the client asked for a specific word or answer, plan to include it naturally near the top. A proposal that answers the client's actual question already stands out from most AI-generated bids."
+   },
+   {
+    "type": "h2",
+    "text": "🧠 2. Give AI Your Real Facts, Not a Blank Page"
+   },
+   {
+    "type": "p",
+    "text": "The robotic sound comes from generic input. If you ask AI to \"write an Upwork proposal for a Shopify job\", it invents a generic freelancer. If you give it your real experience, tools, similar past work and your plan for this job, the draft starts sounding like you."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Paste a short brief: your relevant experience, two or three similar tasks you have genuinely done, the tools you use, and your step-by-step approach for this client's job. Never let AI invent client names, ratings, years of experience or results. If a sentence in the draft is not true, delete it, however good it sounds."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 3. Use a Prompt That Forces Specificity"
+   },
+   {
+    "type": "p",
+    "text": "A good prompt tells AI the structure, the length and what to avoid. Vague prompts produce vague proposals full of \"I am passionate\" and \"I will deliver high quality work\", phrases clients skim past."
+   },
+   {
+    "type": "p",
+    "text": "**Try this prompt:** \"Write a 150-word Upwork proposal. Open with the client's problem in one sentence. Then my plan in three short steps. Then one line of relevant experience using only the facts I gave you. End with one question about the job. Simple English, no flattery, no words like passionate, leverage or synergy.\" Then paste your brief and the job details. Short, specific and honest beats long and impressive."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 4. Open With Their Problem, Not Your Biography"
+   },
+   {
+    "type": "p",
+    "text": "Clients read the first two lines in the proposal list preview. \"Dear Sir, I am an expert with many years of experience\" tells them nothing. Naming their problem tells them you read the post."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Start with the outcome they described. For example: \"Your product CSV is failing on variants, so half the catalogue is missing prices. I fix this by checking handles, option names and image links before importing a test batch.\" That opening, which mirrors the checks in our [Shopify CSV import guide](/blog/shopify-csv-import-failed), proves understanding before it claims skill."
+   },
+   {
+    "type": "h2",
+    "text": "🪜 5. Show a Short Plan, Not a Promise"
+   },
+   {
+    "type": "p",
+    "text": "Clients hire the freelancer who makes the work feel under control. A three-step plan does that better than adjectives. It also quietly proves you have done this before, because beginners cannot describe the steps."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Keep the plan to three or four short lines, each starting with a verb: audit, clean, test, deliver. Mention what you will check and what the client will receive. If AI pads the plan with ten steps, cut it down. A plan the client can picture is a plan they can approve."
+   },
+   {
+    "type": "h2",
+    "text": "⭐ 6. Prove Experience With One Relevant Example"
+   },
+   {
+    "type": "p",
+    "text": "One specific example outweighs a paragraph of claims. \"I recently cleaned and uploaded a 1,200-product catalogue with variants and images\" is believable and checkable in conversation. \"I have completed hundreds of successful projects with 100 percent satisfaction\" is neither, unless it is literally true and visible on your profile."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Ask AI to phrase only the example you supplied, in one sentence, without inflating numbers. Attach or link a relevant portfolio piece where the job allows it. If you have no similar example yet, say what you will do first and offer a small paid test task instead of inventing history."
+   },
+   {
+    "type": "h2",
+    "text": "❓ 7. End With a Question That Starts a Conversation"
+   },
+   {
+    "type": "p",
+    "text": "Proposals that end with \"Please hire me\" give the client nothing to reply to. A thoughtful question invites a response and shows you are already thinking about their job."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Ask one question whose answer changes how you would work: \"Are the product images hosted on your own domain, or supplier links?\" or \"Do you want the existing products overwritten or only new ones added?\" AI can suggest questions from the job post, but choose the one you genuinely need answered. One question is enough; three feels like an interrogation."
+   },
+   {
+    "type": "h2",
+    "text": "🧹 8. Edit Out the Robot: The Five-Minute Pass"
+   },
+   {
+    "type": "p",
+    "text": "Never send the first AI draft. Read it aloud; anything you would not say to a client on a call gets rewritten or deleted. Watch for repeated sentence shapes, over-formal words, and claims that sound impressive but say nothing."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Replace \"I am confident I can exceed your expectations\" with something concrete, or cut it. Shorten long sentences. Check that the client's name, platform and problem are correct, because AI occasionally blends details from your brief. Five minutes of editing is the difference between a tool-assisted proposal and an obviously generated one."
+   },
+   {
+    "type": "h2",
+    "text": "🚫 9. Know the Limits: What AI Cannot Do for You"
+   },
+   {
+    "type": "p",
+    "text": "AI does not know whether the client is serious, whether the budget is real, or whether the job matches your skills. It will happily help you bid on work you cannot deliver, and it cannot attend the interview or do the job. It can also state wrong facts about platforms and tools with total confidence."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Check every technical claim in the draft against what you know. Only bid on jobs you can genuinely complete, and price from your own judgement, not an AI guess. Treat AI as a drafting assistant inside your process, the same honest approach we recommend in our [AI tools guide for freelancers](/blog/ai-tools-guide)."
+   },
+   {
+    "type": "h2",
+    "text": "📊 10. Track What Gets Replies and Improve"
+   },
+   {
+    "type": "p",
+    "text": "Proposals are a skill you can measure. If you send twenty bids and hear nothing, the problem is usually targeting, opening lines or proof, not effort. AI makes it cheap to produce more proposals; your job is to make each one better aimed."
+   },
+   {
+    "type": "p",
+    "text": "**Do it:** Keep a simple sheet: job type, opening line style, whether you got a reply, and whether it became work. After a few weeks, patterns appear. Feed the openings that earned replies back into your prompt as examples of your voice. Our [Upwork algorithm guide](/blog/upwork-algorithm-guide) covers the profile and activity side that supports your proposals."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Before You Send"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Job post read twice, client's question answered",
+     "AI brief contains only your real experience and facts",
+     "Opening names the client's problem, not your biography",
+     "Plan shown in three or four short steps",
+     "One relevant, true example included",
+     "Ends with one genuine question",
+     "Draft read aloud and edited into your own voice",
+     "No invented ratings, clients, results or skills",
+     "Technical claims checked by you",
+     "Price and timeline set by your judgement"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Get Help With Freelancing and Store Skills"
+   },
+   {
+    "type": "p",
+    "text": "Winning proposals rest on skills clients can trust: clean product uploads, working stores, tidy spreadsheets. Build those skills and your proposals get easier to write, with or without AI. Pick up practical guides from [Free Downloads](/downloads), explore our [Shopify and WooCommerce services](/services) to see how client work is presented, or learn freelancing and e-commerce skills step by step in [Online Classes](/online-classes)."
+   },
+   {
+    "type": "p",
+    "text": "Want feedback on your proposal approach or help building sellable store skills? Contact SaleemiExpert through the website or WhatsApp and tell us which platform you are bidding on and where replies are drying up."
+   }
+  ]
+ },
+ {
   "slug": "shopify-store-not-getting-sales",
   "title": "Shopify Store Not Getting Sales? 17 Reasons Visitors Don't Buy and How to Fix Them (2026)",
   "description": "Shopify store not getting sales? Find 17 reasons visitors leave without buying and fix trust, pricing, shipping, product pages and checkout step by step.",
