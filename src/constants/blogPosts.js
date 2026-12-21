@@ -2,6 +2,545 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+  "slug": "shopify-seo-guide",
+  "title": "Shopify SEO in 2026: How to Rank Your Products on Google (Step-by-Step)",
+  "description": "Learn Shopify SEO step by step: product titles, meta tags, URLs, images, collections and Search Console tips to help your products rank on Google.",
+  "category": "Shopify",
+  "date": "2026-12-21",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You can have great products and a beautiful Shopify store, yet still get almost no visitors from Google. Usually Google simply cannot tell what each page sells or why it should rank above similar stores. Shopify SEO fixes that through practical improvements to product pages, collections, images and content. Work through these steps in order, and be realistic: SEO takes months, and nobody can guarantee a first-page ranking."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 1. Start With Keyword Research for Each Product"
+   },
+   {
+    "type": "p",
+    "text": "Decide what search each product page should target before editing anything. Think like a buyer: customers search \"waterproof laptop backpack\", not a supplier model number. Choose one main keyword phrase per important product, plus a few close variations for the description. Google autocomplete and \"People also search for\" suggestions reflect real searches, and top-ranking stores show the language buyers use. Learn from that wording without copying it. Keep a spreadsheet of product, keyword and URL so your own pages do not compete for the same search."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 2. Write Clear, Keyword-Rich Product Titles"
+   },
+   {
+    "type": "p",
+    "text": "Your product title is a strong ranking signal, so make it descriptive. Put the main keyword first, then the key feature, material or size: \"Men's Waterproof Laptop Backpack with USB Charging Port, 15.6 Inch\" beats \"Backpack Model X200\". Keep titles natural instead of stuffing in every variation, and make each one unique. Use variants for colours or sizes rather than near-identical separate products where that makes sense. Still getting no traffic? Read our guide on [why a Shopify store is not getting sales](/blog/shopify-store-not-getting-sales)."
+   },
+   {
+    "type": "h2",
+    "text": "📝 3. Edit Meta Titles and Meta Descriptions"
+   },
+   {
+    "type": "p",
+    "text": "Open a product, scroll to \"Search engine listing\" and click Edit to control what Google can show. Shopify's admin guidance is about 70 characters for the title tag, so it is not cut off, and about 320 characters for the meta description, though Google often displays only part of a long one. Put the main keyword near the start of the title. Write the description as an honest invitation to click, with the product, a real benefit and a genuine reason to visit. Make meta data unique for every important page."
+   },
+   {
+    "type": "h2",
+    "text": "🔗 4. Keep URL Handles Short and Readable"
+   },
+   {
+    "type": "p",
+    "text": "The handle is the last part of the address, such as `/products/waterproof-laptop-backpack`. Shopify builds it from your title, which can create long, messy URLs. Edit it under \"Search engine listing\": short, lowercase, keyword-focused, hyphens between words, no supplier codes. Avoid changing handles on pages that already rank, and use Shopify's redirect option when you must. Fix handles before launch or during a planned clean-up, ideally set correctly in your import file using our guide on [how to bulk upload Shopify products](/blog/how-to-bulk-upload-shopify-products)."
+   },
+   {
+    "type": "h2",
+    "text": "🖼️ 5. Optimise Image File Names and Alt Text"
+   },
+   {
+    "type": "p",
+    "text": "Images can bring traffic from Google Images and help Google understand the page. Rename files before uploading: `waterproof-laptop-backpack-black-front.jpg` beats `IMG_2041.jpg`. Then add alt text in Shopify, describing what is visible, such as \"Black waterproof laptop backpack with front zip pocket\". Alt text helps people using screen readers first and search engines second. Write it naturally, include colour or angle where useful, and never stuff it with keyword lists or promotional claims."
+   },
+   {
+    "type": "h2",
+    "text": "🗂️ 6. Treat Collection Pages as Landing Pages"
+   },
+   {
+    "type": "p",
+    "text": "Collections often rank best for broader searches like \"waterproof backpacks\", yet many owners leave them with no text. Give each important collection a clear title, unique meta data, and a short introduction explaining what is included, who it suits and how to choose. Organise collections as customers shop, by type, use, material or audience, not by supplier categories. Avoid thin collections with one or two products, and link main collections from your navigation so everyone can find them."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 7. Replace Supplier Descriptions With Your Own"
+   },
+   {
+    "type": "p",
+    "text": "Publishing a supplier's exact description is a classic Shopify SEO mistake. Hundreds of stores may use the same words, so Google has no reason to rank your copy first. Rewrite descriptions for the buyer: what the product does, who it suits, materials, sizes, care instructions and answers to common questions. Use short paragraphs and bullet points for specifications, with your keyword included naturally. Start with best sellers. Broader store issues are covered in our [common Shopify problems and fixes](/blog/shopify-website-problems-and-fixes) checklist."
+   },
+   {
+    "type": "h2",
+    "text": "🧭 8. Build Internal Links Between Related Pages"
+   },
+   {
+    "type": "p",
+    "text": "Internal links help Google discover your pages and judge which matter most. Link blog posts to relevant products and collections, collections to related collections, and product descriptions to guides or accessories that genuinely fit. Use descriptive text like \"see our waterproof backpack collection\", not \"click here\", and keep it to a handful of relevant links per page. Check your best products are reachable from the homepage through menus, featured collections or guides, not buried with no links pointing to them."
+   },
+   {
+    "type": "h2",
+    "text": "📰 9. Publish Blog Content That Answers Buyer Questions"
+   },
+   {
+    "type": "p",
+    "text": "A blog targets searches product pages cannot: comparisons, how-to questions and buying advice. Write about what customers ask before buying, such as choosing a size or caring for a material. Cover one topic properly per post and link naturally to the products mentioned. Consistency beats volume, and one useful post you keep updated beats ten rushed ones. Your own experience, photos and examples make content original, which search engines increasingly reward."
+   },
+   {
+    "type": "h2",
+    "text": "⚡ 10. Improve Site Speed and Core Web Vitals"
+   },
+   {
+    "type": "p",
+    "text": "Speed affects rankings and sales. Google's Core Web Vitals measure how fast main content loads, how responsive the page feels, and whether elements jump while loading. On Shopify, compress large images, upload the size your theme displays, remove unused apps whose code slows every page, and limit heavy sliders and pop-ups. Test on a real phone over mobile data and check pages in Google PageSpeed Insights. Aim for fast and stable, not a perfect score."
+   },
+   {
+    "type": "h2",
+    "text": "⭐ 11. Use Structured Data and Genuine Reviews"
+   },
+   {
+    "type": "p",
+    "text": "Structured data labels price, availability and reviews so search engines understand them precisely. Most modern Shopify themes already include product schema automatically, so test a product page with Google's Rich Results Test before adding more, and avoid duplicate schema from multiple apps. Genuine reviews add fresh, unique text and may qualify listings for star ratings when the data is valid. Ask buyers for honest reviews and reply politely to negative ones. Never invent reviews; fake feedback risks your store's reputation."
+   },
+   {
+    "type": "h2",
+    "text": "🗺️ 12. Connect Google Search Console and Your Sitemap"
+   },
+   {
+    "type": "p",
+    "text": "Shopify auto-generates your sitemap at `/sitemap.xml`, listing products, collections, pages and posts. Verify your store in Google Search Console, submit that sitemap, and review which searches bring impressions and clicks, which pages are indexed, and where errors appear. Pages with many impressions but few clicks often need better meta data; unindexed products may be in draft or missing internal links. Use URL Inspection to request indexing after major changes, remembering it never guarantees ranking."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Shopify SEO Essentials"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "One target keyword for each important product and collection",
+     "Product titles descriptive, unique and written for buyers",
+     "Meta titles about 70 characters, descriptions about 320, each unique",
+     "URL handles short and readable, redirects used for changed live URLs",
+     "Image file names descriptive, alt text written naturally",
+     "Collections given unique introductions, meta data and navigation links",
+     "Supplier descriptions replaced with your own product copy",
+     "Internal links connecting posts, collections and best sellers",
+     "Sitemap submitted in Search Console, reports reviewed regularly"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Shopify SEO is steady work, not a one-time fix. Start with your best-selling products, improve their titles, meta data, images and descriptions, then work outward through collections and blog content. For hands-on help with product uploads, catalogue clean-up or store SEO basics, explore [SaleemiExpert services](/services), pick up practical [free guides](/downloads), or build the skills yourself through our [online classes](/online-classes). Small, consistent improvements, checked in Search Console over the coming months, are how smaller stores earn their place in Google results."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce-vs-shopify",
+  "title": "WooCommerce vs Shopify in 2026: Which Is Better for Your Online Store?",
+  "description": "WooCommerce vs Shopify in 2026: compare cost, ease of setup, SEO, speed, product uploads and scaling to choose the right platform for your store.",
+  "category": "WooCommerce",
+  "date": "2026-12-21",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Choosing between WooCommerce and Shopify affects your costs, your daily workload and how easily your store can grow. Both can sell successfully, but they work very differently. Shopify is a hosted, all-in-one service that handles the technical side for you. WooCommerce is a free plugin that turns a WordPress website into a store, giving you more control but also more responsibility. Compare setup, cost, SEO, speed, payments and support before you decide."
+   },
+   {
+    "type": "h2",
+    "text": "🚀 1. Ease of Setup: How Fast Can You Start Selling?"
+   },
+   {
+    "type": "p",
+    "text": "Shopify is usually faster for a complete beginner. You create an account, pick a theme, add products and connect a payment method, with hosting, security certificates and checkout already handled."
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce takes more steps: a domain, hosting, WordPress, the WooCommerce plugin, a theme, then tax, shipping and payment settings. If you already run WordPress, adding WooCommerce feels natural. If you have never managed a website, expect a learning curve in the first week."
+   },
+   {
+    "type": "h2",
+    "text": "💰 2. Total Cost Structure: Subscription and Apps vs Hosting and Plugins"
+   },
+   {
+    "type": "p",
+    "text": "With Shopify, the main cost is a monthly subscription, and most stores also pay for apps for features such as advanced discounts, subscriptions, reviews or detailed shipping rules. Those fees add up, so check current pricing on Shopify's own site and list only the apps you truly need."
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce itself is free, but running it is not. You pay for hosting, a domain, and often premium themes or plugins for payments, shipping, security or marketing. Good hosting costs more as traffic grows. You can start lean and buy only what you need, but cheap hosting plus many paid plugins can end up costing as much as a hosted plan, with more to manage."
+   },
+   {
+    "type": "h2",
+    "text": "🎨 3. Customisation and Control Over Your Store"
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce gives deeper control. Because it runs on WordPress, you can change product layouts, checkout fields, URL structures, user roles and custom features with code, with direct access to files and the database."
+   },
+   {
+    "type": "p",
+    "text": "Shopify is more structured. Themes are customisable and apps cover most common needs, but you work within Shopify's rules, especially around checkout. For standard shops this is rarely a problem, and the limits also stop you breaking your store. If your requirements are standard, Shopify's simplicity wins. If you need something genuinely custom, WooCommerce usually offers more room."
+   },
+   {
+    "type": "h2",
+    "text": "📦 4. Product Uploading at Scale: CSV Imports on Both Platforms"
+   },
+   {
+    "type": "p",
+    "text": "Both platforms support bulk uploading through CSV files, essential with hundreds or thousands of products. Shopify's CSV format is strict: column names, variant rows and image URLs must match exactly or rows fail. Our guide on a [Shopify CSV import that failed](/blog/shopify-csv-import-failed) and our [Shopify bulk uploading guide](/blog/shopify-bulk-uploading-guide) explain the common errors."
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce has a built-in CSV importer and exporter, and plugins can extend it for complex catalogues with custom fields and variations. Variable products, attributes and images still need careful preparation. On either platform, clean spreadsheet data, consistent SKUs and properly hosted images matter most. Our [WooCommerce bulk uploading guide](/blog/woocommerce-bulk-uploading-guide) shows a practical workflow for large catalogues."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 5. SEO Control: How Much Can You Optimise?"
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce, through WordPress, offers granular SEO control. With a good SEO plugin you can edit titles, meta descriptions, slugs, schema, redirects and internal linking in detail, and blogging is built into the same system."
+   },
+   {
+    "type": "p",
+    "text": "Shopify handles the basics well: editable titles and descriptions, automatic sitemaps, clean product URLs and a built-in blog. Some URL structures are fixed and advanced technical changes are limited, but for most stores this is enough to rank if content and product data are strong. Helpful content, fast pages and good internal links matter more than small platform differences, and neither platform guarantees rankings."
+   },
+   {
+    "type": "h2",
+    "text": "⚡ 6. Speed, Maintenance and Security Responsibility"
+   },
+   {
+    "type": "p",
+    "text": "On Shopify, speed, updates and security are largely handled for you. The platform maintains servers, applies security patches and keeps checkout compliant. Your job is choosing a sensible theme, compressing images and avoiding too many apps, since each app can add scripts that slow pages."
+   },
+   {
+    "type": "p",
+    "text": "On WooCommerce, performance and security are your responsibility. Keep WordPress, WooCommerce, themes and plugins updated, use strong passwords and backups, and choose hosting that handles your traffic. A neglected store can become slow, as our guide to a [slow WooCommerce website](/blog/woocommerce-website-slow) explains. With good hosting, caching and careful plugins, WooCommerce can be very fast, but someone must maintain it every month."
+   },
+   {
+    "type": "h2",
+    "text": "💳 7. Payment Gateways and Checkout"
+   },
+   {
+    "type": "p",
+    "text": "Shopify offers its own payment service in supported countries, plus many third-party gateways. Checkout is polished and maintained by Shopify, reducing payment problems. Depending on plan and gateway, transaction fees may apply on top of gateway fees, so check current terms for your country."
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce connects to a wide range of gateways through plugins, including local options that matter in some markets, generally without platform transaction fees beyond your gateway's charges. However, configuring and testing checkout is your job, and problems need diagnosing yourself, which is why guides like our fix for [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working) exist. Place real test orders after any checkout change on either platform."
+   },
+   {
+    "type": "h2",
+    "text": "📈 8. Scalability for Growing Catalogues and Traffic"
+   },
+   {
+    "type": "p",
+    "text": "Shopify scales automatically: traffic spikes, hosting capacity and checkout reliability are handled by the platform, so growth mainly means upgrading your plan and managing app costs. Large catalogues are manageable, although very complex product data may need apps or custom development."
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce can also handle large catalogues and high traffic, but scaling is something you plan and pay for: stronger hosting, caching, a content delivery network and database optimisation. For very large catalogues with custom fields and unique pricing rules, that control can be worth it. For a straightforward store expecting steady growth, Shopify removes most scaling headaches."
+   },
+   {
+    "type": "h2",
+    "text": "🛟 9. Support When Something Breaks"
+   },
+   {
+    "type": "p",
+    "text": "Shopify provides centralised support through its help centre and support channels, and because it controls the whole platform, it can investigate hosting, checkout and account issues in one place."
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce support is spread out across your host, theme and plugin developers, forums and documentation. The community is large and experienced, but no single team is responsible for your whole store. If you are comfortable searching for answers or hiring help, that is fine. If you want one place to ask, Shopify is simpler."
+   },
+   {
+    "type": "h2",
+    "text": "👥 10. Who Each Platform Suits Best"
+   },
+   {
+    "type": "p",
+    "text": "Shopify suits beginners, small teams and sellers who want to focus on products and marketing rather than maintenance. It fits standard retail, dropshipping, and anyone valuing predictable costs and fast setup over deep customisation."
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce suits WordPress users, stores needing custom features, content-heavy shops, and large or complex catalogues with specific data requirements. It also suits markets where local payment gateways matter. The trade-off is ongoing maintenance, so be honest about your technical confidence or budget for help."
+   },
+   {
+    "type": "h2",
+    "text": "🔄 11. Migration: Can You Switch Later?"
+   },
+   {
+    "type": "p",
+    "text": "Yes, but migration is a project, not a button click. Products, customers and orders can usually move via CSV files or migration tools, yet URLs change, so redirects are essential to protect search traffic. Themes do not transfer and checkout needs rebuilding."
+   },
+   {
+    "type": "p",
+    "text": "Choose carefully now, but do not let fear of switching stop you launching. A store selling on either platform beats a perfect plan that never launches, and a planned migration with redirects and testing can be done safely if you outgrow your first choice."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Which One Should You Choose?"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Choose Shopify if you are a beginner and want the fastest, simplest setup.",
+     "Choose WooCommerce if you already run WordPress or need deep customisation.",
+     "Compare total monthly cost, including apps or hosting and plugins, not just the headline price.",
+     "Check payment gateway availability and fees for your country on both platforms.",
+     "Test CSV uploading with your real product data before committing.",
+     "Be honest about maintenance: Shopify handles updates and security, WooCommerce leaves them to you.",
+     "Plan SEO content either way, with helpful pages, fast loading and internal links.",
+     "Consider support: one central team with Shopify, community and vendor support with WooCommerce."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Still unsure which platform fits your products, budget and skills? SaleemiExpert helps store owners with both Shopify and WooCommerce, from setup and product uploading to fixing store problems, through our [services](/services) page. Learn the practical side yourself with our [free guides](/downloads) or join our [online classes](/online-classes) for step-by-step training. Whichever platform you choose, start with clean product data, test checkout properly, and build content your customers actually search for."
+   }
+  ]
+ },
+ {
+  "slug": "excel-errors-explained",
+  "title": "Excel Errors Explained: Fix #VALUE!, #REF!, #DIV/0! and #N/A (2026 Guide)",
+  "description": "Fix Excel formula errors fast: #VALUE!, #REF!, #DIV/0!, #N/A, #NAME? and more, with clear causes, worked examples and step-by-step fixes for 2026.",
+  "category": "Excel",
+  "date": "2026-12-21",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You press Enter and, instead of a neat answer, `#VALUE!` stares back at you. Excel formula errors look alarming, but each one is a precise message telling you exactly what went wrong. Learn to read them and most fixes take under a minute. This guide explains the eight errors you will meet most often, shows a real example of each, and covers how to handle errors cleanly with `IFERROR` and `IFNA` without hiding genuine problems."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 1. #VALUE! — Wrong Type of Data"
+   },
+   {
+    "type": "p",
+    "text": "`#VALUE!` means a formula received a type of value it cannot use, usually text where a number was expected. If A2 contains 50, then `=A2+\"text\"` returns `#VALUE!` because Excel cannot add a word to a number. The same error appears when dates or numbers are imported as text, which is common in CSV files from online stores. Test a suspect cell with `=ISNUMBER(A2)`: FALSE means it only looks like a number. Fix it by retyping the value, using Data > Text to Columns to convert text numbers, or wrapping the reference as `=VALUE(A2)` when the text is a recognisable number or date. Also check for stray spaces and currency symbols typed as text."
+   },
+   {
+    "type": "h2",
+    "text": "🔗 2. #REF! — The Reference Is Gone"
+   },
+   {
+    "type": "p",
+    "text": "`#REF!` means a formula points to a cell that no longer exists, usually after you delete rows, columns, or a sheet that other formulas used. If a formula says `=SUM(A2:A10)` and you delete column A, Excel rewrites it as `=SUM(#REF!)`. Cutting and pasting over referenced cells can do the same. The safest fix is Ctrl+Z immediately after the deletion. If that moment has passed, click the cell, find `#REF!` in the formula bar, and replace it with the correct cell or range. To prevent it, clear contents with the Delete key instead of deleting whole rows and columns, and check dependent formulas before restructuring a sheet."
+   },
+   {
+    "type": "h2",
+    "text": "➗ 3. #DIV/0! — Dividing by Zero or Nothing"
+   },
+   {
+    "type": "p",
+    "text": "`#DIV/0!` appears when a formula divides by zero, or by an empty cell, which Excel treats as zero. The obvious example is `=A2/0`, but in real work it is usually `=A2/B2` where B2 is still blank, for example when calculating an average price or conversion rate before data arrives. First, enter the missing divisor if it should exist. If a blank result is acceptable until then, guard the formula: `=IF(B2=0,\"\",A2/B2)` returns an empty cell instead of an error. Avoid replacing every `#DIV/0!` with zero, because a real zero and a missing value mean very different things in a report."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 4. #N/A — Value Not Available"
+   },
+   {
+    "type": "p",
+    "text": "`#N/A` means a lookup could not find what it was searching for. `=VLOOKUP(\"SKU-123\",A2:C100,3,FALSE)` returns `#N/A` if that SKU is not in the first column of the range. Common causes are spelling differences, extra spaces after a product code, numbers stored as text in one list and as numbers in the other, and ranges that do not cover all rows. Check the value genuinely exists, compare formats on both sides, and clean spaces with `=TRIM(A2)`. If the item truly is not there, `#N/A` is useful information, so do not rush to hide it. Lookup errors like this also cause failed product uploads; see our guide to [Shopify CSV import problems](/blog/shopify-csv-import-failed)."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 5. #NAME? — Excel Does Not Recognise the Name"
+   },
+   {
+    "type": "p",
+    "text": "`#NAME?` means Excel cannot recognise a function name, a defined name, or text that should be in quotation marks. Typing `=SUMM(A2:A10)` instead of `=SUM(A2:A10)` triggers it, as does `=IF(A2>10,Yes,No)` without quotes around Yes and No. It also appears when a workbook uses a newer function such as `XLOOKUP` and is opened in an older Excel that does not support it. Check spelling first, confirm text values are in double quotes, and make sure any named range still exists under Formulas > Name Manager. If the file came from someone else, ask which Excel version they used before rewriting their formulas."
+   },
+   {
+    "type": "h2",
+    "text": "🔢 6. #NUM! — Invalid Number"
+   },
+   {
+    "type": "p",
+    "text": "`#NUM!` appears when a formula contains a number Excel cannot process, or the calculation cannot produce a valid result. `=SQRT(-4)` is a simple example, because the square root of a negative number is not a real number. Financial and statistical functions can also return `#NUM!` when the inputs make the answer impossible. Check for negative values where only positive ones make sense, numbers beyond Excel's limits, and arguments entered in the wrong order. Correcting the input is almost always the right fix, because `#NUM!` usually signals a genuine problem with the data or the logic, not a display issue."
+   },
+   {
+    "type": "h2",
+    "text": "✖️ 7. #NULL! — Ranges That Do Not Intersect"
+   },
+   {
+    "type": "p",
+    "text": "`#NULL!` is the rarest common error. It means you asked for the intersection of two ranges that do not overlap. A space between ranges is Excel's intersection operator, so `=SUM(A2:A10 B2:B10)` tries to sum only cells common to both columns; there are none, so it returns `#NULL!`. Usually this is a typing slip: you meant a comma or colon but typed a space, as in `=SUM(A2:A10 C2:C10)` instead of `=SUM(A2:A10,C2:C10)`. Read the formula carefully, replace the stray space with the correct separator, and the error disappears."
+   },
+   {
+    "type": "h2",
+    "text": "↔️ 8. ##### — Column Too Narrow (Not a Real Error)"
+   },
+   {
+    "type": "p",
+    "text": "A row of hash symbols, `#####`, is not an error at all. The column is simply too narrow to display the number or date, and Excel refuses to show a misleading shortened value. It often appears after importing data or applying a date format. Double-click the boundary between the column headings to auto-fit the width, or drag it wider. If hashes appear in a date cell even in a wide column, check for a negative date value, which Excel cannot display. Never \"fix\" this by rounding or deleting data; widening the column is all that is needed."
+   },
+   {
+    "type": "h2",
+    "text": "🛡️ 9. Handle Errors Cleanly with IFERROR and IFNA"
+   },
+   {
+    "type": "p",
+    "text": "Once you understand an error, you may want a report to show a blank or friendly message instead. `IFERROR` catches any error: `=IFERROR(A2/B2,\"\")` returns an empty cell if the division fails. `IFNA` catches only `#N/A`, making it ideal for lookups: `=IFNA(VLOOKUP(A2,Products!A:C,3,FALSE),\"Not found\")`. Prefer `IFNA` for lookups so other errors still surface. Use both with care: wrapping every formula in `IFERROR` can silently hide broken references and missing data, turning a small visible problem into a wrong total nobody questions. Handle errors at the final display stage, not throughout your calculations. If formulas seem to ignore your edits, read [Excel formulas not calculating](/blog/excel-formulas-not-calculating); for files that will not open, see [fixing a corrupted Excel file](/blog/excel-file-not-opening-or-corrupted)."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 10. Find Every Error Fast"
+   },
+   {
+    "type": "p",
+    "text": "Hunting errors cell by cell in a large sheet is slow, so let Excel find them. Press Ctrl+G, click Special, choose Formulas, tick only Errors, and click OK: every error cell is selected at once. Formulas > Error Checking also walks through errors one by one with an explanation of each. Select an error cell and click the warning icon beside it for options such as Show Calculation Steps, which traces which part of the formula failed. Trace Precedents, on the Formulas tab, draws arrows to the cells feeding the formula, quickly revealing the blank divisor or deleted reference behind the problem."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Fixing Excel Formula Errors"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Read the error first: each code names a specific problem, so do not guess.",
+     "For `#VALUE!`, check for text where numbers are expected with `=ISNUMBER(A2)`.",
+     "For `#REF!`, undo the deletion if you can, otherwise repair the reference.",
+     "For `#DIV/0!`, check whether the divisor is zero or blank before masking it.",
+     "For `#N/A`, verify the lookup value exists and both sides share one format.",
+     "For `#NAME?`, check function spelling, quotation marks, and named ranges.",
+     "For `#####`, widen the column instead of changing the data.",
+     "Use `IFNA` for lookups and `IFERROR` sparingly, only at the display stage.",
+     "Use Go To Special > Formulas > Errors to find every error at once."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Excel errors are not failures; they are signposts pointing at the exact cell that needs attention. Fix the cause rather than hiding the symptom, and your spreadsheets will stay accurate and trustworthy. For personal, practical help mastering Excel formulas, explore our [online classes](/online-classes), browse the free guides on our [downloads page](/downloads), or see how our [services](/services) can help with your store and spreadsheet work."
+   }
+  ]
+ },
+ {
+  "slug": "chatgpt-prompts-for-excel",
+  "title": "ChatGPT Prompts for Excel: Get the Right Formula in Seconds (2026)",
+  "description": "Copy-paste ChatGPT prompts for Excel to write formulas fast, fix #VALUE! and #N/A errors, clean messy data and build pivot tables in seconds.",
+  "category": "AI",
+  "date": "2026-12-21",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You know what you want Excel to calculate, but cannot remember the function name or where the commas go. Describe the result in plain English, include your column layout and sample rows, and ChatGPT can return a working formula in seconds. These prompts cover the most common jobs, plus the checks that keep AI answers honest."
+   },
+   {
+    "type": "h2",
+    "text": "🧭 1. How to Write a Good Excel Prompt"
+   },
+   {
+    "type": "p",
+    "text": "A vague prompt gets a vague formula. Always include four things: your column layout, two or three sample rows, the result you expect, and your Excel version. Template: `I use Excel 365. Column A is Product, B is Price, C is Quantity. Row 2 is: Mug, 12, 30. I want the total value in column D. Give me the formula for D2 and explain each part briefly.` The sample row removes guesswork: check the answer against a result you know, here 360. If it does not produce 360, it is wrong for your sheet."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 2. Turn a Plain-English Description into a Formula"
+   },
+   {
+    "type": "p",
+    "text": "This works well for IF statements, totals and date calculations. Prompt: `Write an Excel 365 formula. If the score in B2 is 50 or more, show \"Pass\", otherwise show \"Fail\".` You should get `=IF(B2>=50,\"Pass\",\"Fail\")`. Slightly harder: `Column C has order dates and column D has delivery dates. Write a formula showing the working days between them, excluding weekends.` The expected answer uses `=NETWORKDAYS(C2,D2)`. Always ask for the formula for one specific cell, such as D2. A single-cell formula is easier to test, and you can fill it down yourself once it is proven correct."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 3. Explain a Formula You Inherited"
+   },
+   {
+    "type": "p",
+    "text": "Much Excel work means maintaining sheets somebody else built. Paste the formula and ask: `Explain this Excel formula step by step, in simple words, and tell me what happens if a cell is empty: =IFERROR(VLOOKUP(A2,Products!$A:$C,3,FALSE),\"Not found\")`. A good answer explains that VLOOKUP searches for A2 in the first column of the Products sheet, returns the matching value from the third column, requires an exact match because of FALSE, and shows \"Not found\" instead of an error when there is no match. Follow up with `Now rewrite it using XLOOKUP` and compare both versions before changing a working sheet."
+   },
+   {
+    "type": "h2",
+    "text": "🛠️ 4. Fix #VALUE! and #N/A Errors"
+   },
+   {
+    "type": "p",
+    "text": "AI troubleshooting works well if you share the formula and the data behind it. Prompt: `My formula =SUM(B2:B10) shows #VALUE!. Some cells contain numbers stored as text. How do I find and fix them?` Expect checks for text values, stray spaces and currency symbols typed as text. For lookups: `My XLOOKUP returns #N/A even though the product code looks identical in both sheets. What should I check?` Sensible answers cover extra spaces, numbers stored as text in one sheet, and codes differing by a leading zero. If formulas stop updating altogether, see our guide on [Excel formulas not calculating](/blog/excel-formulas-not-calculating)."
+   },
+   {
+    "type": "h2",
+    "text": "🧹 5. Clean Messy Data Faster"
+   },
+   {
+    "type": "p",
+    "text": "Cleaning prompts save hours when names, addresses or product lists arrive in inconsistent formats. Prompt: `Write a formula to remove extra spaces from the text in A2 and convert it to proper case.` The correct result is `=PROPER(TRIM(A2))`. Another: `Column A contains full names like \"Ali Khan\". Write formulas to extract the first name and the last name into separate columns.` In newer Excel you should get `=TEXTBEFORE(A2,\" \")` and `=TEXTAFTER(A2,\" \")`, or LEFT and RIGHT based alternatives for older versions. State your version every time, because newer functions do not exist in older releases, and AI will suggest them anyway."
+   },
+   {
+    "type": "h2",
+    "text": "🔎 6. Get VLOOKUP and XLOOKUP Right First Time"
+   },
+   {
+    "type": "p",
+    "text": "Lookups cause silent errors when the column index is wrong or exact match is forgotten. Prompt with your exact layout: `Sheet1 column A has product codes. The Products sheet has codes in column A and prices in column C. Write an XLOOKUP formula for Sheet1 cell B2 that returns the price, and shows \"Missing\" if the code is not found.` The expected formula is `=XLOOKUP(A2,Products!$A:$A,Products!$C:$C,\"Missing\")`. Then ask: `How can I verify this returned the correct price for three sample codes?` That manual spot-check catches wrong-column mistakes before they reach a client or a store upload."
+   },
+   {
+    "type": "h2",
+    "text": "🎨 7. Conditional Formatting Rules Without the Guesswork"
+   },
+   {
+    "type": "p",
+    "text": "The conditional formatting dialog is confusing, but the rule is usually a simple formula. Prompt: `Highlight every row in A2:D100 where the stock quantity in column D is below 10. Give me the exact formula for the conditional formatting rule, and the steps to apply it.` The formula should be `=$D2<10`, with the dollar sign locking the column while the row stays relative, so each row checks its own quantity. Ask for the menu steps too, because the formula is only half the job. The same approach works for overdue dates, duplicates, or the top ten sales figures."
+   },
+   {
+    "type": "h2",
+    "text": "📊 8. Pivot Table Steps for a Specific Report"
+   },
+   {
+    "type": "p",
+    "text": "ChatGPT cannot click through Excel for you, but it can give an exact recipe. Prompt: `I have sales data with Date, Region, Product and Amount columns. Give step-by-step instructions to build a pivot table showing total Amount by Region, with Product as columns, sorted from highest to lowest total.` A useful answer says where to drag each field, how to set values to Sum rather than Count, and how to sort by grand total. If it looks wrong, describe what you see and ask what to check."
+   },
+   {
+    "type": "h2",
+    "text": "🤖 9. VBA Macros, With a Safety Warning"
+   },
+   {
+    "type": "p",
+    "text": "AI can draft simple macros, such as deleting blank rows. Prompt: `Write a simple VBA macro that deletes completely blank rows in the active sheet. Explain how to run it, and warn me about anything irreversible.` Treat AI macro code as untrusted until read and tested. Macros cannot be undone with Ctrl+Z, and a small mistake can delete real data. Always test on a copy, never the only version of a client's sheet, and never enable macros from unknown sources."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 10. Convert Text into Formulas for Product Lists"
+   },
+   {
+    "type": "p",
+    "text": "Product lists constantly need titles combined, SKUs built and prices adjusted. Prompt: `Column A is Brand, B is Product Name, C is Size. Write a formula combining them into one title like \"Brand Product Name - Size\".` Expect `=A2&\" \"&B2&\" - \"&C2`. For pricing: `Column D has cost prices. Write a formula that adds a 40 percent margin and rounds to two decimal places.` That gives `=ROUND(D2*1.4,2)`. These small transformations pay off daily for freelancers. Our post on [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers) shows more client-work uses, and the [AI tools guide](/blog/ai-tools-guide) helps you pick the right tool for each job."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 11. Honest Limits: Where AI Gets Excel Wrong"
+   },
+   {
+    "type": "p",
+    "text": "ChatGPT is a fast assistant, not a guarantee. It can invent function names, misuse arguments, suggest features your version lacks, and sound confident while wrong. It cannot see your file, only what you paste. Test every formula on sample data where you know the answer, and verify totals manually. Never paste sensitive client data or passwords into AI tools; use dummy examples. If a formula affects money, stock or a client deliverable, check it twice."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist: Get Reliable Formulas from ChatGPT"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "State your Excel version in every prompt",
+     "Describe your column layout and name the exact cell for the formula",
+     "Include sample rows with the result you expect",
+     "Ask for a brief explanation of each part of the formula",
+     "Test on sample data before filling the formula down",
+     "Verify a few totals manually, especially where money is involved",
+     "Replace sensitive client data with dummy examples before pasting",
+     "Test any VBA macro on a copy, never the original",
+     "Check that suggested functions exist in your Excel version"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Used this way, ChatGPT is a patient Excel tutor: it drafts and explains, while you check the result. Try one prompt on your next spreadsheet. For more help, download free AI and Excel guides from [Free Downloads](/downloads), join [Online Classes](/online-classes) for guided practice, or explore our [Services](/services)."
+   }
+  ]
+ },
+ {
   "slug": "shopify-csv-import-failed",
   "title": "Shopify CSV Import Failed? Fix Product Upload Errors, Variants and Images (2026)",
   "description": "Shopify CSV import failed? Fix product upload errors, variant and image problems, duplicate handles and rejected rows with this step-by-step 2026 guide.",
