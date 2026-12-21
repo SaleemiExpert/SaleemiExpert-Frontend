@@ -19,6 +19,7 @@ const sections = [
       "Direct communication: if you contact us by email or WhatsApp, we keep that correspondence so we can respond and, where relevant, deliver the services you asked about.",
       "Technical data: like most websites, our hosting provider automatically records basic technical information such as your IP address, browser type, device type, and the pages you visit. This is used for security, troubleshooting, and understanding how the site is used.",
       "Visitor statistics: we record anonymous visit statistics — the pages viewed, the website or platform you arrived from (for example Facebook, LinkedIn or Google), approximate location (country and city), and device and browser type. This helps us understand where our visitors come from and improve the site. We do not use this to identify you personally.",
+      "Analytics and advertising measurement: we use Ahrefs Web Analytics to understand how visitors use this website, and the Meta Pixel (provided by Meta Platforms) to measure visits and the effectiveness of our Facebook and Instagram advertising. These tools may collect information such as pages viewed, device and browser type, approximate location, and actions taken on this site, and may set cookies or use similar technologies.",
       "Bot protection: our contact form uses Cloudflare Turnstile to block spam and automated abuse. Turnstile may process technical signals from your browser to confirm you are a real visitor.",
     ],
   },
@@ -39,6 +40,7 @@ const sections = [
     heading: "5. Third-party services and advertising",
     body: [
       "We rely on a small number of trusted providers to run this website, including our hosting provider (Vercel), our database and email services, and Cloudflare Turnstile for spam protection. These providers process data only as needed to deliver their service to us.",
+      "Our analytics and advertising providers include Ahrefs (website analytics) and Meta Platforms (Meta Pixel for advertising measurement on Facebook and Instagram). You can control personalised advertising through your Facebook and Instagram ad settings, and control or delete cookies through your browser settings.",
       "This website may display advertising served by Google AdSense and other third-party advertising vendors. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this website and other websites. Google's use of advertising cookies, including the DoubleClick cookie, enables Google and its partners to serve ads to you based on your visit to this site and/or other sites on the internet.",
       "You may opt out of personalised advertising by visiting Google Ads Settings (adssettings.google.com). You can also opt out of some third-party vendors' use of cookies for personalised advertising at aboutads.info. For more information about how Google uses data from sites that use its services, see Google's Privacy & Terms pages.",
     ],
@@ -119,7 +121,7 @@ export const PrivacyPolicyPage = () => {
             marginBottom: "2.5rem",
           }}
         >
-          Effective date: 11 December 2026
+          Effective date: 21 December 2026
         </p>
 
         {sections.map((section) => (
