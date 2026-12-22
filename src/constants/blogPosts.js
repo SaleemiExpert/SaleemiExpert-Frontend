@@ -2,6 +2,514 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+ "slug": "shopify-abandoned-checkout-recovery",
+ "title": "Shopify Abandoned Checkout: 11 Ways to Recover Lost Sales in 2026",
+ "description": "Recover Shopify abandoned checkouts with better emails, wallets, shipping clarity, guest checkout, trust signals and testing. Practical 2026 guide.",
+ "category": "Shopify",
+ "date": "2026-12-22",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "A shopper adds a product to the cart, reaches checkout, then disappears. It happens in almost every Shopify store, and it does not always mean the product or price was wrong. Often the final step created a small doubt: unexpected shipping, a forced account, a missing payment option, or a simple distraction. Good Shopify abandoned checkout recovery removes those doubts before checkout and follows up helpfully afterwards. Work through the eleven fixes below in order, starting with the changes that help every visitor rather than relying only on reminder messages."
+  },
+  {
+   "type": "h2",
+   "text": "📧 1. Send Abandoned Checkout Emails at the Right Time"
+  },
+  {
+   "type": "p",
+   "text": "Turn on Shopify's abandoned checkout emails and review the wording instead of leaving the default untouched. A practical sequence is a first reminder soon after abandonment, while the purchase is still fresh, followed by a second message the next day and, if appropriate, a final reminder a few days later. Keep the subject line clear, show the product left behind, and link straight back to the checkout. Answer one common objection in each email, such as delivery timing or returns, rather than repeating the same message three times."
+  },
+  {
+   "type": "h2",
+   "text": "💳 2. Offer Shop Pay and Popular Wallets"
+  },
+  {
+   "type": "p",
+   "text": "Typing card and address details on a phone is slow, and every extra field gives a shopper another chance to stop. Enable Shop Pay and the wallet options your customers already use, such as Apple Pay, Google Pay or PayPal, where available for your store and region. Check that the accelerated checkout buttons appear clearly on the cart and checkout pages. Then place a test order on a real mobile device to confirm the buttons work smoothly and do not overlap other content."
+  },
+  {
+   "type": "h2",
+   "text": "🚚 3. Remove Shipping Cost Surprises"
+  },
+  {
+   "type": "p",
+   "text": "Unexpected delivery charges are a common reason for leaving at the final step. Show shipping information earlier: on product pages, in the cart, and in a shipping policy that is easy to find. If you offer free shipping over a threshold, state the threshold plainly and show progress towards it in the cart. If delivery is calculated by weight or region, explain that before checkout. Clear delivery estimates also help, because shoppers abandon when they cannot tell whether an order will arrive in time."
+  },
+  {
+   "type": "h2",
+   "text": "👤 4. Keep Guest Checkout Simple"
+  },
+  {
+   "type": "p",
+   "text": "Do not force shoppers to create an account before they can buy. Allow guest checkout, ask only for information you genuinely need, and avoid optional fields that make the form look longer than it is. Offer account creation after the order is complete, when the customer has a reason to save their details. Review your checkout settings regularly, especially after installing apps, because an added field or required phone number can quietly increase friction for first-time buyers."
+  },
+  {
+   "type": "h2",
+   "text": "🔒 5. Build Trust at the Moment of Payment"
+  },
+  {
+   "type": "p",
+   "text": "At checkout, shoppers look for reassurance that the store is real and that help is available if something goes wrong. Make your contact details, returns policy, delivery information and business name easy to reach from the checkout and footer. Use clear product images and honest descriptions so the checkout total matches expectations. Avoid exaggerated claims, fake urgency and countdown timers that reset, because pressure tactics can damage confidence. Genuine reviews on product pages, collected from real customers, support trust far better."
+  },
+  {
+   "type": "h2",
+   "text": "🏷️ 6. Use Discounts Carefully, Not Automatically"
+  },
+  {
+   "type": "p",
+   "text": "A discount in every abandoned checkout email trains shoppers to leave and wait for a code. Reserve incentives for the later reminder, for higher-value carts, or for first-time customers where the margin allows it. Set an expiry date, use a unique code where possible, and check that the code cannot be combined with other offers in ways you did not intend. Sometimes free shipping or a clear returns promise recovers the sale without reducing the product price, so test which incentive your customers respond to."
+  },
+  {
+   "type": "h2",
+   "text": "💬 7. Add SMS or WhatsApp Only With Consent"
+  },
+  {
+   "type": "p",
+   "text": "Text messages and WhatsApp can work well because they are read quickly, but they must be permission based. Only message customers who have clearly opted in, identify your store in the message, and include an easy way to stop further messages. Keep the reminder short, link back to the checkout, and do not send repeated messages late at night. Follow the messaging and privacy rules that apply in your country and your customers' countries, and check your app's consent settings before switching anything on."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 8. Retarget Visitors Who Nearly Bought"
+  },
+  {
+   "type": "p",
+   "text": "Retargeting adverts on platforms such as Meta or Google can remind checkout visitors about the exact product they viewed. Build a focused audience of recent cart and checkout visitors rather than advertising to everyone, and exclude people who have already purchased. Use the same product image and price the shopper saw, and send them back to the product or cart page rather than your homepage. Set a sensible frequency limit so the reminder stays helpful instead of irritating, and review results by cost per recovered order."
+  },
+  {
+   "type": "h2",
+   "text": "🧩 9. Use Checkout Extensibility Wisely"
+  },
+  {
+   "type": "p",
+   "text": "Shopify's checkout extensibility lets eligible stores add helpful elements to checkout, such as delivery notes, trust information, custom fields or post-purchase offers, without editing checkout code directly. Add only elements that answer a real customer question or remove a real obstacle. Every banner, field and upsell competes for attention at the most sensitive step of the purchase. After adding anything, test the full checkout on mobile and desktop, and remove elements that do not clearly help shoppers complete their order."
+  },
+  {
+   "type": "h2",
+   "text": "🧪 10. Test Your Checkout Like a Customer"
+  },
+  {
+   "type": "p",
+   "text": "Place test orders regularly using the payment methods, discount codes and shipping zones your customers use. Test on a phone, not only on your desktop, and try guest checkout, wallet payments and returning-customer checkout. Check that taxes, shipping rates and discounts calculate as expected, and that confirmation emails arrive with correct details. If your store is [not getting sales](/blog/shopify-store-not-getting-sales) at all, this test also reveals broken links, payment errors and other faults covered in our guide to [common Shopify problems and fixes](/blog/shopify-website-problems-and-fixes)."
+  },
+  {
+   "type": "h2",
+   "text": "📊 11. Measure Where Shoppers Actually Leave"
+  },
+  {
+   "type": "p",
+   "text": "Use Shopify analytics to compare sessions, added-to-cart sessions, reached-checkout sessions and completed orders over the same period. A large drop between cart and checkout points to shipping, pricing or cart-page problems, while a drop inside checkout suggests payment, form or trust issues. Change one thing at a time and compare similar periods, because small stores can see big swings from a handful of orders. Stronger traffic quality helps too, so pair checkout work with the basics in our [Shopify SEO guide](/blog/shopify-seo-guide)."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist: Abandoned Checkout Recovery"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Review abandoned checkout email timing, wording and product links",
+    "Enable Shop Pay and the wallets your customers actually use",
+    "Show shipping costs, thresholds and delivery estimates before checkout",
+    "Allow guest checkout and remove unnecessary form fields",
+    "Make contact, returns and delivery information easy to find",
+    "Reserve discount codes for later reminders and protect your margin",
+    "Send SMS or WhatsApp reminders only to opted-in customers",
+    "Retarget recent cart visitors and exclude completed buyers",
+    "Add checkout elements only when they remove a real obstacle",
+    "Test checkout monthly and track each funnel step in analytics"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Abandoned checkouts will never disappear completely, but a clearer checkout and a polite, well-timed follow-up can recover sales you have already earned through your marketing. Start with shipping clarity, guest checkout and wallets, then improve your reminders. If you would like help auditing your store, explore our [Shopify services](/services) or browse the [free downloads](/downloads) for practical checklists you can apply yourself."
+  }
+ ]
+ },
+ {
+ "slug": "woocommerce-product-import-errors",
+ "title": "WooCommerce Product Import Errors? Fix CSV, Images, Prices and Variations (2026)",
+ "description": "Fix WooCommerce product import errors fast: CSV encoding, SKUs, images, prices, variations and timeouts with clear step-by-step checks for 2026 stores.",
+ "category": "WooCommerce",
+ "date": "2026-12-22",
+ "readMinutes": 7,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "You upload a CSV, wait for the progress bar, and then see skipped rows, missing images, wrong prices or products with no variations. Most WooCommerce product import errors are not random. They come from encoding, column mapping, duplicate SKUs, image access, number formats or the way variable products are structured. Work through the checks below in order, test with a small batch first, and you will find the cause without breaking your live catalogue."
+  },
+  {
+   "type": "h2",
+   "text": "💾 1. Back Up Before You Import Anything"
+  },
+  {
+   "type": "p",
+   "text": "Before a large import, take a full backup of your site files and database, or at least export your current products from WooCommerce. An import that updates existing products can overwrite prices, stock, descriptions and images in seconds. If the file is wrong, a backup turns a stressful clean-up into a simple restore. Also note the date, file name and number of rows you are about to import. If something looks wrong afterwards, that record helps you compare what changed and decide whether to restore, re-import a corrected file, or fix only the affected products."
+  },
+  {
+   "type": "h2",
+   "text": "🔤 2. Save the CSV as UTF-8"
+  },
+  {
+   "type": "p",
+   "text": "Strange characters, broken product names and failed rows often start with encoding. Open your file in a spreadsheet editor and save it as CSV UTF-8, not a local text format. This matters when titles contain accents, currency symbols, smart quotes or characters from another language. Avoid copying data straight from a web page or PDF, because hidden characters can travel with it. After saving, open the CSV in a plain text editor and inspect the first few rows. If names already look garbled there, WooCommerce will import that same garbled text."
+  },
+  {
+   "type": "h2",
+   "text": "🗂️ 3. Check Column Mapping and Headers"
+  },
+  {
+   "type": "p",
+   "text": "WooCommerce can map columns during import, but similar headers are easy to mismatch. Use clear headers and check every mapping before you continue. A simple header row might look like this:"
+  },
+  {
+   "type": "p",
+   "text": "`Type,SKU,Name,Published,Regular price,Sale price,Stock,Categories,Images,Attribute 1 name,Attribute 1 value(s)`"
+  },
+  {
+   "type": "p",
+   "text": "Do not map a supplier column to the wrong field just because the names look close. For example, a cost column is not a regular price, and a short supplier code is not always a SKU. If a column has no matching WooCommerce field, leave it unmapped or store it deliberately as meta data. One wrong mapping can affect every row in the file."
+  },
+  {
+   "type": "h2",
+   "text": "🏷️ 4. Fix Duplicate SKUs and Update Settings"
+  },
+  {
+   "type": "p",
+   "text": "SKUs must be unique. If your CSV contains the same SKU twice, or a SKU already exists in the store, rows may be skipped, fail or update a product you did not mean to change. Search the file for duplicates before importing. Then decide what the import should do: create new products only, or update existing products matched by ID or SKU. Tick the update option only when you truly want existing data replaced. For a first test, use new SKUs in a tiny file so you can see exactly how your store handles the data."
+  },
+  {
+   "type": "h2",
+   "text": "🖼️ 5. Repair Image URLs That Fail or Return 404"
+  },
+  {
+   "type": "p",
+   "text": "Missing images usually mean WooCommerce could not download the file. Open each image URL in a private browser window. It should load directly, without a login, redirect to a login page, hotlink protection or a 404 error. Use full URLs beginning with https, separate multiple images with commas, and avoid spaces or special characters in file names. If a supplier blocks outside downloads, upload the images to your Media Library first and use those URLs instead. Test one product with one image before importing hundreds, because a blocked image source will fail on every row."
+  },
+  {
+   "type": "h2",
+   "text": "💷 6. Use the Right Price and Decimal Format"
+  },
+  {
+   "type": "p",
+   "text": "Prices should be plain numbers, not formatted text. Remove currency symbols, thousands separators and spaces, and use the decimal separator your store expects. Write `19.99`, not `£19.99` or `19,99` if your site uses a full stop for decimals. Check sale prices too: a sale price higher than the regular price, or a blank regular price with a sale price filled in, can create confusing results. If your spreadsheet keeps reformatting numbers, set those columns to plain text or number format and inspect the saved CSV before uploading it."
+  },
+  {
+   "type": "h2",
+   "text": "🎨 7. Structure Variable Products Correctly"
+  },
+  {
+   "type": "p",
+   "text": "Variable products need parent and variation rows. The parent row has the type `variable`, the main name, and attributes marked for use in variations. Each variation row has the type `variation`, its own SKU, price and stock, and a parent reference using the parent SKU or ID. Attribute values on variation rows must match the parent values exactly, including spelling and capitalisation. If a size is `Large` on the parent and `large` on a variation, the match may fail. Import one complete variable product first and open it on the front end to confirm every option can be selected and added to the basket."
+  },
+  {
+   "type": "h2",
+   "text": "📁 8. Separate Categories and Attributes Properly"
+  },
+  {
+   "type": "p",
+   "text": "Category paths and lists need consistent separators. In WooCommerce CSV files, multiple categories are commonly separated with commas, while parent and child categories use a greater-than sign, such as `Clothing > Hoodies`. If your spreadsheet uses commas inside a field, the CSV must quote that field correctly, which a proper CSV export normally handles. Attributes follow a similar pattern: list values in the format WooCommerce expects and keep names consistent across rows. Creating near-duplicate categories such as `Hoodie`, `Hoodies` and `hoodies` makes filtering messy and can look like missing products in the shop."
+  },
+  {
+   "type": "h2",
+   "text": "📦 9. Check Stock, Status and Visibility"
+  },
+  {
+   "type": "p",
+   "text": "A product can import successfully yet stay invisible. Check the published status, catalogue visibility, stock status and stock quantity for each row. Draft products will not appear in the shop, hidden products will not show in catalogue listings, and out-of-stock items may be hidden if your settings say so. Also confirm that backorders, low-stock thresholds and managing stock are set as intended. After the test import, view the product as a customer would, not only in the admin area. If checkout problems appear later, our guide to [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working) can help you separate import issues from payment issues."
+  },
+  {
+   "type": "h2",
+   "text": "⏱️ 10. Split Large Files to Avoid Timeouts"
+  },
+  {
+   "type": "p",
+   "text": "Large CSV files, many images and slow hosting can cause timeouts or memory errors halfway through an import. Split the file into smaller batches, import images in stages, and avoid running a huge import during your busiest sales period. If imports repeatedly stall, ask your host about PHP memory and execution time, and check whether security tools are blocking long-running requests. A slow store makes this worse, so the checks in [why your WooCommerce website is slow](/blog/woocommerce-website-slow) are worth doing before a major catalogue update. Smaller batches also make errors easier to locate and retry."
+  },
+  {
+   "type": "h2",
+   "text": "🧪 11. Test a Small Batch, Then Scale Up"
+  },
+  {
+   "type": "p",
+   "text": "Never start with the full catalogue. Import five to ten rows that cover your real cases: a simple product, a sale product, a variable product, a product with several images and one with categories and attributes. Check titles, prices, stock, images, variations and category pages on the front end. Fix the source file, not only the imported products, so the next batch is clean. This habit also helps on other platforms, as shown in our guide to [Shopify CSV import failed](/blog/shopify-csv-import-failed) errors. Once the sample is perfect, import the remaining rows in batches and spot-check each batch."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist: Before You Press Import"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Full backup taken and current products exported",
+    "CSV saved as UTF-8 and checked in a text editor",
+    "Every column mapped to the correct WooCommerce field",
+    "SKUs unique, with update-existing chosen deliberately",
+    "Image URLs open directly and return no 404 error",
+    "Prices are plain numbers with the correct decimal format",
+    "Variable parents and variations use matching attribute values",
+    "Categories, stock, status and visibility checked",
+    "Small test batch imported and viewed on the front end",
+    "Large files split into manageable batches"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "If imports still fail after these checks, compare WooCommerce with your wider platform needs in [WooCommerce vs Shopify](/blog/woocommerce-vs-shopify), explore our [services](/services) for hands-on product upload help, browse the [free downloads](/downloads) for practical store guides, or join our [online classes](/online-classes) to learn a clean import workflow step by step."
+  }
+ ]
+ },
+ {
+ "slug": "vlookup-not-working",
+ "title": "VLOOKUP Not Working? 11 Reasons and Fixes With Examples (2026)",
+ "description": "VLOOKUP not working? Fix #N/A, #REF! and wrong results with 11 proven checks, correct formulas and worked examples for Excel users in 2026 today.",
+ "category": "Excel",
+ "date": "2026-12-22",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "VLOOKUP looks simple, yet one small mismatch can return #N/A, #REF! or, worse, a believable but wrong answer. The good news is that almost every failure comes from a short list of causes: match type, column position, data type, hidden spaces or an unlocked range. Work through the eleven checks below in order, compare your formula with each worked example, and you will usually find the fault in minutes without rebuilding your workbook."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 1. Use FALSE for an Exact Match"
+  },
+  {
+   "type": "p",
+   "text": "The fourth argument decides how Excel matches. `FALSE` (or `0`) means exact match and is right for product codes, names and IDs. `TRUE` (or `1`), or leaving the argument out, means approximate match and can return a nearby value instead of an error. For example, `=VLOOKUP(\"P102\",A2:C10,3,FALSE)` returns only the row for P102. If you wrote `=VLOOKUP(\"P102\",A2:C10,3)` and P102 is missing, Excel may silently return another product's price. Always type `FALSE` unless you deliberately want approximate matching."
+  },
+  {
+   "type": "h2",
+   "text": "⬅️ 2. Put the Lookup Value in the First Column"
+  },
+  {
+   "type": "p",
+   "text": "VLOOKUP searches only the first column of `table_array` and returns values from columns to its right. It cannot look left. If product codes are in column B and prices in column A, `=VLOOKUP(\"P102\",B2:A10,2,FALSE)` is invalid logic because the range must run left to right. Rearrange the columns, or use INDEX and MATCH: `=INDEX(A2:A10,MATCH(\"P102\",B2:B10,0))`. Before debugging anything else, confirm the value you are searching for really sits in the leftmost column of your selected range."
+  },
+  {
+   "type": "h2",
+   "text": "🔢 3. Fix Numbers Stored as Text"
+  },
+  {
+   "type": "p",
+   "text": "A code stored as the number 102 will not match the text \"102\", even though they look identical. Check with `=ISNUMBER(A2)`; `FALSE` suggests text. Convert the lookup value inside the formula with VALUE: `=VLOOKUP(VALUE(A2),D2:F10,3,FALSE)`. Going the other way, convert a number to text with `=VLOOKUP(TEXT(A2,\"0\"),D2:F10,3,FALSE)`. Better still, clean the source column once: select it, use Data, Text to Columns, Finish, so every code shares one consistent type."
+  },
+  {
+   "type": "h2",
+   "text": "🧹 4. Remove Extra Spaces With TRIM"
+  },
+  {
+   "type": "p",
+   "text": "Trailing spaces from imports are invisible but break exact matches: \"P102 \" is not \"P102\". Test a suspect cell with `=LEN(A2)` and compare it with the expected length. Clean the lookup value directly: `=VLOOKUP(TRIM(A2),D2:F10,3,FALSE)`. If the table itself contains the spaces, add a helper column with `=TRIM(D2)`, copy it down, then paste values over the original. For stray non-breaking spaces from web data, combine functions: `=TRIM(CLEAN(SUBSTITUTE(A2,CHAR(160),\" \")))`. Our guide to [Excel errors explained](/blog/excel-errors-explained) covers similar hidden-character traps."
+  },
+  {
+   "type": "h2",
+   "text": "🔢 5. Check the Column Index Number"
+  },
+  {
+   "type": "p",
+   "text": "`col_index_num` counts from the first column of `table_array`, not from column A of the sheet. If your range is `D2:F10` and you want the value in F, the index is 3, because D is 1, E is 2 and F is 3: `=VLOOKUP(A2,D2:F10,3,FALSE)`. Counting from the sheet edge is a classic cause of wrong results. Also remember the index must be a whole number of 1 or more; `0` or a negative value returns #VALUE!. Count the columns inside the range, then write the formula."
+  },
+  {
+   "type": "h2",
+   "text": "🔒 6. Lock the Table Range With Dollar Signs"
+  },
+  {
+   "type": "p",
+   "text": "When you copy a VLOOKUP down, relative references move with it. `=VLOOKUP(A2,D2:F10,3,FALSE)` copied to the next row becomes `=VLOOKUP(A3,D3:F11,3,FALSE)`, quietly dropping the first data row each time. Lock the table instead: `=VLOOKUP(A2,$D$2:$F$10,3,FALSE)`. Now the lookup value updates per row while the table stays fixed. Use the F4 key while editing to add the dollar signs quickly. If copied formulas return errors only in lower rows, an unlocked range is the first suspect. If formulas show old results instead, see [Excel formulas not calculating](/blog/excel-formulas-not-calculating)."
+  },
+  {
+   "type": "h2",
+   "text": "❓ 7. Understand What #N/A Really Means"
+  },
+  {
+   "type": "p",
+   "text": "#N/A simply means \"not available\": with exact match, Excel searched the first column and did not find your value. It is information, not corruption. Confirm manually with Find (Ctrl+F), then check data type, spaces and spelling using the fixes above. Test presence without VLOOKUP: `=COUNTIF($D$2:$D$10,A2)` returns 0 when the value truly is absent. If the count is above 0 yet VLOOKUP still fails, the mismatch is formatting, spaces or the wrong range. If the count is 0, the source data needs the missing row added."
+  },
+  {
+   "type": "h2",
+   "text": "🚫 8. Fix #REF! When the Column Is Beyond the Range"
+  },
+  {
+   "type": "p",
+   "text": "#REF! appears when `col_index_num` points outside `table_array`. `=VLOOKUP(A2,D2:E10,3,FALSE)` asks for a third column from a two-column range, so Excel returns #REF!. Either widen the range to include the result column, `=VLOOKUP(A2,D2:F10,3,FALSE)`, or reduce the index to fit. #REF! also appears after deleting a column the formula referenced. Check the formula bar for a literal `#REF!` inside the reference itself; if present, rebuild that part of the formula rather than adjusting the index number."
+  },
+  {
+   "type": "h2",
+   "text": "👥 9. Remember Duplicates Return the First Match"
+  },
+  {
+   "type": "p",
+   "text": "VLOOKUP stops at the first matching row and never warns you about later duplicates. If code P102 appears twice with prices 450 and 520, `=VLOOKUP(\"P102\",A2:C10,3,FALSE)` always returns 450. Check for duplicates with `=COUNTIF($A$2:$A$10,A2)`; anything above 1 needs attention. Decide which record should win, remove or merge duplicates, or add a unique key by combining fields, for example `=A2&\"|\"&B2` in a helper column, then look up the combined key. For totals across duplicates, SUMIF is usually the better tool: `=SUMIF(A2:A10,\"P102\",C2:C10)`."
+  },
+  {
+   "type": "h2",
+   "text": "📈 10. Sort the Data for Approximate Match"
+  },
+  {
+   "type": "p",
+   "text": "Approximate match (`TRUE`) assumes the first column is sorted in ascending order. It finds the largest value less than or equal to the lookup value, which suits tax bands, grade boundaries and discount tiers. With thresholds 0, 1000 and 5000 in A2:A4 and rates in B2:B4, `=VLOOKUP(2600,A2:B4,2,TRUE)` returns the rate for the 1000 band. If the thresholds are unsorted, results become unpredictable. Sort ascending first, keep thresholds as plain numbers, and never use approximate match for codes or names."
+  },
+  {
+   "type": "h2",
+   "text": "✨ 11. Use Wildcards, IFNA and Modern Alternatives"
+  },
+  {
+   "type": "p",
+   "text": "With exact match, wildcards work on text: `*` matches any characters and `?` matches one character, so `=VLOOKUP(\"P10*\",A2:C10,3,FALSE)` finds the first code starting with P10. To display a friendly message instead of #N/A, wrap the formula: `=IFNA(VLOOKUP(A2,$D$2:$F$10,3,FALSE),\"Not found\")`. IFERROR also works but hides every error, including #REF!, so IFNA is safer. Where available, XLOOKUP is simpler and can look left: `=XLOOKUP(A2,D2:D10,F2:F10,\"Not found\")`. INDEX with MATCH, shown in section 2, works in every Excel version. These [ChatGPT prompts for Excel](/blog/chatgpt-prompts-for-excel) can help you draft and explain such formulas faster."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist: Before You Rewrite the Formula"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fourth argument set to `FALSE` for exact matching",
+    "Lookup value sitting in the first column of the range",
+    "Numbers and text types matching on both sides",
+    "Extra spaces removed with TRIM on lookup and table",
+    "`col_index_num` counted from inside the range",
+    "Table range locked, for example `$D$2:$F$10`",
+    "#N/A checked with COUNTIF to confirm the value exists",
+    "#REF! checked against the width of the range",
+    "Duplicates counted, knowing only the first match returns",
+    "Approximate match used only on ascending sorted data"
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Most VLOOKUP problems are fixed by one of these checks, so test your formula against a value you know exists before changing your data. If your store or office spreadsheets keep breaking, explore our [services](/services) for hands-on help, browse the [free downloads](/downloads) for ready-made templates, or join [online classes](/online-classes) to master lookup formulas with live, practical examples."
+  }
+ ]
+ },
+ {
+ "slug": "ai-resume-mistakes",
+ "title": "AI Resume Mistakes That Get You Rejected — and How to Fix Them (2026)",
+ "description": "AI resume mistakes that get you rejected, from generic wording to ATS errors, and simple fixes to tailor an honest, job-ready CV for each role.",
+ "category": "AI",
+ "date": "2026-12-22",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "AI can help you write a clearer resume, but it can also make you sound like everyone else, or claim things you have never done. Most ai resume builder mistakes come from accepting the first draft without checking facts or tailoring it to the job. Use AI as an editor, not the author of your career. These fixes keep your real experience front and centre."
+  },
+  {
+   "type": "h2",
+   "text": "🤖 1. Sounding Generic and Interchangeable"
+  },
+  {
+   "type": "p",
+   "text": "Phrases such as \"results-driven professional\" and \"dynamic team player\" appear in thousands of AI-written resumes. They say nothing about what you did or which tools you used. Replace vague claims with specific facts. Instead of \"responsible for customer support\", name the customers, channel, and volume if you know it accurately. If a sentence could belong to any applicant, rewrite or delete it."
+  },
+  {
+   "type": "h2",
+   "text": "🚫 2. Inventing Metrics, Skills, or Experience"
+  },
+  {
+   "type": "p",
+   "text": "This is the most serious mistake. AI tools sometimes add percentages, software, qualifications, or job duties that sound plausible but are not true. Never keep an invented metric, skill, language level, certificate, or employer responsibility. A small exaggeration can unravel in an interview, a reference check, or a practical test, and it can cost you the job even if you are otherwise suitable. Go through the draft line by line and ask, \"Can I explain and evidence this?\" If the answer is no, remove it. Honesty is not a limitation here. Clear, truthful evidence of real work is far more persuasive than impressive numbers you cannot defend. If you improved a process but never measured the effect, say what you changed, who used it, and how often, rather than attaching a percentage afterwards. If you are learning a tool, label it as basic or in progress only when that is accurate, and be ready to show what you have practised."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 3. Keyword Stuffing Instead of ATS Readability"
+  },
+  {
+   "type": "p",
+   "text": "Many employers use an applicant tracking system (ATS) to search applications. Relevant words from the advert can help, but repeating keywords unnaturally looks manipulative. Use the employer's exact term where it truthfully fits, then describe the work naturally. If the advert asks for \"stock reconciliation\" and you have done it, name it in that bullet. Never claim a task you have only read about."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 4. Sending One Resume to Every Job"
+  },
+  {
+   "type": "p",
+   "text": "One general resume rarely matches different roles well. Keep a master document with your full, accurate history. For each application, copy it and bring the most relevant experience and skills to the top, shortening material that does not support that job. Tailoring means ordering true evidence so the reader sees the match quickly, not rewriting your past."
+  },
+  {
+   "type": "h2",
+   "text": "📄 5. Using Tables, Graphics, and Complicated Formatting"
+  },
+  {
+   "type": "p",
+   "text": "Text boxes, columns, icons, charts, and skill bars may be read in the wrong order by recruitment software, and some details can be missed. A clean single-column layout with standard headings such as Experience, Education, and Skills is safer. Use a readable font and clear dates, and do not put essential contact details only in a header, footer, or image."
+  },
+  {
+   "type": "h2",
+   "text": "📈 6. Writing Weak Bullets With No Results"
+  },
+  {
+   "type": "p",
+   "text": "AI drafts often list duties without showing value. Start each bullet with a strong verb, name the task, and add a truthful result or context: \"Prepared weekly sales reports in Excel for a five-person team, reducing repeated manual checks with consistent formulas.\" Only use numbers that are accurate. Without a measurable result, describe the audience, frequency, tools, or problem solved."
+  },
+  {
+   "type": "h2",
+   "text": "📋 7. Copying the Job Description"
+  },
+  {
+   "type": "p",
+   "text": "Pasting the advert into your resume describes the employer's needs, not your experience. Use it as a checklist: highlight essential requirements, then find your genuine matching examples. Mirror a term only when it accurately describes your work. If you lack a skill, show related experience honestly. The same principle applies to freelance profiles, as in our guide to [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers)."
+  },
+  {
+   "type": "h2",
+   "text": "🗓️ 8. Inconsistent Dates, Titles, and Details"
+  },
+  {
+   "type": "p",
+   "text": "AI can change a title, merge roles, or move a date. Check every date, title, qualification, and contact detail against your records. Use one date format throughout, such as Jan 2023 to Mar 2025. Ensure your resume, application form, and professional profile do not contradict each other."
+  },
+  {
+   "type": "h2",
+   "text": "✍️ 9. Keeping an AI-Sounding Summary"
+  },
+  {
+   "type": "p",
+   "text": "Summaries often begin with \"Highly motivated professional with a passion for excellence\" and offer no concrete detail. Write two or three lines stating your role, relevant experience, strongest skills, and target work. Read it aloud and simplify anything you would never say. Similar care helps with [AI Upwork proposals](/blog/ai-upwork-proposals)."
+  },
+  {
+   "type": "h2",
+   "text": "🔎 10. Skipping Proofreading and Fact-Checking"
+  },
+  {
+   "type": "p",
+   "text": "Spellcheck alone is not enough. AI text can contain wrong names, repeated bullets, or false statements. Read the final version slowly and check names, numbers, dates, links, and your email address. Remove placeholder text such as \"[Your Name]\". Small errors suggest carelessness, even when your work is strong."
+  },
+  {
+   "type": "h2",
+   "text": "🛠️ 11. Using a Poor File Name or the Wrong Format"
+  },
+  {
+   "type": "p",
+   "text": "A file called \"resume_final2_NEW.docx\" looks rushed. Use a clear name such as \"Firstname-Lastname-Role.pdf\". PDF usually preserves layout, but follow the employer's requested format. Open the final file before submitting to confirm it is the correct version and no text is cut off."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist: Before You Apply"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Every skill, metric, and duty is true and explainable.",
+    "The summary names your real role and relevant strengths.",
+    "Keywords from the advert appear naturally, without stuffing.",
+    "The most relevant experience is near the top for this job.",
+    "Bullets show tasks, context, tools, and truthful results.",
+    "The layout is simple, single-column, and easy for software to read.",
+    "Dates, titles, company names, and contact details are consistent.",
+    "No copied job-description paragraphs or placeholder text remain.",
+    "You have proofread the final file and checked every link.",
+    "The file name is clear and the format matches the instructions."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A practical tailoring workflow is to paste the job advert and your accurate master resume into your chosen AI tool, then ask: \"Compare these documents. List the employer's essential requirements, quote the matching evidence from my resume, and flag any gaps. Do not invent experience, metrics, or skills. Suggest bullet rewrites using only facts I have provided.\" Review every suggestion before using it. For help organising evidence and examples in a spreadsheet, see [ChatGPT prompts for Excel](/blog/chatgpt-prompts-for-excel). If you would like structured support building job-ready digital skills, explore our [online classes](/online-classes) and choose the option that fits your goals. AI can polish your words, but only your real experience can earn trust, so make every line accurate, relevant, and unmistakably yours. Before you press submit, compare the final resume with the advert one last time and confirm that a reader can find your strongest matching evidence within the first half page."
+  }
+ ]
+ },
+ {
   "slug": "shopify-seo-guide",
   "title": "Shopify SEO in 2026: How to Rank Your Products on Google (Step-by-Step)",
   "description": "Learn Shopify SEO step by step: product titles, meta tags, URLs, images, collections and Search Console tips to help your products rank on Google.",
