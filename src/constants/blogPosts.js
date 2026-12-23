@@ -19,7 +19,7 @@ export const BLOG_POSTS = [
     },
     {
      "type": "p",
-     "text": "Shoppers trust other shoppers, so a reviews app is usually the first free install worth making. Look for photo reviews, review request emails, star ratings on collection pages and import tools for genuine past reviews. Shopify's own free Product Reviews option and other free-plan review apps can cover a new store. Never copy reviews from another seller or invent ratings. Ask after delivery, reply to negative reviews politely, and keep the review widget light so product pages stay fast on mobile."
+     "text": "Shoppers trust other shoppers, so a reviews app is usually the first free install worth making. Look for photo reviews, review request emails, star ratings on collection pages and import tools for genuine past reviews. Shopify no longer offers its own free Product Reviews app — it was retired in May 2024 — so choose a free-plan third-party review app with photo reviews, review request emails and import tools for genuine past reviews. Never copy reviews from another seller or invent ratings. Ask after delivery, reply to negative reviews politely, and keep the review widget light so product pages stay fast on mobile."
     },
     {
      "type": "h2",
