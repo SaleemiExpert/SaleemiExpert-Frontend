@@ -2,6 +2,537 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+   "slug": "best-free-shopify-apps",
+   "title": "Best Free Shopify Apps in 2027 for Sales, Speed and Product Uploading",
+   "description": "Discover the best free Shopify apps in 2027 for sales, reviews, speed, SEO and bulk product uploading, plus how to avoid app overload and slow pages.",
+   "category": "Shopify",
+   "date": "2026-12-23",
+   "readMinutes": 6,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Free Shopify apps can add reviews, recover carts, improve search and speed up product work without touching your theme code. The danger is installing everything that looks useful: every app can add scripts, settings and another monthly decision later. This guide groups the best free Shopify apps by job, explains what to check before installing, and shows a lean setup for a growing store in 2027. Choose one tool per problem, test it on mobile, and remove anything that does not earn its place."
+    },
+    {
+     "type": "h2",
+     "text": "⭐ 1. Product Reviews Apps That Build Trust"
+    },
+    {
+     "type": "p",
+     "text": "Shoppers trust other shoppers, so a reviews app is usually the first free install worth making. Look for photo reviews, review request emails, star ratings on collection pages and import tools for genuine past reviews. Shopify's own free Product Reviews option and other free-plan review apps can cover a new store. Never copy reviews from another seller or invent ratings. Ask after delivery, reply to negative reviews politely, and keep the review widget light so product pages stay fast on mobile."
+    },
+    {
+     "type": "h2",
+     "text": "📧 2. Email and Abandoned Checkout Recovery"
+    },
+    {
+     "type": "p",
+     "text": "Email remains one of the cheapest recovery channels because you own the list. Start with Shopify Email or a free-plan email app that includes abandoned checkout flows, welcome emails and basic segmentation. Write the first reminder in your own voice, show the product left behind, and answer one objection such as delivery or returns. Our guide to [Shopify abandoned checkout recovery](/blog/shopify-abandoned-checkout-recovery) covers timing and message order. Always use consent-based lists and clear unsubscribe links."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 3. Search, Filters and Product Discovery"
+    },
+    {
+     "type": "p",
+     "text": "If visitors cannot find the right size, colour or price, they leave without buying. A search and filter app helps once your catalogue grows beyond a few dozen products. Check that filters match your real product data: consistent tags, options and metafields matter more than fancy design. Test searches with common misspellings and synonyms your customers use. Clean product titles and collections often fix discovery first, so organise the catalogue before paying for advanced search features."
+    },
+    {
+     "type": "h2",
+     "text": "🚀 4. Speed and Image Optimisation Apps"
+    },
+    {
+     "type": "p",
+     "text": "Large product images are a silent conversion killer. A free image optimiser can compress images and add alt text in bulk, which helps both loading speed and accessibility. Before installing, back up your theme and note your current speed score, then compare after a few days. Avoid apps that promise instant speed by blocking scripts aggressively, because they can break checkout buttons or tracking. Compressing images, removing unused apps and choosing a lean theme usually beat any single speed app."
+    },
+    {
+     "type": "h2",
+     "text": "📦 5. Bulk Product Uploading and CSV Tools"
+    },
+    {
+     "type": "p",
+     "text": "Uploading hundreds of products one by one wastes hours. Shopify's built-in CSV import covers many stores, and free-plan import apps add scheduling, image handling and supplier feeds. Before any bulk upload, clean titles, SKUs, prices and image URLs in a spreadsheet, then import a small test batch first. Our [Shopify CSV import failed guide](/blog/shopify-csv-import-failed) lists the errors to check. Keep a dated backup export so a bad import can be rolled back quickly."
+    },
+    {
+     "type": "h2",
+     "text": "💬 6. Live Chat and Customer Support"
+    },
+    {
+     "type": "p",
+     "text": "A chat widget answers sizing, shipping and stock questions at the moment of doubt. Shopify Inbox is a sensible free starting point because it connects with your store and order details. Set realistic hours, prepare short answers for delivery, returns and payment questions, and never promise response times you cannot keep. If chat messages arrive when nobody can reply, an honest email form with a clear reply window builds more trust than an ignored chat box."
+    },
+    {
+     "type": "h2",
+     "text": "🎁 7. Discounts, Bundles and Upsells"
+    },
+    {
+     "type": "p",
+     "text": "Free-plan bundle and discount apps can raise average order value with quantity breaks, buy-one-get-one offers and product bundles. Keep offers simple enough to explain in one line, and check the maths on every variant so a discount never sells below cost. Test the cart and checkout on mobile after installing, because some widgets overlap the checkout button. One clear offer usually outperforms three competing popups shouting at the same visitor."
+    },
+    {
+     "type": "h2",
+     "text": "🔎 8. SEO Apps for Titles and Meta Data"
+    },
+    {
+     "type": "p",
+     "text": "SEO apps can flag missing meta descriptions, broken links and image alt text. They are helpers, not magic: rankings still come from useful product pages, clear collections and internal links. Use an SEO checker to find gaps, then write titles and descriptions for humans first. Our [Shopify SEO guide](/blog/shopify-seo-guide) shows the step-by-step basics. Avoid keyword stuffing and duplicate meta text across products, which looks spammy to shoppers and search engines alike."
+    },
+    {
+     "type": "h2",
+     "text": "📊 9. Analytics and Visitor Insight Tools"
+    },
+    {
+     "type": "p",
+     "text": "Shopify's built-in reports already show sessions, conversion and top products. Add a free analytics or heatmap tool only when you have a specific question, such as where mobile visitors drop off. Respect privacy rules, avoid recording sensitive checkout behaviour, and check that extra scripts do not slow the store. Review one report weekly and act on one finding at a time instead of collecting dashboards nobody opens."
+    },
+    {
+     "type": "h2",
+     "text": "🛡️ 10. Trust Badges, Shipping Bars and Announcements"
+    },
+    {
+     "type": "p",
+     "text": "A free shipping progress bar, announcement bar and clear trust information can reduce checkout doubt. Use only badges you can back up: real payment methods, real delivery promises and a real returns policy. Fake countdown timers and invented stock warnings damage trust and can breach advertising rules. Place shipping thresholds where shoppers see them before checkout, and make sure the bar maths matches your actual shipping settings in every zone."
+    },
+    {
+     "type": "h2",
+     "text": "🧹 11. How to Avoid App Overload"
+    },
+    {
+     "type": "p",
+     "text": "Every app should solve a named problem. Keep a simple list of installed apps, what each one does, and when you last checked it. Remove trials you are not using, because leftover code can remain in the theme. After uninstalling, check product pages, cart and checkout for broken widgets. Install one app at a time, measure for a week, and keep the store lean. A fast store with five working apps beats a slow store with twenty."
+    },
+    {
+     "type": "h2",
+     "text": "⚠️ 12. Common Free App Mistakes to Avoid"
+    },
+    {
+     "type": "p",
+     "text": "The most common mistake is installing several apps for the same job, such as two review widgets or two popup tools, then wondering why pages look crowded and load slowly. Another is accepting every default setting, including popups that appear instantly and block the product. Review each app's settings on a real phone, turn off features you do not use, and check whether a free plan quietly adds branding or limits that matter. Finally, never install an app only because a video recommended it; match it to a problem your store actually has, measure the result, and remove it if nothing improves within a few weeks."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "One app per problem, no duplicates",
+      "Reviews are genuine and requested after delivery",
+      "Email flows are consent-based with unsubscribe links",
+      "Images compressed and alt text added",
+      "CSV imports tested with a small batch first",
+      "Chat hours and replies are realistic",
+      "Bundle maths checked on every variant",
+      "SEO titles written for humans, not stuffed",
+      "Unused apps removed and theme checked after",
+      "Mobile product, cart and checkout tested"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Free apps work best on a clean, well-organised store. If product uploading, CSV imports or store setup are eating your time, explore our [services](/services), browse the [free downloads](/downloads) for templates and guides, or join [online classes](/online-classes) to learn Shopify app selection and bulk uploading step by step."
+    }
+   ]
+  },
+  {
+   "slug": "woocommerce-abandoned-cart-recovery",
+   "title": "WooCommerce Abandoned Cart Recovery: 11 Fixes That Bring Shoppers Back (2027)",
+   "description": "Recover WooCommerce abandoned carts with email timing, guest checkout, clear shipping, wallets, coupons and testing. Practical step-by-step 2027 guide.",
+   "category": "WooCommerce",
+   "date": "2026-12-23",
+   "readMinutes": 6,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A WooCommerce abandoned cart means a shopper wanted the product enough to add it, then something stopped them: surprise shipping, a forced account, a slow checkout or simple distraction. Recovery is not only reminder emails. The strongest WooCommerce abandoned cart recovery fixes the reasons people leave, then follows up politely with consent. Work through these eleven fixes in order, starting with checkout friction, and measure recovered orders rather than opens alone."
+    },
+    {
+     "type": "h2",
+     "text": "📧 1. Send Recovery Emails at the Right Time"
+    },
+    {
+     "type": "p",
+     "text": "Use a reputable abandoned cart plugin or your email platform to send a short sequence: a first reminder while the visit is fresh, a second the next day, and a final message a few days later if appropriate. Show the exact products, link back to the restored cart, and answer one objection per email. Only email shoppers who gave consent or entered checkout details under your privacy policy, and include a clear unsubscribe link in every message."
+    },
+    {
+     "type": "h2",
+     "text": "👤 2. Allow Guest Checkout"
+    },
+    {
+     "type": "p",
+     "text": "Forcing account creation before payment is a classic abandonment trigger. In WooCommerce settings, allow customers to place orders without an account, and offer account creation after purchase instead. Keep the checkout form short: remove fields you do not need for delivery, tax or fraud checks. Test the full guest flow on mobile, including address entry and payment, because a form that looks fine on desktop can be painful on a small screen."
+    },
+    {
+     "type": "h2",
+     "text": "🚚 3. Show Shipping Costs Early"
+    },
+    {
+     "type": "p",
+     "text": "Unexpected delivery charges are among the most common reasons carts are abandoned. Show shipping rates or a clear estimate on the product and cart pages, not only at the final step. If you offer free shipping over a threshold, display the threshold and progress honestly. Check every shipping zone and method with test addresses, especially after plugin updates. Our [WooCommerce checkout not working guide](/blog/woocommerce-checkout-not-working) helps when rates or methods disappear."
+    },
+    {
+     "type": "h2",
+     "text": "💳 4. Offer Wallets and Local Payment Options"
+    },
+    {
+     "type": "p",
+     "text": "Typing card details on a phone loses sales. Enable the payment methods your customers already trust, such as cards, PayPal, Apple Pay or Google Pay where your gateway supports them, plus cash on delivery if your market expects it. Keep gateway plugins updated and test each method with a small real order. Remove payment options that fail often, because a broken gateway at the final step wastes every recovery email you send."
+    },
+    {
+     "type": "h2",
+     "text": "⚡ 5. Speed Up Cart and Checkout Pages"
+    },
+    {
+     "type": "p",
+     "text": "A slow cart page gives shoppers time to change their mind. Compress images, limit heavy plugins on checkout, use caching carefully so cart contents stay correct, and keep your theme and WooCommerce updated. Test on a mid-range phone over mobile data, not only office Wi-Fi. Our [WooCommerce website slow guide](/blog/woocommerce-website-slow) covers hosting, caching and plugin checks that make checkout feel instant."
+    },
+    {
+     "type": "h2",
+     "text": "🎟️ 6. Use Coupons Carefully, Not Automatically"
+    },
+    {
+     "type": "p",
+     "text": "A small discount in the final recovery email can win back price-sensitive shoppers, but automatic coupons train everyone to abandon carts on purpose. Prefer free shipping or a modest percentage with an expiry date and a unique code per shopper. Check the margin on every product the coupon can apply to. If recovery only works with deep discounts, the real problem is usually shipping cost, trust or product page clarity."
+    },
+    {
+     "type": "h2",
+     "text": "💬 7. Add Help at the Moment of Doubt"
+    },
+    {
+     "type": "p",
+     "text": "Many carts die on one unanswered question: delivery time, size, warranty or returns. Put short answers near the add-to-cart button and checkout, and offer chat or WhatsApp help during hours you can actually staff. Save the questions shoppers ask and turn the repeated ones into product page text. Honest help beats pressure tactics, and a quick answer often saves an order worth far more than a coupon."
+    },
+    {
+     "type": "h2",
+     "text": "🔒 8. Build Trust Before Checkout"
+    },
+    {
+     "type": "p",
+     "text": "Shoppers abandon stores they do not trust with payment. Show a clear returns policy, delivery estimates, contact details and secure payment information where visitors can find them. Use genuine product reviews and never invent ratings or badges. Keep your SSL certificate valid and your checkout on your own domain where possible. Trust signals must match reality, because a promised delivery date you miss creates refunds and chargebacks."
+    },
+    {
+     "type": "h2",
+     "text": "📱 9. Fix Mobile Cart Problems First"
+    },
+    {
+     "type": "p",
+     "text": "Most store traffic is mobile, so test the cart on real phones: sticky buttons must not cover totals, quantity controls must be tappable, and the keyboard must not hide the place-order button. Check that popups and chat widgets do not block checkout. Ask a friend to complete a test order without guidance and watch where they hesitate. Small mobile fixes often recover more carts than another reminder email."
+    },
+    {
+     "type": "h2",
+     "text": "🧪 10. Test One Change at a Time"
+    },
+    {
+     "type": "p",
+     "text": "Change one thing, measure, then decide. Track checkout starts, completed orders, recovery email clicks and recovered revenue for at least a week per change, longer for low-traffic stores. Note plugin updates and sales campaigns that could skew results. If a change does not improve completed orders, revert it. This discipline stops the common trap of adding five recovery plugins that conflict with each other and slow checkout down."
+    },
+    {
+     "type": "h2",
+     "text": "🛠️ 11. Choose One Recovery Plugin and Maintain It"
+    },
+    {
+     "type": "p",
+     "text": "Pick one well-maintained abandoned cart plugin that fits your email platform, instead of stacking overlapping tools. Check update history, compatibility with your WooCommerce version, and whether cart data is stored responsibly under your privacy policy. After installing, place test orders, abandon them deliberately, and confirm the emails arrive with correct products and working restore links. Review the plugin monthly and remove it cleanly if you switch tools."
+    },
+    {
+     "type": "h2",
+     "text": "⚠️ 12. Common Recovery Mistakes to Avoid"
+    },
+    {
+     "type": "p",
+     "text": "Sending five reminder emails in two days annoys shoppers and hurts deliverability, so keep the sequence short and helpful. Another mistake is offering a discount to everyone, including shoppers who would have paid full price, which trains abandonment. Check that recovery links restore the exact cart on mobile and desktop, and that expired coupons fail gracefully with a clear message. Also watch for technical faults: if checkout itself is broken, recovery emails only send shoppers back to the same error. Fix the checkout first, then invite people back."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Recovery emails timed, consented and unsubscribe-ready",
+      "Guest checkout enabled and tested on mobile",
+      "Shipping costs shown before final checkout",
+      "Wallets and trusted payment methods working",
+      "Cart and checkout pages fast on mobile data",
+      "Coupons unique, expiring and margin-checked",
+      "Help answers visible near add-to-cart",
+      "Returns, delivery and contact details clear",
+      "Mobile cart buttons and totals not blocked",
+      "One change tested and measured at a time"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Recovered carts start with a checkout shoppers trust. If WooCommerce setup, product importing or checkout fixes are slowing you down, explore our [services](/services), browse the [free downloads](/downloads), or join [online classes](/online-classes) for practical WooCommerce training with real store examples."
+    }
+   ]
+  },
+  {
+   "slug": "xlookup-vs-vlookup",
+   "title": "XLOOKUP vs VLOOKUP in 2027: Which Formula Should You Use?",
+   "description": "XLOOKUP vs VLOOKUP explained with worked examples: exact match, look left, defaults, multiple criteria and when each formula wins in your workbook in 2027.",
+   "category": "Excel",
+   "date": "2026-12-23",
+   "readMinutes": 6,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "XLOOKUP vs VLOOKUP is the question every Excel user asks once a lookup breaks. VLOOKUP is familiar and works in old Excel versions, but it only searches the first column, counts columns by number and defaults to approximate match. XLOOKUP is clearer, can look left, and handles missing values neatly, but needs a newer Excel. This guide compares both with worked examples so you can choose the right formula for each workbook in 2027."
+    },
+    {
+     "type": "h2",
+     "text": "🎯 1. The Basic Syntax Side by Side"
+    },
+    {
+     "type": "p",
+     "text": "VLOOKUP takes four arguments: `=VLOOKUP(A2,$D$2:$F$10,3,FALSE)` searches A2 in the first column of D2:F10 and returns column 3. XLOOKUP separates the search and return ranges: `=XLOOKUP(A2,$D$2:$D$10,$F$2:$F$10)`. Because the return column is named directly, inserting a column inside the table does not silently break XLOOKUP the way it can break VLOOKUP's column number. For new workbooks, that clarity alone prevents many errors."
+    },
+    {
+     "type": "h2",
+     "text": "⬅️ 2. Looking Left: XLOOKUP Wins"
+    },
+    {
+     "type": "p",
+     "text": "VLOOKUP cannot return a value from a column left of the lookup column. If codes are in column B and prices in column A, VLOOKUP fails and you need INDEX with MATCH. XLOOKUP handles it directly: `=XLOOKUP(A2,$B$2:$B$10,$A$2:$A$10)`. This matters in product lists where SKU, title and price columns rarely sit in the order VLOOKUP wants. If your data layout fights the formula, XLOOKUP or INDEX-MATCH is the calmer choice."
+    },
+    {
+     "type": "h2",
+     "text": "✅ 3. Exact Match Is the XLOOKUP Default"
+    },
+    {
+     "type": "p",
+     "text": "VLOOKUP's fourth argument is a trap: leave it out and Excel uses approximate match, which can return a nearby wrong value. You must remember `FALSE` every time. XLOOKUP defaults to exact match, so `=XLOOKUP(A2,$D$2:$D$10,$F$2:$F$10)` only returns a true match. For product codes, names and IDs, exact match is almost always what you want. Our [VLOOKUP not working guide](/blog/vlookup-not-working) shows the failures this default prevents."
+    },
+    {
+     "type": "h2",
+     "text": "❓ 4. Handling Missing Values Cleanly"
+    },
+    {
+     "type": "p",
+     "text": "When a value is missing, VLOOKUP returns #N/A unless you wrap it: `=IFNA(VLOOKUP(A2,$D$2:$F$10,3,FALSE),\"Not found\")`. XLOOKUP has a built-in fourth argument: `=XLOOKUP(A2,$D$2:$D$10,$F$2:$F$10,\"Not found\")`. The built-in option is shorter and only triggers for missing values, so real errors still show. Whichever you use, decide what missing means in your report instead of hiding every error with IFERROR."
+    },
+    {
+     "type": "h2",
+     "text": "🔢 5. Returning Multiple Columns at Once"
+    },
+    {
+     "type": "p",
+     "text": "XLOOKUP can return several columns with one formula by widening the return range: `=XLOOKUP(A2,$D$2:$D$10,$E$2:$F$10)` spills price and stock side by side in Microsoft 365. VLOOKUP needs a separate formula per column, each with its own column number to maintain. Spilling is powerful but needs empty cells to the right, and older Excel versions will show #SPILL! or fail. Use it in modern workbooks where everyone opening the file has a current Excel."
+    },
+    {
+     "type": "h2",
+     "text": "👥 6. Duplicates and Search Direction"
+    },
+    {
+     "type": "p",
+     "text": "Both functions return the first match by default. XLOOKUP adds a search mode argument: `-1` searches from the last row upward, so `=XLOOKUP(A2,$D$2:$D$10,$F$2:$F$10,\"Not found\",0,-1)` returns the most recent matching record. That is ideal for price lists where the latest row should win. VLOOKUP has no such option and always stops at the first duplicate. Still, clean duplicates at the source when you can, because silent first-match behaviour hides data problems."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 7. Wildcards and Approximate Match"
+    },
+    {
+     "type": "p",
+     "text": "Both support wildcards in exact match mode: `=XLOOKUP(\"P10*\",$D$2:$D$10,$F$2:$F$10,\"Not found\",2)` uses match mode 2 for wildcard matching. For tiered pricing, XLOOKUP match modes -1 and 1 find the next smaller or larger value without requiring sorted data, while VLOOKUP approximate match needs ascending order. For tax bands and discount tiers, either works if set up carefully, but XLOOKUP states the intention in the formula instead of relying on sort order."
+    },
+    {
+     "type": "h2",
+     "text": "🧩 8. Multiple Criteria Lookups"
+    },
+    {
+     "type": "p",
+     "text": "Neither function takes multiple criteria natively, but XLOOKUP combines conditions elegantly: `=XLOOKUP(1,($D$2:$D$10=A2)*($E$2:$E$10=B2),$F$2:$F$10,\"Not found\")` finds the row matching both code and size. With VLOOKUP you need a helper column joining the fields, such as `=D2&\"|\"&E2`, then look up the combined key. Helper columns are fine and work everywhere; the XLOOKUP version avoids changing the source table. Test either approach with a known row before copying it down."
+    },
+    {
+     "type": "h2",
+     "text": "🕰️ 9. Compatibility: When VLOOKUP Still Wins"
+    },
+    {
+     "type": "p",
+     "text": "XLOOKUP needs Microsoft 365, Excel 2021 or later, or Excel for the web. If clients, students or colleagues open your file in older Excel, XLOOKUP shows #NAME? and the workbook looks broken. VLOOKUP and INDEX-MATCH work in every version. Before choosing, ask who will open the file. For files you share widely, VLOOKUP with FALSE or INDEX-MATCH is the safe professional choice, even if XLOOKUP is nicer on your own machine."
+    },
+    {
+     "type": "h2",
+     "text": "⚡ 10. Speed and Workbook Size"
+    },
+    {
+     "type": "p",
+     "text": "On very large tables, exact-match lookups over whole columns can slow a workbook. Limit ranges to your data, for example `$D$2:$D$5000` instead of `$D:$D`, whichever function you use. XLOOKUP searching separate single columns is generally efficient, while VLOOKUP scans a wider table. If recalculation feels slow, check for thousands of lookup formulas and consider converting finished results to values in a copy. Our [Excel formulas not calculating guide](/blog/excel-formulas-not-calculating) covers calculation settings."
+    },
+    {
+     "type": "h2",
+     "text": "🏆 11. The Simple Decision Rule"
+    },
+    {
+     "type": "p",
+     "text": "Use XLOOKUP for new workbooks you control, when everyone has modern Excel, when you need to look left, return several columns or find the last match. Use VLOOKUP or INDEX-MATCH for shared files, older Excel, and simple rightward lookups. Never leave VLOOKUP's fourth argument blank, and always give XLOOKUP a sensible not-found message. The best formula is the one the next person opening the file can understand and trust."
+    },
+    {
+     "type": "h2",
+     "text": "⚠️ 12. Common Lookup Mistakes to Avoid"
+    },
+    {
+     "type": "p",
+     "text": "Whichever formula you choose, most failures come from the data, not the function: numbers stored as text, trailing spaces from imports, and duplicate codes. Clean the source columns, keep one consistent type per column, and test with a value you know exists before copying formulas down thousands of rows. Lock ranges with dollar signs, and add a not-found message so missing values are visible instead of silent. If results still look wrong, compare a few rows by hand and check duplicates with COUNTIF before rewriting the formula."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Exact match used for codes, names and IDs",
+      "Lookup and return ranges locked with dollar signs",
+      "Missing values show a clear message, not hidden errors",
+      "Duplicates checked; first or last match chosen deliberately",
+      "File compatibility checked before using XLOOKUP",
+      "Ranges limited to data, not whole columns",
+      "Multiple criteria tested with a known row",
+      "Wildcards and tiers tested at boundary values",
+      "Formula readable by the next person who opens the file"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Lookup formulas are the backbone of product lists, price sheets and reports. Practise both on a small table first, then apply them to real data. Explore our [services](/services) for spreadsheet help, browse the [free downloads](/downloads), or join [online classes](/online-classes) to master Excel formulas with live examples."
+    }
+   ]
+  },
+  {
+   "slug": "ai-for-linkedin",
+   "title": "AI for LinkedIn in 2027: Profile, Posts and Content That Get Noticed",
+   "description": "Use AI for LinkedIn in 2027 to improve your profile, plan posts and write content in your voice, without fake claims, copied posts or robotic wording.",
+   "category": "AI",
+   "date": "2026-12-23",
+   "readMinutes": 6,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "AI for LinkedIn can help you write a clearer profile, plan a month of posts and turn one idea into several formats. It can also make you sound like everyone else, invent achievements and publish claims you cannot defend. The difference is workflow: you supply real experience, examples and opinions, and AI helps with structure and wording. This guide shows a practical, honest system for profile, posts and content in 2027."
+    },
+    {
+     "type": "h2",
+     "text": "👤 1. Start With a Profile That Says What You Do"
+    },
+    {
+     "type": "p",
+     "text": "Your headline should name your role, who you help and the result, in plain words a client would search for. Ask AI for ten headline options using your real services, then pick and edit the clearest one. Do the same for the About section: your experience, proof you can verify, services and how to contact you. Never let AI invent years, clients, awards or numbers. A specific, truthful profile beats a polished but generic one."
+    },
+    {
+     "type": "h2",
+     "text": "🎯 2. Feed AI Your Real Material First"
+    },
+    {
+     "type": "p",
+     "text": "AI writes generic content when it has nothing real to work with. Give it your project notes, client questions, lessons learned and opinions before asking for a draft. A useful prompt is: here is a problem I solved this week, here are the steps, write a post outline in my voice. The facts stay yours, so the post sounds like you. Keep a running notes file of real work moments to draw from each week."
+    },
+    {
+     "type": "h2",
+     "text": "📝 3. Turn One Idea Into a Week of Content"
+    },
+    {
+     "type": "p",
+     "text": "One strong idea can become a text post, a short carousel outline, a poll question and a comment on a related discussion. Ask AI to reformat your approved draft for each format rather than inventing new claims each time. Change the opening line for each version so followers do not see identical text. This multiplies good material without multiplying the risk of errors, because every version comes from one checked source."
+    },
+    {
+     "type": "h2",
+     "text": "🪝 4. Write Hooks Without Clickbait"
+    },
+    {
+     "type": "p",
+     "text": "The first two lines decide whether anyone reads further. Ask AI for hook options that state a real problem, a surprising lesson or a specific number from your own work. Avoid fake urgency, invented statistics and promises like guaranteed clients. A hook such as a mistake you actually made and fixed earns trust. Read hooks aloud; if you would not say it to a client, rewrite it in your own words."
+    },
+    {
+     "type": "h2",
+     "text": "🗓️ 5. Plan a Simple Content Calendar"
+    },
+    {
+     "type": "p",
+     "text": "Consistency beats bursts. Plan two or three posts a week around three themes: problems you solve, lessons from real work and helpful explanations for your audience. Ask AI to build a four-week calendar from your themes and notes, then adjust dates and topics yourself. Batch drafting in one sitting, but schedule posts only after a careful read. Our [LinkedIn algorithm guide](/blog/linkedin-algorithm-guide) explains how reach and engagement interact."
+    },
+    {
+     "type": "h2",
+     "text": "💬 6. Comment Like a Human, Not a Bot"
+    },
+    {
+     "type": "p",
+     "text": "Comments build visibility and relationships faster than posts alone. Use AI to summarise a long post and suggest angles, then write the comment yourself with a genuine observation or question. Never paste AI comments unchanged, and never use automation to comment or message at scale, which risks your account. Five thoughtful comments a day on posts by people in your field will do more than fifty generic ones."
+    },
+    {
+     "type": "h2",
+     "text": "✉️ 7. Outreach Messages That Respect People"
+    },
+    {
+     "type": "p",
+     "text": "AI can help structure a connection or follow-up message, but personalisation must be real: mention their post, company or shared interest specifically. Keep messages short, make one clear point, and never pitch hard in the first message. Do not send mass identical outreach, and stop if someone is not interested. Honest, relevant messages protect your reputation, which is the whole point of being on LinkedIn."
+    },
+    {
+     "type": "h2",
+     "text": "🖼️ 8. Visuals, Carousels and Documents"
+    },
+    {
+     "type": "p",
+     "text": "Simple visuals help posts travel: a checklist carousel, a before-and-after screenshot with permission, or a one-page summary. Ask AI for slide outlines and captions, then design clean slides with readable text and your own branding. Check every number and screenshot for client confidentiality before posting. Never use AI-generated images that pretend to show real work, real clients or real results."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 9. Fact-Check Every Draft Before Posting"
+    },
+    {
+     "type": "p",
+     "text": "AI can invent statistics, tool features and success stories with total confidence. Before posting, verify every number, date, name and claim, and delete anything you cannot source from your own work. Check that links work and that advice is safe for readers to follow. This two-minute check protects your credibility, which takes years to build and one careless post to damage."
+    },
+    {
+     "type": "h2",
+     "text": "📊 10. Measure What Actually Matters"
+    },
+    {
+     "type": "p",
+     "text": "Track profile views, connection requests from your target audience, enquiries and conversations, not only likes. Note which topics start real discussions and make more of those. Ask AI to summarise your monthly notes and suggest next topics based on what worked. Ignore vanity spikes from viral posts outside your field; a smaller audience of buyers and peers is worth more than empty reach."
+    },
+    {
+     "type": "h2",
+     "text": "🛡️ 11. Know the Limits and Stay Honest"
+    },
+    {
+     "type": "p",
+     "text": "AI cannot create experience you do not have, and LinkedIn rewards people who show real work over time. Disclose AI help where your audience or platform expects it, never copy another creator's posts, and never fabricate testimonials or client results. Use AI as an editor and planner, keep your voice and facts in charge, and your profile will grow on trust rather than tricks."
+    },
+    {
+     "type": "h2",
+     "text": "⚠️ 12. Common AI LinkedIn Mistakes to Avoid"
+    },
+    {
+     "type": "p",
+     "text": "The fastest way to look robotic is posting AI drafts unchanged, complete with generic phrases and the same structure as everyone else. Another mistake is chasing viral topics outside your field, which brings followers who will never buy or refer. Avoid engagement pods, automated comments and copied posts, all of which risk your account and reputation. Instead, post about problems you genuinely solve, reply to every real comment, and let consistency compound. AI should save drafting time, not replace your judgement, voice or experience."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Headline names role, audience and result truthfully",
+      "AI fed real notes, projects and opinions first",
+      "One checked idea reformatted, not reinvented",
+      "Hooks specific, no clickbait or invented stats",
+      "Two or three posts a week on clear themes",
+      "Comments written by you, never automated",
+      "Outreach personal, short and respectful",
+      "Visuals checked for confidentiality and accuracy",
+      "Every claim fact-checked before posting",
+      "Enquiries and conversations tracked, not just likes"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "AI works best when your real experience leads. If you want practical help with LinkedIn, freelancing profiles or AI workflows, explore our [services](/services), browse the [free downloads](/downloads) for freelancer guides, or join [online classes](/online-classes) for live, step-by-step training."
+    }
+   ]
+  },
+ {
  "slug": "shopify-abandoned-checkout-recovery",
  "title": "Shopify Abandoned Checkout: 11 Ways to Recover Lost Sales in 2026",
  "description": "Recover Shopify abandoned checkouts with better emails, wallets, shipping clarity, guest checkout, trust signals and testing. Practical 2026 guide.",
