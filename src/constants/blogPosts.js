@@ -2,6 +2,562 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+   "slug": "shopify-dropshipping-mistakes",
+   "title": "15 Shopify Dropshipping Mistakes That Kill Sales in 2027 (and How to Avoid Them)",
+   "description": "Avoid 15 Shopify dropshipping mistakes that kill sales in 2027, from slow shipping to weak product pages, with practical fixes you can apply today.",
+   "category": "Shopify",
+   "date": "2026-12-24",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Dropshipping still works in 2027, but the margin for error is much smaller than it used to be. Customers compare prices in seconds, expect clear delivery times, and leave quickly when a store feels risky or confusing. Most failed stores do not fail because of one big problem. They lose sales through a chain of small mistakes: weak products, copied descriptions, slow pages, hidden costs, and poor follow-up after checkout. Fix these fifteen issues step by step and your store becomes easier to trust, easier to buy from, and far easier to grow."
+    },
+    {
+     "type": "h2",
+     "text": "🛍️ 1. Choosing Products Only Because They Look Viral"
+    },
+    {
+     "type": "p",
+     "text": "A trending video does not prove people will pay your price, wait for delivery, or keep the product after it arrives. Check real demand, search interest, reviews, return risk, and how many sellers already offer the same item. Prefer products that solve a clear problem, demonstrate well in photos, and leave enough margin after advertising. Test small, read customer questions, and stop quickly when interest does not turn into profitable orders."
+    },
+    {
+     "type": "h2",
+     "text": "📦 2. Ignoring Supplier Quality and Reliability"
+    },
+    {
+     "type": "p",
+     "text": "Your supplier is part of your brand, even if customers never see their name. Order samples before scaling, inspect packaging, materials, sizing, and delivery time, and message the supplier with specific questions. Keep a backup supplier for winning products. Track late shipments, damaged items, and refund reasons in a simple sheet. A slightly higher product cost is usually cheaper than chargebacks, bad reviews, and constant support emails."
+    },
+    {
+     "type": "h2",
+     "text": "🚚 3. Hiding Shipping Times and Costs"
+    },
+    {
+     "type": "p",
+     "text": "Customers forgive a reasonable wait when you explain it honestly before checkout. They do not forgive surprises. Show estimated delivery ranges on the product page, shipping page, cart, and order confirmation email. State where items ship from if that affects timing, and make shipping charges visible early. If you offer free shipping, build the cost into your pricing instead of adding an unexpected fee at the final step."
+    },
+    {
+     "type": "h2",
+     "text": "✍️ 4. Copying Supplier Product Descriptions"
+    },
+    {
+     "type": "p",
+     "text": "Supplier copy is often generic, poorly translated, and identical across hundreds of stores. Rewrite every description around the buyer: the problem, the main benefit, key features, size or compatibility details, what is included, and common questions. Use short paragraphs and bullet points so shoppers can scan quickly on mobile. Original, helpful copy also supports search visibility and reduces returns caused by misunderstood specifications or unrealistic expectations."
+    },
+    {
+     "type": "h2",
+     "text": "📸 5. Using Weak or Misleading Product Images"
+    },
+    {
+     "type": "p",
+     "text": "Blurry images, inconsistent backgrounds, and photos that exaggerate size destroy confidence. Use clear main images, close-ups, scale references, lifestyle photos, and a short demonstration video where possible. Show colours and variants accurately, and remove supplier watermarks or text you do not have permission to use. Keep file sizes compressed so pages stay fast. Honest visuals may reduce impulse clicks, but they increase completed purchases and reduce refunds."
+    },
+    {
+     "type": "h2",
+     "text": "💰 6. Pricing Without Counting Every Cost"
+    },
+    {
+     "type": "p",
+     "text": "Many sellers set a price, then discover advertising, transaction fees, refunds, apps, and shipping have erased the profit. Build a simple cost sheet for each product before launching. Include product cost, shipping, payment fees, expected advertising cost, discounts, and a refund allowance. Then choose a price customers understand and competitors cannot easily undercut. Review margins weekly, because supplier prices and advertising costs can change without much warning."
+    },
+    {
+     "type": "h2",
+     "text": "📱 7. Building a Store That Fails on Mobile"
+    },
+    {
+     "type": "p",
+     "text": "Most dropshipping traffic arrives on phones, so test every page on a real mobile screen, not only in the theme editor. Check that headlines fit, buttons are easy to tap, images do not push content sideways, and the add-to-cart button stays visible. Remove pop-ups that block the product, shorten forms, and enable express checkout options your customers use. A smooth mobile journey often improves sales more than another discount."
+    },
+    {
+     "type": "h2",
+     "text": "⚡ 8. Letting Apps and Videos Slow the Store Down"
+    },
+    {
+     "type": "p",
+     "text": "Every extra app, slider, chat widget, and autoplay video adds loading time. Audit your installed apps monthly and remove anything you no longer use. Compress images, limit homepage sections, avoid heavy fonts, and test speed after each major change. Customers rarely wait for a slow product page. If traffic arrives but few people add to cart, read our guide to [why a Shopify store is not getting sales](/blog/shopify-store-not-getting-sales) and check speed first."
+    },
+    {
+     "type": "h2",
+     "text": "⭐ 9. Showing No Trust Signals"
+    },
+    {
+     "type": "p",
+     "text": "A new store must answer the customer's silent question: is this safe? Add a clear contact page, business email, shipping and returns policies, secure checkout information, and honest customer reviews when you have them. Never invent reviews, sales numbers, or guarantees you cannot honour. Explain how returns work in plain language. Small trust details placed near the buy button can reassure shoppers at the exact moment they hesitate."
+    },
+    {
+     "type": "h2",
+     "text": "🎯 10. Sending Ad Traffic to the Homepage"
+    },
+    {
+     "type": "p",
+     "text": "An advertisement for one product should land on that product's page, with the same image, promise, and price the visitor just saw. Sending people to a homepage forces them to search again, and many will leave. Match the headline to the ad, place the main benefit near the top, and keep the buying options visible. Test one clear message per product instead of mixing several offers on a single page."
+    },
+    {
+     "type": "h2",
+     "text": "🛒 11. Making Checkout Harder Than It Needs to Be"
+    },
+    {
+     "type": "p",
+     "text": "Long forms, forced account creation, unclear discount rules, and surprise fees cause abandoned carts. Keep checkout fields to the minimum, allow guest checkout, show order totals clearly, and test every payment method yourself. Add a helpful cart reminder only when it does not annoy shoppers. Review abandoned checkout reports for patterns, such as one country dropping out because a preferred payment option is missing or delivery looks too expensive."
+    },
+    {
+     "type": "h2",
+     "text": "📧 12. Ignoring Abandoned Carts and Past Buyers"
+    },
+    {
+     "type": "p",
+     "text": "Winning a new visitor is expensive, so follow up with people who already showed interest. Set up polite abandoned checkout emails that remind shoppers what they left, answer a common concern, and link straight back to checkout. After delivery, ask for a review and suggest a genuinely related product. Keep messages useful and easy to unsubscribe from. Consistent follow-up can recover sales without increasing your advertising budget."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 13. Neglecting Basic Search Optimisation"
+    },
+    {
+     "type": "p",
+     "text": "Paid ads should not be your only source of traffic. Write unique product titles, helpful collection descriptions, image alt text, and blog posts that answer real buying questions. Use the words customers actually search for, not supplier codes. Link related products and guides together so visitors and search engines understand your store. Search growth is slow, but useful content keeps working long after an advertising campaign ends."
+    },
+    {
+     "type": "h2",
+     "text": "↩️ 14. Having No Plan for Returns and Problems"
+    },
+    {
+     "type": "p",
+     "text": "Returns, damaged parcels, wrong variants, and late deliveries will happen. Decide your process before the first complaint arrives. Write a fair returns policy, prepare reply templates, record supplier claim deadlines, and tell customers exactly what information you need. Respond quickly and calmly, even when the supplier caused the problem. A well-handled issue can protect your reputation; silence usually turns a small refund into a public complaint."
+    },
+    {
+     "type": "h2",
+     "text": "📊 15. Scaling Ads Before the Numbers Work"
+    },
+    {
+     "type": "p",
+     "text": "Increasing ad spend on a product with weak conversion, thin margins, or unreliable fulfilment only loses money faster. Prove the basics first: customers buy at a sustainable cost, orders arrive as promised, and refunds stay manageable. Then scale gradually, watch results by product and audience, and pause what stops working. Keep testing product pages, images, and offers in small steps so you know which change actually improved performance."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Order and inspect a sample before scaling any product.",
+      "Show honest delivery times and shipping costs early.",
+      "Rewrite supplier descriptions in your own words.",
+      "Use clear, accurate, compressed product images.",
+      "Calculate margin after ads, fees, shipping, and refunds.",
+      "Test the full buying journey on a real phone.",
+      "Remove unused apps and check page speed monthly.",
+      "Add contact, shipping, returns, and review trust signals.",
+      "Send product ads directly to matching product pages.",
+      "Follow up abandoned checkouts and delivered orders politely."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Fixing these mistakes takes time, but each improvement makes your store more trustworthy. Start with shipping clarity, product pages, and mobile checkout, then work through the checklist. If you want hands-on help, explore our [Shopify services](/services), grab a practical guide from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes) and build your store with confidence."
+    }
+   ]
+  },
+  {
+   "slug": "best-free-woocommerce-plugins",
+   "title": "Best Free WooCommerce Plugins in 2027 for Sales, Speed and Bulk Uploading",
+   "description": "Discover the best free WooCommerce plugins for 2027 to improve sales, speed, SEO, security, reviews, email and bulk uploading without slowing your store.",
+   "category": "WooCommerce",
+   "date": "2026-12-24",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Installing twenty plugins will not fix a WooCommerce store. The right free plugins, chosen for one clear job each, can improve sales, speed and daily product work without adding a monthly bill. This guide focuses on tools with genuine free versions or free plans, explains where each one helps, and warns you what to check before installing. Free plans and features change, so always confirm the current free plan on the official plugin page before you rely on any limit or feature mentioned here. That careful approach protects both speed and sales."
+    },
+    {
+     "type": "h2",
+     "text": "🧭 Start With Jobs, Not Plugin Lists"
+    },
+    {
+     "type": "p",
+     "text": "Before installing anything, write down the exact problem you want to solve: slow pages, weak search, missing reviews, abandoned carts or time-consuming product uploads. Then choose one plugin for that job and test it properly. Avoid installing two SEO, cache, security or email tools together, because overlapping settings can conflict and make troubleshooting harder. Take a backup first, install one plugin at a time, clear cache, and test your homepage, a product page, cart and checkout on mobile and desktop before adding the next tool."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 Rank Math Free for WooCommerce SEO"
+    },
+    {
+     "type": "p",
+     "text": "Rank Math has a genuine free version that can help you manage SEO titles, meta descriptions, XML sitemaps, schema, redirects and broken-page monitoring from WordPress. For WooCommerce, use it to give important categories and products clear titles, useful descriptions and clean URLs instead of leaving every page with the same template. Do not stuff keywords into product names. Write for shoppers first, then check that the main search phrase appears naturally in the title, opening copy and image alt text where it truly fits."
+    },
+    {
+     "type": "h2",
+     "text": "⚡ LiteSpeed Cache for Speed on LiteSpeed Hosts"
+    },
+    {
+     "type": "p",
+     "text": "LiteSpeed Cache is a free plugin, but its server-level page caching works best when your hosting uses LiteSpeed, OpenLiteSpeed or a supported LiteSpeed setup. Ask your host first instead of assuming. After activation, enable caching carefully, exclude cart, checkout and account pages from full-page caching, then test a complete test order. If your store already feels slow, work through our guide to a [slow WooCommerce website](/blog/woocommerce-website-slow) before adding more optimisation plugins on top of each other. Small, measured changes beat guesswork every time."
+    },
+    {
+     "type": "h2",
+     "text": "🛡️ Wordfence Free for Store Security"
+    },
+    {
+     "type": "p",
+     "text": "Wordfence offers a free version with a firewall, malware scanning and login protection tools, which makes it a sensible starting point for many WooCommerce stores. Turn on strong passwords and two-factor authentication for administrators, limit who has admin access, and review scan alerts instead of ignoring them. Security software cannot fix weak hosting, reused passwords or outdated plugins, so keep WordPress, WooCommerce, your theme and every plugin updated. Remove plugins and themes you no longer use rather than leaving them inactive."
+    },
+    {
+     "type": "h2",
+     "text": "💾 UpdraftPlus Free for Backups You Can Restore"
+    },
+    {
+     "type": "p",
+     "text": "UpdraftPlus has a free version for scheduled backups, and it is especially useful before bulk uploads, theme changes or plugin updates. Store backups away from the same hosting account where possible, so one hosting problem does not take both copies. A backup is only useful if it restores, so test the restore process on a staging site or a safe copy. Before a large product import, create a fresh backup, note the time, and keep it until you have checked prices, images, stock and orders."
+    },
+    {
+     "type": "h2",
+     "text": "💳 WooCommerce Stripe Gateway for Card Payments"
+    },
+    {
+     "type": "p",
+     "text": "The official WooCommerce Stripe Payment Gateway is a free extension, although Stripe charges its own payment-processing fees and availability depends on your country and account. It can give shoppers familiar card payment options and, where supported, express wallet options at checkout. Connect it carefully, complete a test transaction, check order emails, refunds and failed-payment handling, and make sure your store currency and tax settings are correct. Never judge checkout only from the settings screen; test exactly what a customer sees."
+    },
+    {
+     "type": "h2",
+     "text": "🔎 FiboSearch Free for Faster Product Search"
+    },
+    {
+     "type": "p",
+     "text": "FiboSearch has a free version that adds live product search suggestions as shoppers type, which helps when customers know a product name, type or SKU but cannot find it through category pages. Good search matters more as your catalogue grows, especially with variations, brands and similar product names. After installing it, test common spellings, partial words and SKUs, and check that results show the right price and image. Keep product titles clear and consistent, because even smart search depends on clean catalogue data."
+    },
+    {
+     "type": "h2",
+     "text": "⭐ Customer Reviews for WooCommerce for Trust"
+    },
+    {
+     "type": "p",
+     "text": "Customer Reviews for WooCommerce has a free version designed to collect and display product reviews, including review reminders after purchase. Real reviews help shoppers decide and can answer questions your product description missed. Ask at a sensible time after delivery, make the form easy on mobile, and reply politely to critical reviews instead of hiding every negative comment. Never invent reviews, copy reviews from another store, or offer rewards in a way that misleads buyers. Genuine, recent feedback builds more trust than perfect-looking praise."
+    },
+    {
+     "type": "h2",
+     "text": "📧 MailPoet or Omnisend Free Plans for Email"
+    },
+    {
+     "type": "p",
+     "text": "For email marketing, compare the current free plans of MailPoet and Omnisend before choosing. MailPoet is attractive if you prefer working inside WordPress, while Omnisend may suit stores that want ready-made ecommerce flows in a separate dashboard. Free-plan contact limits, sending limits and available automations can change, so check the official pricing pages and do not build your whole plan around an old screenshot. Start with one welcome email and one abandoned-cart flow, use proper consent, and make unsubscribing easy."
+    },
+    {
+     "type": "h2",
+     "text": "📦 Bulk Uploading With the Built-In CSV Importer"
+    },
+    {
+     "type": "p",
+     "text": "For bulk uploading, start with WooCommerce's built-in product CSV importer before paying for another tool. Export a few existing products first and use that file as your template, so column names, categories, attributes and variation structure match your store. Prepare SKUs, prices, stock, image URLs and categories in a spreadsheet, remove duplicate SKUs, then import a small test batch. Check variations, sale prices, tax status and images on the live product page. Only import the full file after the sample is perfect."
+    },
+    {
+     "type": "h2",
+     "text": "🧹 Keep the Stack Lean and Updated"
+    },
+    {
+     "type": "p",
+     "text": "Every plugin adds code, settings and update work, so review your plugin list every month. Delete tools installed for a one-time test, replace abandoned plugins, and check whether WooCommerce or your theme now includes a feature you added separately. Keep a simple record of why each plugin is installed, who uses it and when it was last reviewed. If a free version no longer covers a real business need, compare the paid upgrade calmly against the revenue or time it will save, rather than upgrading from a dashboard warning."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Test Sales, Speed and Checkout After Every Change"
+    },
+    {
+     "type": "p",
+     "text": "After installing or updating any plugin, run the same short test every time: open the homepage, search for a product, open a variation, add it to cart, apply a coupon if you use one, reach checkout and place a test order where safe. Check page speed on mobile, confirm emails arrive, and look for layout shifts or missing buttons. This routine catches problems while you still know which change caused them. If something breaks, deactivate the newest plugin first and restore your backup if needed."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Back up the store before installing or updating plugins.",
+      "Choose one plugin for each job and avoid overlapping tools.",
+      "Check the current free plan on the official plugin page.",
+      "Use Rank Math free for titles, sitemaps, schema and redirects.",
+      "Use LiteSpeed Cache only after confirming suitable hosting support.",
+      "Protect admin accounts with Wordfence free and two-factor login.",
+      "Schedule UpdraftPlus free backups and test a restore safely.",
+      "Test Stripe checkout, refunds, emails and failed payments fully.",
+      "Import a small CSV sample before any large bulk upload.",
+      "Test search, cart, checkout and mobile speed after every change."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Want a lean WooCommerce setup that helps sales without slowing your store? Explore our [Services](/services) for store setup and bulk uploading help, grab practical guides from [Free Downloads](/downloads), or learn the process step by step through [Online Classes](/online-classes). Start with the checklist above, fix one job at a time, and keep only the plugins your store truly needs."
+    }
+   ]
+  },
+  {
+   "slug": "remove-duplicates-in-excel",
+   "title": "How to Find and Remove Duplicate Values in Excel (Step-by-Step 2027)",
+   "description": "Find and remove duplicate values in Excel with COUNTIF, UNIQUE, conditional formatting and the Remove Duplicates tool, step by step with examples.",
+   "category": "Excel",
+   "date": "2026-12-24",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Duplicate rows quietly ruin reports, inflate totals, and make customer or product lists unreliable. A repeated email can mean double messages, while a repeated order can distort sales figures and stock counts. The good news is that Excel gives you several safe ways to find duplicates before you delete anything. In this guide you will flag repeats with COUNTIF, highlight them with conditional formatting, extract a clean list with UNIQUE, and use the Remove Duplicates tool correctly, so you can clean your data with confidence and keep an audit trail."
+    },
+    {
+     "type": "h2",
+     "text": "🛡️ Start With a Backup First"
+    },
+    {
+     "type": "p",
+     "text": "Before deleting anything, save a copy of your workbook or duplicate the worksheet. Right-click the sheet tab, choose Move or Copy, tick Create a copy, and name it Backup. This matters because Remove Duplicates permanently deletes rows, and Undo may not help after you save or close the file. Keep the original untouched until you have checked totals, row counts, and a few known records. If something goes wrong, you can compare versions, restore missing rows, and explain exactly what changed to a manager or client."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 Understand Exact and Partial Duplicates"
+    },
+    {
+     "type": "p",
+     "text": "An exact duplicate matches in every column you check, such as the same email, name, and phone number. A partial duplicate matches only in selected fields, for example the same email with a different name spelling. Decide which definition fits your task before deleting. For a mailing list, one email should normally appear once. For orders, the same customer may legitimately appear many times, so you should check Order ID instead. Choosing the wrong columns is the most common reason useful records disappear during cleanup."
+    },
+    {
+     "type": "h2",
+     "text": "🧹 Clean Spaces and Formatting First"
+    },
+    {
+     "type": "p",
+     "text": "Excel treats values that look identical as different if one contains extra spaces or hidden characters. Use =TRIM(A2) to remove leading, trailing, and repeated internal spaces, then paste the results as values. Check inconsistent capitalisation, trailing full stops, and numbers stored as text, especially in codes and phone numbers. A product code such as 00125 is not the same as 125. Cleaning first prevents false negatives, where real duplicates stay hidden, and false positives, where different records are wrongly treated as identical."
+    },
+    {
+     "type": "h2",
+     "text": "🚩 Flag Duplicates With COUNTIF"
+    },
+    {
+     "type": "p",
+     "text": "Add a helper column called Duplicate? and enter =COUNTIF($A$2:$A$100,A2)>1 in row 2, then fill it down. The dollar signs lock the range so every cell is compared with the full list. TRUE means the value in A2 appears more than once, while FALSE means it is unique. For example, if ali@example.com appears three times, all three rows return TRUE. Filter the helper column to TRUE to review repeats, or use =COUNTIF($A$2:A2,A2)>1 to flag only second and later occurrences for careful review."
+    },
+    {
+     "type": "h2",
+     "text": "🎨 Highlight Duplicates With Conditional Formatting"
+    },
+    {
+     "type": "p",
+     "text": "Select your range, such as A2:A100, then go to Home, Conditional Formatting, Highlight Cells Rules, and Duplicate Values. Choose a fill colour and click OK. Excel instantly highlights every repeated value, making patterns easy to spot before you delete anything. This is ideal for quick visual checks, small lists, and presentations. Remember that highlighting does not remove data or prove which copy is correct. Always inspect highlighted rows in context, because a repeated city or category is often normal, unlike a repeated invoice number."
+    },
+    {
+     "type": "h2",
+     "text": "🗑️ Use the Remove Duplicates Tool"
+    },
+    {
+     "type": "p",
+     "text": "Select your data, including headings, then go to Data and click Remove Duplicates. Tick My data has headers if applicable, then choose only the columns that define a duplicate. Click OK and read Excel's message showing how many duplicate values were removed and how many unique values remain. For example, checking Email alone keeps the first row for each address, while checking Email and Phone keeps rows where either field differs. Record the before and after row counts for your audit trail."
+    },
+    {
+     "type": "h2",
+     "text": "✨ Extract a Clean List With UNIQUE"
+    },
+    {
+     "type": "p",
+     "text": "In Microsoft 365, the UNIQUE function creates a clean list without deleting your source data. Enter =UNIQUE(A2:A100) and Excel spills each distinct value once. To return only values that occur exactly once, use =UNIQUE(A2:A100,FALSE,TRUE). For whole rows, use =UNIQUE(A2:C100) to remove repeated combinations across three columns. This non-destructive approach is safer for reporting because the original data stays intact and the result updates automatically. If you see a #SPILL! error, clear the blocking cells below and to the right first."
+    },
+    {
+     "type": "h2",
+     "text": "🧮 Count How Many Times Each Value Appears"
+    },
+    {
+     "type": "p",
+     "text": "Sometimes you need a summary rather than a deletion. List each distinct value once, then count it with =COUNTIF($A$2:$A$100,D2), where D2 contains the value being counted. Sort the results from largest to smallest to see the worst offenders first. A count of five for one email suggests an import problem, while many counts of two may indicate a merged file. This summary also helps you verify cleanup: after removing duplicates, every remaining key value should normally count exactly once overall."
+    },
+    {
+     "type": "h2",
+     "text": "🔗 Check Duplicates Across Multiple Columns"
+    },
+    {
+     "type": "p",
+     "text": "A single column may not identify a record. Combine fields in a helper column, for example =A2&\"|\"&B2&\"|\"&C2, then apply COUNTIF or Remove Duplicates to that combined key. The separator prevents accidental matches, such as AB plus C matching A plus BC. For product data, SKU plus Size plus Colour may be the true identifier. For student records, email alone may be enough. Always think like the business process: which combination should never repeat if the data is correct and complete?"
+    },
+    {
+     "type": "h2",
+     "text": "⚠️ Handle Errors and Blank Cells Carefully"
+    },
+    {
+     "type": "p",
+     "text": "Blank cells and errors can distort duplicate checks. Many blanks will look like duplicates of each other, so filter them out or decide whether blank rows should be deleted separately. Errors such as #N/A or #VALUE! should be fixed at source before cleanup, because they hide the real value you need to compare. If errors are part of your workflow, our guide to [Excel errors explained](/blog/excel-errors-explained) shows what each message means. Never delete error rows blindly; they may point to broken formulas or missing lookups."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Verify the Result Before You Share It"
+    },
+    {
+     "type": "p",
+     "text": "After cleanup, compare row counts, totals, and a sample of known records against your backup. Re-run your COUNTIF helper column; every key should now return FALSE, or every count should equal one. Check that headings, filters, formulas, and formatting still work, especially if rows were deleted from the middle of a table. If you used UNIQUE, confirm the spill range has enough space and refreshes when source data changes. Only then replace the working file, share the report, or upload the cleaned list."
+    },
+    {
+     "type": "h2",
+     "text": "🚀 Build a Repeatable Duplicate-Check Routine"
+    },
+    {
+     "type": "p",
+     "text": "Turn cleanup into a routine instead of a rescue job. Standardise headings, use Excel Tables, add data validation for emails and codes, and check duplicates immediately after every import or merge. Keep a short log noting the date, source file, columns checked, rows removed, and who approved the change. For large files, test your method on a small sample first, then apply it to the full dataset. A consistent routine prevents double counting, protects customer trust, and makes future audits far easier for everyone."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Save a backup copy before deleting any rows",
+      "Decide whether you need exact or partial duplicates",
+      "Trim extra spaces and fix numbers stored as text",
+      "Flag repeats with =COUNTIF($A$2:$A$100,A2)>1",
+      "Highlight duplicates to review them visually first",
+      "Choose only the columns that truly define a duplicate",
+      "Use UNIQUE when you need a non-destructive clean list",
+      "Count occurrences to find the worst repeat offenders",
+      "Handle blanks and formula errors separately and carefully",
+      "Verify row counts and totals against your backup"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Still spending hours cleaning spreadsheets by hand? Explore our [Services](/services) for Excel and e-commerce data help, download a guide from [Free Downloads](/downloads), or join [Online Classes](/online-classes) to learn formulas, data cleaning, and reporting step by step with support. Bring your file, ask questions, and leave with a repeatable process you can use every week."
+    }
+   ]
+  },
+  {
+   "slug": "ai-product-photos",
+   "title": "AI Product Photos for Online Stores: What Works and What Hurts Trust (2027)",
+   "description": "Use AI product photos safely: clean backgrounds and lifestyle scenes that sell, without fake colours, wrong sizes, or broken customer trust.",
+   "category": "AI",
+   "date": "2026-12-24",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "AI can turn one plain product photo into a clean catalogue image or a warm lifestyle scene in minutes, which sounds perfect for a busy store owner. Used carefully, it saves reshoots and helps small shops look consistent. Used carelessly, it quietly changes colours, invents details, and promises something the parcel will not match. This guide explains where AI product photos genuinely help, where they hurt trust, and the simple checks to run before any edited image goes live on your store for customers to judge and buy from."
+    },
+    {
+     "type": "h2",
+     "text": "📸 Start With a Real, Sharp Product Photo"
+    },
+    {
+     "type": "p",
+     "text": "AI editing works best when the original photo is already honest and clear. Photograph the actual product you will ship, in focus, evenly lit, and large enough in the frame to show texture and edges. A blurry source gives the tool room to invent stitching, buttons, patterns, or surface finish that were never there. Keep the untouched original file saved separately, so you can compare every edit side by side and return to the real image whenever an edit starts looking too perfect."
+    },
+    {
+     "type": "h2",
+     "text": "🎨 Background Replacement Is the Safest Win"
+    },
+    {
+     "type": "p",
+     "text": "Replacing a messy background with a clean white, soft neutral, or simple branded backdrop is usually the lowest-risk use of AI. The product itself stays recognisable, while the listing looks calmer and more consistent across a collection. Check the edges closely after generation, especially around hair, glass, jewellery, transparent packaging, and thin straps. If the outline looks melted, doubled, or cut away, reject that version. A tidy background should support the product, never redraw its shape or hide its real finish."
+    },
+    {
+     "type": "h2",
+     "text": "🛋️ Lifestyle Scenes Need Careful Checking"
+    },
+    {
+     "type": "p",
+     "text": "Placing a product into a kitchen, desk, bathroom, or outdoor scene can help shoppers imagine using it, but scenes create new ways to mislead. Furniture, props, shadows, and reflections may suggest a size, material, or included accessory that is not part of the offer. Ask whether every visible item is included, whether the setting suits the product, and whether the scene hides an important flaw. If a shopper could reasonably expect something extra, simplify the scene or remove it before publishing."
+    },
+    {
+     "type": "h2",
+     "text": "🌈 Colour Accuracy Is a Trust Issue"
+    },
+    {
+     "type": "p",
+     "text": "Colour is where AI edits most often disappoint customers. A generated scene can warm a white shirt, deepen a lipstick shade, or turn a pale wooden finish orange under imaginary sunlight. Compare the edited image with the real product beside a window, then check it on a phone and a computer screen. Keep at least one unedited, colour-true photo in the gallery, and name shades clearly in the description. Returns often begin with one simple sentence: it looked different online."
+    },
+    {
+     "type": "h2",
+     "text": "📏 Size and Scale Can Mislead Fast"
+    },
+    {
+     "type": "p",
+     "text": "AI scenes rarely understand real proportions. A small bottle can look like a family-size container beside a tiny sink, while a handbag may appear large enough for a laptop it cannot hold. Never rely on a generated scene to communicate dimensions. Show measurements in the description, add a real photo beside a familiar object where helpful, and check hands, doors, chairs, and tables for believable scale. If the proportions need explaining, the image is already working against the sale and your credibility."
+    },
+    {
+     "type": "h2",
+     "text": "✋ Hands, Faces and Fine Details Still Fail"
+    },
+    {
+     "type": "p",
+     "text": "Look closely at anything small or complicated. AI tools can add extra fingers, bend jewellery, merge zips, distort patterns, or turn embroidery into decorative noise. These errors may be invisible in a thumbnail, then obvious when a shopper zooms in, which makes the whole store feel careless. View every candidate image at full size and inspect corners, fasteners, seams, ports, and repeating designs. One strange detail is enough reason to regenerate, crop differently, or use the original photograph instead without apology."
+    },
+    {
+     "type": "h2",
+     "text": "🏷️ Labels, Logos and Text Must Stay Exact"
+    },
+    {
+     "type": "p",
+     "text": "Packaging text is not decoration; it carries ingredients, sizes, instructions, warnings, and brand identity. AI generation frequently garbles letters, invents claims, or changes numbers on a label. Never publish an image where readable text has been altered, even if the scene around it looks beautiful. Use the real packaging photo for label details, and keep generated scenes for angles where no important wording appears. Incorrect text can create safety, legal, and customer-service problems far beyond a disappointing picture or a simple refund request."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 Zoom In Before You Publish Anything"
+    },
+    {
+     "type": "p",
+     "text": "Build a short approval routine and use it every time. Open the original and edited images together, zoom to full size, and scan the product from edge to edge. Check colour, shape, count of parts, shadows, reflections, background objects, and anything the edit may have removed. Then view the image at the size shoppers see on mobile. If it only works when nobody looks closely, it does not work. Keep a simple record of which images were AI-assisted for future updates."
+    },
+    {
+     "type": "h2",
+     "text": "📣 Disclose AI Edits When They Matter"
+    },
+    {
+     "type": "p",
+     "text": "You do not need a long confession under every cleaned-up background, but meaningful changes deserve honesty. If AI created the scene, model setting, or a visual example rather than showing the product exactly as photographed, say so in plain language near the gallery or description. Disclosure protects trust because customers learn what is illustrative and what is literal. It also helps your team answer questions consistently. Honesty is not a weakness in marketing; it is evidence that the store respects the buyer."
+    },
+    {
+     "type": "h2",
+     "text": "🛒 Platform Rules Favour Honest Listings"
+    },
+    {
+     "type": "p",
+     "text": "Marketplaces and store platforms generally expect product images to represent the item accurately, and misleading visuals can lead to listing removal, refunds, or account problems. Rules differ, so read the current image policy for every channel where you sell instead of assuming one approval covers all. The same careful approach applies to your wider store setup; our guide to the [best free Shopify apps](/blog/best-free-shopify-apps) can help you improve presentation without hiding the real product behind effects, filters, or invented lifestyle details."
+    },
+    {
+     "type": "h2",
+     "text": "⭐ Never Use AI to Fake Proof"
+    },
+    {
+     "type": "p",
+     "text": "There is a clear line between presenting a product well and manufacturing evidence. Do not generate fake customer photos, before-and-after results, reviews, ratings, awards, certificates, or crowds of happy buyers. Do not place your product in a famous shop, magazine, or celebrity scene it never appeared in. These shortcuts may attract clicks briefly, but they destroy credibility when discovered and can breach platform and advertising rules. Real proof grows slower, yet it remains yours and keeps working for the business."
+    },
+    {
+     "type": "h2",
+     "text": "🧪 Test AI Photos Against Real Ones"
+    },
+    {
+     "type": "p",
+     "text": "Treat AI images as a test, not a permanent upgrade. Start with a small group of products, keep real photos in every gallery, and watch questions, returns, and complaints as closely as clicks and sales. A prettier image that increases size or colour complaints is not a win. Ask customers what confused them, then fix the gallery rather than defending the edit. The best result is a consistent store where attractive presentation and accurate expectations support each other on every product page."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Start from a sharp photo of the actual product you ship.",
+      "Keep the untouched original file for side-by-side comparison.",
+      "Prefer background cleanup over changing the product itself.",
+      "Check colour against the real item in natural light.",
+      "Verify size, scale, props, and included accessories carefully.",
+      "Zoom in on hands, labels, logos, seams, and small parts.",
+      "Keep at least one colour-true, unedited photo in the gallery.",
+      "Disclose AI-created scenes when they could affect expectations.",
+      "Read the current image rules for each selling platform.",
+      "Never fake reviews, results, customers, awards, or endorsements."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Want product pages that look professional without misleading shoppers? Explore our [Services](/services) for store and listing help, browse practical [Free Downloads](/downloads) for everyday store tasks, or join [Online Classes](/online-classes) to learn a repeatable workflow. Bring one real product photo, test the checks in this guide, and publish only images you would happily defend to a customer."
+    }
+   ]
+  },
+ {
    "slug": "best-free-shopify-apps",
    "title": "Best Free Shopify Apps in 2027 for Sales, Speed and Product Uploading",
    "description": "Discover the best free Shopify apps in 2027 for sales, reviews, speed, SEO and bulk product uploading, plus how to avoid app overload and slow pages.",
