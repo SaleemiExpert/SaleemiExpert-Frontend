@@ -2,6 +2,570 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+   "slug": "shopify-product-page-not-converting",
+   "title": "Shopify Product Page Not Converting? 14 Fixes for More Add-to-Carts (2027)",
+   "description": "Shopify product page not converting? Fix photos, price display, trust, speed and mobile friction with 14 practical changes for more add-to-carts.",
+   "category": "Shopify",
+   "date": "2026-12-25",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Traffic is reaching your Shopify product page, but shoppers leave without adding anything to the cart. That usually is not one big problem; it is a pile of small doubts. The photo is unclear, the price feels incomplete, delivery is hidden, or the buy button disappears on mobile. Work through these fourteen fixes in order, starting with what visitors see first. Each one removes a reason to hesitate, so a genuinely interested shopper can decide quickly, confidently, and without hunting for basic answers."
+    },
+    {
+     "type": "h2",
+     "text": "📸 1. Lead With One Clear, Honest Photo"
+    },
+    {
+     "type": "p",
+     "text": "Your first image must answer what the product is within two seconds, especially on a small phone screen. Use the actual item, sharply focused, well lit, and large in the frame, with no confusing props competing for attention. Keep colours true to the product you ship, because a prettier but inaccurate shade creates returns. Test the thumbnail at mobile size, not only on your desktop. If a stranger cannot name the product instantly, reshoot or crop before changing anything else."
+    },
+    {
+     "type": "h2",
+     "text": "🖼️ 2. Show Scale, Detail and Real Use"
+    },
+    {
+     "type": "p",
+     "text": "Add gallery images that remove the questions shoppers would otherwise ask in chat. Show the product beside a familiar object for scale, close-ups of material and finish, the back or underside, packaging contents, and one honest in-use photo. Label anything shown but not included. Keep the order logical: main view, detail, scale, use, then packaging. This sequence builds confidence step by step and prevents the common disappointment of receiving something smaller, thinner, or different than expected."
+    },
+    {
+     "type": "h2",
+     "text": "✍️ 3. Make the Title Say What It Is"
+    },
+    {
+     "type": "p",
+     "text": "A clever title that hides the product helps nobody. Put the product type, key material or size, and main use in plain words a buyer would actually search for. Move slogans and supplier codes out of the title and into the description where they belong. Keep variant names consistent with the options below, so the title never promises one thing while the selector says another. Clear naming also helps collections, search results, and returning customers find the right item again."
+    },
+    {
+     "type": "h2",
+     "text": "💰 4. Show the Full Price Early"
+    },
+    {
+     "type": "p",
+     "text": "Shoppers abandon pages when the real cost appears too late. Display the price clearly beside the title, show any compare-at price honestly, and state whether taxes are included where your store settings require it. If shipping is calculated at checkout, say so near the price instead of surprising people later. For bundles, spell out exactly what quantity the price covers. A transparent price may lose bargain hunters, but it earns serious buyers who trust the store."
+    },
+    {
+     "type": "h2",
+     "text": "🛒 5. Keep Add to Cart Impossible to Miss"
+    },
+    {
+     "type": "p",
+     "text": "The add-to-cart button should be visible without scrolling on mobile, or reappear as a sticky bar once the main button passes. Use a contrasting colour, generous tap size, and simple wording that matches the action. Never let banners, chat bubbles, or popups cover it. Test the full tap path with your thumb on a real phone, including selecting a variant first. If buying requires zooming, hunting, or guessing, interested shoppers will quietly choose an easier store."
+    },
+    {
+     "type": "h2",
+     "text": "📱 6. Fix the Mobile First Screen"
+    },
+    {
+     "type": "p",
+     "text": "Most product traffic now arrives on phones, so design the first screen for thumbs, not desktops. A visitor should see the product image, title, price, variant selector, and buy button with minimal scrolling. Remove oversized headers, announcement bars that stack three deep, and popups that fire before the product loads. Check text sizes, spacing, and image cropping on a mid-range phone. Our guide on [why a Shopify store is not getting sales](/blog/shopify-store-not-getting-sales) covers wider mobile leaks too."
+    },
+    {
+     "type": "h2",
+     "text": "⚡ 7. Speed Up the Page Before Adding Apps"
+    },
+    {
+     "type": "p",
+     "text": "Every extra app, slider, video, and tracking script can slow the page shoppers judge you by. Compress images, remove apps you no longer use, and avoid autoplaying heavy media above the buy button. Test the product page on mobile data, not office Wi-Fi, and watch how long the price and button take to appear. If you add tools, choose carefully; our roundup of the [best free Shopify apps](/blog/best-free-shopify-apps) explains what to check first."
+    },
+    {
+     "type": "h2",
+     "text": "🎛️ 8. Make Variants Foolproof to Choose"
+    },
+    {
+     "type": "p",
+     "text": "Confusing options quietly kill add-to-carts. Name sizes, colours, and quantities in plain language, show colour swatches that match the real shades, and update the photo and price when a variant changes. Mark sold-out options clearly instead of letting shoppers discover it at checkout. If a size guide matters, place it beside the selector, not buried below reviews. Finally, preselect nothing that could cause a wrong order; make the shopper choose deliberately and confirm the choice visibly."
+    },
+    {
+     "type": "h2",
+     "text": "📝 9. Write a Scannable, Useful Description"
+    },
+    {
+     "type": "p",
+     "text": "Replace supplier copy with answers in the order buyers ask them: what it does, who it suits, what is included, materials, dimensions, and care or compatibility. Use short paragraphs and bullet points so a phone reader can scan in seconds. Avoid repeating the title and avoid claims you cannot prove. If the product has limits, state them honestly before purchase. A clear description reduces chat questions, wrong orders, and returns, while helping search engines understand the page."
+    },
+    {
+     "type": "h2",
+     "text": "⭐ 10. Put Real Reviews Where Doubt Lives"
+    },
+    {
+     "type": "p",
+     "text": "Social proof works best near the decision, not hidden at the page bottom. Show your genuine review count and rating near the title if you have them, and place detailed reviews below the description with photos where customers provided them. Never invent, copy, or buy reviews; fake proof destroys trust and can breach platform rules. If a product has no reviews yet, say nothing rather than faking it, and instead strengthen photos, guarantees, and delivery information."
+    },
+    {
+     "type": "h2",
+     "text": "🚚 11. Answer Delivery and Returns Up Front"
+    },
+    {
+     "type": "p",
+     "text": "Uncertainty about arrival time stops more carts than price does. State realistic dispatch and delivery estimates near the buy button, name the countries you ship to, and summarise returns in one plain sentence with a link to the full policy. Update these details during holidays instead of leaving promises you cannot keep. If an item is made to order or ships separately, say so before checkout. Honest timelines set expectations that customer service can actually meet every week."
+    },
+    {
+     "type": "h2",
+     "text": "🔒 12. Build Trust Without Fake Badges"
+    },
+    {
+     "type": "p",
+     "text": "Trust signals should be true and checkable: a real contact email, business details where required, secure checkout, accepted payment methods you actually offer, and clear policies. Remove random trust-badge images, countdown timers that reset, and visitor counters you cannot verify. Shoppers recognise pressure tricks quickly, and one fake claim makes every true claim look doubtful. Many of these traps appear in our list of [Shopify dropshipping mistakes](/blog/shopify-dropshipping-mistakes), especially copied supplier pages and invented urgency."
+    },
+    {
+     "type": "h2",
+     "text": "❓ 13. Add a Short FAQ for Objections"
+    },
+    {
+     "type": "p",
+     "text": "Collect the questions customers already ask by chat, email, and returns, then answer the top five directly on the page. Cover sizing, compatibility, what is included, delivery time, and how returns work. Keep each answer to two or three plain sentences and place the FAQ below the description, above reviews. Update it whenever a new question repeats. A good FAQ does the selling while you sleep, and it stops shoppers leaving to search for answers elsewhere."
+    },
+    {
+     "type": "h2",
+     "text": "🧪 14. Test One Change at a Time"
+    },
+    {
+     "type": "p",
+     "text": "Do not redesign everything at once, or you will never know what worked. Note your current add-to-cart rate, apply one fix, then compare a similar period of traffic before judging it. Start with the first screen: photo, price clarity, and button visibility usually matter most. Keep a simple log of each change and date. Small, measured improvements compound, while random theme hopping resets learning and can break pages that were quietly performing well already."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "First photo is clear, honest, and readable at mobile size.",
+      "Gallery shows scale, detail, real use, and packaging contents.",
+      "Title names the product type, key detail, and main use.",
+      "Full price and shipping approach are visible early.",
+      "Add-to-cart button is obvious and never covered on mobile.",
+      "First mobile screen shows image, price, options, and button.",
+      "Page loads quickly on mobile data without unused apps.",
+      "Variants are plainly named, with sold-out options marked.",
+      "Description is scannable and answers real buyer questions.",
+      "Delivery, returns, reviews, and trust details are honest."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Want a second pair of eyes on a product page that gets traffic but few carts? Explore our [Services](/services) for store and listing help, browse practical [Free Downloads](/downloads) for everyday store tasks, or join [Online Classes](/online-classes) to learn a repeatable product-page workflow. Start with the first screen, fix one thing, measure, then move to the next."
+    }
+   ]
+  },
+  {
+   "slug": "woocommerce-payment-gateway-not-working",
+   "title": "WooCommerce Payment Gateway Not Working? Fix Stripe, PayPal and COD Issues (2027)",
+   "description": "Fix WooCommerce payment gateways fast: Stripe, PayPal Payments and COD checks for missing options, failed payments, webhooks and checkout errors.",
+   "category": "WooCommerce",
+   "date": "2026-12-25",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A WooCommerce payment gateway can fail in several different ways: the option disappears at checkout, customers see an error after paying, or orders stay stuck on pending payment. Each symptom points to a different cause, so random plugin changes usually make the store harder to diagnose. This guide works through Stripe, PayPal Payments and Cash on Delivery in a safe order, starting with the simplest settings and moving to webhooks, logs and conflicts only when the basic checks are clear."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 Identify the Exact Payment Symptom First"
+    },
+    {
+     "type": "p",
+     "text": "Write down what the customer actually sees before changing anything. Is Stripe or PayPal missing completely, visible but greyed out, failing after card details, or completing payment while WooCommerce keeps the order pending? Note the product, country, currency, device and exact error message. Try one controlled test order yourself and save the order number and time. That small record helps you compare logs later and prevents several unrelated changes being made at once, which is how simple gateway faults become messy."
+    },
+    {
+     "type": "h2",
+     "text": "💾 Back Up, Then Check Updates and Status"
+    },
+    {
+     "type": "p",
+     "text": "Take a full backup before updating WooCommerce, WordPress, your theme or any payment plugin. Then check for pending updates and read the release notes for the gateway extension you use. In WooCommerce, open Status and review the system report for outdated templates, database problems, memory limits and connection errors. Do not update everything blindly on a busy live store; where possible, test on staging first. If the fault began immediately after an update, that timing is an important clue for support."
+    },
+    {
+     "type": "h2",
+     "text": "💳 Check the WooCommerce Stripe Payment Gateway"
+    },
+    {
+     "type": "p",
+     "text": "Use the current WooCommerce Stripe Payment Gateway extension and confirm it is installed, active and enabled under WooCommerce Settings, Payments. Reconnect the Stripe account if the connection looks incomplete, and make sure live mode is selected for real customers while test mode is used only for testing. Check that the store currency and the payment methods you enabled are supported for your Stripe account and customer location. Availability and fees vary by country and account, so verify them inside Stripe."
+    },
+    {
+     "type": "h2",
+     "text": "🅿️ Check WooCommerce PayPal Payments Properly"
+    },
+    {
+     "type": "p",
+     "text": "For PayPal, use the current WooCommerce PayPal Payments extension rather than older legacy PayPal setups. Confirm the plugin is active, the correct PayPal business account is connected, and the gateway is enabled at checkout. Check whether the store is accidentally left in sandbox mode, because real customers cannot complete a normal purchase through a test connection. Also review the enabled funding sources and button locations. If PayPal buttons appear on product pages but not checkout, inspect those display settings separately."
+    },
+    {
+     "type": "h2",
+     "text": "💵 Review Cash on Delivery Settings Carefully"
+    },
+    {
+     "type": "p",
+     "text": "Cash on Delivery often disappears because of a restriction rather than a payment failure. Open the COD settings and check that it is enabled, then review any limits based on shipping methods, order value, product type or customer location. Confirm the selected shipping zone and method match the address used in your test order. If COD is meant only for local delivery, a customer outside that zone should not see it. Make the restriction intentional, and explain delivery areas clearly before checkout."
+    },
+    {
+     "type": "h2",
+     "text": "🌍 Confirm Currency, Country and Account Eligibility"
+    },
+    {
+     "type": "p",
+     "text": "A gateway may hide itself when the store currency, billing country or account setup is unsupported. Check WooCommerce currency settings, the countries you sell to, and the account details inside Stripe or PayPal. Do not assume a method available to a store in one country is available everywhere, and do not copy fee figures from another market into your pricing. Fees, payout timing, verification and available methods vary by country and account. The provider dashboard and current documentation are the reliable source."
+    },
+    {
+     "type": "h2",
+     "text": "🧩 Test for Theme and Plugin Conflicts"
+    },
+    {
+     "type": "p",
+     "text": "If checkout buttons vanish, spin forever or fail only after an update, test for conflicts on staging. Switch temporarily to a standard WordPress theme, disable non-essential checkout, caching, security and optimisation plugins, then test again. Re-enable items one group at a time until the fault returns. Never run this experiment casually on the live store during trading hours. Our [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working) guide covers wider checkout faults, while the [best free WooCommerce plugins](/blog/best-free-woocommerce-plugins) guide helps you keep the plugin list lean."
+    },
+    {
+     "type": "h2",
+     "text": "🔒 Verify HTTPS and the Correct Site Address"
+    },
+    {
+     "type": "p",
+     "text": "Payment gateways expect a secure, consistent store address. Confirm the site uses HTTPS, the WordPress Address and Site Address match the real domain, and checkout is not being redirected between www and non-www versions. Mixed-content warnings, an expired certificate or a forced redirect can interrupt payment scripts and return URLs. After correcting the address, clear relevant caches and test in a private browser window. Also check that security tools are not blocking payment scripts, cookies or requests from Stripe and PayPal."
+    },
+    {
+     "type": "h2",
+     "text": "🪝 Inspect Webhooks and Return Connections"
+    },
+    {
+     "type": "p",
+     "text": "When money is taken but WooCommerce does not update the order, webhooks are a prime suspect. Stripe and PayPal use server-to-server notifications to confirm payment events, refunds and disputes. Check the gateway settings and provider dashboard for failed webhook deliveries, wrong endpoint addresses or repeated errors. Make sure the site is publicly reachable, permalinks work, and firewall or bot-protection rules are not blocking provider requests. Do not manually mark orders paid until you have verified the transaction in the provider account."
+    },
+    {
+     "type": "h2",
+     "text": "📦 Check Order Status, Stock and Emails"
+    },
+    {
+     "type": "p",
+     "text": "A successful payment should move the order to the expected processing or completed status, reduce stock where appropriate and trigger the correct emails. If orders remain pending, compare the WooCommerce order notes with the transaction record in Stripe or PayPal before changing anything. Look for on-hold reasons, failed-payment notes, duplicate orders and customers closing the browser too early. A clear recovery process matters too; our [WooCommerce abandoned cart recovery](/blog/woocommerce-abandoned-cart-recovery) guide explains how to follow up without pressuring customers who hit a genuine error."
+    },
+    {
+     "type": "h2",
+     "text": "🧪 Use Test Mode Without Risking Real Orders"
+    },
+    {
+     "type": "p",
+     "text": "Test changes in the gateway test or sandbox mode before reopening checkout to customers. Use the provider's official test details and test scenarios, including a successful payment, a declined payment and a cancelled return to the store. Confirm the order status, customer email, stock change and refund behaviour each time. Never leave test mode enabled on a live store, and never use a real customer's card for troubleshooting. When testing finishes, switch back deliberately, clear caches and place one final controlled check."
+    },
+    {
+     "type": "h2",
+     "text": "🗂️ Read WooCommerce and Gateway Logs"
+    },
+    {
+     "type": "p",
+     "text": "Logs turn guesswork into evidence. In WooCommerce Status, open Logs and look for entries from the relevant gateway around the exact time of a failed test order. Read the error message, response code and order reference, but remove keys, tokens and personal data before sharing screenshots. Compare those entries with events in the Stripe or PayPal dashboard. If the provider shows no attempt at all, the problem is probably before submission; if it shows success but WooCommerce does not, focus on notifications."
+    },
+    {
+     "type": "h2",
+     "text": "🛠️ Know When to Escalate to Support"
+    },
+    {
+     "type": "p",
+     "text": "Escalate when the account is restricted, identity verification is incomplete, webhooks keep failing, or the same error appears on a clean staging site. Contact the gateway or WooCommerce support with the plugin version, WordPress and WooCommerce versions, exact error, test time, order number and redacted log extracts. Explain what you already tested so you are not sent in circles. While waiting, keep a working payment option visible if possible and tell customers honestly how to contact you if checkout fails."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Record the exact symptom, error message, order number and time.",
+      "Back up the store before updates or gateway changes.",
+      "Confirm WooCommerce Stripe Payment Gateway is connected and in live mode.",
+      "Confirm WooCommerce PayPal Payments uses the correct business account.",
+      "Check COD shipping-method, zone and order restrictions.",
+      "Verify currency, country and account eligibility with the provider.",
+      "Test theme and plugin conflicts on staging, not live checkout.",
+      "Confirm HTTPS, site address, redirects and security rules.",
+      "Inspect failed webhooks when paid orders stay pending.",
+      "Review logs with secrets removed before contacting support."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Still stuck with a gateway that will not behave? Explore our [Services](/services) for WooCommerce troubleshooting help, browse practical [Free Downloads](/downloads) for store checklists, or join [Online Classes](/online-classes) to learn a calm, repeatable checkout-testing routine. Bring the exact error message and one test order number, and work from evidence rather than changing settings at random."
+    }
+   ]
+  },
+  {
+   "slug": "excel-file-very-slow",
+   "title": "Excel File Very Slow? 13 Ways to Speed Up a Large Workbook (2027)",
+   "description": "Speed up a slow Excel workbook with 13 practical fixes for volatile formulas, whole-column references, formatting, links and calculation settings.",
+   "category": "Excel",
+   "date": "2026-12-25",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A slow Excel file can turn a five-minute update into a frustrating wait after every click, filter, or formula change. The cause is rarely one thing: volatile functions, whole-column references, excess formatting, external links, and thousands of repeated calculations often combine. The good news is that you do not need to rebuild the workbook from scratch. Work through these thirteen fixes in order, testing after each change, and you can usually make a large workbook responsive again while keeping your data and formulas intact."
+    },
+    {
+     "type": "h2",
+     "text": "🛡️ 1. Save a Backup and Diagnose First"
+    },
+    {
+     "type": "p",
+     "text": "Save a copy before changing formulas, formatting, or links, so you can compare speed and results safely. Note the file size, number of sheets, and approximate rows, then press Ctrl+End on each sheet to see where Excel thinks the used range ends. If it jumps far beyond your real data, excess formatting or stray values may be inflating the file. Test one change at a time and record what helped."
+    },
+    {
+     "type": "h2",
+     "text": "⏸️ 2. Switch Calculation to Manual While Editing"
+    },
+    {
+     "type": "p",
+     "text": "If Excel recalculates after every keystroke, go to Formulas, Calculation Options, and choose Manual. You can then edit, paste, and filter without waiting each time, pressing F9 when you want a full recalculation or Shift+F9 for the active sheet only. Automatic Except for Data Tables is another useful option when what-if tables are the bottleneck. Remember to recalculate before sharing results, and return to Automatic afterwards if other users expect totals to update instantly."
+    },
+    {
+     "type": "h2",
+     "text": "🌋 3. Remove or Reduce Volatile Functions"
+    },
+    {
+     "type": "p",
+     "text": "Volatile functions recalculate whenever anything changes, even when their inputs have not. Common examples are INDIRECT, OFFSET, TODAY, NOW, RAND, and RANDBETWEEN. Thousands of them can slow a workbook dramatically. Replace =OFFSET(A1,ROW()-1,0) style constructions with INDEX where possible, for example =INDEX($A$2:$A$5000,ROW()-1). Put =TODAY() in one cell and refer to that cell elsewhere instead of repeating it in every row. Keep them only where always-refresh behaviour is genuinely required."
+    },
+    {
+     "type": "h2",
+     "text": "📏 4. Avoid Whole-Column References"
+    },
+    {
+     "type": "p",
+     "text": "Formulas such as =SUM(A:A) or =COUNTIF(B:B,\"Paid\") force Excel to consider more than a million rows, especially when copied across many cells. Limit ranges to your actual data, for example =SUM(A2:A5000) and =COUNTIF(B2:B5000,\"Paid\"). With COUNTIFS, write =COUNTIFS(B2:B5000,\"Paid\",C2:C5000,\">=100\") to count paid orders of at least 100, instead of using whole columns. Leave sensible headroom for growth, use an Excel Table where appropriate, and check that every range ends at the same row."
+    },
+    {
+     "type": "h2",
+     "text": "🧮 5. Use Efficient COUNTIFS and SUMIFS Formulas"
+    },
+    {
+     "type": "p",
+     "text": "COUNTIFS and SUMIFS are usually faster and clearer than complex array formulas doing the same job. For example, =SUMIFS(D2:D5000,B2:B5000,\"Paid\",A2:A5000,\">=2026-01-01\") totals paid amounts from 2026 onwards in one direct calculation. Avoid wrapping whole ranges in unnecessary functions, and do not repeat the same expensive calculation in dozens of cells. Calculate it once in a helper cell, then refer to that result. If formulas stop updating altogether, see [Excel formulas not calculating](/blog/excel-formulas-not-calculating) for checks."
+    },
+    {
+     "type": "h2",
+     "text": "🔎 6. Simplify Repeated Lookups"
+    },
+    {
+     "type": "p",
+     "text": "Thousands of VLOOKUP or XLOOKUP formulas searching the same large table can be costly, particularly with approximate matches, sorted assumptions, or helper columns repeated on every row. Use exact-match lookups only where needed, keep lookup ranges as small as the data allows, and avoid looking up the same key several times to return different columns. A helper column containing the matched row, followed by INDEX formulas, can reduce repeated searching. Test against known records first."
+    },
+    {
+     "type": "h2",
+     "text": "🎨 7. Reduce Conditional Formatting"
+    },
+    {
+     "type": "p",
+     "text": "Conditional formatting is helpful, but hundreds of overlapping rules applied to huge ranges can make scrolling and editing sluggish. Open Home, Conditional Formatting, Manage Rules, and delete duplicated, broken, or obsolete rules. Limit each rule to the rows that need it instead of entire columns, and avoid volatile formulas inside rules where a simple cell comparison will do. Keep the rules that genuinely highlight exceptions, totals, or errors. Fewer targeted rules are easier to maintain."
+    },
+    {
+     "type": "h2",
+     "text": "🧹 8. Clear Excess Formatting and Stray Cells"
+    },
+    {
+     "type": "p",
+     "text": "Formatting copied to thousands of empty rows can bloat a workbook and enlarge its used range. Press Ctrl+End to check the last used cell. If it is far beyond your data, select the genuinely empty rows and columns beyond the data, then use Home, Clear, Clear All. Do not delete rows containing hidden notes or formulas you still need. Save, close, and reopen the file afterwards, because Excel may only reset the used range after saving."
+    },
+    {
+     "type": "h2",
+     "text": "🖼️ 9. Remove Unused Sheets, Images and Objects"
+    },
+    {
+     "type": "p",
+     "text": "Old draft sheets, hidden copies, large images, shapes, and forgotten text boxes all add weight. Review sheet tabs, including hidden sheets, and archive anything no longer needed in a separate file. Compress large pictures, delete duplicate logos, and check for hundreds of tiny shapes created by pasted content. Use Home, Find & Select, Selection Pane to see objects on a busy sheet. Removing clutter also reduces confusion for users."
+    },
+    {
+     "type": "h2",
+     "text": "🔗 10. Fix Slow External Links"
+    },
+    {
+     "type": "p",
+     "text": "Workbooks linked to other files may pause while Excel searches for sources that have moved, been renamed, or sit on a slow network drive. Go to Data, Edit Links, and review every source. Update paths that are still needed, and break links only when the values should become permanent and you have a backup. If a formula returns an error after a link change, our guide to [Excel errors explained](/blog/excel-errors-explained) can help identify it."
+    },
+    {
+     "type": "h2",
+     "text": "📌 11. Convert Historic Results to Values"
+    },
+    {
+     "type": "p",
+     "text": "Rows that will never change do not need live formulas forever. For closed months or imported reference data, copy the formula results and use Paste Special, Values, keeping the original workbook as your audit copy. Be selective: keep formulas where source data still changes, and label converted sections clearly with the date. Before converting, remove [duplicate values in Excel](/blog/remove-duplicates-in-excel) where appropriate, so inflated totals are not frozen into the file permanently."
+    },
+    {
+     "type": "h2",
+     "text": "📊 12. Optimise PivotTables, Filters and Tables"
+    },
+    {
+     "type": "p",
+     "text": "PivotTables are efficient, but several pivots sharing huge caches, many calculated fields, and slicers connected to everything can still slow refreshes. Refresh only when needed, remove unused pivot fields, and avoid storing source data with each PivotTable when sharing caches is appropriate. Clear filters before saving if the next user does not need them. Excel Tables help formulas expand neatly, yet very large tables with many calculated columns still need sensible ranges."
+    },
+    {
+     "type": "h2",
+     "text": "🚀 13. Split, Repair or Save Smarter"
+    },
+    {
+     "type": "p",
+     "text": "If the workbook remains slow, consider splitting historic data, reference tables, and live reporting into separate files with clear links, or moving raw data to a database or Power Query process. Save a copy as .xlsb only if everyone using it understands the format and macros, if any, still work. Check that Office is updated, disable unnecessary add-ins for a test, and use File, Open, Open and Repair on a copy if corruption is suspected."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Save a backup copy before making performance changes",
+      "Check file size, sheets, rows and the Ctrl+End used range",
+      "Use Manual calculation while editing, then press F9",
+      "Replace unnecessary INDIRECT, OFFSET, TODAY and RAND formulas",
+      "Change whole-column references to limited data ranges",
+      "Prefer COUNTIFS and SUMIFS over heavy array formulas",
+      "Delete duplicated or oversized conditional formatting rules",
+      "Clear excess formatting beyond the real data area",
+      "Remove unused sheets, images, shapes and external links",
+      "Recalculate, verify totals and compare against the backup"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Still waiting for Excel to catch up? Explore our [Services](/services) for spreadsheet and e-commerce data help, download a practical guide from [Free Downloads](/downloads), or join [Online Classes](/online-classes) to learn formulas, workbook design, and reporting step by step. Bring your slow file, identify the real bottleneck, and leave with a faster, safer process you can reuse every week."
+    }
+   ]
+  },
+  {
+   "slug": "ai-video-tools",
+   "title": "AI Video Tools in 2027: Make Reels and Shorts Faster as a Freelancer",
+   "description": "Make Reels and Shorts faster with AI video tools in 2027: a practical freelancer workflow for scripts, captions, editing, avatars, and reuse.",
+   "category": "AI",
+   "date": "2026-12-25",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Short videos can help a freelancer explain a skill, answer a common client question, and stay visible without filming for hours every week. AI tools now speed up scripting, captioning, editing, voice work, and repurposing, but they do not remove the need for judgement. A fast video that sounds robotic, promises too much, or looks careless will not build trust. This guide shares a practical, honest workflow for making Reels and Shorts faster while keeping your own voice, checking every claim, and respecting tool limits."
+    },
+    {
+     "type": "h2",
+     "text": "🎯 Start With One Clear Video Idea"
+    },
+    {
+     "type": "p",
+     "text": "Before opening any tool, write one sentence that states who the video helps and what they will learn. For example, show online sellers how to check one product photo, or show new freelancers how to write a clearer service description. One idea keeps the script short and the editing simple. Keep a running list of real questions from clients, comments, and your own work. That list is more useful than chasing every trend, because useful answers stay relevant after a sound or format fades."
+    },
+    {
+     "type": "h2",
+     "text": "✍️ Draft the Script, Then Make It Human"
+    },
+    {
+     "type": "p",
+     "text": "Use AI to turn your rough notes into a first script with a hook, three useful points, and a calm closing line. Then read it aloud and rewrite anything you would never say to a client. Remove exaggerated promises, vague buzzwords, and facts you cannot verify. Short sentences usually work better on camera and in captions. Time the spoken version before filming, because a script that looks brief on screen can still run long once pauses, examples, and natural emphasis are added."
+    },
+    {
+     "type": "h2",
+     "text": "🎤 Record Clean Audio Before Editing"
+    },
+    {
+     "type": "p",
+     "text": "Viewers forgive simple visuals more easily than unclear sound. Record in a quiet room, keep the microphone close, and avoid fans, echo, and background music competing with your voice. If you use an AI voice, listen for wrong pronunciation, strange pauses, and names or technical terms read incorrectly. Always check that you have the right to use a cloned voice, music, images, or clips in client and commercial work. Clear, permitted audio makes every later editing step easier and safer."
+    },
+    {
+     "type": "h2",
+     "text": "✂️ Edit Faster With AI-Assisted Cuts"
+    },
+    {
+     "type": "p",
+     "text": "Tools such as CapCut and Descript can help remove silences, find repeated words, add basic effects, and speed up routine trimming. Their free tiers are limited and may be watermarked or credit-limited, and features can change, so test exports before promising a client a finished file. Let AI suggest cuts, then watch the whole video yourself for awkward jumps, missing context, or a sentence whose meaning changed. Speed matters, but a clean final watch is still the freelancer's responsibility every time."
+    },
+    {
+     "type": "h2",
+     "text": "💬 Captions People Can Actually Read"
+    },
+    {
+     "type": "p",
+     "text": "Automatic captions save time, yet they often mishear names, numbers, accents, and specialist terms. Correct the text, break lines at natural pauses, and keep words large enough to read on a phone without covering the important part of the frame. Use strong contrast and avoid placing captions over busy backgrounds or platform buttons. Captions help viewers watching without sound and make the message easier to follow, but only when they are accurate. Never publish captions you have not read from start to finish."
+    },
+    {
+     "type": "h2",
+     "text": "🎬 Turn Text Into a First Video Draft"
+    },
+    {
+     "type": "p",
+     "text": "Text-to-video tools can turn a script or article into a rough draft with stock scenes, captions, and a voice track, which is useful for testing structure. Pictory, for example, has no standing free plan; it offers a 14-day trial only, so plan any test carefully and never describe it to clients as free. Replace generic scenes, check every visual against the spoken point, and remove anything misleading. Treat the generated version as a storyboard, not as finished work ready to publish unchanged."
+    },
+    {
+     "type": "h2",
+     "text": "🧑‍💼 Use Avatars Only When They Fit"
+    },
+    {
+     "type": "p",
+     "text": "Avatar tools such as HeyGen and Synthesia can help when a presenter is unavailable, a training update needs consistency, or a client wants a simple explainer without a camera session. Their free tiers are limited and may be watermarked or credit-limited, so confirm the export terms before delivery. Check lip movement, pronunciation, gestures, and whether the avatar suits the audience. Be transparent when an avatar is used, and never imitate a real person without clear permission from that person."
+    },
+    {
+     "type": "h2",
+     "text": "🖼️ Covers and Visuals Need the Same Care"
+    },
+    {
+     "type": "p",
+     "text": "A clear cover frame and honest visuals help viewers understand the topic before they tap. Keep text short, use readable contrast, and avoid showing results, screens, or products that the video does not actually discuss. If you create supporting images with AI, apply the same checks described in our guide to [AI product photos](/blog/ai-product-photos): colour, scale, labels, and details must not mislead. Consistent colours and layouts can make a series recognisable without turning every post into an identical template."
+    },
+    {
+     "type": "h2",
+     "text": "🔁 Repurpose One Idea Into Several Posts"
+    },
+    {
+     "type": "p",
+     "text": "One good recording can become a Reel, a Short, a captioned clip for another platform, a short written post, and answers to follow-up questions. Change the opening line, caption length, and cover for each place instead of posting the identical file everywhere without thought. Our guide to [AI for LinkedIn](/blog/ai-for-linkedin) can help you turn the same idea into a professional written post. Repurposing saves production time, but each version should still feel made for its audience."
+    },
+    {
+     "type": "h2",
+     "text": "🛍️ Show Your Skill, Not Just the Tools"
+    },
+    {
+     "type": "p",
+     "text": "Clients hire judgement, reliability, and communication, not a list of fashionable apps. Use short videos to explain your process, show a before-and-after you have permission to share, or answer one practical question in plain language. If you sell services on marketplaces, our guide to [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers) explains how to use AI without copying or overpromising. Keep examples truthful, label demonstrations clearly, and let the quality of the explanation prove the quality of the work."
+    },
+    {
+     "type": "h2",
+     "text": "💳 Check Pricing and Limits Before Promising"
+    },
+    {
+     "type": "p",
+     "text": "AI video pricing, credits, watermarks, export quality, and commercial rights change often, so do not quote specific prices or exact limits from memory or from an old tutorial. Check the official pricing page for each tool before buying or promising a client delivery date, and notice that monthly and annual billing can differ. Test the full workflow on a small project first, including export and captions. A tool is only good value when the finished file meets the brief without surprise restrictions."
+    },
+    {
+     "type": "h2",
+     "text": "📊 Review, Learn and Improve Each Week"
+    },
+    {
+     "type": "p",
+     "text": "After publishing, note which topics earned thoughtful comments, saves, shares, profile visits, or genuine enquiries, rather than judging only by views. Read comments for the next question worth answering, and check where viewers may have become confused or stopped watching. Keep templates for scripts, captions, covers, and exports so each new video starts faster. Improve one thing at a time: a clearer hook, cleaner audio, tighter cuts, or better captions. Steady, honest improvement beats frantic posting with no review."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Start with one clear idea and one intended audience.",
+      "Draft with AI, then rewrite the script in your own voice.",
+      "Record or generate clear audio and check pronunciation carefully.",
+      "Correct every caption line before publishing the video.",
+      "Watch the full edit for awkward cuts and changed meaning.",
+      "Remember Pictory is trial-only, with no standing free plan.",
+      "Check free-tier watermarks, credits, and export limits first.",
+      "Use avatars transparently and only with proper permission.",
+      "Repurpose each idea thoughtfully for every platform you use.",
+      "Check official pricing pages; monthly and annual billing differ."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Want a calmer, faster way to create useful short videos for your freelance work? Explore our [Services](/services) for practical store and content help, browse [Free Downloads](/downloads) for everyday guides, or join [Online Classes](/online-classes) to build a repeatable workflow. Start with one real client question, make one honest video, review it carefully, and improve the next one."
+    }
+   ]
+  },
+ {
    "slug": "shopify-dropshipping-mistakes",
    "title": "15 Shopify Dropshipping Mistakes That Kill Sales in 2027 (and How to Avoid Them)",
    "description": "Avoid 15 Shopify dropshipping mistakes that kill sales in 2027, from slow shipping to weak product pages, with practical fixes you can apply today.",
