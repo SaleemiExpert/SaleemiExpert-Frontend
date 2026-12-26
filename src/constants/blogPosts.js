@@ -2,6 +2,546 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+   "slug": "shopify-speed-optimization",
+   "title": "Shopify Speed Optimization: 13 Ways to Make Your Store Load Faster (2027)",
+   "description": "Make your Shopify store load faster with 13 practical fixes for images, apps, themes, scripts and mobile speed, without risky shortcuts or code.",
+   "category": "Shopify",
+   "date": "2026-12-26",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A slow Shopify store loses shoppers before they see your products. On mobile, every extra second gives a visitor time to tap back and try a competitor. Most speed problems are not mysterious: oversized images, forgotten apps, heavy homepage sections, and too many scripts loading at once. Work through these thirteen fixes, measure as you go, and make your store quicker without risky shortcuts."
+    },
+    {
+     "type": "h2",
+     "text": "📏 1. Measure Before and After Every Change"
+    },
+    {
+     "type": "p",
+     "text": "Start with a baseline so you know whether a change actually helped. Check Shopify's own speed report in your admin, then run your homepage, a collection page, and a best-selling product page through PageSpeed Insights. Note the date, page, and main warnings each time, and change one thing at a time where possible. Do not chase a perfect score or compare your store with an unrelated site. Your goal is a faster, smoother experience for your own shoppers, measured consistently."
+    },
+    {
+     "type": "h2",
+     "text": "🖼️ 2. Compress and Resize Every Image"
+    },
+    {
+     "type": "p",
+     "text": "Images are usually the heaviest part of a Shopify page, especially when supplier photos are uploaded at full camera size. Resize each image to the largest size it will actually display, then compress it before uploading, keeping quality high enough that product details stay sharp. Avoid uploading a huge banner image for a small section, and replace old oversized files rather than only compressing new ones. Work through your homepage and top products first, because those pages earn the most traffic."
+    },
+    {
+     "type": "h2",
+     "text": "📸 3. Set Sensible Product Image Sizes"
+    },
+    {
+     "type": "p",
+     "text": "Product galleries need to look crisp, but they do not need print-sized files. Keep product images consistent in dimensions and aspect ratio so pages do not jump around while loading, and avoid mixing very large images with tiny ones in the same gallery. Check zoom behaviour too, since a zoom view can quietly load the heaviest version first. A fast, clear gallery also supports conversion, as explained in our guide to a [Shopify product page not converting](/blog/shopify-product-page-not-converting)."
+    },
+    {
+     "type": "h2",
+     "text": "🧹 4. Remove Apps You No Longer Use"
+    },
+    {
+     "type": "p",
+     "text": "Every installed app can add scripts, styles, or background requests, even when you barely open it. List your apps, mark which ones customers actually benefit from, and uninstall trials, duplicates, and tools you replaced months ago. Before removing anything, check whether it holds data, settings, or page content you still need, and note those details first. After uninstalling, visit your storefront to confirm nothing broke. Fewer, well-chosen apps beat a long list; see our [best free Shopify apps](/blog/best-free-shopify-apps) checklist before adding more."
+    },
+    {
+     "type": "h2",
+     "text": "🔌 5. Audit App Embeds in Your Theme"
+    },
+    {
+     "type": "p",
+     "text": "Uninstalling an app is not always the whole job. Many apps leave app embeds or blocks switched on inside your theme editor, and those can keep loading on every page. Open the theme editor, review app embeds, and turn off anything you do not recognise or no longer use. Test key pages afterwards, including cart and checkout entry points, to make sure a needed feature did not disappear. Repeat this audit whenever you trial a new app, not only during a cleanup."
+    },
+    {
+     "type": "h2",
+     "text": "🎨 6. Choose a Light, Well-Maintained Theme"
+    },
+    {
+     "type": "p",
+     "text": "Your theme sets the speed ceiling for everything else. A modern, regularly updated theme with the sections you need is usually lighter than an old theme packed with features you never enable. Turn off unused sections, animations, and effects, especially above the fold. Before switching themes, duplicate your current one, test the new version thoroughly on a draft, and check apps, menus, and product templates. A theme change is a bigger project, so plan it carefully rather than rushing it live."
+    },
+    {
+     "type": "h2",
+     "text": "🎠 7. Simplify Homepage Sliders and Sections"
+    },
+    {
+     "type": "p",
+     "text": "A homepage with several full-width sliders, countdowns, and stacked promotional blocks asks a phone to load a lot before a shopper can act. Replace auto-rotating sliders with one strong hero image and a clear message, then keep only sections that guide visitors toward collections or bestsellers. Move long brand stories and large galleries lower, or onto their own pages. A focused homepage loads faster and sells better, which matters if your [Shopify store is not getting sales](/blog/shopify-store-not-getting-sales)."
+    },
+    {
+     "type": "h2",
+     "text": "🎥 8. Handle Videos Carefully"
+    },
+    {
+     "type": "p",
+     "text": "Video can explain a product beautifully, but autoplay video is one of the heaviest choices you can make. Avoid autoplaying large videos on the homepage or above the buy button, and use a clear poster image so the page looks complete before anyone presses play. Keep clips short, compress them, and place them where interested shoppers will find them rather than forcing every visitor to download them. Always test the page on mobile data after adding video."
+    },
+    {
+     "type": "h2",
+     "text": "🔤 9. Limit Fonts and Font Weights"
+    },
+    {
+     "type": "p",
+     "text": "Custom fonts look polished, yet each family and weight is another file for the browser to fetch before text settles. Stick to one family for headings and one for body text at most, and load only the weights you genuinely use, such as regular and bold. Avoid adding a new font for a single banner or badge. If text flashes, shifts, or appears late while loading, your font setup deserves attention. Clean typography should support speed, not fight it."
+    },
+    {
+     "type": "h2",
+     "text": "💬 10. Delay Popups, Chat and Banners"
+    },
+    {
+     "type": "p",
+     "text": "Popups, chat widgets, cookie notices, and announcement bars all compete for attention and loading time in the first seconds. Delay non-essential popups until a visitor has had time to see the page, keep announcement bars to one clear message, and make sure chat does not cover the buy button on mobile. Never stack an exit popup, discount wheel, and newsletter form on the same visit. Fewer interruptions mean a faster first impression and a calmer shopping experience."
+    },
+    {
+     "type": "h2",
+     "text": "🧩 11. Review Third-Party Scripts"
+    },
+    {
+     "type": "p",
+     "text": "Tracking pixels, review widgets, heatmaps, and marketing tags can quietly multiply over time. Make a list of every third-party script on your store, who added it, and what decision it supports. Remove duplicates, old campaign tags, and tools nobody checks anymore. Keep the tracking you rely on for advertising and analytics, but question anything that only exists because it was installed once. Speed and search visibility work together, so pair this cleanup with our [Shopify SEO guide](/blog/shopify-seo-guide)."
+    },
+    {
+     "type": "h2",
+     "text": "⏳ 12. Lazy Load Below-the-Fold Content"
+    },
+    {
+     "type": "p",
+     "text": "Shoppers should not wait for images and sections far down the page before the top becomes usable. Lazy loading delays off-screen images until visitors scroll near them, which helps long collection pages, galleries, and homepages feel faster. Check that your theme lazy loads below-the-fold images while keeping the main hero or product image loading promptly. Then scroll through the page yourself to confirm images appear smoothly, without blank gaps, layout jumps, or sections that only load after a long pause."
+    },
+    {
+     "type": "h2",
+     "text": "📱 13. Test on a Real Phone, Not Just Desktop"
+    },
+    {
+     "type": "p",
+     "text": "Your store may feel instant on office Wi-Fi and still frustrate shoppers on mobile data. Test on a real mid-range phone, ideally away from fast Wi-Fi, and time how long the homepage, a collection, and a product page take to become usable. Tap through menus, filters, variant selectors, and add to cart with your thumb. Note anything that shifts, blocks, or loads late, fix the worst issue first, then measure again using the same pages and tools."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Record a baseline in Shopify's speed report and PageSpeed Insights",
+      "Compress and resize homepage and product images",
+      "Keep product image dimensions consistent across galleries",
+      "Uninstall unused, duplicate and trial apps",
+      "Switch off forgotten app embeds in the theme editor",
+      "Turn off unused theme sections, animations and effects",
+      "Replace homepage sliders with one clear hero section",
+      "Avoid autoplay video above the buy button",
+      "Limit fonts, weights, popups and third-party scripts",
+      "Test the full buying path on a real phone"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Speed work is about removing friction so shoppers can browse, compare, and buy without waiting. Start with images and apps, measure again, then tackle scripts and homepage sections. For help cleaning up your store, explore our [Services](/services), grab a guide from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes). A faster store gives every product a fairer chance to sell."
+    }
+   ]
+  },
+  {
+   "slug": "woocommerce-seo-guide",
+   "title": "WooCommerce SEO in 2027: How to Rank Your Products on Google (Step-by-Step)",
+   "description": "WooCommerce SEO guide for 2027: rank products on Google with better titles, descriptions, categories, speed, sitemap and Search Console steps.",
+   "category": "WooCommerce",
+   "date": "2026-12-26",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Great products can still be invisible. Most WooCommerce stores have a clarity problem before they have a traffic problem: Google cannot rank a page it does not understand, and shoppers will not click a vague, copied result. WooCommerce SEO is mostly practical housekeeping — clear keywords, unique product pages, tidy categories, fast loading, and steady Search Console checks. Work through these twelve steps in order to give every product a fair chance to be found and bought, without tricks or empty promises."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 1. Start With Keyword Research, Not Guesses"
+    },
+    {
+     "type": "p",
+     "text": "List the exact phrases buyers type when ready to compare or purchase, not just broad topic words. Use Google autocomplete, related searches, site search terms, and Search Console queries to find real language. For each product, choose one main keyword matching the item, its key feature, and buyer intent, plus two or three close variations. Avoid targeting the same phrase on many pages, or your own products compete with each other. One clear target per page makes titles, descriptions, and internal links far easier to write well."
+    },
+    {
+     "type": "h2",
+     "text": "🏷️ 2. Write Product Titles Buyers Actually Search For"
+    },
+    {
+     "type": "p",
+     "text": "A strong title reads like a helpful label, not a warehouse code. Put the main keyword near the start, then add details that separate this item from similar ones: size, material, compatibility, colour, or use case. Keep it readable for humans first; repeated keywords look spammy and can hurt clicks. If your catalogue was imported with supplier titles, clean best sellers first. As our [WooCommerce vs Shopify comparison](/blog/woocommerce-vs-shopify) shows, clear naming beats clever naming every time for shoppers and search engines alike."
+    },
+    {
+     "type": "h2",
+     "text": "✍️ 3. Replace Copied Descriptions With Unique Copy"
+    },
+    {
+     "type": "p",
+     "text": "Supplier descriptions make you look identical to every other store selling the same item. Rewrite important product pages in your own words, answering what buyers ask before checkout: what it is, who it suits, how it is used, what is included, and what to check before ordering. Add specifications in a scannable list, mention delivery or returns only if accurate, and use the main keyword naturally. Short, honest, specific copy usually beats long generic text because it helps Google and shoppers decide quickly."
+    },
+    {
+     "type": "h2",
+     "text": "🗂️ 4. Build Clean Categories That Match Search Intent"
+    },
+    {
+     "type": "p",
+     "text": "Categories are landing pages, not filing cabinets. Group products the way shoppers think, keep names short and descriptive, and avoid near-duplicate categories differing by one word. Write a short introduction for each main category explaining what is inside and how to choose, then link to useful subcategories and guides. Remove or merge empty categories, and place every product in a sensible primary category. For tools to manage this cleanly, see our [best free WooCommerce plugins](/blog/best-free-woocommerce-plugins) roundup before installing anything new."
+    },
+    {
+     "type": "h2",
+     "text": "🔗 5. Use Internal Links to Guide Google and Shoppers"
+    },
+    {
+     "type": "p",
+     "text": "Internal links tell Google which pages matter and help visitors keep browsing. Link category pages to featured products, product pages to related items and guides, and blog posts back to relevant categories. Use descriptive anchor text saying what the destination is, not vague phrases like click here. Check for orphan products with no links pointing to them, especially new or seasonal items. Every important product should be reachable within a few clicks from the homepage through categories, related products, or content."
+    },
+    {
+     "type": "h2",
+     "text": "🖼️ 6. Fix Image File Names and Alt Text"
+    },
+    {
+     "type": "p",
+     "text": "Product images can bring search traffic if Google understands them. Rename files before uploading with plain descriptive words, such as blue-running-shoes-side-view, instead of camera codes. Write alt text describing the image accurately for accessibility and search, including the product name where natural, without keyword stuffing. Compress large images, use sensible dimensions, and avoid huge originals that slow the page. Add several angles where they genuinely help buyers. Good images also reduce returns, because shoppers see exactly what they are ordering."
+    },
+    {
+     "type": "h2",
+     "text": "🧭 7. Submit a Clean Sitemap and Check Indexing"
+    },
+    {
+     "type": "p",
+     "text": "Your sitemap should list only pages you want indexed: products, categories, and useful content, not checkout, account, or filtered duplicate URLs. Install one SEO plugin only, such as Rank Math or Yoast SEO — both have genuine free versions — and never run both together, because overlapping settings create conflicts. Use that plugin to generate the sitemap, submit it in Google Search Console, then check the Pages report regularly and fix causes of excluded or error URLs rather than resubmitting blindly."
+    },
+    {
+     "type": "h2",
+     "text": "📊 8. Let Search Console Show You What to Fix Next"
+    },
+    {
+     "type": "p",
+     "text": "Search Console is free and reports what Google actually sees, so check it weekly. Review queries with many impressions but few clicks; those pages often need a better title or meta description, not more content. Strengthen pages with clicks but poor positions using clearer copy and internal links. Watch for coverage errors, mobile issues, and sudden drops after theme or plugin changes. Keep notes of changes and dates so you can tell what genuinely helped instead of guessing or copying competitors without evidence."
+    },
+    {
+     "type": "h2",
+     "text": "⚡ 9. Make Speed Part of Your SEO Routine"
+    },
+    {
+     "type": "p",
+     "text": "Slow product pages lose shoppers before Google even enters the discussion. Test key pages on mobile, compress images, limit heavy sliders and popups, and remove unused plugins. Choose quality hosting, enable caching carefully, and keep WooCommerce, your theme, and plugins updated after taking a backup. Avoid adding a plugin for every small task, because each adds weight and maintenance. If loading times already hurt sales, follow our guide to fixing a [slow WooCommerce website](/blog/woocommerce-website-slow) first, before advanced tactics."
+    },
+    {
+     "type": "h2",
+     "text": "⭐ 10. Earn Reviews and Use Schema Basics Honestly"
+    },
+    {
+     "type": "p",
+     "text": "Genuine reviews add fresh, specific content and reassure new buyers. Ask politely after delivery, make reviewing easy, and reply professionally, including to criticism. Never invent reviews or ratings. WooCommerce and a single SEO plugin can add basic product schema, such as price, availability, and review data, helping search engines understand the page and possibly supporting richer results. Schema must match what visitors actually see. Accurate basics done consistently beat clever markup that misrepresents products, prices, stock, or customer feedback in any way."
+    },
+    {
+     "type": "h2",
+     "text": "📝 11. Publish Blog Content That Answers Buying Questions"
+    },
+    {
+     "type": "p",
+     "text": "A helpful blog supports product pages by answering pre-purchase questions: comparisons, sizing help, care instructions, setup guides, and common mistakes. Each post should target one clear question, link to relevant categories or products, and be updated when details change. Avoid thin posts written only to fill a schedule, and never copy supplier or competitor articles. Clean product data matters too, as our guide to [WooCommerce product import errors](/blog/woocommerce-product-import-errors) explains. Useful answers build trust and create more entry points from search."
+    },
+    {
+     "type": "h2",
+     "text": "🧹 12. Fix Thin and Duplicate Pages Before Adding More"
+    },
+    {
+     "type": "p",
+     "text": "More pages do not help if many are thin, duplicated, or competing for the same search. Audit products with copied descriptions, missing prices, no images, or near-identical titles, then improve, merge, or remove them with redirects where needed. Watch tag archives, filtered URLs, and variation pages creating near copies. Give each remaining page a distinct purpose and enough useful information to justify existing. This tidy-up lets Google focus on your strongest pages instead of weak duplicates that confuse shoppers and waste crawl attention."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Choose one main keyword per product from real buyer language.",
+      "Rewrite supplier titles and descriptions in your own words.",
+      "Keep categories tidy, descriptive, and free of near duplicates.",
+      "Link categories, products, and guides with descriptive anchor text.",
+      "Rename image files and write accurate alt text.",
+      "Use one SEO plugin only, never Rank Math and Yoast together.",
+      "Submit a clean sitemap in Google Search Console.",
+      "Review Search Console queries, clicks, and coverage weekly.",
+      "Compress images and remove unused plugins for speed.",
+      "Earn genuine reviews and keep product schema accurate."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Start with your best sellers and improve a few pages properly each week rather than changing everything at once. For experienced help, explore our [Services](/services), pick up practical guides from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes). Steady, honest optimisation cannot guarantee rankings, but it gives your products the strongest possible chance to be found by the right buyers."
+    }
+   ]
+  },
+  {
+   "slug": "excel-csv-import-dates-numbers",
+   "title": "Excel CSV Import Messing Up Dates and Numbers? Fix It Before Upload (2027)",
+   "description": "Excel CSV import ruining dates, SKUs and prices? Learn the safe import method, correct formulas and checks before uploading to Shopify or WooCommerce.",
+   "category": "Excel",
+   "date": "2026-12-26",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "You open a supplier CSV, and everything looks wrong. Dates have swapped day and month, SKUs have lost their leading zeros, phone numbers look like 9.23E+11, and prices are split into extra columns. This usually is not a broken file. It is Excel guessing what each column means. The good news is that one careful import method prevents almost all of it, and a few simple formulas can repair files that are already damaged. Follow these steps before you upload anything to Shopify or WooCommerce."
+    },
+    {
+     "type": "h2",
+     "text": "📂 1. Never Double-Click a CSV File"
+    },
+    {
+     "type": "p",
+     "text": "Double-clicking a CSV lets Excel guess every column type instantly, and those guesses are often wrong. A SKU like 001234 becomes 1234, a date like 03/04/2027 may become 4 March or 3 April, and a long barcode becomes scientific notation. Once you save, the original values may be gone for good. Instead, keep the downloaded CSV untouched as your backup. Open a blank workbook first, then import the file deliberately using the method in the next section, so you control each column."
+    },
+    {
+     "type": "h2",
+     "text": "🧭 2. Use Data > From Text/CSV Every Time"
+    },
+    {
+     "type": "p",
+     "text": "In modern Excel, go to **Data > Get Data > From File > From Text/CSV**, choose your file, and wait for the preview window. Do not click Load straight away. Click **Transform Data** so you can set column types before anything enters the sheet. This preview is your one chance to tell Excel that SKUs are text, dates follow a specific format, and prices are numbers. Two extra minutes here save hours of fixing product data after a failed store import later."
+    },
+    {
+     "type": "h2",
+     "text": "🏷️ 3. Set SKUs, Barcodes and Phone Numbers to Text"
+    },
+    {
+     "type": "p",
+     "text": "Any code you will never calculate with should be Text, not Number. That includes SKUs, barcodes, phone numbers, postal codes, and variant codes with leading zeros. In the import preview, select those columns and change their data type to Text before loading. If a SKU is already stored as a number, restore the zeros with a formula such as `=TEXT(A2,\"00000\")`, which turns 123 into 00123. For a quick text copy, use `=\"'\"&A2`, then paste values carefully."
+    },
+    {
+     "type": "h2",
+     "text": "📅 4. Fix the Date Locale: DMY Versus MDY"
+    },
+    {
+     "type": "p",
+     "text": "Date damage usually comes from a locale mismatch. A file written as day/month/year, such as 05/06/2027 meaning 5 June, can be read as May 6 in a month/day/year setting. In the import preview, select the date column, choose the date type, and set the correct locale or format explicitly. If dates arrive as text, convert them with `=DATEVALUE(A2)` and format the result as a date. Then standardise the output with `=TEXT(B2,\"yyyy-mm-dd\")` for safe uploads."
+    },
+    {
+     "type": "h2",
+     "text": "🔢 5. Stop Long Numbers Becoming Scientific Notation"
+    },
+    {
+     "type": "p",
+     "text": "Excel stores only 15 significant digits accurately, so long barcodes, order IDs, and phone numbers can be rounded or shown as 1.23E+12. Widening the column only changes the display; it does not restore digits that were already lost. The real fix is importing those columns as Text from the start, as explained above. If the digits in your source file are already rounded, go back to the original export and import again. No formula can invent digits Excel discarded during the first open."
+    },
+    {
+     "type": "h2",
+     "text": "💰 6. Clean Prices That Contain Commas and Symbols"
+    },
+    {
+     "type": "p",
+     "text": "Prices like 1,299.00 can split into two columns if the comma is also the file delimiter, or stay as text if they include currency symbols and spaces. In the import preview, confirm the delimiter and set the price column to a decimal number type with the right locale. To repair text prices already in the sheet, use `=VALUE(SUBSTITUTE(SUBSTITUTE(A2,\",\",\"\"),\"$\",\"\"))`, which removes commas and the dollar sign before converting. Check a few large prices by eye afterwards."
+    },
+    {
+     "type": "h2",
+     "text": "🌍 7. Choose UTF-8 for Special Characters"
+    },
+    {
+     "type": "p",
+     "text": "If product names show strange characters instead of é, ü, or Urdu or Arabic text, the encoding is wrong. In the From Text/CSV preview, set File Origin to **65001: Unicode (UTF-8)** before loading, then check names, sizes, and descriptions in the preview. When you save a CSV for upload, choose **CSV UTF-8 (Comma delimited)** rather than plain CSV, so special characters survive the round trip. This one setting prevents many mysterious broken titles after importing into Shopify or WooCommerce stores."
+    },
+    {
+     "type": "h2",
+     "text": "🔍 8. Check Whether Values Are Really Numbers or Text"
+    },
+    {
+     "type": "p",
+     "text": "A column can look correct while hiding mixed types, which then breaks sorting, formulas, and store imports. Test a cell with `=ISNUMBER(A2)` and `=ISTEXT(A2)`; only one should return TRUE. To audit a whole range quickly, use `=SUMPRODUCT(--ISTEXT(A2:A100))` to count text entries in a price or quantity column. If numbers are stored as text, `=VALUE(A2)` converts clean numeric text, while `=--A2` does the same job in many simple cases. Fix the type, not just appearance."
+    },
+    {
+     "type": "h2",
+     "text": "🧮 9. Standardise Dates and Codes With Helper Columns"
+    },
+    {
+     "type": "p",
+     "text": "Never overwrite your only copy while experimenting. Add helper columns beside the imported data, build clean values there, and only replace the originals after checking samples. For dates, `=TEXT(A2,\"yyyy-mm-dd\")` gives an unambiguous format most platforms accept. For codes, `=TEXT(A2,\"00000\")` pads numbers to five digits, and `=TRIM(A2)` removes stray spaces that break SKU matching. Keep the helper formulas visible until the upload succeeds, so you can trace exactly how every cleaned value was produced from the source."
+    },
+    {
+     "type": "h2",
+     "text": "🛒 10. Prepare the File Properly for Shopify or WooCommerce"
+    },
+    {
+     "type": "p",
+     "text": "Before uploading, confirm the header row matches the platform template exactly, remove helper columns you do not need, and save a copy as CSV UTF-8. Keep SKUs as text, dates in yyyy-mm-dd format, and prices as plain numbers without symbols or thousand commas. If an upload still fails, our guides on [Shopify CSV import failed](/blog/shopify-csv-import-failed) and [WooCommerce product import errors](/blog/woocommerce-product-import-errors) walk through the common error messages. Upload a small test batch of five products first, check them live, then import the rest."
+    },
+    {
+     "type": "h2",
+     "text": "🧹 11. Remove Duplicates and Blank Rows Before Upload"
+    },
+    {
+     "type": "p",
+     "text": "Duplicate SKUs and empty rows are common causes of rejected or overwritten products. Use **Data > Remove Duplicates** on a copy of the sheet, selecting the SKU column, and compare the row count before and after. Our step-by-step guide to [remove duplicates in Excel](/blog/remove-duplicates-in-excel) shows how to do this safely. Also filter each key column for blanks, because a missing SKU, title, or price can fail an entire import row even when every date and number is perfect."
+    },
+    {
+     "type": "h2",
+     "text": "💾 12. Save a Copy and Keep the Original Untouched"
+    },
+    {
+     "type": "p",
+     "text": "Always keep three versions: the original supplier file exactly as received, your working workbook with formulas, and the final CSV you uploaded. Name them clearly with dates, for example supplier-original, supplier-cleaned, and supplier-upload. If something goes wrong on the store, you can re-import from a known-good file instead of guessing what changed. When formulas return errors during cleanup, our guide to [Excel errors explained](/blog/excel-errors-explained) helps you read #VALUE!, #NAME?, and similar messages and fix the real cause quickly."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Never double-click a CSV; import through Data > From Text/CSV instead.",
+      "Keep the original file untouched and work on a copy.",
+      "Set SKU, barcode, and phone columns to Text before loading.",
+      "Confirm the date format and locale, DMY or MDY, in the preview.",
+      "Convert dates to yyyy-mm-dd with `=TEXT(A2,\"yyyy-mm-dd\")`.",
+      "Import long numbers as Text to avoid scientific notation and lost digits.",
+      "Remove commas and currency symbols from prices before converting to numbers.",
+      "Use UTF-8 encoding on import and save as CSV UTF-8 for upload.",
+      "Test columns with `=ISNUMBER(A2)` and `=ISTEXT(A2)` to catch mixed types.",
+      "Remove duplicate SKUs, test five products first, then upload the full file."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Fixing dates and numbers before upload is far easier than repairing products already live in your store. If your catalogue files need professional cleaning, bulk uploading, or import support, explore our [Services](/services), grab practical templates from [Free Downloads](/downloads), or learn the full workflow step by step in our [Online Classes](/online-classes). A careful import today saves you from broken SKUs, wrong prices, and failed uploads tomorrow."
+    }
+   ]
+  },
+  {
+   "slug": "ai-voiceover-tools",
+   "title": "AI Voiceover Tools in 2027: YouTube, Ads and Course Videos on a Budget",
+   "description": "AI voiceover tools for YouTube, ads and courses in 2027: free-plan limits, commercial rights, voice cloning consent and a practical workflow on a budget.",
+   "category": "AI",
+   "date": "2026-12-26",
+   "readMinutes": 7,
+   "blocks": [
+    {
+     "type": "p",
+     "text": "An AI voice can turn a script into a YouTube video, ad or course lesson without a recording room, but free plans are rarely as free as they look. Can you use the audio commercially, download it, and still sound natural after five minutes? This guide explains the limits honestly and shows a practical, budget-friendly workflow."
+    },
+    {
+     "type": "h2",
+     "text": "✍️ 1. Write the Script for Listening, Not Reading"
+    },
+    {
+     "type": "p",
+     "text": "A voiceover script must sound clear when heard once, without the chance to re-read a sentence. Use short sentences, simple words and one idea at a time. Read every draft aloud yourself before generating audio, because your ear will catch awkward phrases, repeated words and sentences that run out of breath. Explain abbreviations first, and put the main benefit early. A clean script improves every tool, while a confusing script sounds robotic no matter which voice you choose. Good writing saves credits, retakes and editing time later."
+    },
+    {
+     "type": "h2",
+     "text": "🎧 2. Choose a Voice That Fits the Job"
+    },
+    {
+     "type": "p",
+     "text": "Do not pick a voice only because it sounds impressive in a ten-second sample. A calm, clear voice suits course lessons and tutorials, while ads usually need more energy and a faster pace. Test the same paragraph in three voices, then listen on a phone speaker as well as headphones, because many viewers will hear it that way. Check numbers, names and questions. If listeners must concentrate hard to follow, the voice is wrong, however polished it sounds. Clarity always beats novelty for viewers."
+    },
+    {
+     "type": "h2",
+     "text": "🆓 3. Know Exactly What Free Plans Allow"
+    },
+    {
+     "type": "p",
+     "text": "Free plans are for testing, not automatically for business use. ElevenLabs' free plan gives roughly 10,000 credits a month, but it does not include a commercial licence and attribution is required. Murf's free plan allows about ten minutes of voice generation in total, with no downloads and no commercial rights. PlayHT's free allowance is small, non-commercial and requires attribution. They suit learning and demos, not a monetised channel, client ad or paid course. Always recheck current terms before relying on them, because providers can change allowances."
+    },
+    {
+     "type": "h2",
+     "text": "⚖️ 4. Check Commercial Rights Before You Publish"
+    },
+    {
+     "type": "p",
+     "text": "Commercial rights decide whether your finished video can earn money or promote a business. A YouTube video with ads, a sponsored post, a product advertisement and a paid course lesson are all commercial uses, even if the video itself is given away free. Read the licence for the exact plan used when the audio was created, and keep a screenshot or invoice. If terms are unclear, ask the provider in writing rather than guessing. Keep that written answer with the finished project files for future reference."
+    },
+    {
+     "type": "h2",
+     "text": "🔁 5. Upgrading Later Does Not Fix Old Audio"
+    },
+    {
+     "type": "p",
+     "text": "A common and expensive misunderstanding is assuming that paying later covers everything you made while free. With ElevenLabs, upgrading later does not licence audio you already generated on the free plan. A video using free-plan audio may therefore need regenerating after you upgrade. Test free, then generate final audio only once your paid plan is active, and note dates and plan details. This simple record prevents confusion if a client, platform or advertiser later asks how the audio was licensed."
+    },
+    {
+     "type": "h2",
+     "text": "🗣️ 6. Fix Pronunciation With Punctuation and Spelling"
+    },
+    {
+     "type": "p",
+     "text": "AI voices follow punctuation more faithfully than most people expect. Commas create small pauses, full stops create longer ones, and line breaks can change emphasis. Write numbers the way you want them spoken, spell unusual names phonetically in a test line, and add a pause before an important benefit or price. Avoid excess exclamation marks. Generate short sections, listen carefully, and adjust the text first; small punctuation changes often fix strange delivery. Keep a note of spellings that work for names you use repeatedly."
+    },
+    {
+     "type": "h2",
+     "text": "🎙️ 7. Voice Cloning Needs Real Consent"
+    },
+    {
+     "type": "p",
+     "text": "Cloning a voice is not a shortcut around permission. Only clone your own voice, or a voice whose owner has clearly agreed to that exact use, ideally in writing. A client giving you a sample recording is not automatically consent to clone it for ads, courses or future projects. Explain where it will be used, for how long, and who can access it. Never clone a celebrity, teacher or competitor to borrow trust; platforms can remove the work and damage your reputation."
+    },
+    {
+     "type": "h2",
+     "text": "📢 8. Disclose AI Voices Where It Matters"
+    },
+    {
+     "type": "p",
+     "text": "Viewers do not always need a technical lecture, but they should not be misled. If an AI voice sounds like a real person endorsing a product, teaching a course or giving personal advice, say clearly that the voice is AI-generated. YouTube, advertisers and course platforms may also have their own disclosure rules, so check them before uploading rather than after a complaint. Honest disclosure rarely hurts good content; discovering later that a testimonial or teacher introduction was misrepresented does. Transparency is part of professional delivery."
+    },
+    {
+     "type": "h2",
+     "text": "✂️ 9. Edit Pauses, Pace and Volume Like a Producer"
+    },
+    {
+     "type": "p",
+     "text": "Generated audio still needs editing. Remove long silences, tighten pauses between sections, and keep the volume consistent from start to finish. A slightly slower pace usually works better for lessons, while ads can move faster if every word remains clear. Listen for repeated breaths and blurred words. Music should support, never compete. Our guide to [AI video tools](/blog/ai-video-tools) covers matching visuals and timing without rushing the voice. Export a short sample and listen at normal speed before producing the full video, because timing problems multiply across longer lessons."
+    },
+    {
+     "type": "h2",
+     "text": "💬 10. Add Captions and Check Them Manually"
+    },
+    {
+     "type": "p",
+     "text": "Captions help viewers who watch silently, viewers with hearing difficulties, and anyone following a lesson in a second language. Auto-captions are a good start, but they regularly mishear names, technical terms and numbers. Read every caption line against your script, fix spelling, and break long lines at natural pauses. For courses, accurate captions also make lessons easier to search and revisit, a benefit students genuinely appreciate. They also help viewers follow quietly on mobile devices in busy places without missing key instructions."
+    },
+    {
+     "type": "h2",
+     "text": "🧪 11. Test on a Small Project Before Client Promises"
+    },
+    {
+     "type": "p",
+     "text": "Never promise a client a finished AI voiceover based only on a provider's demo. Run a complete small test first: write the script, generate the audio, edit it, add captions, export the video and listen on a phone. Time each step and note how many credits or minutes you actually used, including retakes. That test reveals pronunciation, licence and editing issues demos hide, and gives a realistic schedule that protects your price and deadline. Share that sample with the client for approval before generating the complete set."
+    },
+    {
+     "type": "h2",
+     "text": "💰 12. Budget for the Plan You Actually Need"
+    },
+    {
+     "type": "p",
+     "text": "Budgeting starts with usage, not with the cheapest headline price. Estimate finished minutes per month, add retakes, and decide whether you need downloads, commercial rights, cloning or team access. Paid prices change, and monthly billing usually differs from annual billing, so always check the official pricing page before quoting a client or buying. Test free, upgrade for one real project, and review usage before renewing, keeping costs tied to income-producing work. Cancel or downgrade in quiet months rather than paying for unused minutes out of habit."
+    },
+    {
+     "type": "h2",
+     "text": "✅ Quick Checklist"
+    },
+    {
+     "type": "ul",
+     "items": [
+      "Read the script aloud before generating.",
+      "Test three voices on phone and headphones.",
+      "Confirm downloads, attribution and commercial rights.",
+      "Regenerate final audio after upgrading.",
+      "Fix pronunciation with punctuation and phonetic spelling.",
+      "Clone only with clear written consent.",
+      "Disclose AI voices where trust matters.",
+      "Edit pauses, pace, volume and music level.",
+      "Check captions against the script.",
+      "Test one small project before client promises."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "AI voiceover works best within an honest content system, alongside [AI for LinkedIn](/blog/ai-for-linkedin) and [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers). For help with your channel or course, explore [Services](/services), start with [Free Downloads](/downloads), or learn through [Online Classes](/online-classes). Test small, licence properly, and let clear scripts do the heavy lifting."
+    }
+   ]
+  },
+ {
    "slug": "shopify-product-page-not-converting",
    "title": "Shopify Product Page Not Converting? 14 Fixes for More Add-to-Carts (2027)",
    "description": "Shopify product page not converting? Fix photos, price display, trust, speed and mobile friction with 14 practical changes for more add-to-carts.",
