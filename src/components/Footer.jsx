@@ -10,7 +10,6 @@ const navLinks = [
   { label: "Portfolio", to: "/portfolio" },
   { label: "Pricing", to: "/pricing" },
   { label: "Blog", to: "/blog" },
-  { label: "Fiverr Reviews", to: "/fiverr-reviews" },
   { label: "Contact", to: "/contact" },
   { label: "Privacy Policy", to: "/privacy-policy" },
 ];
@@ -415,6 +414,15 @@ export const Footer = () => {
             }}
           >
             © {new Date().getFullYear()} SaleemiExpert. All rights reserved.
+            {" · "}Website by{" "}
+            <a
+              href="https://expertsgrow.com"
+              target="_blank"
+              rel="noopener"
+              style={{ color: "inherit", textDecoration: "none" }}
+            >
+              Experts Grow
+            </a>
           </p>
           <p
             style={{
