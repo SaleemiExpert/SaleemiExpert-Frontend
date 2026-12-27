@@ -2,6 +2,490 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+  "slug": "shopify-shipping-settings",
+  "title": "Shopify Shipping Settings Explained: Zones, Rates and Free Shipping (2027)",
+  "description": "Set up Shopify shipping zones, rates and free shipping correctly, avoid checkout errors, and test delivery options before your customers do.",
+  "category": "Shopify",
+  "date": "2026-12-27",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Shipping settings decide whether a ready buyer can actually finish checkout. If a country has no rate, the customer sees an error instead of a delivery option, and even a fair product price can feel expensive once a surprise shipping charge appears. The good news is that Shopify's system is logical once you understand profiles, zones and rates. Work through this guide in order, test with real addresses, and your delivery options will match the promise on your product pages."
+   },
+   {
+    "type": "h2",
+    "text": "⚙️ 1. Start in Settings, Then Shipping and Delivery"
+   },
+   {
+    "type": "p",
+    "text": "In your Shopify admin, go to Settings, then Shipping and delivery. This is where shipping profiles, zones, rates, packages, local delivery and local pickup are managed. Before changing anything, note your current setup: which countries you sell to, which products ship together, and whether any items need special handling because they are heavy, fragile or oversized. Changing rates without that picture is how stores accidentally offer free delivery on their most expensive parcel. Make one clear plan first, then apply it step by step."
+   },
+   {
+    "type": "h2",
+    "text": "📦 2. Understand Shipping Profiles"
+   },
+   {
+    "type": "p",
+    "text": "A shipping profile is a group of products that share the same shipping rules. Most stores begin with the general shipping profile, which covers products that are not assigned elsewhere. A custom shipping profile is useful when a group of products needs different zones or rates, for example heavy equipment, items shipped from a separate warehouse, or products you only deliver locally. Keep profiles simple: every extra profile is another set of zones and rates to maintain. If two products always ship the same way, they usually belong in the same profile."
+   },
+   {
+    "type": "h2",
+    "text": "🌍 3. Create Shipping Zones for Each Region"
+   },
+   {
+    "type": "p",
+    "text": "Inside a profile, a shipping zone is a group of countries or regions that share the same rates. You might create one zone for your home country, another for nearby countries, and a third for the rest of the world if you truly ship there. Add only places you can actually deliver to, because a zone tells Shopify that shipping is available there. Also remember that a country generally needs to be included in an active market before customers there can buy from your store, so check Settings, then Markets, as well as your zones. A zone without a market, or a market without a zone and rate, leaves shoppers stuck."
+   },
+   {
+    "type": "h2",
+    "text": "💲 4. Add Flat Rates Customers Can Predict"
+   },
+   {
+    "type": "p",
+    "text": "A flat rate charges the same shipping amount for every order in that zone, whatever the basket size. Flat rates are easy for customers to understand and easy for you to manage, which makes them a strong starting point for light, similar products. Name the rate clearly, such as Standard Delivery, and keep the name honest about speed. Do not promise express timing in the rate name if your carrier service is ordinary. Clear names reduce support emails and abandoned checkouts, and shipping surprises are a common reason a [Shopify store is not getting sales](/blog/shopify-store-not-getting-sales)."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 5. Use Order-Amount and Weight-Based Rates"
+   },
+   {
+    "type": "p",
+    "text": "Inside a zone you can add shipping options with conditions. An order-amount-based rate applies when the basket total falls within a range you set, which is also how free shipping thresholds are built. A weight-based rate applies when the total order weight falls within a range, which suits stores where a small parcel and a heavy parcel cost very differently to send. Check that your ranges join up without gaps or overlaps that confuse you later. If an order falls outside every condition you created, no rate appears at checkout, so plan the lowest and highest cases, not just the average order."
+   },
+   {
+    "type": "h2",
+    "text": "🚚 6. Treat Carrier-Calculated Rates Carefully"
+   },
+   {
+    "type": "p",
+    "text": "Carrier-calculated rates show live prices returned by a carrier account at checkout instead of a fixed amount you typed in. They can be accurate for varied parcel sizes, but availability depends on your country, your plan and the carrier services you are eligible to connect, and Shopify Shipping label availability varies in the same way. Never assume a carrier option shown in a tutorial exists for your store. Check what your own admin offers, connect only accounts you genuinely hold, and test the returned prices against what you would really pay before relying on them."
+   },
+   {
+    "type": "h2",
+    "text": "🎁 7. Set Up Free Shipping With a Minimum Order"
+   },
+   {
+    "type": "p",
+    "text": "Free shipping in Shopify is normally a rate priced at zero with a minimum order amount condition. In the zone, add a rate, set its price to zero, and add the condition that the order total must reach your chosen threshold. Then decide what happens below that threshold, usually a standard paid rate, so smaller orders still have a delivery option. Choose the threshold from your margins, not from a competitor's banner, and mention it clearly on product and cart pages. A well-placed threshold can lift basket size, while a vague one creates disappointment at checkout and hurts [Shopify abandoned checkout recovery](/blog/shopify-abandoned-checkout-recovery)."
+   },
+   {
+    "type": "h2",
+    "text": "⚖️ 8. Enter Product Weights and Package Defaults"
+   },
+   {
+    "type": "p",
+    "text": "Weight-based rates and carrier prices are only as good as the weights behind them. Add an accurate weight to every product and variant, including sensible packaging allowance, and review your default package or box dimensions in Shipping and delivery settings. If you use more than one box size, make sure the right packages exist and the default is the one you use most often. Guessed weights cause two opposite problems: undercharging on heavy orders and overcharging customers on light ones. Weigh your bestsellers first, then work through the rest of the catalogue."
+   },
+   {
+    "type": "h2",
+    "text": "🏬 9. Check Locations, Inventory and Local Options"
+   },
+   {
+    "type": "p",
+    "text": "Shipping also depends on where stock lives. In Settings, then Locations, confirm each fulfilment location is active and that inventory is stocked where you think it is. A product with no stock at a location that ships to the customer's zone can block delivery options or split an order unexpectedly. If you serve nearby customers, local delivery and local pickup can sit alongside shipping: set a clear delivery area or pickup location, realistic preparation times, and instructions customers will actually read. Keep these options brief and accurate rather than offering them everywhere."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 10. Test Checkout With Real Addresses"
+   },
+   {
+    "type": "p",
+    "text": "Never trust shipping settings you have only looked at in the admin. Place test checkouts using real addresses in each zone: a small order, an order just below your free shipping threshold, one just above it, and a heavy order. Confirm the expected rate appears, the name makes sense, and the total matches your intention. Also test a country you do not ship to, so you know what those visitors see. Testing catches missing rates before customers do, and a smooth checkout supports everything else, including a [Shopify product page not converting](/blog/shopify-product-page-not-converting) for reasons beyond delivery."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Review Settings, then Shipping and delivery, before changing rates",
+     "Keep products in the general profile unless they need custom rules",
+     "Create zones only for countries you truly deliver to",
+     "Confirm each selling country is in an active market",
+     "Add a clear flat rate or conditioned rates in every zone",
+     "Check order-amount and weight ranges for gaps",
+     "Verify carrier-calculated options exist for your country and plan",
+     "Build free shipping as a zero rate with a minimum order condition",
+     "Enter accurate product weights and default package dimensions",
+     "Test checkout with real addresses below and above every threshold"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Shipping setup is not glamorous, but it protects every sale your marketing earns. The most common mistakes are simple ones: a zone with no rates causing a checkout error, a free shipping threshold set without checking margins, and heavy items priced as if they were light. Fix those three, test like a customer, and review the setup whenever you add a country, a warehouse or a heavier product line. For help configuring your store, explore our [Services](/services), grab a guide from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes). Clear delivery options turn more baskets into paid orders."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce-shipping-zones-not-showing",
+  "title": "WooCommerce Shipping Zones Not Showing? Fix Rates and Delivery Options (2027)",
+  "description": "WooCommerce shipping zones not showing at checkout? Fix zone matching, postcode ranges, methods and free shipping rules step by step in this guide.",
+  "category": "WooCommerce",
+  "date": "2026-12-27",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Few checkout problems lose sales faster than missing delivery options. A customer adds a product, reaches checkout, and sees no shipping rate at all, or a message saying no shipping methods are available. The cause is rarely mysterious. WooCommerce matches the customer's address against your shipping zones in order, then shows the methods inside the first matching zone. Work through these checks in sequence, changing one thing at a time, and test with a real address after each fix."
+   },
+   {
+    "type": "h2",
+    "text": "⚙️ 1. Enable Shipping Calculations First"
+   },
+   {
+    "type": "p",
+    "text": "Before checking zones, confirm shipping is switched on at all. Go to WooCommerce, then Settings, then Shipping, then Shipping options, and make sure the option to enable shipping calculations on the cart page is ticked. If shipping calculations are disabled, WooCommerce will not present delivery rates the way you expect, no matter how carefully your zones are built. Save the setting, then add a physical product to the cart and check whether shipping now appears. This simple switch is easy to overlook after a store migration, a settings import, or handing the site between team members."
+   },
+   {
+    "type": "h2",
+    "text": "🌍 2. Check Zone Region Matching by Country and State"
+   },
+   {
+    "type": "p",
+    "text": "A shipping zone only applies when the customer's address matches a region inside it. Open WooCommerce, Settings, Shipping, and review each zone's region list. If you deliver across a whole country, that country must be selected. If you deliver only to certain states or provinces, confirm the exact states are listed and spelled as WooCommerce expects. A common mistake is creating a zone for your own city while customers elsewhere fall outside every zone. Remember the built-in zone for locations not covered by your other zones: if it has no methods, those customers see nothing."
+   },
+   {
+    "type": "h2",
+    "text": "📮 3. Review Postcode Ranges, Wildcards and Zone Order"
+   },
+   {
+    "type": "p",
+    "text": "Postcodes narrow a zone further, so a small typing error can exclude real customers. Check every postcode entry for stray spaces, wrong ranges, and incomplete patterns. Ranges use a hyphen, such as a start and end code, while a wildcard asterisk can match codes that begin with the same characters. Just as important, WooCommerce uses the first matching zone from top to bottom and then stops. Drag your zones into order so specific zones sit above broad ones. If a general country zone sits first, a carefully built local zone below it may never be used."
+   },
+   {
+    "type": "h2",
+    "text": "🚚 4. Make Sure a Shipping Method Exists Inside the Zone"
+   },
+   {
+    "type": "p",
+    "text": "A zone by itself charges nothing and offers nothing. Each zone needs at least one shipping method inside it, such as flat rate, free shipping, or local pickup. Open every zone and confirm a method is actually added, enabled, and given a clear title customers will recognise. Check the flat rate cost as well, because a blank or mistaken amount can confuse shoppers even when the method displays. Also confirm the method is not restricted in a way you forgot, for example a tax status or availability setting changed during earlier testing."
+   },
+   {
+    "type": "h2",
+    "text": "🎁 5. Check Free Shipping Conditions Carefully"
+   },
+   {
+    "type": "p",
+    "text": "Free shipping often appears to vanish when its conditions are simply not met. Open the free shipping method and review what it requires: a minimum order amount, a coupon, both together, or either one. If a minimum amount is set, confirm whether it applies before or after discounts, since a coupon can pull the cart below the threshold. If a coupon is required, the option will not show until a qualifying coupon is applied. Test with a cart clearly above the minimum and without discounts first, so you can see the method working."
+   },
+   {
+    "type": "h2",
+    "text": "📦 6. Check the Product Type and Shipping Classes"
+   },
+   {
+    "type": "p",
+    "text": "Shipping only appears for products that need delivery. If every item in the cart is marked virtual or downloadable, WooCommerce correctly asks for no shipping, which can look like a broken zone during testing. Open the product, check the virtual and downloadable boxes, and test again with an ordinary physical product. Then review shipping classes: if a flat rate includes extra costs per shipping class, confirm each product has the intended class assigned. A wrong class can produce a surprising rate, while a missing class can make expected charges disappear."
+   },
+   {
+    "type": "h2",
+    "text": "🏠 7. Verify Store Address and Selling Locations"
+   },
+   {
+    "type": "p",
+    "text": "Your store's own settings influence which addresses checkout accepts. In WooCommerce general settings, confirm the store base address, city, postcode, and country are complete and current. Then check the selling locations and shipping locations options, because restricting where you sell or ship can block customers you actually serve. If you ship internationally, the relevant countries must be allowed, not only your home country. After any change, save and retest from the cart. Incorrect base details can also affect tax and delivery estimates, so treat this as a general store health check."
+   },
+   {
+    "type": "h2",
+    "text": "🧾 8. Confirm Checkout Address Fields and Postcode Entry"
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce cannot match a zone until it knows where the order is going. At checkout, the customer must enter country, state where required, city, and postcode before rates can be calculated accurately. If your checkout hides or removes address fields, or a customer leaves the postcode blank, shipping may stay empty or fall back to an unexpected zone. Test checkout yourself and fill every field exactly as a customer would. If the wider checkout also misbehaves, work through our guide to [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working) before changing more settings."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 9. Clear Cache and Test in a Private Window"
+   },
+   {
+    "type": "p",
+    "text": "Old data can make a fixed store look broken. If you use a caching or optimisation plugin, clear its cache after changing shipping settings, and consider clearing WooCommerce transients under WooCommerce, Status, Tools if rates still look stale. Then test in a private or incognito browser window, logged out, using a real delivery address in the area you serve. Add a physical product, enter the full address, and watch which zone and methods appear. Repeat for a second area, such as another state or country, to confirm each zone behaves as intended."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 10. Understand the No Shipping Methods Message"
+   },
+   {
+    "type": "p",
+    "text": "The message saying there are no shipping methods available means WooCommerce found no method it could offer for that cart and address. It does not mean the product is out of stock or that payment is broken. In practice it points back to the checks above: the address matched a zone with no methods, matched no zone at all, failed a postcode rule, or only qualified for free shipping whose conditions were not met. Reproduce the message with the customer's exact address, then walk the zone list top to bottom until you find where the match goes wrong."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Enable shipping calculations in WooCommerce shipping options",
+     "Confirm each zone region matches the customer's country and state",
+     "Check postcode ranges and wildcards for typing errors",
+     "Drag specific zones above broad zones, first match wins",
+     "Add at least one enabled method inside every zone",
+     "Review free shipping minimum amount and coupon conditions",
+     "Test with a physical product, not virtual or downloadable only",
+     "Verify shipping classes, store address and selling locations",
+     "Enter a full checkout address including postcode",
+     "Clear cache and retest in a private window with a real address"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Shipping problems are usually configuration problems, and configuration can be fixed methodically. If rates still refuse to appear after these checks, note the exact address, product, and zone you expected to match before asking for help, because that detail speeds up any diagnosis. Clean product data helps too, as covered in [WooCommerce product import errors](/blog/woocommerce-product-import-errors), and once checkout works smoothly, [WooCommerce abandoned cart recovery](/blog/woocommerce-abandoned-cart-recovery) can win back shoppers who left earlier. For hands-on help, explore our [Services](/services), grab a guide from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes)."
+   }
+  ]
+ },
+ {
+  "slug": "clean-product-list-in-excel",
+  "title": "Clean a Product List in Excel for Shopify and WooCommerce Upload (2027)",
+  "description": "Clean your product list in Excel before Shopify or WooCommerce upload with formulas for SKUs, prices, duplicates, titles and image URLs that work.",
+  "category": "Excel",
+  "date": "2026-12-27",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A supplier product list rarely uploads cleanly the first time. Titles carry extra spaces, SKUs lose their leading zeros, prices arrive as text with currency symbols, and the same product appears twice under slightly different names. Cleaning the file in Excel first is far faster than fixing hundreds of broken products inside Shopify or WooCommerce. Work through these steps in order, check each result, and only then export your file for import."
+   },
+   {
+    "type": "h2",
+    "text": "💾 1. Work on a Copy, Never the Original"
+   },
+   {
+    "type": "p",
+    "text": "Save a backup copy of the supplier file before you change anything, and do all cleaning in a separate working file. That way, if a formula overwrites good data or a sort goes wrong, you can start again from the untouched original. Keep one header row at the top, with clear column names such as SKU, Title, Price, Stock, Category and Image URL. Delete decorative title rows, merged cells and notes above the headers, because importers expect the first row to name the columns."
+   },
+   {
+    "type": "h2",
+    "text": "🧹 2. Remove Blank Rows and Blank Products"
+   },
+   {
+    "type": "p",
+    "text": "Blank rows in the middle of a list can stop an import or create empty products. Select the whole table, sort by SKU or Title so blanks gather together, then delete the fully empty rows. Also check for rows that have a title but no SKU or price, since those are usually incomplete supplier entries. A quick length check helps: `=LEN(TRIM(A2))` returns 0 for a cell that looks filled but contains only spaces. Related import quirks are covered in our guide to [Excel CSV import dates and numbers](/blog/excel-csv-import-dates-numbers)."
+   },
+   {
+    "type": "h2",
+    "text": "✂️ 3. Trim Titles and Remove Hidden Characters"
+   },
+   {
+    "type": "p",
+    "text": "Copied titles often contain double spaces, trailing spaces and invisible characters from supplier systems. In a helper column, use `=TRIM(CLEAN(A2))` where A2 holds the original title. TRIM removes leading, trailing and repeated internal spaces, while CLEAN strips non-printing characters. For example, a title stored as two spaces, then \"Blue Cotton Shirt\", then three spaces becomes simply \"Blue Cotton Shirt\". Check a few results, then copy the helper column and paste it back as values over the title column."
+   },
+   {
+    "type": "h2",
+    "text": "🔤 4. Fix Capitalisation Carefully"
+   },
+   {
+    "type": "p",
+    "text": "Inconsistent capitalisation makes a catalogue look untidy: \"BLUE SHIRT\", \"blue shirt\" and \"Blue Shirt\" should not sit side by side. `=PROPER(A2)` capitalises the first letter of each word, `=UPPER(A2)` makes everything capitals, and `=LOWER(A2)` makes everything lowercase, which suits tags and handles. Use PROPER with caution, though: it turns \"iPhone case\" into \"Iphone Case\", \"USB cable\" into \"Usb Cable\", and can mangle brand names. Always scan the results before pasting them back as values."
+   },
+   {
+    "type": "h2",
+    "text": "🔢 5. Protect SKUs and Leading Zeros"
+   },
+   {
+    "type": "p",
+    "text": "SKUs are identifiers, not numbers, so treat them as text. If a SKU such as 00123 is stored as a number, Excel drops the leading zeros and your stock matching breaks. Format the SKU column as Text before pasting data into it, because formatting afterwards cannot restore zeros already lost. If every SKU should be five digits, rebuild them with `=TEXT(A2,\"00000\")`, which turns 123 into 00123. Avoid exporting `=\"'\"&A2`: the apostrophe becomes a real character in the CSV and can corrupt the SKU."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 6. Find Duplicate SKUs Before Importing"
+   },
+   {
+    "type": "p",
+    "text": "Duplicate SKUs cause overwritten products, failed rows or stock attached to the wrong item. Add a helper column beside your SKUs with `=COUNTIF($A:$A,A2)>1`, where column A holds the SKUs. It returns TRUE for every SKU that appears more than once and FALSE for unique ones. Filter for TRUE, then decide which row is correct, merge any useful details, and delete the extras. For the full method, see our guide to [remove duplicates in Excel](/blog/remove-duplicates-in-excel) before deleting anything."
+   },
+   {
+    "type": "h2",
+    "text": "💰 7. Turn Prices into Real Numbers"
+   },
+   {
+    "type": "p",
+    "text": "Prices copied from supplier sheets often arrive as text such as \"$1,299.00\", and importers may reject them or import them as zero. Clean them with `=VALUE(SUBSTITUTE(SUBSTITUTE(B2,\"$\",\"\"),\",\",\"\"))`, where B2 holds the text price. The inner SUBSTITUTE removes the dollar sign, the outer one removes the thousands comma, and VALUE converts the result into the number 1299. Adjust the symbols to match your file, for example removing \"Rs \" instead. Afterwards, format the column as a number with two decimal places and spot-check totals."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 8. Flag Missing Prices and Stock"
+   },
+   {
+    "type": "p",
+    "text": "A product with no price or no stock value can import as free, out of stock, or not at all. Add check columns such as `=IF(B2=\"\",\"Missing price\",B2)` for price and `=IF(C2=\"\",\"Missing stock\",C2)` for stock, then filter for the warning text and fix those rows at the source. Also confirm stock is a whole number with no commas, units or words like \"in stock\" mixed in. Decide deliberately whether missing stock should become zero or whether the product should be left out of this upload."
+   },
+   {
+    "type": "h2",
+    "text": "🖼️ 9. Check Image URLs Actually Look Like URLs"
+   },
+   {
+    "type": "p",
+    "text": "Broken image links are one of the most common upload disappointments. Test each image cell with `=LEFT(D2,4)=\"http\"`, where D2 holds the image URL: it returns TRUE when the value starts with \"http\" and FALSE for file names, folder paths or blanks. Wrap it for readability as `=IF(LEFT(D2,4)=\"http\",\"OK\",\"Check URL\")`, then filter for \"Check URL\" and repair those rows. Also remove spaces inside URLs, since a single space can stop an image loading even when the address is otherwise correct."
+   },
+   {
+    "type": "h2",
+    "text": "📏 10. Use LEN to Catch Short and Overlong Text"
+   },
+   {
+    "type": "p",
+    "text": "The LEN function counts characters, which makes it a fast quality check across thousands of rows. Use `=LEN(A2)` beside titles and descriptions, then filter for suspicious values: a title of three characters is probably truncated, and one far longer than the rest may contain a whole description pasted into the wrong column. You can flag them directly with `=IF(LEN(A2)>120,\"Too long\",\"OK\")`, adjusting the limit to your store's style. The same check works well for meta titles and short descriptions."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 11. Standardise Categories, Tags and Variants"
+   },
+   {
+    "type": "p",
+    "text": "Categories and tags must be spelled identically every time, or your store fills with near-duplicates like \"T-Shirts\", \"T Shirts\" and \"t-shirts\". Sort by category, scan the list, and use Find and Replace to settle on one spelling per category and tag. Keep variant rows grouped together under their parent product, with the same title or handle pattern and a distinct SKU per variant, and never split a variant group across two files. Consistent grouping is what lets Shopify and WooCommerce build one product with options instead of many single products."
+   },
+   {
+    "type": "h2",
+    "text": "📤 12. Export as CSV UTF-8 and Test Small First"
+   },
+   {
+    "type": "p",
+    "text": "When the sheet is clean, save or export it as CSV UTF-8 so special characters in titles survive the upload. Keep the Excel workbook as your master copy, because the CSV keeps only values, not your helper formulas. Before importing everything, upload a small test batch of five to ten products, including one variant product, and check titles, prices, SKUs, images and categories in the store. If the test fails, our guides to [Shopify CSV import failed](/blog/shopify-csv-import-failed) and [WooCommerce product import errors](/blog/woocommerce-product-import-errors) cover the common causes. Only import the full file once the test batch looks right."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Back up the original file and clean only a working copy",
+     "Keep one clear header row and delete blank rows",
+     "Clean titles with TRIM and CLEAN, then paste back as values",
+     "Fix capitalisation, checking brand names after using PROPER",
+     "Store SKUs as text so leading zeros survive",
+     "Flag duplicate SKUs with COUNTIF and resolve every TRUE",
+     "Convert text prices to real numbers and check missing values",
+     "Test image URLs and use LEN to spot truncated text",
+     "Standardise categories and tags, and group variants together",
+     "Export CSV UTF-8 and import a small test batch first"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A clean spreadsheet is the difference between a smooth upload and an afternoon of repairs. Spend the time in Excel first, test with a small batch, and your full catalogue will import with far fewer surprises. For hands-on help with product uploads, explore our [Services](/services), grab a guide from [Free Downloads](/downloads), or learn the process step by step through [Online Classes](/online-classes)."
+   }
+  ]
+ },
+ {
+  "slug": "ai-chatbots-small-business",
+  "title": "AI Chatbots for Small Business Websites: Setup, Costs and Mistakes (2027)",
+  "description": "Set up an AI chatbot for your small business website without costly mistakes: real free-plan limits, setup steps, human handoff and honest costs.",
+  "category": "AI",
+  "date": "2026-12-27",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "An AI chatbot can answer routine questions at midnight, help visitors find the right page, and free you from typing the same delivery or opening-hours reply all day. It can also give confident wrong answers, frustrate customers, and quietly run up costs if you launch it carelessly. The difference is rarely the tool itself. It is how carefully you prepare the content, set the limits, and keep a human within reach. This guide explains what a small business actually needs, what \"free\" really means, and the mistakes to avoid."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 1. Start With the Job, Not the Tool"
+   },
+   {
+    "type": "p",
+    "text": "Before choosing any chatbot, write down the job you want it to do. For most small businesses, that job is narrow: answer repeat questions, point people to the right product or service page, collect a name and contact detail, and hand anything complicated to a person. A chatbot is not a replacement for good product pages, clear prices, or a visible contact option. If visitors cannot find basic information without chatting, fix those pages first. A narrow, well-defined job makes every later decision, from content to cost, much easier to judge."
+   },
+   {
+    "type": "h2",
+    "text": "❓ 2. List Your Top 20 Questions First"
+   },
+   {
+    "type": "p",
+    "text": "Open your inbox, WhatsApp chats, and order notes, and list the twenty questions customers ask most often. Typical examples include delivery times, returns, payment options, sizing, booking, and whether an item is in stock. Write the correct answer to each one in plain language, exactly as you would want a staff member to say it. This list becomes your testing set as well as your training material. If you cannot answer a question clearly yourself, the chatbot will not magically answer it well either."
+   },
+   {
+    "type": "h2",
+    "text": "📚 3. Feed It Accurate Help Content and Policies"
+   },
+   {
+    "type": "p",
+    "text": "Most modern chatbots answer from content you provide, such as help pages, policy pages, product descriptions, and documents you upload. That content must be current. Remove old prices, expired offers, and delivery promises you no longer keep before the bot ever sees them, because it will repeat outdated information with complete confidence. Keep answers short and specific, and link to the full policy page where detail matters. Treat the source content like staff training material: accurate, dated, and reviewed whenever your business changes."
+   },
+   {
+    "type": "h2",
+    "text": "💸 4. Understand That Free Chat Is Not Free AI"
+   },
+   {
+    "type": "p",
+    "text": "This is where many small businesses get caught out, because a free live-chat plan is not a free AI plan. Tidio's Free plan renews its human conversations monthly, but its Lyro AI allowance is a one-time 50 conversations that does not renew, so the AI part runs out even though the chat widget keeps working. Crisp Free gives you 2 seats with no AI credits included; AI credits come with paid plans. Intercom and its Fin AI have no free plan at all, only a 14-day trial, then per-seat plus per-outcome pricing. Prices and allowances change, so always check the official pricing page before you commit, and work out what a normal month of conversations would actually cost you."
+   },
+   {
+    "type": "h2",
+    "text": "🛑 5. Never Let the Bot Invent Prices, Stock or Promises"
+   },
+   {
+    "type": "p",
+    "text": "An AI chatbot should never guess a price, claim an item is in stock, or promise a delivery date unless it is reading that information from a reliable, connected source. Instruct it to say it does not know and offer a human instead. Test this deliberately: ask about a product you do not sell, a discount that does not exist, and a delivery promise you cannot keep. If the bot invents an answer to any of those, tighten its instructions and content before real customers meet it. One invented promise can cost more trust than a hundred correct answers earn."
+   },
+   {
+    "type": "h2",
+    "text": "🙋 6. Make Human Handoff Obvious and Easy"
+   },
+   {
+    "type": "p",
+    "text": "Every chatbot needs a clear escape route to a person. Show how to reach a human, state your working hours honestly, and collect a name, email, or phone number when nobody is available so the conversation is not lost. Hiding human contact behind a bot that cannot help is one of the fastest ways to lose a ready buyer. A good handoff also passes the conversation history to you, so the customer never has to repeat everything. The same principle applies to your own workflows, as covered in our guide to [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers)."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 7. Test Wrong Answers Before You Launch"
+   },
+   {
+    "type": "p",
+    "text": "Do not launch site-wide on day one. Start on a few pages, or with a small share of visitors, and test like a difficult customer. Ask questions in different words, with spelling mistakes, and about topics outside your business. Check that the bot admits uncertainty, links to the right pages, and hands over when it should. Read every transcript from the first week personally. You will find gaps in your help content that no settings page would ever have shown you, and fixing them early is cheap."
+   },
+   {
+    "type": "h2",
+    "text": "🔒 8. Handle Privacy and Consent Properly"
+   },
+   {
+    "type": "p",
+    "text": "A chatbot collects personal information, sometimes including names, addresses, order details, and payment questions. Tell visitors what you collect and why, link to your privacy policy, and never ask for full card details or passwords inside chat. Check where conversation data is stored, who can access it, and how long it is kept, especially if your customers are in regions with strict privacy rules. If a visitor asks for their data to be deleted, you need a workable way to do it. Privacy is part of setup, not an afterthought."
+   },
+   {
+    "type": "h2",
+    "text": "📊 9. Review Transcripts and Measure What Matters"
+   },
+   {
+    "type": "p",
+    "text": "Once the chatbot is live, review transcripts weekly and sort conversations into resolved, handed over to a human, and failed. A high resolution rate means little if the answers were wrong, so sample resolved chats and check them for accuracy. Track which questions still reach you, which pages visitors were on when they asked, and where people abandon the chat. Those patterns tell you which help pages to improve and whether the bot is earning its cost. If you run a store, compare this with other conversion work such as [Shopify abandoned checkout recovery](/blog/shopify-abandoned-checkout-recovery) before spending more."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 10. Avoid the Three Classic Mistakes"
+   },
+   {
+    "type": "p",
+    "text": "The first classic mistake is hiding human contact, which turns a helpful tool into a wall. The second is training the bot on outdated pages, so it confidently repeats last year's prices and policies. The third is launching site-wide on day one, before you have seen a single real transcript. Each mistake is avoidable with a slow rollout, current content, and weekly review. Also keep your wider toolset lean: a chatbot added to a cluttered site helps nobody, so review your setup against our [best free Shopify apps](/blog/best-free-shopify-apps) checklist if you sell online."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Define one narrow job for the chatbot before choosing a tool",
+     "List your top 20 customer questions with correct answers",
+     "Clean up help pages and policies before feeding them to the bot",
+     "Check what \"free\" really includes on the official pricing page",
+     "Block invented prices, stock claims and delivery promises",
+     "Make human handoff visible, with honest working hours",
+     "Test wrong, vague and out-of-scope questions before launch",
+     "Explain privacy and consent, and never collect card details in chat",
+     "Start on a few pages, not site-wide on day one",
+     "Review transcripts weekly and measure resolved versus handed over"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "An AI chatbot works best as a careful assistant, not an unsupervised salesperson. Prepare accurate content, respect the real limits of free plans, keep a human easy to reach, and review what it actually says every week. For help setting up your website tools properly, explore our [Services](/services), grab a guide from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes). Start small, measure honestly, and expand only when the transcripts prove it is helping."
+   }
+  ]
+ },
+ {
    "slug": "shopify-speed-optimization",
    "title": "Shopify Speed Optimization: 13 Ways to Make Your Store Load Faster (2027)",
    "description": "Make your Shopify store load faster with 13 practical fixes for images, apps, themes, scripts and mobile speed, without risky shortcuts or code.",
