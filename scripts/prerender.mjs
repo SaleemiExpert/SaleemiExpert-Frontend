@@ -130,15 +130,6 @@ const STATIC_ROUTES = [
       "How SaleemiExpert collects and uses information from the contact form, cookies and visitor statistics.",
   },
   {
-    path: "/try-before-you-hire",
-    title: "Try Before You Hire | SaleemiExpert",
-    description:
-      "See a free sample of Shopify product upload, WooCommerce import and Excel cleanup with your own store name before you hire SaleemiExpert.",
-    h1: "Try Before You Hire",
-    intro:
-      "See a free sample of Shopify, WooCommerce and Excel work with your own store name before you pay.",
-  },
-  {
     path: "/blog",
     title: "Blog — Shopify, WooCommerce & Freelancing Guides | SaleemiExpert",
     description:

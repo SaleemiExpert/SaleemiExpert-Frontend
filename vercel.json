@@ -179,14 +179,6 @@
         },
         {
             "destination": "/index.html",
-            "source": "/try-before-you-hire"
-        },
-        {
-            "destination": "/index.html",
-            "source": "/try-before-you-hire/"
-        },
-        {
-            "destination": "/index.html",
             "source": "/downloads"
         },
         {

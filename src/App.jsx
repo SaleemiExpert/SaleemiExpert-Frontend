@@ -34,7 +34,6 @@ const BlogAdminPage = lazy(() =>
 import { ContactPage } from "./pages/ContactPage";
 import { FaqsPage } from "./pages/FaqsPage";
 import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage";
-const TryBeforeYouHirePage = lazy(() => import("./pages/TryBeforeYouHirePage"));
 import { NotFoundPage } from "./pages/NotFoundPage";
 import { LeaveReviewPage } from "./pages/LeaveReviewPage";
 
@@ -192,14 +191,6 @@ export default function App() {
               element={
                 <PublicLayout>
                   <PrivacyPolicyPage />
-                </PublicLayout>
-              }
-            />
-            <Route
-              path="/try-before-you-hire"
-              element={
-                <PublicLayout>
-                  <TryBeforeYouHirePage />
                 </PublicLayout>
               }
             />
