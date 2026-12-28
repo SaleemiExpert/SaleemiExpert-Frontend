@@ -2,6 +2,514 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
  {
+  "slug": "shopify-discount-code-not-working",
+  "title": "Shopify Discount Code Not Working? 11 Reasons and Fixes (2027)",
+  "description": "Shopify discount code not working? Check 11 common causes, from expiry and usage limits to combinations, eligibility and checkout rules, with fixes.",
+  "category": "Shopify",
+  "date": "2026-12-28",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A customer enters your promo code, sees an error, and leaves without buying. That small moment can cost a sale you already worked hard to win, especially if they arrived from an abandoned checkout email. Our guide to [Shopify abandoned checkout recovery](/blog/shopify-abandoned-checkout-recovery) explains why that final step matters so much. Most discount failures come from a setting you can check in minutes. Work through the eleven reasons below, testing in a fresh checkout after each change."
+   },
+   {
+    "type": "h2",
+    "text": "🔤 1. Typo, Case, or Extra Spaces"
+   },
+   {
+    "type": "p",
+    "text": "Start with the simplest cause. Copy the code directly from **Discounts** in your Shopify admin and paste it into checkout instead of typing it from memory. Customers often confuse similar characters, add a trailing space when copying from email, or use an old code from a screenshot. Check that the code shown in your banner, email, social post, and product page is character-for-character identical everywhere. If the code is long or hard to read, replace it with a short, clear one and update every place it appears. Then test it yourself in an incognito window."
+   },
+   {
+    "type": "h2",
+    "text": "⏰ 2. Inactive, Expired, or Not Started Yet"
+   },
+   {
+    "type": "p",
+    "text": "Open the discount and check its status and dates before changing anything else. A code may be drafted but not active, scheduled to start tomorrow, or already expired because the end date uses a different time zone than you expected. Confirm the start date, end date, and time in your store settings, then save and retest. If you extended a sale verbally but never updated the discount, customers will still see the original expiry. For seasonal offers, set the dates first, activate the discount, and only then announce the code publicly."
+   },
+   {
+    "type": "h2",
+    "text": "🔢 3. Usage Limit Already Reached"
+   },
+   {
+    "type": "p",
+    "text": "Shopify lets you limit total uses and uses per customer. If a popular code hit its total limit, it will stop working for everyone, even though it still looks active in the admin. A per-customer limit can also block a returning shopper who already redeemed it once. Open the discount, review both limits, and compare them with the usage count shown. Raise or remove a limit only if the offer economics still work for you. If the limit was intentional, replace the public message with a clear note that the offer has ended."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 4. Minimum Purchase Requirement Not Met"
+   },
+   {
+    "type": "p",
+    "text": "Many codes require a minimum order value or a minimum quantity of items. The customer may be below the threshold because a sale item, gift card, or shipping charge does not count the way they expect, or because removing one item dropped the subtotal. Check the minimum requirement on the discount and test with a cart clearly above it. If customers keep failing here, state the threshold wherever you promote the code, for example in the announcement bar and cart drawer. Clear wording prevents frustration and reduces support messages asking why the code failed."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 5. Eligible Products or Collections Do Not Match"
+   },
+   {
+    "type": "p",
+    "text": "A discount may apply only to specific products, variants, or collections. If the cart contains items outside that selection, the code can fail or discount only part of the order. Check whether newly added products were included, whether a variant was excluded, and whether the collection still contains the items you intended. Collections based on tags or conditions can change quietly when products are edited. Test with one known eligible product first. If that works, add the customer's other items one by one to find which product is outside the offer."
+   },
+   {
+    "type": "h2",
+    "text": "👤 6. Customer Eligibility Rules Block the Shopper"
+   },
+   {
+    "type": "p",
+    "text": "Some discounts are limited to specific customers, customer segments, or email subscribers. A guest checkout, a different email address, or a customer who has not joined the segment yet can be rejected even with the correct code. Open the discount and review the customer eligibility setting carefully. Then test while signed in with an eligible test account, not only as a guest. If the offer is meant for everyone, change the eligibility to all customers. If it is a private offer, tell recipients exactly which email address they must use at checkout."
+   },
+   {
+    "type": "h2",
+    "text": "🔗 7. Discount Combinations Conflict"
+   },
+   {
+    "type": "p",
+    "text": "Automatic discounts can combine with discount codes, but only when combinations are allowed on each discount involved. Shopify groups discounts into product, order, and shipping classes, so check the combination settings on both discounts, not just the code. Per order, customers can use up to five product or order codes plus one shipping code, and only one shipping discount applies. Multiple product discounts on the same line item require Shopify Plus. You can also have at most 25 active automatic discounts, including app discounts, so deactivate old automatic offers you no longer need."
+   },
+   {
+    "type": "h2",
+    "text": "🎁 8. Buy X Get Y Conditions Are Not Fulfilled"
+   },
+   {
+    "type": "p",
+    "text": "Buy X Get Y offers fail when the qualifying quantity, product, or collection is missing from the cart. The free or discounted item may also need to be added manually unless your setup adds it automatically. Read the discount conditions exactly: how many items must be bought, which items qualify, how many discounted items are allowed, and whether the cheapest item is discounted. Recreate the offer in a test cart step by step. If customers must add the gift themselves, say so clearly on the product page, in the cart, and in the promotion message."
+   },
+   {
+    "type": "h2",
+    "text": "🚚 9. Shipping Discount Has No Matching Shipping Rate"
+   },
+   {
+    "type": "p",
+    "text": "A free-shipping or shipping-discount code cannot work if no eligible shipping rate exists for the customer's address, zone, weight, or order value. The code may be correct while the shipping setup blocks it. Test with the customer's country and a realistic cart, then review zones, rates, and any price or weight conditions. Our [Shopify shipping settings guide](/blog/shopify-shipping-settings) walks through the checks in detail. Also remember that only one shipping discount can apply to an order, so an automatic shipping offer may already be using that slot."
+   },
+   {
+    "type": "h2",
+    "text": "🌐 10. Sales Channel or Checkout Does Not Support It"
+   },
+   {
+    "type": "p",
+    "text": "Discount combinations work on the Online Store, through the Storefront API, and on Shopify POS, but not in external checkouts. A code that works on your website may therefore behave differently in a marketplace, social channel, or third-party checkout. Test the exact channel where the customer failed, not only your main storefront. Check whether that channel supports discount codes at all and whether the product is published there. If the channel cannot accept the code, adjust the promotion for that channel instead of advertising a code customers cannot redeem."
+   },
+   {
+    "type": "h2",
+    "text": "🧩 11. An App Discount Is Interfering"
+   },
+   {
+    "type": "p",
+    "text": "Discount, bundle, loyalty, and upsell apps can create their own automatic discounts or scripts that conflict with your code. Remember that app discounts count toward the limit of 25 active automatic discounts. Shopify also applies discounts in order: product discounts first, then order discounts, then shipping discounts, so an app offer may change the subtotal before your code is assessed. List every active app discount, pause ones you do not recognise, and retest after each change. If the code works with an app paused, contact that app's support with your exact test cart."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Copy the code exactly, with no extra spaces.",
+     "Confirm the discount is active and within its dates.",
+     "Check total and per-customer usage limits.",
+     "Test with a cart above any minimum requirement.",
+     "Verify eligible products, variants, and collections.",
+     "Test as an eligible, signed-in customer.",
+     "Allow combinations on each discount involved.",
+     "Recreate Buy X Get Y conditions exactly.",
+     "Confirm a matching shipping rate exists.",
+     "Test the same channel and checkout the customer used."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "If your code works but shoppers still leave, review our guide on [why your Shopify product page is not converting](/blog/shopify-product-page-not-converting). For hands-on help, explore our [Services](/services), grab a template from [Free Downloads](/downloads), or build the skill through [Online Classes](/online-classes). Test one change at a time and keep notes."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce-coupon-not-working",
+  "title": "WooCommerce Coupon Not Working? 11 Reasons and Fixes (2027)",
+  "description": "WooCommerce coupon not working? Check expiry, usage limits, spend rules, product restrictions and free shipping settings with these 11 proven fixes.",
+  "category": "WooCommerce",
+  "date": "2026-12-28",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A customer enters your code, clicks Apply, and gets an error instead of a saving. Most WooCommerce coupon problems come from a setting in **Marketing > Coupons**, not broken code. Work through these checks in order, retesting the same cart after each change. If checkout itself also fails, see [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working)."
+   },
+   {
+    "type": "h2",
+    "text": "🔌 1. Coupons Are Disabled in WooCommerce Settings"
+   },
+   {
+    "type": "p",
+    "text": "Go to **WooCommerce > Settings > General**, tick **Enable the use of coupon codes**, and save. If this box is unticked, the coupon field may disappear from cart and checkout, and even a correctly created code does nothing. Also confirm you are testing on the right website if you run staging and live stores side by side. Many “broken coupon” reports are simply a code created on staging but tested on the live checkout, or the other way round. Recreate the code on the correct store, then test again before changing anything else."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 2. The Code or Discount Type Is Wrong"
+   },
+   {
+    "type": "p",
+    "text": "Open **Marketing > Coupons**, edit the coupon, and compare the code character by character with the one customers received. Copied extra spaces, a hyphen typed as an underscore, or similar characters such as the letter O and number 0 are common causes. Next, check **Discount type** and amount on the General tab. Percentage, Fixed cart, and Fixed product discounts behave differently: fixed product applies per eligible item, while fixed cart applies once to the cart. Make sure the amount is not zero and a percentage is entered as a plain number."
+   },
+   {
+    "type": "h2",
+    "text": "📅 3. The Coupon Has Expired"
+   },
+   {
+    "type": "p",
+    "text": "On the General tab, check the **Coupon expiry date**. WooCommerce stops accepting the code after that date, using your site timezone from **Settings > General** in WordPress. If that timezone differs from yours, a coupon can seem to expire early or late in the day. For a promotion ending at midnight, confirm both date and timezone before announcing it. If the campaign should continue, extend the expiry date, save, and test in a fresh cart. Avoid reusing an old code for a new offer, because its restrictions and usage history still apply."
+   },
+   {
+    "type": "h2",
+    "text": "🔢 4. A Usage Limit Has Been Reached"
+   },
+   {
+    "type": "p",
+    "text": "Open the **Usage limits** tab and review every field. **Usage limit per coupon** caps total redemptions by everyone, **Usage limit per user** caps each customer, and another field limits how many items a product discount can apply to. A popular code that hits its total limit will error even though it still looks active in the coupon list. Per-user limits rely on identifying the customer, so guest checkout makes enforcement less reliable. Raise or clear a limit only if that matches your promotion rules, then retest with a fresh cart."
+   },
+   {
+    "type": "h2",
+    "text": "💰 5. Minimum or Maximum Spend Rules Block the Cart"
+   },
+   {
+    "type": "p",
+    "text": "On the **Usage restriction** tab, check **Minimum spend** and **Maximum spend**. WooCommerce compares these thresholds with the cart subtotal for the items, so a cart can look large enough once shipping and tax are added, yet still fall below the minimum for the products themselves. Shipping should not be relied on to reach a threshold, and whether prices include tax changes what the customer sees versus the subtotal being tested. Recreate the exact cart, note the item subtotal before shipping, and adjust the threshold or your promotional wording so customers can qualify easily."
+   },
+   {
+    "type": "h2",
+    "text": "🚫 6. “Individual Use Only” Prevents Stacking"
+   },
+   {
+    "type": "p",
+    "text": "If **Individual use only** is ticked on the Usage restriction tab, that coupon cannot combine with other coupons. Applying it may remove codes already in the cart, or it may be rejected because another code is present. That is correct for many promotions, but it surprises customers expecting a welcome discount and a sale code to stack. Decide deliberately: keep individual use for your strongest offers, and allow stacking only where the combined margin still works. Test both orders of applying the codes, because customers rarely follow your expected sequence."
+   },
+   {
+    "type": "h2",
+    "text": "🔥 7. Sale Items Are Excluded From the Discount"
+   },
+   {
+    "type": "p",
+    "text": "Check **Exclude sale items** on the Usage restriction tab. When ticked, products already on sale receive no coupon discount. If the cart contains only sale products, the code can appear to do nothing or be refused entirely. This protects margin during a sale, but causes complaints when the promotion email never mentions the exclusion. Either untick the box for a storewide offer, or state clearly that sale items are excluded. When testing, try one full-price product and one sale product separately so you can see exactly how the rule behaves."
+   },
+   {
+    "type": "h2",
+    "text": "🛍️ 8. Product or Category Restrictions Do Not Match"
+   },
+   {
+    "type": "p",
+    "text": "Review **Products**, **Exclude products**, **Product categories**, and **Exclude categories** on the Usage restriction tab. A coupon limited to one category will not discount items outside it, and an excluded product can shrink the saving on a mixed cart. Core WooCommerce has no separate virtual-only or downloadable-only toggle, so control those offers through product and category fields, and remember free shipping means little for a cart with nothing to ship. After bulk imports, category mismatches are common; see [WooCommerce product import errors](/blog/woocommerce-product-import-errors) to check your product data carefully before relaunching the offer."
+   },
+   {
+    "type": "h2",
+    "text": "✉️ 9. The Customer’s Email Is Not on the Allowed List"
+   },
+   {
+    "type": "p",
+    "text": "The **Allowed emails** field restricts a coupon to specific billing email addresses. The email entered at checkout must match, so a customer using a work address instead of the personal one that received the offer will be refused. WooCommerce also supports wildcard patterns for a whole domain, useful for staff or partner offers, but one typo blocks everyone. If the coupon is public, clear this field completely. If it is a private goodwill code, resend it to the exact address the customer will use at checkout and ask them to test before paying."
+   },
+   {
+    "type": "h2",
+    "text": "🚚 10. Free Shipping Needs a Matching Shipping Method"
+   },
+   {
+    "type": "p",
+    "text": "Ticking **Allow free shipping** on a coupon is only half the setup. In **WooCommerce > Settings > Shipping**, open the customer’s shipping zone and ensure a **Free shipping** method exists there, with its requirement set to **A valid free shipping coupon**, or the combined option if you also use a minimum order amount. Without that method, the coupon may be accepted yet no free rate appears. Confirm the postcode falls inside the zone, and see [WooCommerce shipping zones not showing](/blog/woocommerce-shipping-zones-not-showing) if rates are missing for other reasons at checkout."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 11. Cache, Checkout Testing, or a Plugin Conflict"
+   },
+   {
+    "type": "p",
+    "text": "Test like a customer: in a private browser window, add an eligible full-price product, apply the code at the cart, and continue to checkout to confirm the total. Clear site and page cache after changing coupon or checkout settings, because cached pages can show stale totals. If the code works privately, the problem is local cache or an old session. If it still fails, use staging to disable coupon, discount, and checkout plugins one at a time, then check **WooCommerce > Status > Logs** for errors at the time of the attempt."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Enable coupons in WooCommerce > Settings > General.",
+     "Check code spelling; remove copied spaces.",
+     "Confirm discount type and amount.",
+     "Verify expiry date and site timezone.",
+     "Review usage limits per coupon and per user.",
+     "Compare spend rules with the item subtotal.",
+     "Decide on Individual use only stacking.",
+     "Check Exclude sale items before promotions.",
+     "Match product, category, and email restrictions.",
+     "Add a coupon-based Free shipping method per zone."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 Need Help Fixing Your WooCommerce Store?"
+   },
+   {
+    "type": "p",
+    "text": "If discounts, shipping, or payments keep costing you orders, explore our [Services](/services) for hands-on WooCommerce help, grab resources from [Free Downloads](/downloads), or build your skills through [Online Classes](/online-classes). Test one change at a time, write your promotion rules down, and your next campaign will run smoothly."
+   }
+  ]
+ },
+ {
+  "slug": "excel-pivottable-for-beginners",
+  "title": "Excel PivotTable for Beginners: Make a Sales Report in Minutes (2027)",
+  "description": "Learn Excel PivotTable step by step: clean sales data, build a category report, group by month, add slicers, and check totals correctly today.",
+  "category": "Excel",
+  "date": "2026-12-28",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You have hundreds of sales rows, and your manager wants one clear answer: which category sold the most this month? Adding rows by hand is slow, and one missed row can ruin the report. A PivotTable groups your data, adds the values, and lets you change the view without rewriting formulas. This guide shows how, step by step."
+   },
+   {
+    "type": "h2",
+    "text": "🧹 1. Start With Clean Data and Clear Headers"
+   },
+   {
+    "type": "p",
+    "text": "A PivotTable can only summarise what it can read clearly, so prepare the source first. Put one header in each column: Date, Product, Category, Qty, and Amount. Each row below should represent one sale or order line. Remove blank rows inside the data, because they can split the range and leave sales out. Fill in missing categories instead of leaving them empty, or those sales appear under a confusing blank label. Keep one type of value per column: dates in Date, quantities in Qty, money in Amount. Tidy first with our guide to [clean a product list in Excel](/blog/clean-product-list-in-excel)."
+   },
+   {
+    "type": "h2",
+    "text": "🔁 2. Remove Duplicates Before You Summarise"
+   },
+   {
+    "type": "p",
+    "text": "Duplicate rows inflate a sales report fast. If the same order was pasted twice, the PivotTable will add it twice, because it cannot know which copy is wrong. Check for repeated order numbers or identical date, product, quantity, and amount combinations. Keep a backup of the original sheet before deleting anything, then remove only rows you are sure are true duplicates. Be careful: two genuine sales can share the same product and amount, so use an order ID where possible. See [remove duplicates in Excel](/blog/remove-duplicates-in-excel) for a safe method."
+   },
+   {
+    "type": "h2",
+    "text": "📋 3. Convert Your Data Into an Excel Table"
+   },
+   {
+    "type": "p",
+    "text": "Click any cell inside the sales data and press Ctrl+T. Tick the option saying the table has headers, then confirm. Your data becomes a proper Excel Table, which you can rename SalesData from the Table Design tab. This step matters: when you add new sales rows directly below the table, it expands automatically, so the PivotTable picks up the new data after a refresh. A table also keeps formatting consistent as the list grows."
+   },
+   {
+    "type": "h2",
+    "text": "🖱️ 4. Insert the PivotTable"
+   },
+   {
+    "type": "p",
+    "text": "Click inside the table, go to Insert, and choose PivotTable. Confirm the source is your table, SalesData, and choose New Worksheet so the report sits on its own sheet. Click OK. Excel creates an empty PivotTable and opens the Fields pane listing Date, Product, Category, Qty, and Amount. Below are four areas: Filters, Columns, Rows, and Values. Rows group the report down the side, Columns group across the top, Values are the numbers calculated, and Filters narrow the whole report. You build everything by dragging fields into these areas."
+   },
+   {
+    "type": "h2",
+    "text": "🧮 5. Build the Category Sales Report"
+   },
+   {
+    "type": "p",
+    "text": "Drag Category into Rows. Excel lists each category once, such as Shoes, Shirts, and Watches. Drag Amount into Values, where it should show Sum of Amount. For example, the report might show Shoes at 4,500, Shirts at 3,200, and Watches at 2,300, with a grand total of 10,000. Those figures add up exactly: 4,500 plus 3,200 plus 2,300 equals 10,000. You can also drag Qty into Values to see units sold beside the money. Rename headings Total Sales and Units Sold, and format money to two decimals."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 6. Check Sum, Not Count"
+   },
+   {
+    "type": "p",
+    "text": "The most common beginner mistake is leaving Amount summarised as Count instead of Sum. Count tells you how many rows exist, not how much money was sold, so many small orders can look bigger than they are. This happens when Amount contains text or blanks, because Excel then defaults to counting. Click the drop down beside the field in Values, choose Value Field Settings, select Sum, and click OK. Then verify the grand total. In a spare cell, calculate =SUM(SalesData[Amount]), or use a plain range such as =SUM(E2:E101). If the PivotTable grand total is in B10 and your check total is in B12, the difference formula =B10-B12 must return zero. If it does not, look for filtered rows, blank categories, or data outside the table. If checking formulas return errors, our guide to [Excel errors explained](/blog/excel-errors-explained) will help."
+   },
+   {
+    "type": "h2",
+    "text": "📅 7. Group Dates by Month"
+   },
+   {
+    "type": "p",
+    "text": "Managers often ask how sales moved month by month. Drag Date into Columns, or into Rows below Category for a stacked layout. Recent Excel versions may group dates into months and years automatically. If not, right click any date in the PivotTable, choose Group, select Months, and add Years if the data spans more than one year. The report now shows one column per month, so January and February are easy to compare. Grouping only works when every Date value is a real Excel date. Fix any text dates in the source first, then refresh."
+   },
+   {
+    "type": "h2",
+    "text": "🎛️ 8. Add Filters and Slicers"
+   },
+   {
+    "type": "p",
+    "text": "Filters let readers focus the report without rebuilding it. Drag Product into Filters to view one product at a time. For a friendlier report, add a slicer: click inside the PivotTable, go to PivotTable Analyze, choose Insert Slicer, and tick Category. A panel of buttons appears. Clicking Shoes shows only Shoes, and holding Ctrl selects more than one category. Remember to clear the slicer before sending the final report, or readers may think categories have disappeared."
+   },
+   {
+    "type": "h2",
+    "text": "🏆 9. Sort the Top Categories and Show Percentages"
+   },
+   {
+    "type": "p",
+    "text": "To rank categories, click any value in the Total Sales column, right click, and choose Sort, then Largest to Smallest. For only the best performers, use Value Filters, choose Top 10, and change the number to suit, such as Top 5. Percentages often explain the story better than raw money. Drag Amount into Values a second time, open Value Field Settings, go to Show Values As, and choose % of Grand Total. In our example, Shoes is 45 percent of 10,000, Shirts is 32 percent, and Watches is 23 percent. The shares add to 100 percent, a quick sanity check. Rename the column Share of Sales."
+   },
+   {
+    "type": "h2",
+    "text": "🔄 10. Refresh After Adding New Data"
+   },
+   {
+    "type": "p",
+    "text": "A PivotTable does not update itself when you type new sales. After adding rows to the source table, click inside the PivotTable and choose Refresh from PivotTable Analyze, or press Alt+F5. Because the source is an Excel Table, new rows are included automatically. A fixed range would ignore new rows below it, another reason to use Ctrl+T. After refreshing, repeat the total check: the difference between the grand total and =SUM(SalesData[Amount]) should still be zero, and new categories should appear in Rows."
+   },
+   {
+    "type": "h2",
+    "text": "🧩 11. Use Calculated Fields With Caution"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes you need a value missing from the source, such as average selling price. Go to PivotTable Analyze, choose Fields, Items and Sets, then Calculated Field, and build =Amount/Qty. This divides total Amount by total Qty per category, giving a genuine weighted average price. The caution: calculated fields work on summarised totals, not individual rows, so they cannot answer every question. For row level logic, such as flagging orders above a threshold, add a helper column in the source table instead. Also watch for blank rows and numbers stored as text, which quietly distort counts, sums, and averages."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "One clear header per column: Date, Product, Category, Qty, Amount",
+     "No blank rows or blank categories inside the source data",
+     "Duplicate order rows checked and removed safely",
+     "Data converted to an Excel Table with Ctrl+T",
+     "PivotTable inserted on a new worksheet from the table",
+     "Category in Rows and Amount in Values as Sum, not Count",
+     "Grand total checked against =SUM(SalesData[Amount]) with zero difference",
+     "Dates grouped by month, with years added when needed",
+     "Slicers added for easy filtering and cleared before sharing",
+     "Report refreshed with Alt+F5 after new sales are added"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A PivotTable turns a long sales list into a report you can trust, as long as the source data is clean and the totals are checked. Start with one simple category report, then add months, slicers, and percentages as confidence grows. Explore our [Services](/services), grab a template from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes)."
+   }
+  ]
+ },
+ {
+  "slug": "ai-automation-small-business",
+  "title": "AI Automation for Small Business: 11 Tasks to Put on Autopilot (2027)",
+  "description": "Automate 11 small business tasks with AI, from lead follow-up to inbox triage, using honest free-plan limits and human approval where it matters.",
+  "category": "AI",
+  "date": "2026-12-28",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Running a small business means the same small jobs keep stealing your day: replying to enquiries, chasing invoices, reminding customers, and tidying spreadsheets. AI automation cannot run your whole business, and it should not try. What it can do is handle the repetitive first draft, the reminder, and the sorting, so you spend your time on decisions, service, and sales. Start with one low-risk task, test it on real examples, keep a human approving anything involving money, refunds, or complaints, and expand only when the results stay accurate for a full week."
+   },
+   {
+    "type": "p",
+    "text": "Free-plan limits decide what is realistic. Zapier Free includes 100 tasks per month, two-step Zaps only, 15-minute polling, and no premium apps. Make Free includes 1,000 credits per month (credits, not operations), 2 active scenarios, and a 15-minute minimum interval. Neither is unlimited, so count monthly volume before building."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 1. Lead Capture Follow-Up"
+   },
+   {
+    "type": "p",
+    "text": "When a website form, WhatsApp enquiry, or marketplace message arrives, speed matters more than a perfect first reply. Set up an automation that saves the lead to a sheet or CRM, tags the source, and sends a short acknowledgement. AI can summarise the enquiry, extract the product, budget, and deadline, and draft a personalised follow-up for your approval. If nobody replies within a set time, send one polite reminder, then stop. Never let automation quote prices, promise delivery dates, or offer discounts without your check."
+   },
+   {
+    "type": "h2",
+    "text": "💬 2. FAQ Replies With Human Handoff"
+   },
+   {
+    "type": "p",
+    "text": "Most small businesses answer the same questions every week: opening hours, delivery areas, payment methods, sizing, and returns basics. Build a small approved answer library first, then let AI match incoming questions to those answers. A good setup replies only when confidence is high, clearly offers a human option. Anything about complaints, refunds, damaged orders, or unusual requests should go straight to you with a summary attached. This is the same careful approach explained in [AI chatbots for small business](/blog/ai-chatbots-small-business). Review unmatched questions weekly to improve the library."
+   },
+   {
+    "type": "h2",
+    "text": "📅 3. Appointment Reminders"
+   },
+   {
+    "type": "p",
+    "text": "Missed appointments waste slots that another customer could have used. Automation can send a confirmation when a booking is made, a reminder the day before, and a short message on the morning with location or joining details. Include simple reschedule and cancel options. AI helps by turning messy booking notes into clear reminder text and flagging clashes or missing phone numbers before messages go out. Test the timing with your own number first, respect quiet hours,. Include your business name so customers recognise it. Keep messages short, polite, and easy to answer."
+   },
+   {
+    "type": "h2",
+    "text": "🧾 4. Invoice and Payment Reminders"
+   },
+   {
+    "type": "p",
+    "text": "Chasing late payments is awkward and easy to postpone. Let automation track due dates and send gentle reminders before the due date, on the day, and a few days after, each with the invoice number, amount, and payment link. AI can draft firmer wording for older invoices, but you should approve anything beyond the first polite nudge. Never let a bot threaten legal action, add fees, or discuss disputed charges on its own. When payment lands, the sequence must stop automatically. Record every reminder so disputes are easy to check."
+   },
+   {
+    "type": "h2",
+    "text": "📦 5. Order Status Updates"
+   },
+   {
+    "type": "p",
+    "text": "After buying, customers want reassurance their order is moving. Connect your store or order sheet so status changes trigger short updates for confirmed, packed, shipped, out for delivery, and delivered. AI can rewrite technical courier messages into plain language and add the tracking link, expected date, and support contact. Keep each message brief and consistent, and avoid promising exact delivery times you cannot control. If a parcel is delayed, automation should alert you first so a human can apologise and explain. Proactive updates reduce \"where is my order\" messages."
+   },
+   {
+    "type": "h2",
+    "text": "⭐ 6. Review Requests"
+   },
+   {
+    "type": "p",
+    "text": "Happy customers often forget to leave a review. Automation can send one friendly request a few days after delivery or service completion, with a direct link and a thank-you for their order. AI can personalise the message using the product name, but it must never write the review, offer rewards for five stars, or filter only positive feedback in a misleading way. If a customer replies with a problem instead, route that message to you immediately and pause further requests. Thank reviewers personally when a thoughtful reply is appropriate and welcome."
+   },
+   {
+    "type": "h2",
+    "text": "📣 7. Social Captions and Content Repurposing"
+   },
+   {
+    "type": "p",
+    "text": "Turn a product launch, customer question, or blog post into several captions, a short video script outline, and a story prompt, then edit them in your own voice before posting. AI is strong at shortening, changing tone, and suggesting hooks. Keep a simple content bank with approved facts, prices you have verified, and photos you own. Freelancers can borrow the same workflow from [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers): draft fast with AI, then human-edit before anything public. Schedule approved posts in batches to protect time for customer work."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 8. Product Description Drafts"
+   },
+   {
+    "type": "p",
+    "text": "Writing descriptions is slow when suppliers send only bullet points. Give AI your verified product facts, target customer, and tone, then ask for a clear title, benefit-led description, feature bullets, and care or sizing notes. Always check dimensions, materials, compatibility, and claims yourself, because AI can confidently invent details that create returns. Pair the text with honest images; the guide to [AI product photos](/blog/ai-product-photos) explains where editing helps and where it misleads. Reuse approved templates for similar products, then adjust details for each variant carefully before publishing."
+   },
+   {
+    "type": "h2",
+    "text": "📊 9. Spreadsheet Cleanup and Report Summaries"
+   },
+   {
+    "type": "p",
+    "text": "Messy sheets cause wrong prices and duplicate customers. Automation can standardise phone numbers, trim extra spaces, flag missing SKUs, highlight duplicates, and copy clean rows into a reporting tab. AI then summarises the week in plain language: top products, slow movers, unpaid invoices, and unusual changes worth checking. Keep formulas in the sheet itself where possible, and let AI explain results rather than calculate money totals unchecked. Always work on a copy first, compare row counts before and after. Name cleaned files clearly with the date included."
+   },
+   {
+    "type": "h2",
+    "text": "📝 10. Meeting Notes to Tasks"
+   },
+   {
+    "type": "p",
+    "text": "Meetings fail when actions stay buried in notebooks. Record with permission, transcribe the call, and let AI extract decisions, owners, deadlines, and open questions into a task list. Review the list before sending it, because names, numbers, and commitments are exactly where transcription errors hurt most. Automation can then create calendar reminders, assign tasks in your project tool, and send a short summary to attendees. Keep sensitive discussions out of tools your team has not approved, and delete recordings according to your privacy policy."
+   },
+   {
+    "type": "h2",
+    "text": "📥 11. Inbox Triage"
+   },
+   {
+    "type": "p",
+    "text": "A crowded inbox hides urgent messages between newsletters. Set rules and AI labels to sort mail into urgent, customer, supplier, invoice, and read-later groups, then summarise long threads in two or three lines. Draft replies can be prepared for routine messages, but sending should stay manual until you trust the quality. Anything involving refunds, complaints, contracts, or personal data needs your eyes first. Check the spam and promotions folders during your test week so important mail is not buried by a bad rule. Review labels weekly and fix repeated sorting mistakes."
+   },
+   {
+    "type": "h2",
+    "text": "✅ Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Pick one low-risk task and measure its time today.",
+     "Write approved answers and templates before connecting tools.",
+     "Test with your own email and phone number before customers see it.",
+     "Keep human approval for money, refunds, complaints, and discounts.",
+     "Check free-plan limits against your real monthly volume before building.",
+     "Share only customer data the automation genuinely needs.",
+     "Add a clear human handoff option to every customer-facing message.",
+     "Stop reminders when payment, booking, or delivery completes.",
+     "Review outputs daily during the first week, then weekly once stable.",
+     "Expand only after the first task runs accurately."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "Start small this week: choose the task that interrupts you most, automate the draft or reminder, and keep yourself as the final approver. If you want help planning automations for your store or office workflow, explore our [Services](/services), grab practical templates from [Free Downloads](/downloads), or build the skills step by step in [Online Classes](/online-classes)."
+   }
+  ]
+ },
+ {
   "slug": "shopify-shipping-settings",
   "title": "Shopify Shipping Settings Explained: Zones, Rates and Free Shipping (2027)",
   "description": "Set up Shopify shipping zones, rates and free shipping correctly, avoid checkout errors, and test delivery options before your customers do.",
