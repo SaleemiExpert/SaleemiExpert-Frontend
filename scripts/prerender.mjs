@@ -10,8 +10,6 @@ import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { BLOG_POSTS } from "../src/constants/blogPosts.js";
-import { cleanBlocks, cleanDescription } from "../src/constants/blog.js";
-import { FIVERR_PROFILE, FIVERR_REVIEWS } from "../src/constants/fiverrReviews.js";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const dist = join(root, "dist");
@@ -81,10 +79,10 @@ const STATIC_ROUTES = [
     path: "/pricing",
     title: "Pricing — Product Upload & Store Services | SaleemiExpert",
     description:
-      "Transparent pricing for Shopify and WooCommerce product uploads, CSV imports and store setup. Packages from $199 — get a free quote within 1 hour.",
+      "Transparent pricing for Shopify and WooCommerce product uploads, CSV imports and store setup. Packages from $299 — get a free quote within 1 hour.",
     h1: "Pricing",
     intro:
-      "Product upload and e-commerce service packages from $199. Every package includes accurate listings, image handling and revisions until the work is right.",
+      "Product upload and e-commerce service packages from $299. Every package includes accurate listings, image handling and revisions until the work is right.",
   },
   {
     path: "/contact",
@@ -132,22 +130,13 @@ const STATIC_ROUTES = [
       "How SaleemiExpert collects and uses information from the contact form, cookies and visitor statistics.",
   },
   {
-    path: "/fiverr-reviews",
-    title: `Fiverr Reviews — ${FIVERR_PROFILE.rating.toFixed(1)}★ from ${FIVERR_PROFILE.totalReviews} Clients | SaleemiExpert`,
-    description: `Read all ${FIVERR_PROFILE.totalReviews} Fiverr reviews for SaleemiExpert (@${FIVERR_PROFILE.username}), Level 2 Shopify & WooCommerce product upload specialist rated ${FIVERR_PROFILE.rating.toFixed(1)} out of 5.`,
-    h1: "What Clients Say on Fiverr",
-    intro: `SaleemiExpert is a Level 2 Fiverr seller (@${FIVERR_PROFILE.username}) rated ${FIVERR_PROFILE.rating.toFixed(1)} out of 5 from ${FIVERR_PROFILE.totalReviews} client reviews for Shopify, WooCommerce and bulk product upload work.`,
-    body: FIVERR_REVIEWS.slice(0, 30)
-      .map(
-        (r) =>
-          `<p>★ ${Number(r.rating).toFixed(1)} — “${esc(r.text)}” — ${esc(r.name)}, ${esc(r.country)} (${esc(r.when)})</p>`,
-      )
-      .join("\n"),
-    links: [
-      ["/services", "E-Commerce Services"],
-      ["/contact", "Contact"],
-      ["/blog", "Blog"],
-    ],
+    path: "/try-before-you-hire",
+    title: "Try Before You Hire | SaleemiExpert",
+    description:
+      "See a free sample of Shopify product upload, WooCommerce import and Excel cleanup with your own store name before you hire SaleemiExpert.",
+    h1: "Try Before You Hire",
+    intro:
+      "See a free sample of Shopify, WooCommerce and Excel work with your own store name before you pay.",
   },
   {
     path: "/blog",
@@ -161,27 +150,20 @@ const STATIC_ROUTES = [
   },
 ];
 
-// Inline markdown in built-in posts: [label](/path), **bold**, `code`.
-const inlineHtml = (text) =>
-  esc(text)
-    .replace(/\[([^\]]+)\]\((\/[^)\s]+|https:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>')
-    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
-    .replace(/`([^`]+)`/g, "<code>$1</code>");
-
 const blockHtml = (block) => {
-  if (block.type === "h2") return `<h2>${inlineHtml(block.text)}</h2>`;
+  if (block.type === "h2") return `<h2>${esc(block.text)}</h2>`;
   if (block.type === "ul")
-    return `<ul>${block.items.map((item) => `<li>${inlineHtml(item)}</li>`).join("")}</ul>`;
-  return `<p>${inlineHtml(block.text)}</p>`;
+    return `<ul>${block.items.map((item) => `<li>${esc(item)}</li>`).join("")}</ul>`;
+  return `<p>${esc(block.text)}</p>`;
 };
 
 const blogRoutes = BLOG_POSTS.map((post) => ({
   path: `/blog/${post.slug}`,
   title: `${post.title} | SaleemiExpert`,
-  description: cleanDescription(post.description),
+  description: post.description,
   h1: post.title,
-  intro: cleanDescription(post.description),
-  body: cleanBlocks(post.blocks).map(blockHtml).join("\n"),
+  intro: post.description,
+  body: post.blocks.map(blockHtml).join("\n"),
   links: [
     ["/online-classes", "Online Classes"],
     ["/downloads", "Free Downloads"],
@@ -194,7 +176,7 @@ const blogRoutes = BLOG_POSTS.map((post) => ({
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
-    description: cleanDescription(post.description),
+    description: post.description,
     datePublished: post.date,
     dateModified: post.date,
     author: {
@@ -251,30 +233,30 @@ const portfolioRoutes = async () => {
 const renderRoute = (route) => {
   const canonical = `${SITE}${route.path === "/" ? "/" : route.path}`;
   let html = shell;
-  html = html.replace(/<title>.*?<\/title>/, () => `<title>${esc(route.title)}</title>`);
+  html = html.replace(/<title>.*?<\/title>/, `<title>${esc(route.title)}</title>`);
   html = html.replace(
     /(<meta\s+name="description"\s+content=")[^"]*(")/,
-    (_m, a, b) => `${a}${esc(route.description)}${b}`,
+    `$1${esc(route.description)}$2`,
   );
   html = html.replace(
     /(<meta property="og:title" content=")[^"]*(")/,
-    (_m, a, b) => `${a}${esc(route.title)}${b}`,
+    `$1${esc(route.title)}$2`,
   );
   html = html.replace(
     /(<meta\s+property="og:description"\s+content=")[^"]*(")/,
-    (_m, a, b) => `${a}${esc(route.description)}${b}`,
+    `$1${esc(route.description)}$2`,
   );
   html = html.replace(
     /(<meta property="og:url" content=")[^"]*(")/,
-    (_m, a, b) => `${a}${canonical}${b}`,
+    `$1${canonical}$2`,
   );
   html = html.replace(
     /(<meta name="twitter:title" content=")[^"]*(")/,
-    (_m, a, b) => `${a}${esc(route.title)}${b}`,
+    `$1${esc(route.title)}$2`,
   );
   html = html.replace(
     /(<meta\s+name="twitter:description"\s+content=")[^"]*(")/,
-    (_m, a, b) => `${a}${esc(route.description)}${b}`,
+    `$1${esc(route.description)}$2`,
   );
   const headExtra = [
     `<link rel="canonical" href="${canonical}" />`,
@@ -282,13 +264,13 @@ const renderRoute = (route) => {
       ? `<script type="application/ld+json">${JSON.stringify(route.jsonLd)}</script>`
       : "",
   ].join("\n    ");
-  html = html.replace("</head>", () => `    ${headExtra}\n  </head>`);
+  html = html.replace("</head>", `    ${headExtra}\n  </head>`);
 
   const links = (route.links || [])
     .map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`)
     .join("");
-  const fallback = `<div aria-hidden="true" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">${navHtml}<h1 style="color:#fff">${esc(route.h1)}</h1><p>${esc(route.intro)}</p>${route.body || ""}${links ? `<ul>${links}</ul>` : ""}<p>SaleemiExpert — Shopify &amp; WooCommerce product upload specialist. WhatsApp +92 334 7167040.</p></div>`;
-  html = html.replace('<div id="root"></div>', () => `<div id="root">${fallback}</div>`);
+  const fallback = `<div style="background:#050816;color:#d1d5db;font-family:Inter,Arial,sans-serif;padding:2rem;max-width:900px;margin:0 auto;line-height:1.7">${navHtml}<h1 style="color:#fff">${esc(route.h1)}</h1><p>${esc(route.intro)}</p>${route.body || ""}${links ? `<ul>${links}</ul>` : ""}<p>SaleemiExpert — Shopify &amp; WooCommerce product upload specialist. WhatsApp +92 334 7167040.</p></div>`;
+  html = html.replace('<div id="root"></div>', `<div id="root">${fallback}</div>`);
   return html;
 };
 

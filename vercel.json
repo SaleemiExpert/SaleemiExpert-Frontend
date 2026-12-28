@@ -91,11 +91,6 @@
             "source": "/blog/"
         },
         {
-            "destination": "/fiverr-reviews",
-            "permanent": true,
-            "source": "/fiverr-reviews/"
-        },
-        {
             "destination": "/blog/:slug",
             "permanent": true,
             "source": "/blog/:slug/"
@@ -184,6 +179,14 @@
         },
         {
             "destination": "/index.html",
+            "source": "/try-before-you-hire"
+        },
+        {
+            "destination": "/index.html",
+            "source": "/try-before-you-hire/"
+        },
+        {
+            "destination": "/index.html",
             "source": "/downloads"
         },
         {
@@ -197,14 +200,6 @@
         {
             "destination": "/index.html",
             "source": "/online-classes/"
-        },
-        {
-            "destination": "/index.html",
-            "source": "/fiverr-reviews"
-        },
-        {
-            "destination": "/index.html",
-            "source": "/fiverr-reviews/"
         },
         {
             "destination": "/index.html",
