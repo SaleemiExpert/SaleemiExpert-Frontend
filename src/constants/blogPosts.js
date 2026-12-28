@@ -418,7 +418,7 @@ export const BLOG_POSTS = [
    },
    {
     "type": "p",
-    "text": "Missed appointments waste slots that another customer could have used. Automation can send a confirmation when a booking is made, a reminder the day before, and a short message on the morning with location or joining details. Include simple reschedule and cancel options. AI helps by turning messy booking notes into clear reminder text and flagging clashes or missing phone numbers before messages go out. Test the timing with your own number first, respect quiet hours,. Include your business name so customers recognise it. Keep messages short, polite, and easy to answer."
+    "text": "Missed appointments waste slots that another customer could have used. Automation can send a confirmation when a booking is made, a reminder the day before, and a short message on the morning with location or joining details. Include simple reschedule and cancel options. AI helps by turning messy booking notes into clear reminder text and flagging clashes or missing phone numbers before messages go out. Test the timing with your own number first, respect quiet hours. Include your business name so customers recognise it. Keep messages short, polite, and easy to answer."
    },
    {
     "type": "h2",
