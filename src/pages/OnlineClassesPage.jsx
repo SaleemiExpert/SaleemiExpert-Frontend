@@ -69,7 +69,29 @@ export const OnlineClassesPage = () => {
   };
   const choosePlan = (pkg) => {
     setSelectedPlan(pkg.name);
-    setSelectedSlot(null);
+    setCopiedMethod(null);
+    // Package change par neeche wala selected data auto refresh:
+    // same start date + time, dates naye package ke days ke hisaab se.
+    if (selectedSlot?.dates?.length) {
+      const first = selectedSlot.dates[0];
+      const days = planDays(pkg.name);
+      const dates = Array.from({ length: days }, (_, i) => {
+        const d = new Date(first.y, first.m, first.d + i);
+        const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}-${selectedSlot.hour}`;
+        return {
+          key,
+          hour: selectedSlot.hour,
+          y: d.getFullYear(),
+          m: d.getMonth(),
+          d: d.getDate(),
+          text: `${d.getDate()} ${d.toLocaleString("en-GB", { month: "long" })} ${d.getFullYear()}`,
+          taken: (classInfo.bookedSlots || []).includes(key),
+        };
+      });
+      setSelectedSlot({ ...selectedSlot, days, dates });
+    } else {
+      setSelectedSlot(null);
+    }
     setTimeout(
       () =>
         slotsRef.current?.scrollIntoView({
