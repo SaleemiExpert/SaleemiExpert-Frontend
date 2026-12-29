@@ -57,6 +57,7 @@ export const OnlineClassesPage = () => {
   const slotsRef = useRef(null);
   const paymentRef = useRef(null);
   const [selectedSlot, setSelectedSlot] = useState(null);
+  const [copiedMethod, setCopiedMethod] = useState(null);
   // Consecutive class days per plan (same time every day).
   const planDays = (name = "") => {
     const n = name.toLowerCase();
@@ -1080,8 +1081,13 @@ export const OnlineClassesPage = () => {
                                 name: "Raast ID",
                               },
                             ].map((m) => (
-                              <span
+                              <button
+                                type="button"
                                 key={m.name}
+                                onClick={() => {
+                                  navigator.clipboard?.writeText("03337623998");
+                                  setCopiedMethod(m.name);
+                                }}
                                 style={{
                                   display: "inline-flex",
                                   alignItems: "center",
@@ -1093,6 +1099,9 @@ export const OnlineClassesPage = () => {
                                   fontWeight: 900,
                                   fontSize: "0.9rem",
                                   boxShadow: "0 6px 18px rgba(0,0,0,0.35)",
+                                  border: "none",
+                                  cursor: "pointer",
+                                  font: "inherit",
                                 }}
                               >
                                 <img
@@ -1105,9 +1114,22 @@ export const OnlineClassesPage = () => {
                                     objectFit: "contain",
                                   }}
                                 />
-                              </span>
+                              </button>
                             ))}
                           </div>
+                          <p style={{ color: "#93c5fd", fontSize: "0.8rem", margin: "0 0 0.75rem" }}>
+                            Tap a logo to copy the number
+                          </p>
+                          {copiedMethod && (
+                            <div style={{ backgroundColor: "rgba(22,101,52,0.35)", border: "1px solid #22c55e", borderRadius: "14px", padding: "0.85rem 1rem", margin: "0 auto 1rem", maxWidth: "560px" }}>
+                              <p style={{ color: "#ffffff", fontWeight: 800, margin: "0 0 0.35rem" }}>
+                                ✓ Number copied: 0333 7623998
+                              </p>
+                              <p style={{ color: "#d1fae5", margin: 0, fontSize: "0.92rem" }}>
+                                Open your {copiedMethod} app, paste the number and send {priceText}.
+                              </p>
+                            </div>
+                          )}
                           <div
                             style={{
                               display: "flex",
@@ -1117,30 +1139,12 @@ export const OnlineClassesPage = () => {
                               flexWrap: "wrap",
                             }}
                           >
-                            <div style={{ textAlign: "left" }}>
-                              <div
-                                style={{
-                                  color: "#1C9BEC",
-                                  fontSize: "clamp(1.15rem, 6vw, 1.7rem)",
-                                  fontWeight: 900,
-                                  letterSpacing: "1px",
-                                  lineHeight: 1.2,
-                                  whiteSpace: "nowrap",
-                                }}
-                              >
-                                0333 7623998
-                              </div>
-                              <div
-                                style={{
-                                  color: "#1C9BEC",
-                                  fontWeight: 900,
-                                  fontSize: "clamp(1rem, 5.2vw, 1.45rem)",
-                                  letterSpacing: "1px",
-                                  lineHeight: 1.2,
-                                  whiteSpace: "nowrap",
-                                }}
-                              >
+                            <div style={{ textAlign: "center" }}>
+                              <div style={{ color: "#1C9BEC", fontWeight: 900, fontSize: "clamp(1rem, 5.2vw, 1.45rem)", letterSpacing: "1px", lineHeight: 1.2, whiteSpace: "nowrap" }}>
                                 HAROON SALEEM
+                              </div>
+                              <div style={{ color: "#1C9BEC", fontSize: "clamp(1.15rem, 6vw, 1.7rem)", fontWeight: 900, letterSpacing: "1px", lineHeight: 1.2, whiteSpace: "nowrap" }}>
+                                0333 7623998
                               </div>
                             </div>
                             <button
