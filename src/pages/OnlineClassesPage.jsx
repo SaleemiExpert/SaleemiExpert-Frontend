@@ -1120,10 +1120,11 @@ export const OnlineClassesPage = () => {
                               <div
                                 style={{
                                   color: "#1C9BEC",
-                                  fontSize: "1.7rem",
+                                  fontSize: "clamp(1.15rem, 6vw, 1.7rem)",
                                   fontWeight: 900,
                                   letterSpacing: "1px",
                                   lineHeight: 1.2,
+                                  whiteSpace: "nowrap",
                                 }}
                               >
                                 0333 7623998
@@ -1132,9 +1133,10 @@ export const OnlineClassesPage = () => {
                                 style={{
                                   color: "#1C9BEC",
                                   fontWeight: 900,
-                                  fontSize: "1.45rem",
+                                  fontSize: "clamp(1rem, 5.2vw, 1.45rem)",
                                   letterSpacing: "1px",
                                   lineHeight: 1.2,
+                                  whiteSpace: "nowrap",
                                 }}
                               >
                                 HAROON SALEEM
