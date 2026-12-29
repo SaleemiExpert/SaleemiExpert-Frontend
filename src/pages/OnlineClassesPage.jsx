@@ -12,7 +12,7 @@ import {
   monthCalendar,
 } from "../constants/classes";
 
-const inner = { width: "100%", padding: "0 clamp(1.5rem, 5vw, 6rem)" };
+const inner = { width: "100%", maxWidth: "100vw", boxSizing: "border-box", padding: "0 clamp(1rem, 5vw, 6rem)" };
 
 // Online Classes page — 1-on-1 live classes (Excel, Shopify &
 // WooCommerce, e-commerce) with Daily / Weekly / Monthly packages.
@@ -116,7 +116,7 @@ export const OnlineClassesPage = () => {
   const steps = classInfo.steps;
 
   return (
-    <div style={{ paddingTop: "6rem", backgroundColor: "#050816" }}>
+    <div style={{ paddingTop: "6rem", backgroundColor: "#050816", overflowX: "hidden", maxWidth: "100vw", boxSizing: "border-box" }}>
       <section style={{ width: "100%", padding: "1.5rem 0 3rem" }}>
         <div style={inner}>
           <SectionHeader
@@ -129,11 +129,12 @@ export const OnlineClassesPage = () => {
           {/* Subjects */}
           <div
             style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(min(300px, 100%), 1fr))",
-              gap: "14px",
+              display: "flex",
+              flexWrap: "wrap",
+              gap: "10px",
+              justifyContent: "center",
               marginBottom: "3rem",
-              maxWidth: "1000px",
+              maxWidth: "920px",
               marginLeft: "auto",
               marginRight: "auto",
             }}
@@ -142,28 +143,16 @@ export const OnlineClassesPage = () => {
               <span
                 key={subject}
                 style={{
-                  padding: "14px 20px",
+                  padding: "9px 20px",
                   borderRadius: "9999px",
                   border: "1px solid rgba(28,155,236,0.35)",
                   backgroundColor: "rgba(28,155,236,0.08)",
                   color: "#e5e7eb",
                   fontWeight: 600,
-                  fontSize: "0.95rem",
+                  fontSize: "0.9rem",
+                  maxWidth: "100%",
+                  boxSizing: "border-box",
                   textAlign: "center",
-                  cursor: "default",
-                  transition: "transform 0.3s, box-shadow 0.3s, border-color 0.3s, background-color 0.3s",
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.transform = "translateY(-6px) scale(1.05)";
-                  e.currentTarget.style.boxShadow = "0 18px 50px rgba(28,155,236,0.25)";
-                  e.currentTarget.style.borderColor = "rgba(28,155,236,0.7)";
-                  e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.16)";
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.transform = "translateY(0) scale(1)";
-                  e.currentTarget.style.boxShadow = "none";
-                  e.currentTarget.style.borderColor = "rgba(28,155,236,0.35)";
-                  e.currentTarget.style.backgroundColor = "rgba(28,155,236,0.08)";
                 }}
               >
                 {subject}
@@ -197,7 +186,7 @@ export const OnlineClassesPage = () => {
                     cursor: "pointer",
                     display: "flex",
                     flexDirection: "column",
-                    flex: "1 1 320px",
+                    flex: "1 1 min(320px, 100%)",
                     maxWidth: "380px",
                     padding: "clamp(1.5rem, 2vw, 2rem)",
                     borderRadius: "1.5rem",
