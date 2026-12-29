@@ -857,14 +857,13 @@ export const OnlineClassesPage = () => {
                             <span
                               key={d.key}
                               style={{
-                                padding: "7px 12px",
-                                borderRadius: "999px",
-                                fontSize: "0.78rem",
+                                padding: "7px 4px",
+                                borderRadius: "14px",
+                                fontSize: "0.74rem",
                                 fontWeight: 700,
                                 textAlign: "center",
-                                overflow: "hidden",
-                                textOverflow: "ellipsis",
-                                whiteSpace: "nowrap",
+                                lineHeight: 1.35,
+                                overflowWrap: "break-word",
                                 color: d.taken ? "#f87171" : "#04202b",
                                 backgroundColor: d.taken
                                   ? "rgba(239,68,68,0.15)"
@@ -872,7 +871,9 @@ export const OnlineClassesPage = () => {
                                 border: `1px solid ${d.taken ? "rgba(239,68,68,0.5)" : "#1C9BEC"}`,
                               }}
                             >
-                              Day {i + 1}: {d.text}
+                              Day {i + 1}
+                              <br />
+                              {d.text}
                               {d.hour !== selectedSlot.hour
                                 ? ` · ${slotLabel(d.hour)}`
                                 : ""}
