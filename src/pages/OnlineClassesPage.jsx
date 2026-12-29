@@ -1151,8 +1151,16 @@ export const OnlineClassesPage = () => {
                                 Open your {copiedMethod} app, paste the number and send{" "}
                                 <span style={{ color: "#1C9BEC", fontWeight: 900, fontSize: "clamp(1.05rem, 5.4vw, 1.7rem)", letterSpacing: "1px" }}>
                                   <br />
-                                  {priceText}
+                                  {pkg?.price ? `${pkg.price} Rs` : priceText}
                                 </span>
+                                {pkg?.unit ? (
+                                  <>
+                                    <br />
+                                    <span style={{ color: "#1C9BEC", fontWeight: 900, fontSize: "clamp(1.05rem, 5.4vw, 1.7rem)", letterSpacing: "1px" }}>
+                                      {pkg.unit.replace(/^Rs\s*/i, "")}
+                                    </span>
+                                  </>
+                                ) : null}
                                 .
                               </p>
                             </div>
