@@ -1,6 +1,592 @@
 // Blog posts converted from the free download guides (2026-12-16).
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
+{
+ "slug": "shopify-collections-that-sell",
+ "title": "Shopify Collections That Sell: How to Organize Products the Right Way (2027)",
+ "description": "Learn how Shopify collections work in 2027: sources, conditions, exclusions, sort order, SEO, menus and filters that help shoppers buy faster.",
+ "category": "Shopify",
+ "date": "2026-12-29",
+ "readMinutes": 7,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Good Shopify collections do more than group products. They guide shoppers to the right choice quickly, give search engines clear landing pages, and make promotions easier to run. Messy collections do the opposite: empty pages, duplicate categories, and products buried where nobody finds them. If your store has traffic but weak sales, start with our guide to [why a Shopify store is not getting sales](/blog/shopify-store-not-getting-sales), then rebuild your collections using the steps below."
+  },
+  {
+   "type": "h2",
+   "text": "🗺️ 1. Plan the Structure Before You Create Anything"
+  },
+  {
+   "type": "p",
+   "text": "Start with how customers shop, not how suppliers label products. List your main categories, then subcategories shoppers genuinely compare, such as size, use, material, or price band. Keep the top level short enough to scan in a menu. Write the plan down first, including which products belong in each collection and which search each page should answer. This prevents duplicate intent, where two collections chase the same keyword and split clicks."
+  },
+  {
+   "type": "h2",
+   "text": "🧩 2. Understand Sources: One Collection, Several Ways In"
+  },
+  {
+   "type": "p",
+   "text": "Shopify collections are no longer a simple choice between adding products by hand or setting one rule. A single collection can now combine up to 10 sources. Those sources can include hand-picked products, conditions, variants, another collection, and exclusions. That flexibility is powerful: you can build a \"Summer Sale\" collection from a conditions source for discounted items, add a few hand-picked hero products, and exclude sold-out lines, all in one place. Plan each source with a clear job. If you cannot explain why a source exists, remove it. Fewer, well-named sources are easier to audit when products change."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 3. Use Conditions Carefully and Count the Values"
+  },
+  {
+   "type": "p",
+   "text": "Conditions pull products in automatically when they match rules such as tag, type, vendor, price, or inventory. Each Products or Variants source can hold up to 60 condition values, and each value counts separately — so \"tag is red, blue, green\" uses three values, not one. There are also store-level limits to respect: a maximum of 5,000 collections with conditions, 100 collections containing variants, 50 collections containing another collection, and 5 collections excluding another collection. You are unlikely to hit those ceilings in a normal store, but they reward tidy design. Keep tags consistent, because one typo in a tag quietly drops a product from every condition-based collection that relies on it. When you import products in bulk, check tags and types before publishing; our [Shopify CSV import failed guide](/blog/shopify-csv-import-failed) covers the checks that prevent silent mismatches."
+  },
+  {
+   "type": "h2",
+   "text": "🚫 4. Use Exclusions to Keep Collections Clean"
+  },
+  {
+   "type": "p",
+   "text": "Exclusions remove products that would otherwise qualify. Use them to keep gift cards out of a sale collection, hide discontinued variants from a bestsellers page, or stop one collection inside another from pulling in items you do not want promoted. Exclusions are especially useful when a broad condition is mostly right but catches a few wrong products. Rather than narrowing the condition until it breaks, keep the broad rule and exclude the exceptions. Review exclusions whenever you add new products, though: an old exclusion can hide a product you now want to feature, and nothing on the storefront will warn you."
+  },
+  {
+   "type": "h2",
+   "text": "🔀 5. Set Sort Order With Intent"
+  },
+  {
+   "type": "p",
+   "text": "The first products a shopper sees set the tone for the whole collection. Shopify lets you sort by criteria such as best selling, price, title, or date added, or arrange products manually. Manual order suits curated collections and campaigns, where you want proven sellers and strong images first. Automatic sorting suits large, changing catalogues. Whichever you choose, check the first row on mobile: if the opening products have weak photos, missing prices, or no stock, shoppers assume the rest is the same. Revisit sort order after big imports and seasonal changes, because yesterday's bestseller may now be out of stock."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 6. Write Collection Titles, Descriptions, and Images for SEO"
+  },
+  {
+   "type": "p",
+   "text": "Each collection is a landing page, so treat it like one. Use a clear title that matches how people search, add a short description that explains who the range is for and how to choose, and choose a representative collection image. Avoid copying the same description across similar collections, and avoid keyword stuffing that reads badly. A few honest sentences plus links to related collections usually beat a wall of text. Our [Shopify SEO guide](/blog/shopify-seo-guide) explains how collection pages fit into your wider search strategy. Also check the page title and meta description in the search engine listing section, so the result in Google reads like an invitation, not a filename."
+  },
+  {
+   "type": "h2",
+   "text": "🧭 7. Connect Collections to Menus and Navigation"
+  },
+  {
+   "type": "p",
+   "text": "A collection nobody can reach will not sell. Link your main collections in the header menu, group subcategories under clear headings, and add footer links for important ranges. Keep menu labels short and identical to collection titles where possible, so shoppers are never guessing whether \"Shoes\" and \"Footwear\" are different places. Avoid linking to empty or nearly empty collections from the menu; merge them into a parent collection instead. Test navigation on a phone with one thumb, because that is how many visitors will browse. If a collection matters for a campaign, link it from the homepage and relevant product pages too."
+  },
+  {
+   "type": "h2",
+   "text": "🎚️ 8. Add Filters That Match Real Decisions"
+  },
+  {
+   "type": "p",
+   "text": "Filters help shoppers narrow a large collection by attributes such as size, colour, availability, and price. They only help when product data is consistent: if half your products use \"Black\" and half use \"Blk\", the filter splits one colour into two confusing options. Standardise option names, tags, and metafields before turning filters on, then test each filter to confirm it returns sensible results. Do not enable every possible filter. Too many choices slow people down, and filters that return one product add clicks without value. Choose the three or four attributes customers actually ask about, and keep them in the same order across collections."
+  },
+  {
+   "type": "h2",
+   "text": "⚠️ 9. Avoid the Common Collection Mistakes"
+  },
+  {
+   "type": "p",
+   "text": "The biggest mistakes are simple. Too many empty collections make the store look abandoned and waste crawl attention. Duplicate collections with near-identical products confuse shoppers and search engines. Collections built on messy tags break silently after imports. Sale collections that still contain full-price items damage trust. Campaign collections left in the menu months after the campaign ends make the store feel dated. Audit quarterly: list every collection, its product count, and where it is linked. Merge duplicates, delete or unpublish empty pages, and rename anything unclear. A smaller set of healthy collections almost always outsells a sprawling set nobody maintains."
+  },
+  {
+   "type": "h2",
+   "text": "🧪 10. Test Every Collection Like a Customer"
+  },
+  {
+   "type": "p",
+   "text": "Before announcing a new collection, open it in an incognito window on desktop and mobile. Confirm the right products appear, excluded items are gone, the sort order makes sense, filters work, and every product link opens a page that can actually be bought. Click through to a product and check that page earns the click; our guide to [why a Shopify product page is not converting](/blog/shopify-product-page-not-converting) covers the fixes. Repeat the test after imports, tag changes, and app installs, because collections based on conditions update automatically — including when the update is wrong."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Plan categories around how customers shop, not supplier labels.",
+    "Combine up to 10 sources per collection, each with a clear job.",
+    "Count condition values separately; each source holds up to 60.",
+    "Use exclusions for exceptions instead of breaking broad rules.",
+    "Sort so strong, in-stock products appear first, especially on mobile.",
+    "Write unique titles, descriptions, and images for every collection.",
+    "Link main collections in menus; never link to empty collections.",
+    "Standardise product data before enabling filters.",
+    "Merge duplicates and remove empty or outdated collections.",
+    "Test on mobile and desktop after every import or tag change."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Well-organised Shopify collections make every other improvement work harder, from SEO to ads to email campaigns. If you want help restructuring your catalogue, explore our [Services](/services), pick up a template from [Free Downloads](/downloads), or learn the process step by step in [Online Classes](/online-classes). Start with your best-selling category, fix it properly, then roll the same system across the store."
+  }
+ ]
+},
+{
+ "slug": "woocommerce-categories-and-tags",
+ "title": "WooCommerce Categories and Tags: How to Organize Products That Sell (2027)",
+ "description": "Learn how WooCommerce product categories and tags help shoppers find products faster, improve SEO, and avoid thin, duplicate category pages in 2027.",
+ "category": "WooCommerce",
+ "date": "2026-12-29",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Shoppers rarely scroll through hundreds of products hoping to find the right one. They click a category, narrow the list, and buy when the path feels obvious. WooCommerce product categories are therefore not just admin labels: they shape your menus, filters, search visibility, and visitor confidence. Here is how to plan that structure and avoid mistakes that hurt sales and SEO."
+  },
+  {
+   "type": "h2",
+   "text": "🗂️ 1. Categories vs Tags: Give Each One a Job"
+  },
+  {
+   "type": "p",
+   "text": "Categories are the main shelves of your store. A product normally belongs in one primary category, occasionally two closely related ones, and shoppers browse those shelves from the menu: Men, Women, Shoes, Accessories. Tags are smaller labels that cut across categories, such as \"waterproof\", \"gift under 50\", or \"best seller\". A waterproof jacket and waterproof boots can share a tag while living in different categories."
+  },
+  {
+   "type": "p",
+   "text": "Keep that distinction strict. If every tag repeats a category name, you create extra archive pages competing with the real category. Use categories for the permanent catalogue structure and tags only for cross-cutting collections you will actually link to or promote."
+  },
+  {
+   "type": "h2",
+   "text": "🌳 2. Build a Simple Hierarchy With Subcategories"
+  },
+  {
+   "type": "p",
+   "text": "Categories can have parents, giving you a hierarchy such as Shoes, then Running Shoes, then Trail Running Shoes. Two or three levels are usually enough. Deeper trees force repeated clicking and make it hard to keep every level stocked."
+  },
+  {
+   "type": "p",
+   "text": "Before creating one, ask: will it hold a meaningful number of products now and in six months? Would a customer use this exact phrase? Does it deserve its own menu link? If any answer is no, keep products in the parent and use an attribute or tag instead."
+  },
+  {
+   "type": "h2",
+   "text": "📋 3. Plan the Structure Before You Import Products"
+  },
+  {
+   "type": "p",
+   "text": "The cheapest time to fix categories is before a bulk import. Write the planned tree in a spreadsheet first, with the exact name, parent, and slug for each category. Then map every supplier category to one store category. Supplier names are often inconsistent or duplicated, and this mapping prevents near-identical categories like \"T-Shirts\", \"T Shirts\", and \"Tees\" sitting side by side."
+  },
+  {
+   "type": "p",
+   "text": "Cleaning the source file first makes the import smoother. Our guide to [cleaning a product list in Excel](/blog/clean-product-list-in-excel) shows how to standardise names and remove duplicates before upload, and if the import still fails, work through these [WooCommerce product import errors](/blog/woocommerce-product-import-errors). Use customer wording and consistent capitalisation."
+  },
+  {
+   "type": "h2",
+   "text": "🖼️ 4. Set the Image, Description, and Slug Properly"
+  },
+  {
+   "type": "p",
+   "text": "Each important category deserves a clear image, a short description, and a clean slug. Use a representative photo in a consistent size and style so shoppers recognise the section instantly on the shop page. The description should say, in a sentence or two, what shoppers will find and who it is for."
+  },
+  {
+   "type": "p",
+   "text": "Keep the slug short, lowercase, and readable, such as `running-shoes` rather than `cat-12` or a keyword-stuffed phrase. Changing a slug later changes the URL, so choose well at the start. Redirect old addresses if you rename one."
+  },
+  {
+   "type": "h2",
+   "text": "🧭 5. Show Categories Where Shoppers Actually Look"
+  },
+  {
+   "type": "p",
+   "text": "A good structure only sells if people find it. Put main categories in the primary menu, but resist listing every subcategory there; crowded menus slow decisions on mobile. Show subcategories at the top of the parent category page, in a sidebar, or as image tiles on the shop page, depending on your theme."
+  },
+  {
+   "type": "p",
+   "text": "Also decide what the shop page displays: products, categories, or both. For a large catalogue, category tiles first help visitors narrow down. For a small one, showing products immediately may convert better. Either way, click the full journey yourself, homepage to category to product, and count the taps."
+  },
+  {
+   "type": "h2",
+   "text": "🎨 6. Use Attributes for Filters, Not Tags"
+  },
+  {
+   "type": "p",
+   "text": "Attributes describe measurable options such as size, colour, material, or capacity, and WooCommerce uses them for variations and layered navigation filters. If shoppers filter by size 10 or black, that belongs in an attribute, applied consistently to every relevant product."
+  },
+  {
+   "type": "p",
+   "text": "Tags are loose labels with no hierarchy, so using them for sizes or colours creates inconsistent values and weak archive pages. Simple rule: if it is a specification or filter, make it an attribute; if it is a marketing collection crossing categories, it may be a tag."
+  },
+  {
+   "type": "h2",
+   "text": "🚫 7. Avoid Duplicate and Thin Category Pages"
+  },
+  {
+   "type": "p",
+   "text": "Every category and tag creates an archive page search engines can index. That is an opportunity when the page is useful, and a problem when it is not. Thin pages with one or two products, no description, and a near-duplicate name dilute your main category pages. The same applies to tags created automatically during an import that nobody planned."
+  },
+  {
+   "type": "p",
+   "text": "Audit categories and tags regularly. Merge duplicates into the strongest version, delete empty ones, and consider keeping very small tag archives out of search results while they still work for shoppers. Aim for fewer, fuller pages answering a real browsing need. See our [WooCommerce SEO guide](/blog/woocommerce-seo-guide)."
+  },
+  {
+   "type": "h2",
+   "text": "📥 8. Assign Categories in Bulk With a CSV"
+  },
+  {
+   "type": "p",
+   "text": "With hundreds of products, assigning categories one by one is slow and error-prone. WooCommerce's built-in CSV importer accepts category paths in the file, using a separator for hierarchy, for example `Shoes > Running Shoes`, and commas for more than one category. Prepare those values in your spreadsheet so spelling matches your planned tree exactly."
+  },
+  {
+   "type": "p",
+   "text": "Test with a small batch first: import ten products, check categories and counts on the front end, then run the full file. Keep a backup for the next update. Still deciding on the platform itself? Our [WooCommerce vs Shopify comparison](/blog/woocommerce-vs-shopify) can help before you invest hours restructuring."
+  },
+  {
+   "type": "h2",
+   "text": "⚠️ 9. Common Mistakes That Cost Sales"
+  },
+  {
+   "type": "p",
+   "text": "The biggest mistake is copying a supplier's category tree without questioning it, leaving shoppers facing internal codes and overlapping sections. Next is creating a category for every promotion; seasonal offers belong in a tag, banner, or landing page, not the permanent structure. Third is placing every product in many categories \"just in case\", which makes each page feel random."
+  },
+  {
+   "type": "p",
+   "text": "Watch for orphan subcategories, categories with no image on a visual shop page, and menu links pointing to renamed categories. Check the default \"Uncategorized\" category too: products there usually mean a missed import mapping. Review counts monthly."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 10. SEO Basics for Category Pages"
+  },
+  {
+   "type": "p",
+   "text": "Treat each main category as a landing page: descriptive name, helpful short description, clean slug, and enough products to be worth visiting. Link to important categories from relevant blog posts, guides, and your homepage using natural wording, not the exact keyword repeated everywhere."
+  },
+  {
+   "type": "p",
+   "text": "If you use an SEO plugin, use only one, consistently, rather than stacking tools that fight over the same settings. Keep titles readable instead of stuffing them with repeated phrases, and use sensibly sized images so category pages load quickly on mobile, where slow archives lose shoppers before they see a product."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Categories are the main shelves; tags are cross-cutting labels.",
+    "Keep hierarchy to two or three well-stocked levels.",
+    "Plan and map the tree in a spreadsheet before importing.",
+    "Add a consistent image, short description, and clean slug.",
+    "Main categories in the menu; subcategories on category pages.",
+    "Attributes for size, colour, and filters; tags for collections.",
+    "Merge duplicates; remove empty or thin archive pages.",
+    "Bulk-assign by CSV, testing a small batch first.",
+    "Clear \"Uncategorized\" and review counts monthly."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A tidy structure makes every other improvement work harder, from menus to rankings. For help restructuring a catalogue, importing in bulk, or cleaning supplier data, explore our [Services](/services), grab a template from [Free Downloads](/downloads), or learn the process through [Online Classes](/online-classes)."
+  }
+ ]
+},
+{
+ "slug": "excel-if-formula",
+ "title": "Excel IF Formula Explained With Real-Life Examples (2027)",
+ "description": "Learn the Excel IF formula with real examples: pass or fail, stock status, discounts, nested IF grades, IFS, AND, OR and IFERROR, step by step.",
+ "category": "Excel",
+ "date": "2026-12-29",
+ "readMinutes": 7,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Almost every useful spreadsheet makes a decision: did the student pass, is the product in stock, does this order earn a discount? The Excel IF formula makes those decisions automatically, row after row. Once you understand its three parts, you can label results, calculate prices, and flag problems without checking every cell by hand. This guide explains the IF formula with real-life examples and exact results, then builds up to nested IF, IFS, AND, OR, and IFERROR."
+  },
+  {
+   "type": "h2",
+   "text": "🧩 1. The IF Formula Syntax"
+  },
+  {
+   "type": "p",
+   "text": "Every IF formula follows the same pattern:"
+  },
+  {
+   "type": "p",
+   "text": "`=IF(logical_test, value_if_true, value_if_false)`"
+  },
+  {
+   "type": "p",
+   "text": "The **logical_test** is a question Excel can answer with TRUE or FALSE, such as `B2>=50`. The **value_if_true** is what Excel returns when the answer is TRUE, and **value_if_false** is what it returns when the answer is FALSE. Text results must sit inside double quotes, like `\"Pass\"`. Numbers and cell references do not need quotes. Read the formula out loud as a sentence — \"If B2 is at least 50, show Pass, otherwise show Fail\" — and you will rarely build it wrong."
+  },
+  {
+   "type": "h2",
+   "text": "🎓 2. Example: Pass or Fail From Marks"
+  },
+  {
+   "type": "p",
+   "text": "Suppose column B holds exam marks. Cell B2 contains 72 and cell B3 contains 38. In cell C2, enter:"
+  },
+  {
+   "type": "p",
+   "text": "`=IF(B2>=50,\"Pass\",\"Fail\")`"
+  },
+  {
+   "type": "p",
+   "text": "Because 72 is greater than or equal to 50, the test is TRUE, so C2 shows **Pass**. Copy the same formula down to C3 and it becomes `=IF(B3>=50,\"Pass\",\"Fail\")`. Since 38 is below 50, the test is FALSE and C3 shows **Fail**. One formula, copied down the whole class list, labels every student instantly — and if a mark is corrected later, the label updates itself."
+  },
+  {
+   "type": "h2",
+   "text": "📦 3. Example: Stock Status for E-Commerce"
+  },
+  {
+   "type": "p",
+   "text": "Store owners use IF to turn raw quantities into clear stock labels. Say cell C2 holds the quantity of a product, and you want \"In Stock\" when more than 10 units remain, \"Low Stock\" when only a few are left, and \"Out of Stock\" at zero:"
+  },
+  {
+   "type": "p",
+   "text": "`=IF(C2>10,\"In Stock\",IF(C2>0,\"Low Stock\",\"Out of Stock\"))`"
+  },
+  {
+   "type": "p",
+   "text": "If C2 is 25, the first test is TRUE and the result is **In Stock**. If C2 is 4, the first test fails but the second passes, giving **Low Stock**. If C2 is 0, both tests fail and you get **Out of Stock**. This kind of status column pairs well with a tidy product sheet; our guide on how to [clean a product list in Excel](/blog/clean-product-list-in-excel) shows how to prepare that data first."
+  },
+  {
+   "type": "h2",
+   "text": "🏷️ 4. Example: Discount Eligibility"
+  },
+  {
+   "type": "p",
+   "text": "IF can also return numbers, not just labels. Imagine cell D2 holds an order total, and orders of 100 or more get 10% off. The payable amount is:"
+  },
+  {
+   "type": "p",
+   "text": "`=IF(D2>=100,D2*0.9,D2)`"
+  },
+  {
+   "type": "p",
+   "text": "If D2 is 120, the test is TRUE, so Excel calculates 120 × 0.9 and returns **108**. If D2 is 75, the test is FALSE and the formula simply returns **75**, the full amount. Notice there are no quotes here, because both results are numbers. The same pattern works for shipping charges, tax bands, commission rates, and any price rule with a threshold."
+  },
+  {
+   "type": "h2",
+   "text": "🪆 5. Nested IF for Grades"
+  },
+  {
+   "type": "p",
+   "text": "When there are more than two possible outcomes, you place one IF inside another. This is called nesting. For grades based on marks in A2:"
+  },
+  {
+   "type": "p",
+   "text": "`=IF(A2>=90,\"A\",IF(A2>=80,\"B\",IF(A2>=70,\"C\",IF(A2>=60,\"D\",\"F\"))))`"
+  },
+  {
+   "type": "p",
+   "text": "Excel checks the tests from left to right and stops at the first TRUE one. If A2 is 85, the first test fails, the second passes, and the result is **B**. A mark of 95 returns **A**, and 55 fails every test, so it returns **F**. Order matters: always test from the highest band downwards, otherwise a mark of 95 would match `>=60` first and wrongly return D. Count your closing brackets too — four IFs need four closing brackets at the end."
+  },
+  {
+   "type": "h2",
+   "text": "✨ 6. IFS: The Cleaner Alternative"
+  },
+  {
+   "type": "p",
+   "text": "Long nested IFs are hard to read and easy to break. In newer versions of Excel, the IFS function handles multiple conditions in a flat list of test-and-result pairs:"
+  },
+  {
+   "type": "p",
+   "text": "`=IFS(A2>=90,\"A\",A2>=80,\"B\",A2>=70,\"C\",A2>=60,\"D\",TRUE,\"F\")`"
+  },
+  {
+   "type": "p",
+   "text": "With A2 at 85, this returns **B**, exactly like the nested version. The final `TRUE,\"F\"` pair acts as the \"otherwise\" case, catching anything the earlier tests missed. If you share files with people on older Excel versions, check that IFS is available to them before switching; nested IF works everywhere."
+  },
+  {
+   "type": "h2",
+   "text": "🔗 7. IF With AND and OR"
+  },
+  {
+   "type": "p",
+   "text": "Sometimes one test is not enough. AND requires every condition to be true; OR requires at least one. Suppose a discount needs an order of 100 or more in D2 **and** membership marked \"Yes\" in E2:"
+  },
+  {
+   "type": "p",
+   "text": "`=IF(AND(D2>=100,E2=\"Yes\"),\"Discount\",\"No discount\")`"
+  },
+  {
+   "type": "p",
+   "text": "With D2 at 120 and E2 as \"Yes\", both conditions hold, so the result is **Discount**. Change E2 to \"No\" and the result flips to **No discount**, even though the order is large. For a reorder alert, OR fits better:"
+  },
+  {
+   "type": "p",
+   "text": "`=IF(OR(C2=0,C2<5),\"Reorder\",\"OK\")`"
+  },
+  {
+   "type": "p",
+   "text": "If the quantity in C2 is 3, the second condition is true, so you get **Reorder**. If C2 is 20, neither condition holds and the result is **OK**. Once your data has status labels like these, a [PivotTable for beginners](/blog/excel-pivottable-for-beginners) can summarise how many products need reordering."
+  },
+  {
+   "type": "h2",
+   "text": "🛡️ 8. Wrapping IF in IFERROR"
+  },
+  {
+   "type": "p",
+   "text": "Formulas that divide can crash with `#DIV/0!` when a cell is zero or empty. IFERROR catches the error and shows something friendlier instead:"
+  },
+  {
+   "type": "p",
+   "text": "`=IFERROR(A2/B2,\"Check values\")`"
+  },
+  {
+   "type": "p",
+   "text": "If A2 is 100 and B2 is 4, there is no error and the result is **25**. If B2 is 0, the division fails and the cell shows **Check values** rather than an error code. You can also combine the two: `=IFERROR(IF(B2>=50,\"Pass\",\"Fail\"),\"Check values\")` protects the whole decision. Our guide to [Excel errors explained](/blog/excel-errors-explained) covers what each error code means and how to fix the cause, not just hide it."
+  },
+  {
+   "type": "h2",
+   "text": "🔤 9. Text vs Number Comparisons"
+  },
+  {
+   "type": "p",
+   "text": "IF compares text and numbers differently, and this catches many beginners. Text results and text tests need quotes: `=IF(A2=\"Paid\",\"Ship\",\"Hold\")` returns **Ship** when A2 contains Paid, and Excel's `=` comparison ignores case, so \"paid\" also matches. The trap is numbers stored as text. If a quantity was imported as the text \"10\" instead of the number 10, then `=\"10\"=10` returns FALSE, yet `=\"10\">5` returns TRUE, because Excel ranks text above numbers in comparisons. If an IF behaves strangely, check the cell with `=ISNUMBER(C2)`; if it returns FALSE, convert the value with `=VALUE(C2)` or fix the import. You can even ask an AI assistant to help debug such formulas — see our [ChatGPT prompts for Excel](/blog/chatgpt-prompts-for-excel) for ready-made examples."
+  },
+  {
+   "type": "h2",
+   "text": "⚠️ 10. Common IF Mistakes"
+  },
+  {
+   "type": "p",
+   "text": "A few small errors cause most IF problems. **Missing quotes:** `=IF(B2>=50,Pass,Fail)` returns a `#NAME?` error because Excel treats Pass as a name, not text — write `\"Pass\"` and `\"Fail\"`. **Wrong separator:** some regional settings use semicolons instead of commas, so a formula copied from the internet may need `;` between its parts. **Missing brackets:** every opening bracket needs a closing one, especially in nested IFs. **Unexpected TRUE or FALSE:** if you leave out the false value, as in `=IF(B2>=50,\"Pass\")`, Excel returns the plain word FALSE when the test fails; and `=IF(B2>=50)` on its own returns only TRUE or FALSE. That is correct behaviour — just include both results when you want labels. Finally, check that you used `>=` rather than `>` when the boundary value itself should pass."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Write the test first, then the true result, then the false result.",
+    "Put text results and text tests inside double quotes.",
+    "Test grade bands from the highest value downwards.",
+    "Use IFS for many conditions in newer Excel; nested IF works everywhere.",
+    "Combine tests with AND when all must hold, OR when any one is enough.",
+    "Wrap risky calculations in IFERROR to avoid error codes.",
+    "Check for numbers stored as text when results look wrong.",
+    "Include both results, or expect TRUE/FALSE to appear."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The IF formula is the foundation of smart spreadsheets: master it, and pass/fail labels, stock alerts, and discount rules all become automatic. For hands-on help with your store data, explore our [Services](/services), grab a ready template from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes). Start with one simple IF today, then add AND, OR, and IFERROR as your sheet grows."
+  }
+ ]
+},
+{
+ "slug": "ai-for-students",
+ "title": "AI for Students in 2027: Notes, Summaries and Exam Prep the Honest Way",
+ "description": "AI for students in 2027: honest ways to make notes, summaries, flashcards and exam prep plans with a free AI chatbot, plus rules to stay safe.",
+ "category": "AI",
+ "date": "2026-12-29",
+ "readMinutes": 7,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "AI can help you understand a difficult chapter faster, turn messy notes into a clean summary, and practise before an exam. Used well, a free AI chatbot is a patient study partner. Used badly, it does your thinking for you and leaves you unprepared in the exam hall. This guide shows honest ways to use AI for students in 2027 — for learning, not copying — with example prompts for school, college, or university."
+  },
+  {
+   "type": "h2",
+   "text": "📚 1. Turn Class Notes Into Clean Study Notes"
+  },
+  {
+   "type": "p",
+   "text": "After a lecture, your notes are often rushed and hard to read a week later. Paste them into a free AI chatbot and ask it to organise them without adding facts: \"Here are my class notes. Rewrite them as clear headings and bullet points. Keep every fact I wrote, flag anything incomplete with [check], and do not add information I did not include.\" Compare the result with your textbook; the [check] flags show what to ask your teacher or look up yourself."
+  },
+  {
+   "type": "h2",
+   "text": "📝 2. Summarise Long Chapters in Layers"
+  },
+  {
+   "type": "p",
+   "text": "Long chapters feel overwhelming because everything looks equally important. Ask for a layered summary: \"Summarise this chapter in three layers: one sentence, five key points, then a short paragraph for each key point. Use simple English and keep the important terms.\" Read the short layers first, and open the detailed layer only for topics you cannot explain aloud. If you can teach a point back in your own words, you probably understand it."
+  },
+  {
+   "type": "h2",
+   "text": "🧠 3. Ask for Explanations at Your Level"
+  },
+  {
+   "type": "p",
+   "text": "Textbooks sometimes explain a concept in a way that simply does not click. AI is good at re-explaining the same idea differently. Prompts that work well include: \"Explain photosynthesis like I am 12 years old, then give me the proper exam-level definition,\" or \"I understand fractions but not percentages. Explain percentages using money examples, step by step.\" Follow up with \"Give me one everyday example\" and \"What mistake do students usually make here?\" Keep asking until you can solve a fresh example on your own, because understanding the explanation is only the first step."
+  },
+  {
+   "type": "h2",
+   "text": "🃏 4. Make Flashcards You Actually Review"
+  },
+  {
+   "type": "p",
+   "text": "Flashcards work because they force you to recall, not just re-read. Ask AI to generate them from your notes: \"Make 20 flashcards from these notes. Front: a short question. Back: a one-line answer. Mix definitions, causes, and examples.\" Copy them into a notebook, a spreadsheet, or a flashcard app, and review a small set daily instead of cramming the night before. If you study with spreadsheets, our guide to [ChatGPT prompts for Excel](/blog/chatgpt-prompts-for-excel) shows how to organise lists and schedules with AI help. Mark cards you get wrong and repeat those more often."
+  },
+  {
+   "type": "h2",
+   "text": "❓ 5. Practise With Questions, Not Answers"
+  },
+  {
+   "type": "p",
+   "text": "The honest way to prepare for exams is to attempt questions yourself first. Ask AI to act as an examiner: \"Ask me one question at a time from this topic. Wait for my answer, then tell me what was right, what was missing, and ask the next question. Do not give the answer before I try.\" You can also request a mixed quiz: \"Give me 10 multiple-choice questions on this chapter, but hide the answers until I reply with mine.\" Struggling a little before seeing feedback is exactly what makes practice stick in memory."
+  },
+  {
+   "type": "h2",
+   "text": "🗓️ 6. Build a Realistic Exam Prep Plan"
+  },
+  {
+   "type": "p",
+   "text": "A plan beats panic. Tell the chatbot your exam dates, subjects, weak topics, and honest daily study hours, then ask: \"Make a 14-day revision plan. Put weak topics earlier, leave the last two days for mixed practice and rest, and keep each session under 50 minutes with breaks.\" A plan you follow at 80 percent beats a perfect plan you abandon on day two. Move unfinished topics forward instead of pretending they are done."
+  },
+  {
+   "type": "h2",
+   "text": "✍️ 7. Improve Your Writing Without Faking It"
+  },
+  {
+   "type": "p",
+   "text": "AI can help you write better without writing for you. Paste a paragraph you wrote yourself and ask: \"Point out grammar mistakes and unclear sentences. Explain each correction briefly, but do not rewrite the whole paragraph for me.\" This way you learn the pattern behind your mistakes. You can also ask for feedback on structure: \"Does my introduction state my main point clearly? Which sentence is weakest and why?\" Your ideas, arguments, and final words should remain your own, especially in graded work."
+  },
+  {
+   "type": "h2",
+   "text": "⚠️ 8. The Honest Rules: What AI Must Not Do for You"
+  },
+  {
+   "type": "p",
+   "text": "This part matters more than every tip above. Do not ask AI to complete assignments, homework, essays, or exam answers that you submit as your own work. That is academic dishonesty in most schools, colleges, and universities, and it can lead to failed subjects, disciplinary action, or worse. It also cheats you: the exam will test what you learned, not what a chatbot produced. Always check your school or university rules on AI use, because policies differ by institution, subject, and even by teacher. If a rule is unclear, ask your teacher before using AI on graded work, and be ready to explain how you used it."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 9. Verify Facts, Numbers, and Citations"
+  },
+  {
+   "type": "p",
+   "text": "AI chatbots can sound confident while being wrong. They may invent dates, mix up formulas, or create references and citations that do not exist. Never copy a fact, statistic, quotation, or citation into your work without checking it in your textbook, class material, or a reliable source. A safe habit is to ask: \"Which parts of your answer are you least sure about?\" and then verify those parts yourself. Treat AI output as a draft explanation to be checked, not as a source you can cite. Your teacher marks your work, not the chatbot's."
+  },
+  {
+   "type": "h2",
+   "text": "🔒 10. Protect Your Privacy and Your School's Data"
+  },
+  {
+   "type": "p",
+   "text": "Be careful what you paste into any AI tool. Do not upload personal documents, ID details, passwords, private messages, or confidential school material. Avoid sharing classmates' personal information, unpublished exam papers, or anything your school has told you to keep private. Free tools and their limits change often, so check what a tool does with your data before trusting it with sensitive files. When in doubt, describe the problem in general words instead of uploading the original document. If you are new to these tools, our guide on [how to use Claude AI in Pakistan](/blog/how-to-use-claude-ai-in-pakistan) explains getting started safely."
+  },
+  {
+   "type": "h2",
+   "text": "🚀 11. Build Skills AI Cannot Replace"
+  },
+  {
+   "type": "p",
+   "text": "The students who benefit most from AI also build real skills: clear writing, spreadsheet basics, and self-discipline. Those skills matter for jobs too, which is why avoiding common [AI resume mistakes](/blog/ai-resume-mistakes) is worth learning early. Use AI to practise and organise, then close the tab and do the thinking yourself. AI speeds up preparation, but your effort earns the result."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use AI to organise your own notes, not to invent new ones.",
+    "Ask for layered summaries, then explain points back aloud.",
+    "Request explanations at your level until you can solve examples alone.",
+    "Generate flashcards and review a small set every day.",
+    "Practise with questions first; check answers only after trying.",
+    "Follow a realistic revision plan with breaks and rest days.",
+    "Get feedback on your writing instead of a finished rewrite.",
+    "Never submit AI-written assignments, homework, or exam answers as your own.",
+    "Check your school rules and ask your teacher when unsure.",
+    "Verify every fact, number, and citation before using it.",
+    "Keep personal and school documents out of AI tools."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "AI for students works best as a study partner, not a shortcut. Start with one subject this week: clean up your notes, make flashcards, and try a practice quiz the honest way. If you want structured help building digital skills alongside your studies, explore our [Services](/services), grab a free template from [Free Downloads](/downloads), or learn step by step through [Online Classes](/online-classes)."
+  }
+ ]
+},
  {
   "slug": "shopify-discount-code-not-working",
   "title": "Shopify Discount Code Not Working? 11 Reasons and Fixes (2027)",
