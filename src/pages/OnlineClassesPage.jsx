@@ -1144,12 +1144,13 @@ export const OnlineClassesPage = () => {
                           </p>
                           {copiedMethod && (
                             <div style={{ backgroundColor: "rgba(22,101,52,0.35)", border: "1px solid #22c55e", borderRadius: "14px", padding: "0.85rem 1rem", margin: "0 auto 1rem", maxWidth: "560px" }}>
-                              <p style={{ color: "#ffffff", fontWeight: 900, margin: "0 0 0.35rem", fontSize: "clamp(1.15rem, 6vw, 1.7rem)", letterSpacing: "1px", whiteSpace: "nowrap" }}>
-                                ✓ Number copied: <span style={{ color: "#1C9BEC" }}>0333 7623998</span>
+                              <p style={{ color: "#ffffff", fontWeight: 900, margin: "0 0 0.35rem", fontSize: "clamp(1.05rem, 5.4vw, 1.7rem)", letterSpacing: "1px", lineHeight: 1.3 }}>
+                                ✓ Number copied:<br /> <span style={{ color: "#1C9BEC" }}>0333 7623998</span>
                               </p>
                               <p style={{ color: "#d1fae5", margin: 0, fontSize: "0.95rem" }}>
                                 Open your {copiedMethod} app, paste the number and send{" "}
-                                <span style={{ color: "#1C9BEC", fontWeight: 900, fontSize: "clamp(1.15rem, 6vw, 1.7rem)", letterSpacing: "1px", whiteSpace: "nowrap" }}>
+                                <span style={{ color: "#1C9BEC", fontWeight: 900, fontSize: "clamp(1.05rem, 5.4vw, 1.7rem)", letterSpacing: "1px" }}>
+                                  <br />
                                   {priceText}
                                 </span>
                                 .
