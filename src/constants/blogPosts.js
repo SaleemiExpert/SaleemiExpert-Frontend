@@ -2,6 +2,446 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
 {
+ "slug": "shopify-theme-customization",
+ "title": "Shopify Theme Customization Without Coding: Sections, Colors and Layout (2027)",
+ "description": "Customize your Shopify theme without coding in 2027: sections, blocks, colors, fonts, header, footer and product layout tips that help you sell more.",
+ "category": "Shopify",
+ "date": "2026-12-30",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Your Shopify theme decides whether visitors trust your store in the first few seconds. The good news is that most layout, color and content changes need no code at all. The theme editor lets you rearrange sections, change colors and fonts, and rebuild product and collection pages visually. This guide shows what you can safely change yourself, where the limits are, and how to avoid breaking a store that is already selling. If traffic arrives but orders do not, also read [why a Shopify store is not getting sales](/blog/shopify-store-not-getting-sales) before you redesign anything."
+  },
+  {
+   "type": "h2",
+   "text": "🧩 1. Know Your Theme Type First: Online Store 2.0 vs Vintage"
+  },
+  {
+   "type": "p",
+   "text": "Sections and blocks on every template only apply to Online Store 2.0 themes. With a 2.0 theme you can add, remove and reorder sections on the homepage, product pages, collection pages and most other templates. Vintage themes are more limited: sections usually work on the homepage only, and other pages follow fixed layouts. Check your theme name and version under Online Store, then Themes. If you are on a vintage theme and want full layout freedom, plan a move to a current 2.0 theme on a draft copy first, rather than forcing changes with code you cannot maintain."
+  },
+  {
+   "type": "h2",
+   "text": "🎨 2. Set Colors and Fonts Before Touching Layout"
+  },
+  {
+   "type": "p",
+   "text": "Open Customize, then Theme settings. Choose a small palette: one background color, one text color, one accent color for buttons and links, and a secondary color for badges or sale prices. Too many colors make a store look unfinished. Pick one heading font and one body font, and check that both stay readable on a phone at small sizes. Buttons need strong contrast against the background, because a pale button on a pale background quietly kills clicks. Change colors once, globally, instead of styling each section differently."
+  },
+  {
+   "type": "h2",
+   "text": "🧱 3. Build Pages With Sections and Blocks"
+  },
+  {
+   "type": "p",
+   "text": "In the theme editor, select a template such as Default product, then add sections in the order a shopper thinks: product information first, then trust details, then related products. Inside many sections you can add blocks, for example text, collapsible rows for shipping and returns, or a buy button. Drag sections to reorder them and use the eye icon to hide one temporarily instead of deleting it. Keep each page focused. A product page buried under banners, popups and long text makes buying harder, as explained in [Shopify product page not converting](/blog/shopify-product-page-not-converting)."
+  },
+  {
+   "type": "h2",
+   "text": "🏠 4. Design the Homepage Around One Clear Offer"
+  },
+  {
+   "type": "p",
+   "text": "Your homepage has seconds to answer three questions: what do you sell, who is it for, and why buy here. Use a clear hero section with one headline, one supporting line and one button. Below it, show your main collections, best sellers, and a short trust section covering delivery, returns and support. Link collections that are properly organised; our guide to [Shopify collections that sell](/blog/shopify-collections-that-sell) helps you structure them. Avoid sliders with five different messages. One strong message that loads fast beats five rotating banners nobody reads."
+  },
+  {
+   "type": "h2",
+   "text": "🛍️ 5. Customize Product and Collection Templates"
+  },
+  {
+   "type": "p",
+   "text": "Create separate templates when product types need different information. A clothing product may need a size guide block, while electronics may need warranty details. In the editor, create a new template based on the default, add the extra blocks, then assign that template to the right products. On collection pages, control the grid: products per row, image ratio, and whether prices, vendors and quick-add buttons show. Consistent image ratios make a collection look professional even when supplier photos differ. Test every template on mobile, where most shoppers actually buy."
+  },
+  {
+   "type": "h2",
+   "text": "🔝 6. Header, Footer and Announcement Bar"
+  },
+  {
+   "type": "p",
+   "text": "The header should carry your logo, main menu, search, account and cart icons without crowding. Keep menu labels short and identical to collection titles. Use the announcement bar for one useful message, such as a delivery threshold or a current offer, and update or remove it when the offer ends. An expired sale banner damages trust instantly. In the footer, include contact details, policy links and payment icons. Shoppers check the footer before paying an unfamiliar store, so a complete footer is a conversion feature, not decoration."
+  },
+  {
+   "type": "h2",
+   "text": "📱 7. Check Mobile Layout Separately"
+  },
+  {
+   "type": "p",
+   "text": "Desktop previews lie. Most Shopify traffic is mobile, so switch the editor preview to mobile and scroll every key page: homepage, collection, product, cart. Check that headings do not wrap awkwardly, buttons are easy to tap, sticky add-to-cart bars do not cover prices, and images are not cropped through faces or product details. Large hero images can also slow the store; our [Shopify speed optimization guide](/blog/shopify-speed-optimization) covers image sizing and app weight. Fix mobile first, then confirm desktop still looks balanced."
+  },
+  {
+   "type": "h2",
+   "text": "🧪 8. Work on a Duplicate Theme, Never Live"
+  },
+  {
+   "type": "p",
+   "text": "Before major changes, duplicate your live theme and edit the copy. Preview it, click through checkout entry points, and test on a real phone using the preview link. Only publish when the copy is clearly better. Keep the old theme unpublished as a rollback for a few weeks. This one habit prevents the most common customization disaster: a half-finished redesign going live during your busiest sales hours. Small text or color tweaks can go live directly, but layout changes deserve the duplicate-theme route every time."
+  },
+  {
+   "type": "h2",
+   "text": "⚠️ 9. Know What Still Needs Code or an App"
+  },
+  {
+   "type": "p",
+   "text": "No-code customization has honest limits. Custom checkout fields, complex bundles, advanced filtering logic and unique product options may need an app or developer work, depending on your plan and theme. Before installing an app for a visual feature, check whether your theme already does it in settings. Every extra app adds scripts and settings to maintain. If a change needs custom code, keep a note of what was added and where, so a future theme update does not silently remove it."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Confirm whether your theme is Online Store 2.0 or vintage.",
+    "Set a small color palette and two fonts in Theme settings.",
+    "Reorder sections in shopper order; hide instead of deleting.",
+    "Give the homepage one clear offer and one main button.",
+    "Use separate product templates for different product types.",
+    "Keep header, announcement bar and footer accurate and current.",
+    "Test every key page on mobile before publishing.",
+    "Make layout changes on a duplicate theme first.",
+    "Check theme settings before installing an app for a visual feature."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "A clean, consistent theme will not fix weak products or prices, but it removes friction from every visit. If you want help restructuring your store design, explore our [Services](/services), download a free guide from [Free Downloads](/downloads), or learn the process step by step in [Online Classes](/online-classes). Start with colors, fonts and your product template, publish carefully, and measure before changing anything else."
+  }
+ ]
+},
+{
+ "slug": "woocommerce-store-customization",
+ "title": "WooCommerce Store Customization Without Coding: Design a Store That Sells (2027)",
+ "description": "Customize your WooCommerce store without coding in 2027: block vs classic themes, homepage, product pages, colors, menus and checkout design tips.",
+ "category": "WooCommerce",
+ "date": "2026-12-30",
+ "readMinutes": 5,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "WooCommerce gives you enormous design freedom, which is exactly why so many stores end up looking cluttered. You do not need code to fix that. With the right theme settings, blocks and menus, you can build a store that looks professional and guides shoppers to checkout. The first step is knowing which customization route your theme uses, because block themes and classic themes are edited in completely different places. If your store also feels slow, read [WooCommerce website slow](/blog/woocommerce-website-slow) alongside this guide."
+  },
+  {
+   "type": "h2",
+   "text": "🧩 1. Block Theme or Classic Theme? Check First"
+  },
+  {
+   "type": "p",
+   "text": "Block themes are edited in the Site Editor under Appearance, where you change templates and template parts such as header and footer with blocks. Classic themes are edited mainly in the Customizer, with widget areas for sidebars and footers, plus theme options panels. Neither route is universal, so do not follow a tutorial blindly until you know your theme type. Open Appearance and see whether Editor or Customize is your main tool. Mixing instructions from both routes is the fastest way to get lost and change the wrong thing."
+  },
+  {
+   "type": "h2",
+   "text": "🎨 2. Set Global Colors and Typography"
+  },
+  {
+   "type": "p",
+   "text": "Choose your palette once, globally. In a block theme, use Styles to set background, text, link and button colors, plus heading and body fonts. In a classic theme, look for colors and typography in the Customizer. Keep the palette small: background, text, one accent for buttons and prices, and one muted tone for secondary text. Check button contrast carefully, because buy buttons must stand out on every product page. Consistent global styling looks designed; section-by-section color changes look accidental."
+  },
+  {
+   "type": "h2",
+   "text": "🏠 3. Build a Homepage That Answers Fast"
+  },
+  {
+   "type": "p",
+   "text": "Your homepage should say what you sell, who it is for, and where to click next, all above the fold. Use a clear hero block with one headline and one button linking to your main shop or collection. Follow with featured categories, best sellers using the Products block, and a short trust section for delivery, returns and support. Organise those categories properly first with our guide to [WooCommerce categories and tags](/blog/woocommerce-categories-and-tags). Avoid stuffing the homepage with every product you own; guide shoppers, do not dump the catalogue on them."
+  },
+  {
+   "type": "h2",
+   "text": "🛍️ 4. Customize the Shop and Category Pages"
+  },
+  {
+   "type": "p",
+   "text": "Under WooCommerce settings and your theme options, control how many products show per row, whether sorting and result counts appear, and how product images are cropped. Consistent image sizes matter more than fancy effects. Decide whether prices, ratings, sale badges and add-to-cart buttons show in the grid, and keep that pattern identical across categories. Shoppers compare quickly in grids, so aligned titles, prices and buttons make comparison easy and buying more likely. Test a category with many products and one with only a few."
+  },
+  {
+   "type": "h2",
+   "text": "📦 5. Design the Product Page Around the Buy Decision"
+  },
+  {
+   "type": "p",
+   "text": "A strong product page puts the gallery, title, price, variations, stock status and add-to-cart button where shoppers expect them. Below that, use tabs or sections for description, delivery and returns. With block themes you can edit the single product template directly; with classic themes, theme options and hooks control more of the layout, so check settings before adding plugins. Write descriptions that answer real questions instead of copying supplier text. Our [WooCommerce SEO guide](/blog/woocommerce-seo-guide) shows how product content also helps Google rankings."
+  },
+  {
+   "type": "h2",
+   "text": "🧭 6. Menus, Header and Footer"
+  },
+  {
+   "type": "p",
+   "text": "Build menus under Appearance, then Menus, or in the Site Editor for block themes. Keep the main menu short: shop categories, about, contact, and account or cart links. Use the same labels as your category names so shoppers never guess. In the footer, add contact details, policy pages, delivery information and payment reassurance. A thin or empty footer makes a new store look temporary. If your theme supports a top bar, use it for one current message, such as a delivery offer, and remove it when it expires."
+  },
+  {
+   "type": "h2",
+   "text": "🧾 7. Make Cart and Checkout Feel Safe"
+  },
+  {
+   "type": "p",
+   "text": "Design does not stop at the product page. Check the cart and checkout on mobile: totals must be clear, coupon fields easy to find, and buttons large enough to tap. Remove distractions that pull shoppers away before payment. If checkout errors appear, our guide to [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working) covers the common causes. Keep checkout fields to what you truly need; every extra field is a reason to abandon. Test a full order yourself, including on a phone, after any design change."
+  },
+  {
+   "type": "h2",
+   "text": "📱 8. Preview Mobile Before You Publish"
+  },
+  {
+   "type": "p",
+   "text": "Most store traffic is mobile, so preview every template at phone width. Watch for headings wrapping over images, menus that hide the cart, sticky bars covering prices, and product grids squeezed into unreadable columns. In the block editor, check block spacing and stacking order on smaller screens. In classic themes, confirm the mobile menu opens cleanly and the search is reachable. A design that only works on your desktop monitor does not work for your customers."
+  },
+  {
+   "type": "h2",
+   "text": "🧪 9. Use a Staging Site or Child Theme for Big Changes"
+  },
+  {
+   "type": "p",
+   "text": "For major redesigns, work on a staging copy of your site, not the live store. Many hosts offer one-click staging; if yours does not, at minimum back up fully before changing themes or templates. If you ever add custom CSS, put it in the Customizer additional CSS area or a child theme so theme updates do not erase it. Keep a simple change log with dates. When something breaks after an update, that log tells you exactly what to check first."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Identify whether your theme is a block theme or classic theme.",
+    "Set global colors and fonts once, with strong button contrast.",
+    "Give the homepage one clear offer and one main button.",
+    "Keep shop grids aligned: images, titles, prices, buttons.",
+    "Put price, variations and add-to-cart where shoppers expect them.",
+    "Keep menus short and footer complete with policies and contact.",
+    "Test cart and checkout fully on mobile.",
+    "Preview every template at phone width before publishing.",
+    "Use staging and backups for major design changes."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Good WooCommerce design is mostly consistency: same colors, same spacing, same patterns on every page. If you want help redesigning your store, explore our [Services](/services), pick up a template from [Free Downloads](/downloads), or learn the process in [Online Classes](/online-classes). Start with global styles and your product template, then measure sales before changing anything else."
+  }
+ ]
+},
+{
+ "slug": "countif-sumif-excel",
+ "title": "COUNTIF and SUMIF in Excel: Count and Total Anything Fast (2027)",
+ "description": "Learn COUNTIF and SUMIF in Excel with worked examples: count orders, total sales by category, wildcards, multiple conditions and common errors fixed.",
+ "category": "Excel",
+ "date": "2026-12-30",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "COUNTIF and SUMIF answer the two questions every spreadsheet owner asks: how many, and how much. How many orders came from Lahore? How much revenue did shoes make this month? Instead of filtering and adding by hand, these two formulas do it instantly and update themselves when data changes. This guide explains both formulas with worked examples, then shows COUNTIFS and SUMIFS for multiple conditions. If formulas in your file are not updating at all, first read [Excel formulas not calculating](/blog/excel-formulas-not-calculating)."
+  },
+  {
+   "type": "h2",
+   "text": "🔢 1. COUNTIF: Count Cells That Match One Condition"
+  },
+  {
+   "type": "p",
+   "text": "COUNTIF has two parts: the range to check, and the criteria to match. The syntax is =COUNTIF(range, criteria). Suppose column B lists order cities from B2 to B101. To count orders from Lahore, write =COUNTIF(B2:B101,\"Lahore\"). Text criteria go inside double quotes. To count orders above a value, use an operator inside quotes, for example =COUNTIF(D2:D101,\">5000\") counts amounts greater than 5000. The result updates automatically whenever the data changes, which makes COUNTIF perfect for dashboards and daily reports."
+  },
+  {
+   "type": "h2",
+   "text": "💰 2. SUMIF: Total Values That Match One Condition"
+  },
+  {
+   "type": "p",
+   "text": "SUMIF adds a third part: the range to sum. The syntax is =SUMIF(criteria_range, criteria, sum_range). If column C holds product categories and column D holds amounts, total shoe sales with =SUMIF(C2:C101,\"Shoes\",D2:D101). Excel checks each cell in column C, and wherever it finds Shoes, it adds the matching amount from column D. The criteria range and sum range should be the same size, or results can shift in confusing ways. When both ranges are the same column, you can leave the third part out."
+  },
+  {
+   "type": "h2",
+   "text": "🧮 3. Worked Example: A Small Sales Table"
+  },
+  {
+   "type": "p",
+   "text": "Imagine five rows: Shoes 2000, Shirts 1500, Shoes 3000, Shirts 1000, Shoes 500, with categories in C2:C6 and amounts in D2:D6. =COUNTIF(C2:C6,\"Shoes\") returns 3, because three rows are Shoes. =SUMIF(C2:C6,\"Shoes\",D2:D6) returns 5500, adding 2000, 3000 and 500. =COUNTIF(D2:D6,\">1400\") returns 3, counting 2000, 1500 and 3000. Try these in a blank sheet and change one amount; watch every result update. That live updating is why formulas beat manual totals every time."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 4. Use Cell References Instead of Typing Criteria"
+  },
+  {
+   "type": "p",
+   "text": "Hard-typed criteria make reports hard to reuse. Put the category name in a cell, say F2 contains Shoes, then write =COUNTIF(C2:C101,F2) and =SUMIF(C2:C101,F2,D2:D101). Now changing F2 to Shirts instantly recalculates both results. For operator criteria with a reference, join them with an ampersand: =COUNTIF(D2:D101,\">\"&F5), where F5 holds the threshold amount. This pattern is the backbone of flexible summary tables, where one input cell drives a whole report."
+  },
+  {
+   "type": "h2",
+   "text": "🃏 5. Wildcards: Match Partial Text"
+  },
+  {
+   "type": "p",
+   "text": "COUNTIF and SUMIF support wildcards. The asterisk matches any number of characters, so =COUNTIF(A2:A101,\"*phone*\") counts every product name containing phone anywhere inside it. A question mark matches exactly one character. Wildcards are powerful for messy product lists, but use them carefully: \"*cat*\" also matches category and duplicate. When cleaning a product list before upload, partial matching helps you find groups fast; our guide to [cleaning a product list in Excel](/blog/clean-product-list-in-excel) covers the wider cleanup workflow."
+  },
+  {
+   "type": "h2",
+   "text": "🧩 6. COUNTIFS and SUMIFS: Multiple Conditions"
+  },
+  {
+   "type": "p",
+   "text": "When one condition is not enough, use the plural versions. =COUNTIFS(B2:B101,\"Lahore\",C2:C101,\"Shoes\") counts shoe orders from Lahore only. =SUMIFS(D2:D101,B2:B101,\"Lahore\",C2:C101,\"Shoes\") totals their amount. Notice SUMIFS puts the sum range first, unlike SUMIF. Every condition must be true for a row to count. Date conditions work too: =SUMIFS(D2:D101,A2:A101,\">=\"&DATE(2027,1,1),A2:A101,\"<\"&DATE(2027,2,1)) totals January 2027 sales, assuming dates in column A are real Excel dates, not text."
+  },
+  {
+   "type": "h2",
+   "text": "📊 7. Build a Summary Table in Minutes"
+  },
+  {
+   "type": "p",
+   "text": "List each category once in column F, then put COUNTIF in column G and SUMIF in column H, referencing the category cell. Lock the data ranges with dollar signs, for example =SUMIF($C$2:$C$101,F2,$D$2:$D$101), so you can fill the formulas down without the ranges drifting. Add a total row and compare it against =SUM(D2:D101); if they differ, a category name in your list does not match the data exactly, often because of extra spaces. For larger reports, compare this approach with a [PivotTable for beginners](/blog/excel-pivottable-for-beginners)."
+  },
+  {
+   "type": "h2",
+   "text": "⚠️ 8. Common Errors and Why Results Show Zero"
+  },
+  {
+   "type": "p",
+   "text": "A zero result usually means the criteria does not match the data. Check for trailing spaces with TRIM, numbers stored as text, and spelling differences such as Shoes versus Shoe. COUNTIF is not case sensitive, so shoes and Shoes match. Dates stored as text will not match date criteria. If results show as formulas instead of values, the cell may be formatted as text. And if every formula returns an error code, see [Excel errors explained](/blog/excel-errors-explained) for what each code means."
+  },
+  {
+   "type": "h2",
+   "text": "🔗 9. Combine With IF for Labels and Alerts"
+  },
+  {
+   "type": "p",
+   "text": "COUNTIF pairs well with IF. For example, =IF(COUNTIF(C2:C101,\"Shoes\")>50,\"High demand\",\"Normal\") turns a count into a readable label. You can also flag duplicates: in a helper column, =COUNTIF($A$2:A2,A2) counts how many times a SKU has appeared so far, and anything above 1 is a repeat. Our [Excel IF formula guide](/blog/excel-if-formula) explains the IF structure in depth. Small combinations like these turn raw data into decisions without any extra software."
+  },
+  {
+   "type": "h2",
+   "text": "🛒 10. Real Store Example: Orders, Revenue and Stock Alerts"
+  },
+  {
+   "type": "p",
+   "text": "Suppose your order sheet has city in column B, category in column C, amount in column D and status in column E. One small dashboard can answer most daily questions: =COUNTIF(E2:E501,\"Pending\") shows orders waiting to ship, =SUMIF(E2:E501,\"Delivered\",D2:D501) totals delivered revenue, and =COUNTIFS(C2:C501,\"Shoes\",E2:E501,\"Returned\") counts returned shoe orders so you can spot sizing problems early. Add a low-stock alert on your inventory sheet with =COUNTIF(F2:F201,\"<10\") to see how many products need reordering today. Because every result recalculates when new orders are pasted in, the dashboard stays current without any manual filtering, sorting or adding. Keep the raw data on one sheet and the summary on another, and your reporting becomes a glance instead of a chore. When the questions grow beyond a few conditions, that is the moment to learn PivotTables, but COUNTIF and SUMIF will handle the majority of small-store reporting on their own."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "COUNTIF counts matches; SUMIF totals matching values.",
+    "Put text criteria in double quotes, numbers can stand alone.",
+    "Reference criteria cells instead of hard-typing them.",
+    "Join operators to references with \">\"&cell.",
+    "Use wildcards like \"*phone*\" for partial text matches.",
+    "Use COUNTIFS and SUMIFS when several conditions must all be true.",
+    "Lock ranges with dollar signs before filling formulas down.",
+    "Check spaces, text numbers and spelling when results show zero.",
+    "Compare summary totals against a plain SUM to catch mismatches."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Master these two formulas and most everyday reporting becomes a two-minute job. If you want structured practice with real business examples, explore [Online Classes](/online-classes), download a free template from [Free Downloads](/downloads), or see how we help stores with data on our [Services](/services) page. Start with one category summary today, then add conditions as your questions grow."
+  }
+ ]
+},
+{
+ "slug": "learn-english-with-ai",
+ "title": "Learn English With AI: A Daily Speaking and Writing Practice Plan (2027)",
+ "description": "Learn English with AI in 2027: a daily speaking and writing practice plan with prompts, corrections, vocabulary drills and honest limits to respect.",
+ "category": "AI",
+ "date": "2026-12-30",
+ "readMinutes": 5,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "AI chat tools have quietly become one of the most patient English practice partners available. They never get tired, never laugh at mistakes, and can correct your writing at midnight before an interview. But AI alone does not make you fluent; a daily routine does. This guide gives you a realistic practice plan for speaking and writing, exact prompts to copy, and the honest limits you should know before trusting any tool. Students can pair this with our guide to [AI for students](/blog/ai-for-students) for notes and exam preparation."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 1. Set One Clear Goal Before You Start"
+  },
+  {
+   "type": "p",
+   "text": "\"Learn English\" is too vague to practice. Choose a target: pass a job interview, write professional emails, speak with clients, or prepare for an exam. Your goal decides your vocabulary and topics. A freelancer needs proposal and client-call English; a student needs academic writing. Tell the AI your goal and current level in the first message, and ask it to keep language at that level. Review the goal monthly, because practice that matched your needs in January may be too easy by March."
+  },
+  {
+   "type": "h2",
+   "text": "🗣️ 2. Daily Speaking Practice, Even Without a Partner"
+  },
+  {
+   "type": "p",
+   "text": "If your AI tool supports voice conversation, use it for ten minutes a day: describe your day, explain your work, or role-play a client call. Ask it to correct only major errors at the end, so the conversation keeps flowing. If you only have text chat, type your answers as if speaking, then read them aloud. Reading aloud builds pronunciation and rhythm even from typed text. Record yourself on your phone once a week and compare with earlier recordings; progress you can hear keeps motivation alive."
+  },
+  {
+   "type": "h2",
+   "text": "✍️ 3. Writing Corrections That Actually Teach You"
+  },
+  {
+   "type": "p",
+   "text": "Paste a paragraph you wrote and use a prompt like this: \"Correct my English. Show the corrected version, then list each mistake with a one-line explanation. Keep my meaning and tone.\" The explanation list is where learning happens; a silently corrected paragraph teaches almost nothing. Rewrite the paragraph yourself after reading the corrections, without looking. That second attempt fixes the pattern in memory. For professional messages, the prompt style in our guide to [AI for Upwork proposals](/blog/ai-upwork-proposals) can be adapted, but always write your own first draft."
+  },
+  {
+   "type": "h2",
+   "text": "📚 4. Build Vocabulary From Your Real Life"
+  },
+  {
+   "type": "p",
+   "text": "Random word lists fade quickly. Instead, collect words from your actual work and reading: product terms, client phrases, exam topics. Ask the AI to make example sentences using each new word in your context, then write your own sentence with it. Review yesterday's words before learning new ones; five words a day, reviewed, beats fifty words skimmed once. Keep a simple notebook or spreadsheet of words, meanings and your example sentence. Reviewing that list weekly is what moves words into long-term memory."
+  },
+  {
+   "type": "h2",
+   "text": "💬 5. Role-Play Real Situations"
+  },
+  {
+   "type": "p",
+   "text": "Role-play is where AI practice feels closest to real life. Try prompts such as: \"Act as a client asking about my Shopify services. Ask one question at a time and wait for my answer.\" Or: \"You are an interviewer for an e-commerce job. Ask common questions and give feedback after each answer.\" One question at a time matters; long AI monologues steal your speaking time. Rotate situations weekly: client call, interview, complaint handling, small talk. Freelancers can connect this with [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers) to practise gig and inbox language."
+  },
+  {
+   "type": "h2",
+   "text": "📅 6. A Simple 30-Minute Daily Routine"
+  },
+  {
+   "type": "p",
+   "text": "Consistency beats marathon sessions. A workable routine: five minutes reviewing yesterday's vocabulary, ten minutes of speaking or role-play, ten minutes writing a short paragraph and studying corrections, five minutes reading aloud from an article at your level. That is thirty minutes, every day, with no special equipment. Miss a day without guilt, but never miss the review step when you return. After thirty days, test yourself with a fresh topic and compare with your first recordings and paragraphs."
+  },
+  {
+   "type": "h2",
+   "text": "⚠️ 7. Honest Limits of AI English Practice"
+  },
+  {
+   "type": "p",
+   "text": "AI corrections are usually good, not perfect. A tool can suggest unnatural phrasing, miss cultural nuance, or confidently explain a rule wrongly. Cross-check important grammar points with a reliable grammar reference or teacher. AI also cannot hear your pronunciation in text mode, and voice tools may mishear accents. Free plans of AI tools generally come with usage limits that change over time, so check the current limits on the official page before building your whole routine around one tool, and keep a second option ready."
+  },
+  {
+   "type": "h2",
+   "text": "🧠 8. Track Progress Like a Skill, Not a Mood"
+  },
+  {
+   "type": "p",
+   "text": "Keep dated samples: one voice recording and one paragraph every week, saved with the date. Note new phrases you used correctly in real conversations. Every month, ask the AI to test you on your goal topics and summarise your most repeated mistakes; then target those mistakes for the next two weeks. Repeated mistakes are a gift, because they show exactly what to fix. Progress in English is slow week to week and obvious month to month, so measure on the longer scale."
+  },
+  {
+   "type": "h2",
+   "text": "🤝 9. Combine AI With Human Practice"
+  },
+  {
+   "type": "p",
+   "text": "AI prepares you; humans complete the training. Join a speaking group, exchange language practice with a friend, or take structured classes where a teacher hears your errors in real time. Use AI between lessons for drills and corrections, so human time is spent on conversation, not repetition. If you want guided practice with feedback, see [Online Classes](/online-classes). The strongest learners use every channel: AI daily, humans weekly, and real English media in between."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Pick one clear goal and tell the AI your level.",
+    "Practise speaking daily, even by reading typed answers aloud.",
+    "Ask for corrections with explanations, then rewrite yourself.",
+    "Learn five useful words a day and review them.",
+    "Role-play real situations, one question at a time.",
+    "Follow a 30-minute routine you can repeat daily.",
+    "Cross-check important corrections; AI can be wrong.",
+    "Save dated recordings and paragraphs to measure progress.",
+    "Combine AI drills with human conversation or classes."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "English improves through daily use, not occasional motivation. Start today with ten minutes of role-play on your real goal, save your first recording, and repeat tomorrow. For structured learning and feedback, explore [Online Classes](/online-classes), grab a free resource from [Free Downloads](/downloads), or see our [Services](/services) if English is for client work. Small daily practice, honestly tracked, will carry you further than any single tool."
+  }
+ ]
+},
+{
  "slug": "shopify-collections-that-sell",
  "title": "Shopify Collections That Sell: How to Organize Products the Right Way (2027)",
  "description": "Learn how Shopify collections work in 2027: sources, conditions, exclusions, sort order, SEO, menus and filters that help shoppers buy faster.",
