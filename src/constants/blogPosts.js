@@ -2,6 +2,637 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
 {
+ "slug": "shopify-product-images",
+ "title": "Shopify Product Images: Best Size, Alt Text and SEO Tips for More Sales (2027)",
+ "description": "Learn the best Shopify product image size, alt text and SEO tips to make products look sharp, load fast and convert more visitors into buyers in 2027.",
+ "category": "Shopify",
+ "date": "2026-12-31",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Your product photos do the selling before a visitor reads a single line of your description. If an image is blurry, cropped awkwardly, slow to load, or impossible for Google to understand, shoppers hesitate and search engines have little reason to show that product. With the right size, consistent framing, descriptive file names, useful alt text, and a sensible image order, your Shopify products can look sharp, load quickly, and give buyers confidence to add to cart."
+  },
+  {
+   "type": "h2",
+   "text": "📐 1. Start With the Right Shopify Product Image Size"
+  },
+  {
+   "type": "p",
+   "text": "Shopify accepts product images up to 5000 x 5000 pixels, with a limit of 20 megapixels, but uploading the largest possible file is rarely best. For most stores, a square image of 2048 x 2048 pixels is a practical target. It is large enough for zoom on product pages, works well in collection grids, and keeps file sizes more manageable than oversized originals."
+  },
+  {
+   "type": "p",
+   "text": "Choose one aspect ratio and use it across a collection wherever possible. Mixing tall, wide, and square images makes collection pages look uneven and can cause your theme to crop important parts of a product. The key is consistency, enough resolution for zoom, and checking the result on mobile as well as desktop."
+  },
+  {
+   "type": "h2",
+   "text": "🖼️ 2. Choose the Right File Format for Each Image"
+  },
+  {
+   "type": "p",
+   "text": "JPG is usually best for photographs because it keeps photographic detail at a relatively small file size. PNG is useful when you need transparency, such as a product cut out on a transparent background, or when an image contains sharp graphics and text. WebP can offer strong compression for web images, and Shopify supports common formats including JPG, PNG, WebP, and GIF, although animated GIFs should be used sparingly because they can be heavy."
+  },
+  {
+   "type": "p",
+   "text": "Avoid print files, screenshots with large empty borders, or extreme quality settings that add megabytes without visible benefit. Before uploading, export a web version, check it at full size, and compare clarity with file size."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 3. Make the First Image Sell the Product Clearly"
+  },
+  {
+   "type": "p",
+   "text": "The first image is your thumbnail in collections and search results, so it should show the complete product clearly against a clean background. Fill the frame without cutting off edges, keep the product centred, and avoid busy props that compete for attention. A shopper scrolling quickly should understand what the product is and what colour it is within a second."
+  },
+  {
+   "type": "p",
+   "text": "Keep the style consistent across similar products, with the same background, lighting, distance, and cropping, so customers can compare options easily. If you sell variants, make sure the gallery clearly shows each colour or style. Confusion about which variant is being ordered causes abandoned carts and returns, a problem explored in our guide to a [Shopify product page not converting](/blog/shopify-product-page-not-converting)."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 4. Show Details, Scale, and Real Use"
+  },
+  {
+   "type": "p",
+   "text": "After the main image, use the gallery to answer questions a customer would ask in a physical shop. Show close views of fabric, stitching, texture, controls, labels, or finishes. Add side and back views where shape matters. Include packaging or accessories if they form part of the offer, and make clear anything shown for illustration but not included."
+  },
+  {
+   "type": "p",
+   "text": "Scale is especially important. Photograph the product in a hand, beside a familiar object, on a model, or in the room where it will be used. Lifestyle images help buyers imagine ownership, while plain background images help them judge the product itself. Each image should add new information and reduce uncertainty, rather than repeat near identical angles."
+  },
+  {
+   "type": "h2",
+   "text": "🏷️ 5. Rename Image Files Before You Upload Them"
+  },
+  {
+   "type": "p",
+   "text": "File names such as IMG_4821.jpg tell search engines and customers nothing. Before uploading, rename each file in plain, descriptive words separated by hyphens, for example mens-black-leather-wallet-front.jpg and mens-black-leather-wallet-card-slots.jpg. Keep names accurate and specific to that image rather than repeating the same keyword phrase on every file."
+  },
+  {
+   "type": "p",
+   "text": "Good file names support image search, make your media library easier to manage, and reinforce the subject of the page alongside the product title, description, and alt text. Avoid keyword stuffing, random numbers, spaces, and special characters."
+  },
+  {
+   "type": "h2",
+   "text": "♿ 6. Write Alt Text That Helps People First"
+  },
+  {
+   "type": "p",
+   "text": "Alt text describes an image for people who cannot see it, and it also gives search engines context. Write a short, natural sentence explaining what is actually visible. “Black leather wallet shown open with six card slots and folded banknotes” is far more useful than “best wallet buy wallet online.” Include product name, colour, material, view, or setting only where visible and relevant."
+  },
+  {
+   "type": "p",
+   "text": "Do not repeat the same alt text on every gallery image. Each image shows something different, so describe that difference. Keep it concise and do not add claims that cannot be seen in the photograph. Product images almost always need descriptive alt text, and writing it well is part of good accessibility and a sound [Shopify SEO guide](/blog/shopify-seo-guide) approach."
+  },
+  {
+   "type": "h2",
+   "text": "⚡ 7. Compress Images Without Making Them Look Cheap"
+  },
+  {
+   "type": "p",
+   "text": "Large images are one of the easiest ways to slow a product page, particularly on mobile connections. Resize images to the dimensions you actually need, then compress them carefully and inspect the result. Look for muddy detail, visible blocks in gradients, or text that has become hard to read. If quality drops noticeably, reduce compression or export again from the original rather than repeatedly saving a JPG."
+  },
+  {
+   "type": "p",
+   "text": "Pay special attention to the first product image, often the largest visible element on the page. Avoid sliders that preload many heavy images, and check that your theme loads suitably sized versions for mobile. Image work should sit alongside broader [Shopify speed optimization](/blog/shopify-speed-optimization), including reviewing apps, scripts, fonts, and theme settings."
+  },
+  {
+   "type": "h2",
+   "text": "📱 8. Check Cropping and Zoom on Mobile"
+  },
+  {
+   "type": "p",
+   "text": "Most shoppers will meet your products on a phone, so preview every important template on a narrow screen. Check that labels, handles, and product edges are not cut off in collection grids. Tap through the gallery, test zoom, and confirm variant images update as expected. Also check that badges, sale labels, and quick add buttons do not cover the most important part of the photograph."
+  },
+  {
+   "type": "p",
+   "text": "If your theme crops images to a fixed ratio, use Shopify image focal points where available or adjust the original crop so the subject stays visible. Test products with light and dark backgrounds, because contrast problems often appear only on certain items."
+  },
+  {
+   "type": "h2",
+   "text": "🔄 9. Audit Old Products and Keep a Simple System"
+  },
+  {
+   "type": "p",
+   "text": "Improving every product at once can feel overwhelming, so begin with best sellers, high traffic products, and items with poor conversion. Use a simple checklist for each product covering main image, detail views, scale or lifestyle view, variant coverage, file names, alt text, compression, and mobile check. Work through one collection at a time and keep source files organised by product and variant."
+  },
+  {
+   "type": "p",
+   "text": "When you add new products, follow the same system from the start rather than creating another cleanup project. Review products that receive visits but few add to cart actions. Better images will not rescue unclear pricing or a confusing checkout, but they remove a major source of doubt and make every other improvement more effective."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Use a consistent aspect ratio, with 2048 x 2048 pixels as a practical square target.",
+    "Keep uploads within Shopify limits of 5000 x 5000 pixels and 20 megapixels.",
+    "Choose JPG for most photographs, PNG for transparency, and WebP where suitable.",
+    "Make the first image clear, centred, complete, and consistent across the collection.",
+    "Add detail, scale, lifestyle, packaging, and variant images that answer real questions.",
+    "Rename files descriptively with hyphens before uploading.",
+    "Write unique, accurate alt text for each image without keyword stuffing.",
+    "Resize and compress images, then inspect quality and mobile loading.",
+    "Test cropping, zoom, variant changes, badges, and gallery order on a phone."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Strong product images help customers understand what they are buying and help search engines understand what you sell. If you would like help improving product pages or catalogue uploads, explore our [Services](/services), browse practical resources in [Free Downloads](/downloads), or build your skills step by step through [Online Classes](/online-classes)."
+  }
+ ]
+},
+{
+ "slug": "woocommerce-product-images-blurry",
+ "title": "WooCommerce Product Images Blurry or Wrong Size? Fix Them in 2027",
+ "description": "Fix blurry WooCommerce product images in 2027: set correct image sizes, regenerate thumbnails, stop bad cropping and keep your store sharp and fast.",
+ "category": "WooCommerce",
+ "date": "2026-12-31",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "A blurry product image can stop a sale before a shopper reads your description. Customers zoom in to check fabric, stitching, colour, labels and packaging. If the picture looks soft, stretched or badly cropped, they often assume the product is low quality and leave. Most WooCommerce image problems are not caused by a bad camera. They come from a mismatch between the original upload, the image sizes WooCommerce creates, and the space your theme gives those images. Fix those three things in the right order, test on one product first, and your catalogue can look sharp on desktop and mobile without slowing the store down."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 1. Find Out Which Image Is Actually Blurry"
+  },
+  {
+   "type": "p",
+   "text": "Open a product page in a private browser window and check three places: the main product image, the gallery thumbnails, and the product card on the shop or category page. Each can use a different image size, so one may look sharp while another looks soft. Open the blurry image in a new tab and note its file name. Resized WooCommerce copies often include dimensions in the file name. Compare that size with the space it fills on screen. If a small copy is stretched across a large container, it will never look crisp. Check on your phone too, because a layout that works on desktop may stretch images on a narrow screen."
+  },
+  {
+   "type": "h2",
+   "text": "🖼️ 2. Upload Larger, Cleaner Original Images"
+  },
+  {
+   "type": "p",
+   "text": "WooCommerce can only work with the quality you give it. Upload a small image for a large gallery and the browser must enlarge pixels that are not there, which creates blur. As a starting point, upload product photos at least 1,200 pixels on the longest side, and larger if your theme has a big gallery or zoom view. Keep the product centred with breathing room around it, use even lighting, and avoid screenshots or images forwarded through messaging apps, which are often heavily compressed. Export in sRGB colour for consistent browser colours, save photographs as high-quality JPEG or WebP, and name files descriptively. For the wider presentation, see our guide on [WooCommerce store customisation](/blog/woocommerce-store-customization)."
+  },
+  {
+   "type": "h2",
+   "text": "📐 3. Set the Right Image Sizes in the Customizer"
+  },
+  {
+   "type": "p",
+   "text": "In WordPress, go to Appearance, then Customize, then WooCommerce, then Product Images. You will usually find settings for main image width, thumbnail width and cropping. The main image width should match, or slightly exceed, the width your theme actually displays. If the gallery shows at about 600 pixels wide but the setting is far below that, the browser upscales and softens the image. If the setting is far above the display size, you send heavier files for no visible benefit. Thumbnail width controls gallery and catalogue images, so allow enough size for sharp product cards on high-resolution screens. Save the changes and test one product before regenerating everything."
+  },
+  {
+   "type": "h2",
+   "text": "✂️ 4. Control Cropping and Aspect Ratios"
+  },
+  {
+   "type": "p",
+   "text": "Wrong size is often really wrong shape. Mixed portrait, square and landscape photos can be cropped through heads, shoes, labels or packaging, and shop grids look uneven. Choose one aspect ratio for catalogue images, commonly square or a consistent portrait ratio for fashion, and prepare products to suit it. A fixed crop keeps grids tidy but can remove detail. Uncropped images preserve the whole product but may create uneven rows. A practical middle path is to prepare images on a consistent canvas with safe margins, so cropping trims background rather than the product. Test your widest and tallest products, and if detail sits near an edge, add padding and re-upload that image."
+  },
+  {
+   "type": "h2",
+   "text": "🔄 5. Regenerate Thumbnails After Changing Sizes"
+  },
+  {
+   "type": "p",
+   "text": "Changing image size settings does not remake copies WooCommerce already created. New uploads use the new sizes, but older products keep serving old thumbnails until those copies are regenerated. That is why a store can look half fixed, with new products sharp and older ones still blurry. Back up the site, then use a reputable thumbnail regeneration tool from the WordPress plugin directory, or a regeneration option already in your setup. On a large catalogue, run it during a quiet period because many files are created. Afterwards, clear page and CDN caches and hard-refresh a product page and a category page. If images still look old, check for a cache serving previous files."
+  },
+  {
+   "type": "h2",
+   "text": "🧩 6. Check Your Theme Container and Gallery Layout"
+  },
+  {
+   "type": "p",
+   "text": "Sometimes WooCommerce serves a sharp image but the theme stretches it. A gallery column wider than the image, a slider set to fill its container, or custom CSS forcing width and height can distort proportions. Check the product page at desktop and mobile widths for images that look stretched rather than simply soft. In the Customizer, review gallery options such as thumbnail position, zoom and lightbox behaviour. If you recently changed themes or page builder templates, compare the product page with the default WooCommerce template to see whether the problem follows the template. Avoid editing theme files directly; use the Customizer, a child theme, or theme support guidance."
+  },
+  {
+   "type": "h2",
+   "text": "⚡ 7. Compress Carefully So Speed Does Not Kill Quality"
+  },
+  {
+   "type": "p",
+   "text": "Large originals keep images sharp, but uncompressed files slow product pages and lose buyers. The answer is balanced compression, not maximum compression. Resize images to sensible dimensions before upload, use WebP where your setup supports it, and choose a quality level that removes invisible file weight without creating artefacts around text, edges and patterns. Be cautious with aggressive optimisation that recompresses images repeatedly, and inspect detailed products such as jewellery, printed clothing or labelled packaging after compressing. If the store still feels heavy, read our guide to a [slow WooCommerce website](/blog/woocommerce-website-slow) before removing features at random. Sharp and fast can work together."
+  },
+  {
+   "type": "h2",
+   "text": "🌐 8. Watch CDNs, Lazy Loading and Retina Screens"
+  },
+  {
+   "type": "p",
+   "text": "A content delivery network can speed up a store, but its image settings can undo your fixes. Some CDN or optimisation services resize or compress images again before delivery, so the browser receives a weaker file than WooCommerce served. If images look worse only with the CDN active, review its quality and resizing options and purge its cache after changing sizes. Lazy loading should delay off-screen images, not leave the main product image as a soft placeholder. If the first image sharpens only after scrolling or tapping, check lazy-load exclusions for the gallery. Remember high-density screens too: an image shown at 500 pixels wide may need a 1,000 pixel source to look truly crisp."
+  },
+  {
+   "type": "h2",
+   "text": "🚀 9. Test Like a Shopper, Then Lock In a Routine"
+  },
+  {
+   "type": "p",
+   "text": "Finish by shopping your own store. Open the shop page, a category page, a single product, the zoom view and the cart thumbnail on desktop and a real phone. Check a light product on white, a dark product, and one with fine detail or text. Confirm nothing important is cropped, colours look natural and pages load promptly. Then write down your routine: original dimensions, aspect ratio, file format, naming style and Customizer values, so every new product matches. Descriptive file names and alt text also help search engines understand products, as covered in our [WooCommerce SEO guide](/blog/woocommerce-seo-guide). A short routine prevents a drift back to mixed sizes."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Identify which image is blurry: main image, gallery thumbnail or shop card.",
+    "Upload clean originals of at least about 1,200 pixels on the longest side.",
+    "Set main image and thumbnail widths in the Customizer to match your layout.",
+    "Use one consistent aspect ratio and keep important detail away from edges.",
+    "Regenerate thumbnails after changing sizes, then clear page and CDN caches.",
+    "Check the theme container is not stretching images out of proportion.",
+    "Compress with balance, using WebP where supported, and inspect detailed products.",
+    "Review CDN and lazy-loading settings if images still look soft.",
+    "Test shop, category, product and zoom views on desktop and a real phone."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Blurry product images are fixable with method rather than expense: better originals, correct sizes, sensible cropping, regenerated thumbnails and careful compression. If you would rather have your store checked and corrected for you, explore our [Services](/services), pick up useful resources from [Free Downloads](/downloads), or build the skills yourself through our [Online Classes](/online-classes). Sharp images build trust before a shopper reads a single word, so give your products the clear presentation they deserve."
+  }
+ ]
+},
+{
+ "slug": "text-to-columns-excel",
+ "title": "Text to Columns in Excel: Split Names, SKUs and Addresses Cleanly (2027)",
+ "description": "Learn Text to Columns in Excel to split names, SKUs and addresses cleanly, keep leading zeros, fix dates and use TEXTBEFORE, LEFT and TRIM formulas.",
+ "category": "Excel",
+ "date": "2026-12-31",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "One cell holds a full name, the next holds a SKU and colour joined by a hyphen, and every address arrives as one long line. You do not need to retype thousands of rows by hand. Excel's Text to Columns tool can split that text into tidy separate columns in seconds, as long as you choose the right settings and protect values such as leading zeros. This guide shows the safe way to split names, SKUs and addresses, explains the common traps, and gives formula alternatives when you need the result to update automatically."
+  },
+  {
+   "type": "h2",
+   "text": "✂️ 1. Before You Split: Copy the Data and Clear Space"
+  },
+  {
+   "type": "p",
+   "text": "Text to Columns changes the cells you select, so work on a copy first. Keep the original column untouched until you have checked the result, especially for customer lists and product imports. Insert enough blank columns to the right for the widest result. If a name may become first name, middle name and surname, allow three columns, not two. If an address may contain house, street, town, county and postcode, allow five or six."
+  },
+  {
+   "type": "p",
+   "text": "Text to Columns can overwrite neighbouring notes, prices or formulas, so a blank destination and a backup copy make the edit reversible."
+  },
+  {
+   "type": "h2",
+   "text": "🧭 2. Delimited or Fixed Width: Choose the Right Method"
+  },
+  {
+   "type": "p",
+   "text": "Select the cells, then go to **Data > Text to Columns**. The wizard asks whether the text is **Delimited** or **Fixed width**."
+  },
+  {
+   "type": "p",
+   "text": "Delimited means a character separates each part: a comma in `Ahmed Khan, Lahore, 54000`, a tab in copied web data, a space in a name, or a hyphen in `SKU-00123-BLACK`."
+  },
+  {
+   "type": "p",
+   "text": "Fixed width means every part starts at the same character position, as in old exports with a six-character code followed by a ten-character warehouse code and no separator. Click in the wizard to place break lines. It fails when names or addresses vary in length, so if you can see a repeated separator, Delimited is safer."
+  },
+  {
+   "type": "h2",
+   "text": "🔤 3. Split Names with Space or Comma Delimiters"
+  },
+  {
+   "type": "p",
+   "text": "For `Fatima Noor` in cell A2, choose Delimited, tick **Space**, and finish: `Fatima` and `Noor` land in separate cells. Middle names create extra columns, so decide whether you need them separately or only the first and last words."
+  },
+  {
+   "type": "p",
+   "text": "For `Noor, Fatima`, tick **Comma** instead. The surname appears first and the first name second, often with a leading space before `Fatima`. You can clean that afterwards with `=TRIM(B2)`, which removes leading and trailing spaces and reduces repeated internal spaces to one. Also consider **Treat consecutive delimiters as one** when double spaces or repeated commas would otherwise create unwanted blank columns. Use it carefully with addresses, because a genuinely empty field may be meaningful."
+  },
+  {
+   "type": "h2",
+   "text": "🏠 4. Split Addresses Without Losing Postcodes"
+  },
+  {
+   "type": "p",
+   "text": "A line such as `House 12, Main Boulevard, Gulberg, Lahore 54000` splits on commas into four parts, although city and postcode stay together. Inspect the longest and shortest addresses before applying one rule to the whole list."
+  },
+  {
+   "type": "p",
+   "text": "Tick Comma only; also ticking Space would break street and area names into many columns. Afterwards, use TRIM on each part to remove the space following each comma, and scan for missing towns, shifted columns and postcodes in the wrong field."
+  },
+  {
+   "type": "h2",
+   "text": "🔢 5. Keep Leading Zeros in SKUs and Phone Numbers"
+  },
+  {
+   "type": "p",
+   "text": "A SKU such as `00123` or a phone number beginning with `0` can lose its first zero if Excel treats it as a number. In step 3, click each preview column and set **Column data format** to **Text** for SKUs, phone numbers, account codes and postcodes. Do this before Finish; formatting afterwards cannot restore a removed zero."
+  },
+  {
+   "type": "p",
+   "text": "For example, splitting `00123-BLACK-L` on the hyphen should produce `00123`, `BLACK` and `L`. Set the first destination column to Text so it stays `00123`, not `123`. If you later import the result into Shopify or WooCommerce, that exact SKU matters for matching stock. Our guide to [cleaning a product list in Excel](/blog/clean-product-list-in-excel) covers the wider checks to run before an import."
+  },
+  {
+   "type": "h2",
+   "text": "📅 6. Handle Dates Carefully in Step 3"
+  },
+  {
+   "type": "p",
+   "text": "A value such as `03/04/2027` might mean 3 April or March 4. In step 3, select the date column, choose **Date**, and pick the source order, DMY or MDY. Then check a few known records."
+  },
+  {
+   "type": "p",
+   "text": "Splitting `2027-04-03` on the hyphen gives year, month and day for reporting. For imports that keep misreading values, see [Excel CSV import dates and numbers](/blog/excel-csv-import-dates-numbers)."
+  },
+  {
+   "type": "h2",
+   "text": "🧮 7. Formula Alternatives: TEXTBEFORE and TEXTAFTER"
+  },
+  {
+   "type": "p",
+   "text": "Text to Columns creates static values; formulas suit a changing source column. In Microsoft 365 and newer Excel, `TEXTBEFORE` and `TEXTAFTER` are clearest. Older versions need the LEFT and FIND method below."
+  },
+  {
+   "type": "p",
+   "text": "For `Fatima Noor` in A2, the first name is:"
+  },
+  {
+   "type": "p",
+   "text": "`=TEXTBEFORE(A2,\" \")`"
+  },
+  {
+   "type": "p",
+   "text": "Result: `Fatima`."
+  },
+  {
+   "type": "p",
+   "text": "The surname is:"
+  },
+  {
+   "type": "p",
+   "text": "`=TEXTAFTER(A2,\" \")`"
+  },
+  {
+   "type": "p",
+   "text": "Result: `Noor`. If there are several spaces and you want only the final word, use a negative instance number:"
+  },
+  {
+   "type": "p",
+   "text": "`=TEXTAFTER(A2,\" \",-1)`"
+  },
+  {
+   "type": "p",
+   "text": "For `00123-BLACK-L`, `=TEXTBEFORE(A2,\"-\")` returns `00123` as text, preserving the leading zeros. To get the middle part, combine the two functions:"
+  },
+  {
+   "type": "p",
+   "text": "`=TEXTBEFORE(TEXTAFTER(A2,\"-\"),\"-\")`"
+  },
+  {
+   "type": "p",
+   "text": "That returns `BLACK`. Wrap results in TRIM when spaces may surround the separator, for example `=TRIM(TEXTAFTER(A2,\",\"))`."
+  },
+  {
+   "type": "h2",
+   "text": "🛠️ 8. Older Excel Formulas: LEFT, RIGHT, MID and FIND"
+  },
+  {
+   "type": "p",
+   "text": "In older versions, FIND locates the separator and LEFT or RIGHT extracts the text around it. For the first name in A2:"
+  },
+  {
+   "type": "p",
+   "text": "`=LEFT(A2,FIND(\" \",A2)-1)`"
+  },
+  {
+   "type": "p",
+   "text": "If `Fatima Noor` starts at position 1 and the space is position 7, this returns the first six characters: `Fatima`."
+  },
+  {
+   "type": "p",
+   "text": "For everything after the first space:"
+  },
+  {
+   "type": "p",
+   "text": "`=RIGHT(A2,LEN(A2)-FIND(\" \",A2))`"
+  },
+  {
+   "type": "p",
+   "text": "That returns `Noor`. For the text between two hyphens in `00123-BLACK-L`, MID can extract the middle section:"
+  },
+  {
+   "type": "p",
+   "text": "`=MID(A2,FIND(\"-\",A2)+1,FIND(\"-\",A2,FIND(\"-\",A2)+1)-FIND(\"-\",A2)-1)`"
+  },
+  {
+   "type": "p",
+   "text": "The result is `BLACK`. These formulas look longer, but they work in versions without TEXTBEFORE and TEXTAFTER. Add `IFERROR` if some rows have no separator, for example `=IFERROR(LEFT(A2,FIND(\" \",A2)-1),A2)`, so a single-word name returns itself instead of an error. Once split, you can count or total the new columns with the methods in [COUNTIF and SUMIF in Excel](/blog/countif-sumif-excel)."
+  },
+  {
+   "type": "h2",
+   "text": "🧹 9. Clean the Result with TRIM and CLEAN"
+  },
+  {
+   "type": "p",
+   "text": "`=TRIM(B2)` removes extra spaces and `=CLEAN(B2)` removes many non-printing characters from websites and PDFs. Combined, `=TRIM(CLEAN(B2))` tidies names, towns and product titles. CLEAN does not remove every special character, such as a non-breaking space, so inspect values that still will not match."
+  },
+  {
+   "type": "p",
+   "text": "Compare row counts before and after, filter each new column for blanks and odd values, and check the longest entries for shifted fields."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Work on a copy and keep the original column until the split is verified.",
+    "Insert enough blank destination columns so nothing is overwritten.",
+    "Choose Delimited for commas, spaces, tabs or hyphens; Fixed width only for consistent character positions.",
+    "Tick only the delimiters you need, especially with addresses.",
+    "Set SKU, phone and postcode columns to Text in step 3 to keep leading zeros.",
+    "Set the correct DMY or MDY order for date columns.",
+    "Use TEXTBEFORE and TEXTAFTER in Microsoft 365 or newer Excel; use LEFT, RIGHT, MID and FIND in older versions.",
+    "Clean results with TRIM and CLEAN, then check blanks, shifted fields and row counts."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Splitting text cleanly is a small skill that saves hours on customer lists, product uploads and reports. If your spreadsheet needs a careful clean-up before an import, explore our [Services](/services), grab a helpful file from [Free Downloads](/downloads), or build the skill step by step through [Online Classes](/online-classes)."
+  }
+ ]
+},
+{
+ "slug": "ai-for-teachers",
+ "title": "AI for Teachers in 2027: Lesson Plans, Worksheets and Quizzes in Minutes",
+ "description": "AI for teachers in 2027: create lesson plans, worksheets and quizzes in minutes today, with copy-ready prompts, privacy checks and honest limits.",
+ "category": "AI",
+ "date": "2026-12-31",
+ "readMinutes": 6,
+ "blocks": [
+  {
+   "type": "p",
+   "text": "It is Sunday evening, and tomorrow's lesson still needs a starter, a worksheet and a short quiz. That is where artificial intelligence can help a teacher most: not by replacing your judgement, but by giving you a clean first draft in minutes that you can check, shorten and make your own. Used well, AI removes blank-page time. Used carelessly, it can hand you wrong facts, unsuitable reading levels and activities that do not fit your class. This guide shows a practical middle path for 2027, with copy-ready prompts for lesson plans, worksheets, quizzes, differentiated tasks and feedback, plus the checks to make before anything reaches students."
+  },
+  {
+   "type": "h2",
+   "text": "🍎 1. Start With Your Class, Not the Tool"
+  },
+  {
+   "type": "p",
+   "text": "The biggest mistake is asking AI for \"a lesson on fractions\" and hoping for the best. A useful prompt names the age group, prior knowledge, lesson length, objective and limits on materials. Think of AI as a fast assistant who has never met your class: it needs the context you carry in your head every day."
+  },
+  {
+   "type": "p",
+   "text": "Try this: \"Act as an experienced primary teacher. Create a 40-minute lesson plan on adding fractions with the same denominator for Year 5 pupils who can already identify numerators and denominators. Include a five-minute starter, direct teaching, guided practice, independent work, a plenary question and common misconceptions. Use only paper and pencils.\""
+  },
+  {
+   "type": "h2",
+   "text": "📋 2. Build a Lesson Plan You Can Actually Teach"
+  },
+  {
+   "type": "p",
+   "text": "A good AI lesson plan reads like a sequence, not a list of vague activities. Ask for timings, teacher questions, expected answers and a check for understanding before independent work begins. If the plan assumes tablets or printing you do not have, say so and ask for a low-resource version."
+  },
+  {
+   "type": "p",
+   "text": "A stronger prompt is: \"Turn this objective into a teachable lesson plan: pupils will explain why the seasons change. Give timings, three questions to check understanding, one diagram I can draw on the board, and a two-minute exit ticket. Flag where pupils often confuse seasons with distance from the Sun.\""
+  },
+  {
+   "type": "h2",
+   "text": "✏️ 3. Create Worksheets Without Starting From Zero"
+  },
+  {
+   "type": "p",
+   "text": "Worksheets suit AI drafting because the format is predictable: instructions, a worked example, practice questions and a challenge task. Ask for the number of questions, difficulty order and a separate answer key. Keep early questions easy enough to build confidence, then raise the demand gradually."
+  },
+  {
+   "type": "p",
+   "text": "Copy-ready prompt: \"Create a worksheet on past tense verbs for English learners aged 11 to 13. Include clear instructions, one worked example, ten gap-fill sentences, five sentences to rewrite and one short writing challenge. Provide the answer key separately and avoid difficult vocabulary outside the target verbs.\""
+  },
+  {
+   "type": "p",
+   "text": "Before printing, read every question. AI sometimes creates two possible answers or uses words your class has not learned. If learners also study independently, our guide on [AI for students](/blog/ai-for-students) shows them how to ask for explanations without copying answers."
+  },
+  {
+   "type": "h2",
+   "text": "❓ 4. Make Quizzes That Test Learning, Not Guessing"
+  },
+  {
+   "type": "p",
+   "text": "AI can generate quiz questions quickly, but quality depends on your instructions. Ask for recall, application and explanation questions, plausible wrong options for multiple choice, and a note of which objective each question tests so you can spot gaps."
+  },
+  {
+   "type": "p",
+   "text": "Try: \"Write a ten-question quiz on the water cycle for pupils aged 10 to 11. Use six multiple-choice questions with four options each, three short-answer questions and one diagram-labelling question described in words. Put correct answers in a separate key with a one-sentence explanation for each.\""
+  },
+  {
+   "type": "p",
+   "text": "Then solve the quiz yourself. Check that only one option is correct and that no question depends on material you never taught. A quiz should measure your lesson, not surprise pupils."
+  },
+  {
+   "type": "h2",
+   "text": "🎯 5. Differentiate for Different Levels in One Prompt"
+  },
+  {
+   "type": "p",
+   "text": "Differentiation often means rewriting the same task three times late at night. AI can produce support, core and challenge versions from one source text, which you then adjust. Keep the objective the same while changing reading load, scaffolding and depth of thinking."
+  },
+  {
+   "type": "p",
+   "text": "Prompt example: \"Rewrite this passage and its five questions at three levels for a mixed-ability class. Support: shorter sentences, key words explained, sentence starters. Core: original difficulty. Challenge: add inference and evaluation questions. Keep the same facts in all versions.\""
+  },
+  {
+   "type": "p",
+   "text": "Check the support version carefully, because simplified text can remove the key idea or introduce an error. Also ensure challenge work is deeper, not merely longer."
+  },
+  {
+   "type": "h2",
+   "text": "💬 6. Draft Feedback Faster, Then Make It Personal"
+  },
+  {
+   "type": "p",
+   "text": "Feedback is another area where a first draft helps, especially for common strengths and next steps. Ask AI for sentence starters linked to your marking criteria, then choose and personalise them for each pupil so comments stay consistent without sounding copied."
+  },
+  {
+   "type": "p",
+   "text": "For example: \"Give me five feedback sentence starters for a history essay that praise use of evidence and suggest one improvement in explaining cause and effect. Keep each under twenty words, suitable for pupils aged 14.\""
+  },
+  {
+   "type": "p",
+   "text": "Never paste identifiable student work, names or grades into a public AI tool. Work from anonymised patterns, such as \"several essays describe events but do not explain why they happened,\" and let your knowledge of the pupil shape the final comment."
+  },
+  {
+   "type": "h2",
+   "text": "🔍 7. Check Every Fact and Answer Before Class"
+  },
+  {
+   "type": "p",
+   "text": "AI can sound confident while being wrong. It may invent dates, misstate a formula, give a wrong answer in the key or cite a source that does not exist. Treat every output as an unchecked draft, however polished it looks. The teacher, not the tool, is responsible for what is taught."
+  },
+  {
+   "type": "p",
+   "text": "Build a simple routine: solve worksheet and quiz answers yourself, compare dates and definitions with your textbook or curriculum materials, and read passages for age suitability. If AI gives references, open them. If you cannot verify a claim, remove it or rewrite it from a source you trust."
+  },
+  {
+   "type": "p",
+   "text": "For language classes, our post on [learning English with AI](/blog/learn-english-with-ai) includes similar practice-and-check routines."
+  },
+  {
+   "type": "h2",
+   "text": "🔒 8. Protect Student Privacy and Follow School Policy"
+  },
+  {
+   "type": "p",
+   "text": "Privacy rules are simple: never paste student names, photos, addresses, health information, identifiable grades or family details into AI tools. Even first names combined with class details can identify a child. If you need examples, invent fictional pupils or describe the pattern generally."
+  },
+  {
+   "type": "p",
+   "text": "Check your school policy before using AI for planning, marking support or pupil-facing activities. Policies differ on approved tools, data storage, disclosure to parents and homework use. If the policy is unclear, ask your head of department or safeguarding lead rather than guessing."
+  },
+  {
+   "type": "p",
+   "text": "If a task needs home internet or a paid account, provide a paper alternative so no pupil is disadvantaged."
+  },
+  {
+   "type": "h2",
+   "text": "🌱 9. Keep Teacher Judgement at the Centre"
+  },
+  {
+   "type": "p",
+   "text": "AI is strongest at speed: outlines, variations, examples and first drafts. It is weakest at knowing your pupils, reading the room, noticing confusion and deciding when to slow down. Those decisions are the heart of teaching, and no prompt can make them for you."
+  },
+  {
+   "type": "p",
+   "text": "Use saved time for questioning, listening, adapting explanations and checking who has really understood. If an activity looks impressive but does not serve your objective, drop it. If a worksheet is accurate but dull, change the context to something your class cares about."
+  },
+  {
+   "type": "p",
+   "text": "Teachers who manage marks or class data in spreadsheets may also find our [ChatGPT prompts for Excel](/blog/chatgpt-prompts-for-excel) useful for routine admin."
+  },
+  {
+   "type": "h2",
+   "text": "✅ Quick Checklist"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "🎯 State age group, objective, lesson length and materials in every prompt.",
+    "📋 Ask for timings, teacher questions and understanding checks in lesson plans.",
+    "✏️ Read every worksheet question and solve the answer key before printing.",
+    "❓ Check quizzes for one correct answer and fair coverage of your teaching.",
+    "🎚️ Keep the same objective across support, core and challenge versions.",
+    "💬 Personalise feedback drafts and never paste identifiable student data.",
+    "🔍 Verify facts, dates, formulas and references against trusted sources.",
+    "🔒 Follow school policy on approved tools, privacy and pupil use.",
+    "🍎 Let AI draft quickly, but keep final decisions with your judgement."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "Start with one lesson next week: draft the plan, worksheet and exit quiz with the prompts above, check them carefully, and note what you changed. That small routine teaches more than any promise about technology. For practical help using AI in teaching, study skills or office work, explore our [Services](/services), browse the [Free Downloads](/downloads), or join our [Online Classes](/online-classes) for guided, step-by-step learning."
+  }
+ ]
+},
+{
  "slug": "shopify-theme-customization",
  "title": "Shopify Theme Customization Without Coding: Sections, Colors and Layout (2027)",
  "description": "Customize your Shopify theme without coding in 2027: sections, blocks, colors, fonts, header, footer and product layout tips that help you sell more.",
