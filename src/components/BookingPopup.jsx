@@ -169,9 +169,8 @@ export const BookingPopup = () => {
               fontWeight: 600,
             }}
           >
-            {firstName}
-            {city ? ` from ${city}` : ""} booked{" "}
-            {pkg ? `the ${pkg}` : "an Online Class"}
+            <span style={{display:"block",whiteSpace:"nowrap",overflow:"hidden",textOverflow:"ellipsis"}}>{firstName}{city ? ` from ${city}` : ""}</span>
+            <span style={{display:"block",color:"#BFE3FB"}}>booked {pkg ? `the ${pkg}` : "an Online Class"}</span>
           </p>
           <p
             style={{
