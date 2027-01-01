@@ -8,33 +8,28 @@
 
 export const DEFAULT_CLASS_PACKAGES = [
   {
-    name: "Daily Package",
-    price: "999",
-    unit: "per class",
-    description:
-      "One live 1-hour class. Perfect to try a class first or learn one specific topic.",
-    features: "1 live class (1 hour)\n1-on-1 on Google Meet / Zoom\nTopic of your choice",
+    name: "1 Day Package",
+    price: "499",
+    unit: "For 1 Day Class",
+    description: "1 Live 2-hours class. Perfect to try a class first or learn one specific topic.",
+    features: "1 Live Class (2 Hours Each)\nMonday to Sunday\n1-On-1 On Google Meet / Zoom\n",
     highlighted: false,
   },
   {
     name: "Weekly Package",
-    price: "4999",
-    unit: "per week",
-    description:
-      "A full week of live classes to build a strong base, step by step.",
-    features:
-      "6 live classes (1 hour each)\nMonday to Saturday\n1-on-1 on Google Meet / Zoom\nPractice tasks after every class",
-    highlighted: false,
+    price: "4999 Rs",
+    unit: "For 6 Days Classes",
+    description: "A full week of live classes to build a strong base, step by step.",
+    features: "6 Live Classes (1 Hour Each)\nMonday to Sunday\n1-On-1 On Google Meet / Zoom\nPractice Tasks after every class",
+    highlighted: true,
   },
   {
     name: "Monthly Package",
-    price: "9999",
-    unit: "per month",
-    description:
-      "The complete course — best value for serious learners who want real skill.",
-    features:
-      "24 live classes (1 hour each)\nMonday to Saturday\n1-on-1 on Google Meet / Zoom\nPractice tasks + personal guidance\nBest value per class",
-    highlighted: true,
+    price: "9999 Rs",
+    unit: "For 24 Days Classes",
+    description: "The complete course , Best value for serious learners who want real skill.",
+    features: "24 Live Classes (1 Hour Each)\nMonday to Sunday\n1-on-1 on Google Meet / Zoom\nPractice tasks + personal guidance\nBest value per class",
+    highlighted: false,
   },
 ];
 
@@ -101,7 +96,7 @@ export const DEFAULT_CLASS_INFO = {
     {
       icon: "📦",
       title: "1. Choose a Package",
-      text: "2 Days, Weekly or Monthly — pick what suits your time and budget.",
+      text: "1 Day, Weekly or Monthly — pick what suits your time and budget.",
     },
     {
       icon: "💬",

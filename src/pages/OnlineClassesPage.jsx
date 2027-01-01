@@ -26,7 +26,7 @@ export const OnlineClassesPage = () => {
   usePageMeta({
     title: "Online Classes — Shopify, WooCommerce & Freelancing | SaleemiExpert",
     description:
-      "Live 1-on-1 online classes with Haroon Saleemi: Shopify, WooCommerce, freelancing and e-commerce. 2 Days, Weekly and Monthly packages, Monday to Sunday 8 AM–10 PM (Pakistan time). Book your slot online.",
+      "Live 1-on-1 online classes with Haroon Saleemi: Shopify, WooCommerce, freelancing and e-commerce. 1 Day, Weekly and Monthly (24 classes) packages, Monday to Sunday 8 AM–10 PM (Pakistan time). Book your slot online.",
   });
 
   const { owner, services } = useSiteData();
@@ -60,11 +60,21 @@ export const OnlineClassesPage = () => {
   const [copiedMethod, setCopiedMethod] = useState(null);
   // Consecutive class days per plan (same time every day).
   const planDays = (name = "") => {
+    // Class count comes from the package itself (Admin-editable
+    // unit/features, e.g. "For 24 Days Classes"), so Monthly
+    // books 24 consecutive days; name-based values are fallback.
+    const pkg = packages.find((x) => x.name === name) || {};
+    const fromUnit = String(pkg.unit || "").match(/(\d+)\s*days?/i);
+    if (fromUnit) return Number(fromUnit[1]);
+    const fromFeatures = String(pkg.features || "").match(
+      /(\d+)\s*live classes/i,
+    );
+    if (fromFeatures) return Number(fromFeatures[1]);
     const n = name.toLowerCase();
     const num = n.match(/(\d+)\s*days?/);
     if (num) return Number(num[1]);
     if (n.includes("weekly")) return 6;
-    if (n.includes("monthly")) return 20;
+    if (n.includes("monthly")) return 24;
     return 1;
   };
   const choosePlan = (pkg) => {

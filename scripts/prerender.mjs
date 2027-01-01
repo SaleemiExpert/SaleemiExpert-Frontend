@@ -115,10 +115,10 @@ const STATIC_ROUTES = [
     path: "/online-classes",
     title: "Online Classes — Shopify, WooCommerce & Freelancing | SaleemiExpert",
     description:
-      "Live 1-on-1 online classes with Haroon Saleemi: Shopify, WooCommerce, freelancing and e-commerce. 2 Days, Weekly and Monthly packages, Monday to Sunday 8 AM–10 PM (Pakistan time). Book your slot online.",
+      "Live 1-on-1 online classes with Haroon Saleemi: Shopify, WooCommerce, freelancing and e-commerce. 1 Day, Weekly and Monthly (24 classes) packages, Monday to Sunday 8 AM–10 PM (Pakistan time). Book your slot online.",
     h1: "Online Classes — Learn Live, 1-on-1",
     intro:
-      "Live 1-on-1 online classes in Shopify, WooCommerce, freelancing and e-commerce with Haroon Saleemi. 2 Days Rs 999, Weekly Rs 4,999 and Monthly Rs 9,999 packages, Monday to Sunday 8 AM to 10 PM Pakistan time.",
+      "Live 1-on-1 online classes in Shopify, WooCommerce, freelancing and e-commerce with Haroon Saleemi. 1 Day Rs 499, Weekly Rs 4,999 (6 classes) and Monthly Rs 9,999 (24 classes) packages, Monday to Sunday 8 AM to 10 PM Pakistan time.",
   },
   {
     path: "/privacy-policy",

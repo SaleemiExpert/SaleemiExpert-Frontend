@@ -54,6 +54,12 @@ const navItems = [
     permission: "about",
   },
   {
+    label: "Booking Popup",
+    to: "/admin/booking-popup",
+    icon: "🔔",
+    permission: "about",
+  },
+  {
     label: "Blog",
     to: "/admin/blog",
     icon: "📝",

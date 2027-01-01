@@ -12,6 +12,7 @@ import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { WhatsAppButton } from "./components/WhatsAppButton";
 import { Chatbot } from "./components/Chatbot";
+import { BookingPopup } from "./components/BookingPopup";
 
 // Public pages
 import { HomePage } from "./pages/HomePage";
@@ -51,6 +52,7 @@ const AboutAdminPage = lazy(() => import("./pages/admin/AboutAdminPage").then((m
 const OnlineClassesAdminPage = lazy(() => import("./pages/admin/OnlineClassesAdminPage").then((m) => ({ default: m.OnlineClassesAdminPage })));
 const DownloadsAdminPage = lazy(() => import("./pages/admin/DownloadsAdminPage").then((m) => ({ default: m.DownloadsAdminPage })));
 const ChatbotAdminPage = lazy(() => import("./pages/admin/ChatbotAdminPage").then((m) => ({ default: m.ChatbotAdminPage })));
+const BookingPopupAdminPage = lazy(() => import("./pages/admin/BookingPopupAdminPage").then((m) => ({ default: m.BookingPopupAdminPage })));
 const StatsAdminPage = lazy(() => import("./pages/admin/StatsAdminPage").then((m) => ({ default: m.StatsAdminPage })));
 const PricingAdminPage = lazy(() => import("./pages/admin/PricingAdminPage").then((m) => ({ default: m.PricingAdminPage })));
 const EmailSettingsPage = lazy(() => import("./pages/admin/EmailSettingsPage").then((m) => ({ default: m.EmailSettingsPage })));
@@ -64,6 +66,7 @@ const PublicLayout = ({ children }) => (
     {children}
     <WhatsAppButton />
     <Chatbot />
+    <BookingPopup />
     <Footer />
   </>
 );
@@ -307,6 +310,14 @@ export default function App() {
               element={
                 <AdminPage permission="about">
                   <ChatbotAdminPage />
+                </AdminPage>
+              }
+            />
+            <Route
+              path="/admin/booking-popup"
+              element={
+                <AdminPage permission="about">
+                  <BookingPopupAdminPage />
                 </AdminPage>
               }
             />
