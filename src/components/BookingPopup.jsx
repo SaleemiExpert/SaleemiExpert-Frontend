@@ -113,7 +113,8 @@ export const BookingPopup = () => {
     setVisible(false);
   };
 
-  return (
+  return (<>
+    <style>{`@keyframes sePopupIn{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}`}</style>
     <div
       role="status"
       aria-live="polite"
@@ -128,7 +129,7 @@ export const BookingPopup = () => {
         border: "1px solid rgba(28,155,236,0.55)",
         borderRadius: "14px",
         boxShadow: "0 12px 36px rgba(0,0,0,0.5), 0 0 18px rgba(28,155,236,0.25)",
-        padding: "0.85rem 2.2rem 0.85rem 0.95rem",
+        padding: "0.95rem 2.2rem 0.95rem 0.95rem", animation: "sePopupIn .45s cubic-bezier(.2,.9,.3,1.2)",
         color: "#ffffff",
         fontFamily: "inherit",
       }}
@@ -153,22 +154,11 @@ export const BookingPopup = () => {
         ×
       </button>
       <div style={{ display: "flex", gap: "0.7rem", alignItems: "flex-start" }}>
-        <div
-          aria-hidden="true"
-          style={{
-            flex: "0 0 auto",
-            width: "38px",
-            height: "38px",
-            borderRadius: "9999px",
-            backgroundColor: "rgba(28,155,236,0.18)",
-            border: "1px solid rgba(28,155,236,0.5)",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: "1.05rem",
-          }}
-        >
-          🎓
+        <div aria-hidden="true" style={{position:"relative",flex:"0 0 auto",width:"52px",height:"52px"}}>
+          <div style={{width:"52px",height:"52px",borderRadius:"9999px",background:"linear-gradient(135deg,#1C9BEC 0%,#0F7BC4 55%,#FF5757 130%)",display:"flex",alignItems:"center",justifyContent:"center",boxShadow:"0 6px 18px rgba(28,155,236,0.55), inset 0 1px 0 rgba(255,255,255,0.45)",border:"2px solid rgba(255,255,255,0.85)"}}>
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M12 3 1.5 8.2 12 13.4 21 9v5.2h1.5V8.2L12 3Z" fill="#fff"/><path d="M5.5 10.8v4.4c0 1.9 2.9 3.3 6.5 3.3s6.5-1.4 6.5-3.3v-4.4L12 14 5.5 10.8Z" fill="#BFE3FB"/><circle cx="21.7" cy="15.6" r="1.3" fill="#FFD93D"/></svg>
+          </div>
+          <div style={{position:"absolute",right:"-3px",bottom:"-3px",width:"18px",height:"18px",borderRadius:"9999px",background:"#22c55e",border:"2px solid #050816",color:"#fff",fontSize:"11px",fontWeight:900,display:"flex",alignItems:"center",justifyContent:"center",lineHeight:1}}>✓</div>
         </div>
         <div style={{ minWidth: 0 }}>
           <p
@@ -203,5 +193,6 @@ export const BookingPopup = () => {
         </div>
       </div>
     </div>
+    </>
   );
 };
