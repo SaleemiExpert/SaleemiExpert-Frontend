@@ -2,6 +2,596 @@
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
 {
+  "slug": "shopify-email-marketing",
+  "title": "Shopify Email Marketing in 2027: Recover Sales Without Running Ads",
+  "description": "Shopify email marketing in 2027: build welcome, abandoned checkout and win-back flows in Shopify Messaging to recover sales without running ads.",
+  "category": "Shopify",
+  "date": "2027-01-01",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You already spend money or effort getting visitors to your store. If they leave without buying and you never contact them again, that traffic is gone. Email brings them back without buying another click. In 2027 you may not need a separate platform to start: Shopify's built-in tool, now called Shopify Messaging (formerly Shopify Email), sends campaigns and automations from inside Shopify using your products, customers and segments. This guide shows which emails to set up first, what each should say, and how to measure results."
+   },
+   {
+    "type": "h2",
+    "text": "📬 1. Know What Shopify Messaging Actually Includes"
+   },
+   {
+    "type": "p",
+    "text": "Shopify Messaging is not unlimited free email. Stores on the Basic, Grow, Advanced and Plus plans get 10,000 free emails per calendar month, with no rollover of unused emails. Marketing automations count towards that allowance, except abandoned-checkout emails, which are always free and do not count towards it."
+   },
+   {
+    "type": "p",
+    "text": "Beyond the free allowance you pay per 1,000 emails: $1 per 1,000 up to 300,000, $0.65 per 1,000 after 300,000, and $0.55 per 1,000 after 750,000. For most small stores, 10,000 free emails a month covers the core flows below. Check current pricing in your admin before a large campaign, as plans and rates can change."
+   },
+   {
+    "type": "h2",
+    "text": "👋 2. Build Your Welcome Flow First"
+   },
+   {
+    "type": "p",
+    "text": "The welcome flow reaches people the moment they showed interest, so build it first. When someone subscribes through a form, popup or checkout, they should get a welcome email within minutes, not days."
+   },
+   {
+    "type": "p",
+    "text": "Create an automation triggered when a customer subscribes to email marketing. Thank them, remind them what your store sells, show two or three bestsellers with clear images, and include one clear shop button. If you promised a signup discount, put the code near the top and state conditions honestly, such as minimum spend or expiry. Add a second email two or three days later answering shipping, returns and contact questions, and a third highlighting a bestseller. If your signup code fails for customers, fix it first — see [Shopify discount codes not working](/blog/shopify-discount-code-not-working)."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 3. Turn On Abandoned Checkout Recovery"
+   },
+   {
+    "type": "p",
+    "text": "Abandoned checkout emails recover buyers who were one step from paying, and in Shopify Messaging they are always free, so there is no cost reason to leave them off."
+   },
+   {
+    "type": "p",
+    "text": "Use three emails. First, within a few hours: a simple reminder showing the exact products left behind, with a direct button back to checkout. Second, the next day: answer objections such as delivery time, returns or payment security. Third, after two or three days and only if needed: a small incentive if your margins allow. Do not discount in the first email — many customers return at full price after a plain reminder. Keep subject lines honest, such as \"You left something behind\". For more depth, read [Shopify abandoned checkout recovery](/blog/shopify-abandoned-checkout-recovery)."
+   },
+   {
+    "type": "h2",
+    "text": "👀 4. Add Browse and Post-Purchase Emails"
+   },
+   {
+    "type": "p",
+    "text": "Browse abandonment emails go to subscribed customers who viewed a product but did not add it to the cart. These shoppers are less committed, so stay helpful: show the viewed product, one or two similar items, and useful details such as delivery estimates or a size guide. Send within a day and not too often."
+   },
+   {
+    "type": "p",
+    "text": "Post-purchase emails build the second order. After fulfilment, thank the customer and explain what happens next and how to get help. A few days after delivery, ask once, politely, for a review with a direct link. Later, suggest genuinely complementary products, not random catalogue items. This also supports the wider fixes in [Shopify store not getting sales](/blog/shopify-store-not-getting-sales)."
+   },
+   {
+    "type": "h2",
+    "text": "🔁 5. Win Back Customers Who Have Gone Quiet"
+   },
+   {
+    "type": "p",
+    "text": "A win-back flow targets subscribed customers who have not ordered for a period that fits your products — perhaps 60 to 90 days for consumables, much longer for seasonal or durable goods. Base timing on your real repeat-purchase cycle, not a random number."
+   },
+   {
+    "type": "p",
+    "text": "Write like a genuine check-in, not a guilt trip. Remind them what your store is known for, show what is new or best-selling since their last order, and give one clear reason to return: a new collection, a restock reminder, or a modest returning-customer offer if margins support it. Send two or three emails maximum, then stop. Mailing people who ignore the whole sequence damages deliverability."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 6. Use Segments Instead of Emailing Everyone"
+   },
+   {
+    "type": "p",
+    "text": "Sending every campaign to your whole list trains customers to ignore you. In Shopify, build segments using purchase history, location, tags and email engagement, then send to a specific segment."
+   },
+   {
+    "type": "p",
+    "text": "Start with recent buyers, repeat buyers, subscribers who have never purchased, and customers who have not engaged for several months. Launch new products to repeat buyers and engaged subscribers first, send clearance offers to price-sensitive past buyers, and send re-engagement only to the quiet group with a clear option to stay or leave. Smaller, relevant sends usually earn better clicks, fewer unsubscribes and fewer spam complaints than blasting everyone."
+   },
+   {
+    "type": "h2",
+    "text": "✉️ 7. Write Subject Lines People Actually Open"
+   },
+   {
+    "type": "p",
+    "text": "Your subject line decides whether the email gets read. Keep it short enough for a phone screen, specific, and honest. \"Your 10% welcome code is inside\" works because it is clear; \"You won't believe this!!!\" looks like spam."
+   },
+   {
+    "type": "p",
+    "text": "Put key words first, avoid all capitals, use at most one emoji if it fits your brand, and never fake a \"Re:\" or \"Fwd:\". Personalisation helps when accurate, but check merge fields — \"Hi {first_name}\" destroys trust instantly. Test subject lines when the tool allows and keep notes on what your audience responds to; over time those notes beat generic formulas."
+   },
+   {
+    "type": "h2",
+    "text": "🛡️ 8. Protect Deliverability and Get Consent Right"
+   },
+   {
+    "type": "p",
+    "text": "None of this works if emails land in spam. Only email people who agreed to receive marketing. Do not buy lists or add contacts from unrelated sources, and make signup forms clear about what subscribers will receive. Every marketing email needs a working unsubscribe link, honoured promptly."
+   },
+   {
+    "type": "p",
+    "text": "Suppress addresses that repeatedly bounce, slow down mail to people who never open anything, use a recognisable sender name and a monitored reply-to address, and avoid misleading subject lines or huge images with almost no text. Answer customer replies — they are a positive signal and often a sales opportunity."
+   },
+   {
+    "type": "h2",
+    "text": "📊 9. Measure the Numbers That Matter"
+   },
+   {
+    "type": "p",
+    "text": "Do not judge email by open rates alone; mail-app privacy features make opens misleading. Focus on clicks, conversion rate, revenue per email, unsubscribe rate and spam complaints. For each automation, check how many entered the flow, clicked, and ordered. A flow with modest opens but steady orders is doing its job."
+   },
+   {
+    "type": "p",
+    "text": "Review flows monthly: current product images and prices, unexpired codes, working links, no stale seasonal wording. If traffic itself is weak, email alone cannot fix it — work through [why your Shopify store is not getting sales](/blog/shopify-store-not-getting-sales) alongside this setup."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 10. Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Confirm your free allowance and current Shopify Messaging pricing in your admin.",
+     "Welcome flow live within minutes, promised code visible and working.",
+     "Abandoned checkout sequence on, with product images and checkout button.",
+     "Browse and post-purchase review emails added.",
+     "Win-back timed to your repeat-purchase cycle, three emails maximum.",
+     "Segments for recent buyers, repeat buyers, never-purchased and quiet subscribers.",
+     "Subject lines short, specific, honest, checked on mobile.",
+     "Only consented subscribers emailed; unsubscribe working.",
+     "Monthly review: links, codes, prices, clicks, orders, unsubscribes."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 11. Start With One Flow This Week"
+   },
+   {
+    "type": "p",
+    "text": "Build in stages. This week, turn on abandoned checkout recovery and write your welcome email. Next week, add post-purchase and browse emails. Within a month you will have a system quietly recovering sales daily, without ad spend. For help setting up your store or automations, explore our [services](/services) or join our [online classes](/online-classes) to learn step by step. Start today — yesterday's lost visitors are still reachable."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce-email-marketing",
+  "title": "WooCommerce Email Marketing Automations That Recover Lost Sales (2027)",
+  "description": "WooCommerce email marketing automations for 2027: abandoned cart, welcome, review and win-back flows that recover lost sales, set up step by step.",
+  "category": "WooCommerce",
+  "date": "2027-01-01",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Most WooCommerce stores send order confirmations and then go silent. That silence costs money: shoppers abandon carts, new subscribers forget why they signed up, happy buyers are never asked for a review, and past customers drift away while you pay for more traffic. Email automations contact the right person at the right moment, without you writing every message by hand. This guide explains built-in WooCommerce emails versus marketing automations, the five flows every store needs, segmentation, consent and deliverability — with no invented prices or claims."
+   },
+   {
+    "type": "h2",
+    "text": "📧 1. Transactional Emails vs Marketing Automations"
+   },
+   {
+    "type": "p",
+    "text": "WooCommerce core sends transactional emails automatically: order notifications, processing and completed messages, cancelled or refunded notices, invoices, and password resets. Customise their wording and design in WooCommerce settings — clear, branded order emails build trust and reduce \"where is my order?\" messages."
+   },
+   {
+    "type": "p",
+    "text": "Marketing automations trigger from behaviour — subscribing, abandoning a cart, buying, or not buying for a while — and bring people back to purchase. WooCommerce core has no full marketing automation system, so stores add an email marketing plugin or connect an external email service. Features, limits and pricing vary and change over time, so check current pricing and free-plan terms on the provider's own site before committing, and ensure the tool integrates with WooCommerce carts and orders and honours unsubscribes automatically."
+   },
+   {
+    "type": "h2",
+    "text": "🛒 2. Abandoned Cart Recovery"
+   },
+   {
+    "type": "p",
+    "text": "Abandoned cart email targets people who chose products and started checkout, so it is usually the most valuable automation. First confirm your checkout works smoothly — recovering shoppers into a broken checkout wastes the effort. Test it, and use [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working) if you find problems."
+   },
+   {
+    "type": "p",
+    "text": "Send three emails. First, within a few hours: a simple reminder showing the products left behind, with a clear button back to the cart. Second, the next day: answer objections — delivery times, returns, payment options, contact details. Third, after two or three days: a modest incentive only if margins allow, with a clear expiry. Do not lead with a discount; many shoppers return at full price after a reminder. Be transparent about email capture and follow privacy rules for your customers. More depth: [WooCommerce abandoned cart recovery](/blog/woocommerce-abandoned-cart-recovery)."
+   },
+   {
+    "type": "h2",
+    "text": "👋 3. Welcome Automation for New Subscribers"
+   },
+   {
+    "type": "p",
+    "text": "New subscribers are at peak interest, so they should hear from you within minutes. Thank them, confirm what they signed up for, introduce your store briefly, and show a few bestsellers. If you promised a signup discount, show the code prominently with conditions stated plainly."
+   },
+   {
+    "type": "p",
+    "text": "Send a second email after two or three days that helps rather than sells: a buying guide, common questions, or delivery and returns information. A third can highlight a popular product or category. Keep each email to one action. Subscribers who hear nothing for a week often forget signing up, causing unsubscribes and spam complaints later. Test forms and emails on a phone — a code that is hard to copy or a button hard to tap kills conversions."
+   },
+   {
+    "type": "h2",
+    "text": "⭐ 4. Post-Purchase and Review Request Emails"
+   },
+   {
+    "type": "p",
+    "text": "Your cheapest next sale usually comes from an existing buyer. After an order completes, send a thank-you email confirming delivery expectations, support options, and care or setup tips. A few days after delivery, when the customer has used the item, send one polite review request with a direct link to the review form."
+   },
+   {
+    "type": "p",
+    "text": "Ask once, make it easy, and never offer rewards for positive reviews — request honest feedback and accept what customers say. Genuine reviews help future buyers and reveal product issues early. Later, suggest genuinely complementary products or a restock reminder timed to the product's natural cycle. A refill reminder when the customer is running low is helpful; the same email a week after purchase is noise."
+   },
+   {
+    "type": "h2",
+    "text": "🔁 5. Win-Back and Coupon Follow-Up"
+   },
+   {
+    "type": "p",
+    "text": "Win-back emails target past buyers who have not returned within your normal repeat-purchase window. Find that window in your own order data and trigger the flow slightly beyond it. Acknowledge the gap without guilt-tripping, show what is new or popular, and give one clear reason to return. Send two or three emails maximum, then stop until they engage again."
+   },
+   {
+    "type": "p",
+    "text": "Coupon follow-up recovers unused codes. If you sent a discount in a welcome, win-back or campaign email, remind the customer shortly before it expires, stating the date clearly. Test every code in a real cart first — minimum spend, restrictions and expiry — using [WooCommerce coupon not working](/blog/woocommerce-coupon-not-working) to fix failures. Emailing a code that breaks at checkout destroys trust."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 6. Segmentation: Stop Emailing Everyone the Same Thing"
+   },
+   {
+    "type": "p",
+    "text": "Blasting your whole list causes unsubscribes and spam complaints. Segmentation divides subscribers so each group gets relevant messages. Start with recent buyers, repeat buyers, subscribers who have never purchased, category buyers, and subscribers inactive for several months."
+   },
+   {
+    "type": "p",
+    "text": "Announce new category products to past category buyers first. Send re-engagement only to the quiet group, with a clear stay-or-leave choice. Exclude recent buyers from discounts on products they just bought at full price. Most WooCommerce-connected email tools build these segments from order and engagement data once integrated. Three or four segments you actually use beat twenty you ignore."
+   },
+   {
+    "type": "h2",
+    "text": "🔐 7. Consent and GDPR Basics"
+   },
+   {
+    "type": "p",
+    "text": "Only send marketing email to people who clearly agreed to receive it, and record when and how they subscribed. Pre-ticked boxes, adding customers without asking, and bought lists are bad practice and often unlawful."
+   },
+   {
+    "type": "p",
+    "text": "For EU and UK customers, GDPR and ePrivacy rules generally require clear consent, an easy unsubscribe in every marketing email, and honest privacy-policy information about data use. Rules vary by country; this is not legal advice, so check what applies to your store. Double opt-in — confirming via a link in a confirmation email — gives a cleaner list with fewer complaints. Honour unsubscribes immediately; transactional order emails remain separate."
+   },
+   {
+    "type": "h2",
+    "text": "📮 8. Deliverability: SMTP, SPF and DKIM"
+   },
+   {
+    "type": "p",
+    "text": "WordPress sends mail through the web server by default, which is unreliable and often lands in spam. Send instead through a proper SMTP service or your email provider's infrastructure via an authenticated plugin or integration, so order emails and automations actually arrive."
+   },
+   {
+    "type": "p",
+    "text": "SPF tells receiving servers which services may send for your domain. DKIM adds a signature proving the message came from an authorised sender and was not altered. Your provider supplies the exact DNS records to add; copy them carefully and allow time for changes to take effect. This one-time setup protects every store email. Also use a recognisable sender name, honest subject lines, a sensible text-to-image balance, and stop mailing bouncing or permanently inactive addresses."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 9. Test Every Automation Before You Trust It"
+   },
+   {
+    "type": "p",
+    "text": "Automations fail silently: wrong triggers, expired codes, broken links. Test each flow end to end with a test account — subscribe, abandon a cart, place a test order — and click every button and code. Confirm timing, order, and that emails stop when they should; abandoned cart emails must stop after purchase."
+   },
+   {
+    "type": "p",
+    "text": "Review monthly: update products, prices and seasonal wording, and check clicks, orders, unsubscribes and complaints per flow. Small regular checks keep automations earning instead of quietly embarrassing you."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 10. Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Transactional emails customised, branded and tested.",
+     "Email tool chosen after checking current pricing and limits with the provider.",
+     "Abandoned cart sequence live and stopping after purchase.",
+     "Welcome email within minutes; promised code working.",
+     "Post-purchase thank-you and one review request after delivery.",
+     "Win-back trigger based on your repeat-purchase cycle.",
+     "Coupon expiry reminders set; codes tested in a real cart.",
+     "Segments for recent buyers, repeat buyers, never-purchased and quiet subscribers.",
+     "Consent recorded, unsubscribes honoured, privacy policy current.",
+     "SMTP sending with SPF and DKIM verified.",
+     "All automations tested end to end and reviewed monthly."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 11. Set Up One Automation This Week"
+   },
+   {
+    "type": "p",
+    "text": "Start with abandoned cart recovery, your warmest lost buyers, then add the welcome flow. Within a few weeks the full set can run quietly in the background, recovering sales you currently lose. For help with your WooCommerce store or email setup, explore our [services](/services) and browse our [free downloads](/downloads). Pick one automation, test it properly, and let it earn before building the next."
+   }
+  ]
+ },
+ {
+  "slug": "textjoin-excel",
+  "title": "Combine Text in Excel With CONCAT and TEXTJOIN: Product Title Examples (2027)",
+  "description": "Learn CONCAT and TEXTJOIN in Excel with product title and SKU examples, CHAR(10) line breaks, TEXT formatting, blank handling and common error fixes.",
+  "category": "Excel",
+  "date": "2027-01-01",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You have brand in one column, product name in another, and size and colour in two more — and your store needs one clean product title. Typing those titles by hand for hundreds of rows is slow and invites mistakes. Excel can build them for you in seconds. In this guide you will learn the three ways to combine text — the `&` operator, `CONCAT`, and `TEXTJOIN` — with worked product title and SKU examples you can copy straight into your own sheet."
+   },
+   {
+    "type": "h2",
+    "text": "🧩 1. The Three Ways to Combine Text in Excel"
+   },
+   {
+    "type": "p",
+    "text": "Excel gives you three tools for joining text, and each one suits a different job. The `&` operator joins values one by one, so you control every space and separator yourself. `CONCAT` joins a whole range of cells into one string, but it adds nothing between them. `TEXTJOIN` is the most powerful of the three: it joins a range with a delimiter you choose, such as a space, a comma, or a hyphen, and it can skip empty cells automatically."
+   },
+   {
+    "type": "p",
+    "text": "For product data, `TEXTJOIN` is usually best because titles need consistent spacing and some rows have blank fields. The `&` operator suits short, fixed patterns like a SKU. If you have just split messy data apart, our guide to [Text to Columns in Excel](/blog/text-to-columns-excel) shows the reverse process."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 2. The & Operator: Simple and Always Available"
+   },
+   {
+    "type": "p",
+    "text": "The ampersand joins two values together. Anything in quotation marks is added exactly as written, which is how you insert spaces and punctuation. Suppose A2 contains `Nike`, B2 contains `Running Shoes`, C2 contains `UK 9`, and D2 contains `Black`. This formula builds a title:"
+   },
+   {
+    "type": "p",
+    "text": "`=A2&\" \"&B2&\" - \"&C2&\" (\"&D2&\")\"`"
+   },
+   {
+    "type": "p",
+    "text": "The result is `Nike Running Shoes - UK 9 (Black)`. Every space and bracket comes from the quoted text; forget the `\" \"` parts and words run together. The `&` operator works in every Excel version, but with blanks it still adds the brackets, leaving an ugly `()`."
+   },
+   {
+    "type": "h2",
+    "text": "🔗 3. CONCAT: Join a Whole Range at Once"
+   },
+   {
+    "type": "p",
+    "text": "`CONCAT` takes one or more ranges and joins everything in order. With the same four cells, `=CONCAT(A2:D2)` returns `NikeRunning ShoesUK 9Black` — correct characters, but no spaces, because `CONCAT` never inserts a delimiter. You can pass quoted text as separate arguments, such as `=CONCAT(A2,\" \",B2)`, but at that point the formula is no shorter than using `&`."
+   },
+   {
+    "type": "p",
+    "text": "Where `CONCAT` shines is joining a long range with no separator wanted. If a reference number was imported as one digit per column from A2 to J2, `=CONCAT(A2:J2)` rebuilds it in one step."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 4. TEXTJOIN: Product Titles With a Delimiter"
+   },
+   {
+    "type": "p",
+    "text": "`TEXTJOIN` has three parts: `TEXTJOIN(delimiter, ignore_empty, text1, ...)`. The delimiter is what goes between each value. The second argument, `ignore_empty`, is `TRUE` if blank cells should be skipped or `FALSE` if they should leave a gap. After that, you list the cells or range to join."
+   },
+   {
+    "type": "p",
+    "text": "Using the same example row, `=TEXTJOIN(\" \",TRUE,A2:D2)` returns `Nike Running Shoes UK 9 Black`. One short formula replaces a long chain of `&` operators, and the spacing stays correct even if a field is missing. If the colour cell D2 were blank, the result would simply be `Nike Running Shoes UK 9`, with no double space and no trailing separator. That automatic blank handling is why `TEXTJOIN` is the right tool for catalogue work, where supplier data is rarely complete. Before building titles, it helps to tidy the source columns first — see our guide on how to [clean a product list in Excel](/blog/clean-product-list-in-excel)."
+   },
+   {
+    "type": "h2",
+    "text": "📋 5. Worked Example: Titles and SKUs From a Small Table"
+   },
+   {
+    "type": "p",
+    "text": "Imagine this table starting in row 1, with data in rows 2 to 4:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Brand | Product | Size | Colour",
+     "Nike | Running Shoes | UK 9 | Black",
+     "Adidas | Hoodie | Large | ",
+     "Puma | Cap | One Size | Red"
+    ]
+   },
+   {
+    "type": "p",
+    "text": "In E2, enter `=TEXTJOIN(\" \",TRUE,A2:D2)` and fill down. Row 2 gives `Nike Running Shoes UK 9 Black`. Row 3 gives `Adidas Hoodie Large` — the blank colour is skipped cleanly instead of leaving a double space. Row 4 gives `Puma Cap One Size Red`."
+   },
+   {
+    "type": "p",
+    "text": "For a SKU, you usually want hyphens and no spaces. In F2, `=TEXTJOIN(\"-\",TRUE,A2:D2)` gives `Nike-Running Shoes-UK 9-Black`, which still contains spaces inside the product and size. Wrap it in `SUBSTITUTE` to replace spaces with hyphens, and `UPPER` to standardise the case: `=UPPER(SUBSTITUTE(TEXTJOIN(\"-\",TRUE,A2:D2),\" \",\"-\"))` returns `NIKE-RUNNING-SHOES-UK-9-BLACK`. That is a consistent, store-ready SKU built entirely from the source columns, so it updates itself if a size or colour changes."
+   },
+   {
+    "type": "h2",
+    "text": "↩️ 6. Adding Line Breaks With CHAR(10)"
+   },
+   {
+    "type": "p",
+    "text": "Sometimes you want combined text on separate lines inside one cell, for example a product name above its key features in a description cell. `CHAR(10)` is the line-break character. Use it as the delimiter: `=TEXTJOIN(CHAR(10),TRUE,B2,\"Size: \"&C2,\"Colour: \"&D2)` produces three lines — the product name, then the size line, then the colour line."
+   },
+   {
+    "type": "p",
+    "text": "One catch: the cell must have **Wrap Text** switched on (Home tab) or the breaks will not display. They are still there, so pasted values separate correctly. This also works for address blocks."
+   },
+   {
+    "type": "h2",
+    "text": "🔢 7. Numbers and Dates: Format Them With TEXT()"
+   },
+   {
+    "type": "p",
+    "text": "When you join a number or date directly, Excel uses its raw stored value, not the formatting you see on screen. A price of 49.99 might appear as `49.99` even if the cell shows a currency symbol, and a date will appear as a serial number such as `46023` instead of a readable date. The fix is to format the value inside the formula with `TEXT()`."
+   },
+   {
+    "type": "p",
+    "text": "For example, `=\"Price: \"&TEXT(E2,\"$#,##0.00\")` returns `Price: $49.99`, keeping two decimal places. For a date in F2, `=\"Launched \"&TEXT(F2,\"dd mmm yyyy\")` returns something like `Launched 05 Jan 2027`. The format code in quotes follows the same rules as custom number formats, so you can match your store's style exactly. This matters most in customer-facing text — titles, labels, and order summaries — where a raw serial number looks like an error."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 8. Common Errors and How to Fix Them"
+   },
+   {
+    "type": "p",
+    "text": "The error people hit most is `#NAME?`. This usually means the function does not exist in that Excel version. `TEXTJOIN` requires Excel 2019 or later, or Microsoft 365; `CONCAT` arrived with Excel 2016 and Microsoft 365. On older versions, fall back to the `&` operator, which works everywhere. If a file you send to a supplier shows `#NAME?` on their machine, that version gap is almost certainly the cause."
+   },
+   {
+    "type": "p",
+    "text": "Double spaces usually mean a source cell has a trailing space, so clean columns with `TRIM` first. Missing separators mean `CONCAT` was used where `TEXTJOIN` was needed. Once titles are built, our [COUNTIF and SUMIF guide](/blog/countif-sumif-excel) helps you check duplicates before upload."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 9. Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Use `TEXTJOIN(\" \",TRUE,range)` for product titles so blanks are skipped automatically.",
+     "Use the `&` operator for short fixed patterns, and when the file must work in old Excel versions.",
+     "Use `CONCAT` only when no separator is needed between values.",
+     "Build SKUs with `TEXTJOIN(\"-\",TRUE,...)`, then `SUBSTITUTE` spaces and apply `UPPER`.",
+     "Use `CHAR(10)` as the delimiter for line breaks, and switch on Wrap Text.",
+     "Wrap numbers and dates in `TEXT()` so formatting survives the join.",
+     "If you see `#NAME?`, check the Excel version — `TEXTJOIN` needs Excel 2019+ or Microsoft 365.",
+     "Clean source columns with `TRIM` before joining to avoid double spaces."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 10. Put It Into Practice"
+   },
+   {
+    "type": "p",
+    "text": "Start with one product row, get the title formula right, then fill it down the whole column and check a few rows with missing data. That small test saves you from fixing thousands of titles after upload. If you want structured, hands-on practice with formulas like these, explore our [Online Classes](/online-classes), and grab the ready-made templates in our [Free Downloads](/downloads) to speed up your next product upload."
+   }
+  ]
+ },
+ {
+  "slug": "ai-blog-writing",
+  "title": "AI Blog Writing Workflow in 2027: Outline, Draft, Edit and Rank",
+  "description": "A practical AI blog writing workflow for 2027: keyword intent, outlines, section drafts, fact-checking, editing, internal links and publishing checks.",
+  "category": "AI",
+  "date": "2027-01-01",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "AI can help you publish useful blog posts faster, but only if you treat it as a drafting assistant rather than an author. The posts that perform well still start with a real reader problem, get checked against real facts, and sound like a person wrote them. This guide walks through a complete AI blog writing workflow for 2027 — from choosing a topic to updating old posts — with honest notes on where AI helps and where it lets you down."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 1. Start With Topic and Keyword Intent"
+   },
+   {
+    "type": "p",
+    "text": "Every good post answers one clear question for one clear reader. Before opening any AI tool, write down the search phrase you are targeting and what the searcher actually wants. Someone searching \"Shopify checkout not working\" wants a fix, not a history of e-commerce. Someone searching \"best email apps for Shopify\" wants a comparison. This is called search intent, and matching it matters more than stuffing a keyword into every paragraph."
+   },
+   {
+    "type": "p",
+    "text": "Check what already ranks and note the format readers expect, then look for the gap you can fill — a newer screenshot, a clearer example, a mistake other posts miss. Give the AI this brief: keyword, intent, reader, and angle. A vague prompt produces a vague post. Our guide to [ChatGPT prompts for Excel](/blog/chatgpt-prompts-for-excel) shows how specific instructions change output quality."
+   },
+   {
+    "type": "h2",
+    "text": "🗂️ 2. Build the Outline First"
+   },
+   {
+    "type": "p",
+    "text": "Ask the AI for an outline before any full draft. A good outline prompt names the topic, the reader's level, and the sections you already know must be included, then asks for headings in a logical order with a one-line note under each. Review the outline yourself: remove sections that repeat each other, move the most useful answer near the top, and add anything based on your own experience that the AI cannot know."
+   },
+   {
+    "type": "p",
+    "text": "This takes five minutes and saves an hour of restructuring later. If the outline looks like every other post on the topic, add your own examples or process before drafting."
+   },
+   {
+    "type": "h2",
+    "text": "✍️ 3. Draft in Sections, Not All at Once"
+   },
+   {
+    "type": "p",
+    "text": "Asking for a complete 1,500-word post in one prompt usually produces padded, repetitive text that drifts off topic halfway through. Drafting section by section works far better. For each heading, give the AI the key points to cover, the example to use, and a rough length, then review the result before moving on. You can correct tone and facts while the section is still small."
+   },
+   {
+    "type": "p",
+    "text": "Keep instructions concrete: \"Write 150 words explaining how to fix this error, in plain English, with numbered steps, for a beginner.\" If a section comes back generic, feed it a real detail and ask for a rewrite. See our guide to [AI for Fiverr sellers](/blog/ai-for-fiverr-sellers) for more examples."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 4. Fact-Check Everything"
+   },
+   {
+    "type": "p",
+    "text": "This is the step people skip, and it is the most important. AI tools can state wrong facts confidently — a feature that does not exist, a menu path that changed years ago, a statistic from nowhere. This is often called hallucination, and it happens often enough that you must assume every claim needs checking. Verify product names, settings, steps, dates, and numbers against the official help pages or by testing them yourself."
+   },
+   {
+    "type": "p",
+    "text": "Never publish prices, ratings, or statistics without a source you have opened and read. If you cannot verify a claim, delete it. Pay special attention to anything time-sensitive, because AI knowledge can be out of date."
+   },
+   {
+    "type": "h2",
+    "text": "🧠 5. Add Your Own Experience and Examples"
+   },
+   {
+    "type": "p",
+    "text": "AI drafts tend to sound like everyone else because they are built from common patterns. What makes a post worth reading — and worth ranking — is the part only you can add: the client problem you solved last week, the exact error message, the screenshot from your own store, the mistake you made and what fixed it. Plan for at least two or three of these original details in every post."
+   },
+   {
+    "type": "p",
+    "text": "A practical method is to write your examples first, in rough notes, then ask the AI to weave them into the section without changing the facts. Read the result carefully to make sure it has not embellished your story. Search engines increasingly reward content that shows real experience, and readers trust it more, so this step is where an AI-assisted post becomes your post."
+   },
+   {
+    "type": "h2",
+    "text": "🎙️ 6. Edit for Voice and Readability"
+   },
+   {
+    "type": "p",
+    "text": "Read the full draft out loud, or at least slowly on screen. Cut filler phrases, shorten long sentences, and replace formal wording with the words you would use with a customer. Check that each section delivers what its heading promises, that steps are in the right order, and that you have not repeated the same point in three places — a common AI habit."
+   },
+   {
+    "type": "p",
+    "text": "AI can help tighten a paragraph or suggest subheadings, but make the final choices yourself. Keep paragraphs short and make sure the introduction promises exactly what the post delivers."
+   },
+   {
+    "type": "h2",
+    "text": "🔗 7. Internal Links, Meta Title and Description"
+   },
+   {
+    "type": "p",
+    "text": "Before publishing, add internal links to your related posts and key pages. Link from descriptive words, not \"click here\", and only where the linked page genuinely helps the reader. A post about store speed might link to a guide on image sizes and to your services page; a tutorial might link to a related tutorial. Internal links help readers stay longer and help search engines understand how your content fits together. For store owners, our [Shopify SEO guide](/blog/shopify-seo-guide) covers linking and structure in more depth."
+   },
+   {
+    "type": "p",
+    "text": "Write the meta title and meta description yourself, or edit the AI's suggestions hard. The title should include the main keyword naturally and give a reason to click; the description should summarise the benefit in about 140–155 characters. Avoid clickbait that the post does not deliver — disappointed readers leave quickly, and that helps nobody."
+   },
+   {
+    "type": "h2",
+    "text": "🖼️ 8. Images and Alt Text"
+   },
+   {
+    "type": "p",
+    "text": "Add images that earn their place: a screenshot of the setting you describe, a diagram of the process, or a photo of the result. Generic stock images add little. If you use AI-generated images, check them closely for distorted text, wrong logos, and extra fingers or objects before publishing, and never present a generated image as a real screenshot or a real customer result."
+   },
+   {
+    "type": "p",
+    "text": "Write alt text describing what each image shows, including the keyword only where it fits naturally, and name image files descriptively."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 9. Publishing Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "The post answers one clear search intent, with the main answer near the top.",
+     "Every fact, step, price, and statistic has been verified against a real source.",
+     "At least two or three original examples or experiences from your own work are included.",
+     "The draft has been read aloud and edited into your own voice.",
+     "Headings are clear, paragraphs are short, and lists are used where they help.",
+     "Internal links point to related posts and relevant pages with descriptive anchor text.",
+     "Meta title and description are written, accurate, and within sensible length.",
+     "Images are checked, correctly named, and have honest alt text.",
+     "The post ends with a clear next step for the reader."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🔄 10. Update Old Posts and Know the Limits"
+   },
+   {
+    "type": "p",
+    "text": "Publishing is not the end. Review your older posts every few months: update changed steps, replace outdated screenshots, add new internal links to newer posts, and improve sections that readers seem to skip. Updating a post that already gets some traffic is often faster and more effective than writing a brand-new one, and AI can help you spot gaps or rewrite a dated section — with the same fact-checking as always."
+   },
+   {
+    "type": "p",
+    "text": "Be honest about the limits. AI can hallucinate, produce generic content, and repeat outdated information. No workflow guarantees rankings, traffic, or income, and anyone promising that should be treated with suspicion. What this workflow does guarantee is a faster, more consistent process where your knowledge stays in charge. If you would like help applying it to your own store or content, explore our [Services](/services), or build the underlying skills step by step in our [Online Classes](/online-classes)."
+   }
+  ]
+ },
+{
  "slug": "shopify-product-images",
  "title": "Shopify Product Images: Best Size, Alt Text and SEO Tips for More Sales (2027)",
  "description": "Learn the best Shopify product image size, alt text and SEO tips to make products look sharp, load fast and convert more visitors into buyers in 2027.",
