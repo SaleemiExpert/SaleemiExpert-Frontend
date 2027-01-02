@@ -181,7 +181,7 @@ export const BookingPopup = () => {
             }}
           >
             <span style={{ color: "#1C9BEC", fontWeight: 700 }}>✓</span>{" "}
-            Online Class booking{when ? ` · ${when}` : ""} ·{" "}
+            Online Class booking ·{" "}
             <Link
               to="/online-classes"
               style={{ color: "#1C9BEC", fontWeight: 700, textDecoration: "none" }}
