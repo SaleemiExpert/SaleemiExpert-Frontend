@@ -1,6 +1,652 @@
 // Blog posts converted from the free download guides (2026-12-16).
 // Same content as public/downloads/*.txt, as indexable web pages.
 export const BLOG_POSTS = [
+ {
+  "slug": "shopify-facebook-instagram-shop-not-working",
+  "title": "Shopify Facebook and Instagram Shop Not Working? Fix Catalog Errors (2027)",
+  "description": "Shopify Facebook and Instagram Shop not working? Fix catalog errors, rejected products, missing items and sync problems step by step in 2027.",
+  "category": "Shopify",
+  "date": "2027-01-02",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Your products look perfect in Shopify, but on Facebook and Instagram they are missing, rejected, or showing the wrong price. This is one of the most frustrating Shopify problems because the fault can sit in three places at once: your Shopify product data, the Facebook & Instagram sales channel, or Meta Commerce Manager. The good news is that most catalog errors follow a pattern. Work through the checks below in order and you will usually find the cause without disconnecting everything and starting again."
+   },
+   {
+    "type": "h2",
+    "text": "🔍 1. Find Where the Error Actually Lives"
+   },
+   {
+    "type": "p",
+    "text": "Do not guess. In Shopify, open Sales channels, then Facebook & Instagram, and read the status messages shown there first. Then open Meta Commerce Manager, select your catalog, and check the diagnostics or issues section for the same products."
+   },
+   {
+    "type": "p",
+    "text": "If Shopify shows an error but Commerce Manager does not, the problem is usually product data or channel settings. If Commerce Manager shows rejected items, read the exact rejection reason for one product before changing anything. One clear error message is worth more than an hour of random edits. Write down the affected product names and the message, so you can confirm later that your fix worked."
+   },
+   {
+    "type": "h2",
+    "text": "🏪 2. Check the Basics: Page, Account and Permissions"
+   },
+   {
+    "type": "p",
+    "text": "Many \"catalog\" problems are really permission problems. Confirm that the Facebook Page connected in Shopify is the Page you actually use, that the Instagram account is a professional account linked to that Page, and that the person connecting everything has full admin access to the Page, the ad account and the Business Manager that owns the catalog."
+   },
+   {
+    "type": "p",
+    "text": "If a former staff member or agency connected the channel, their access may have been removed and the sync can silently stop. Reconnecting with your own admin account, carefully, often clears errors that look like product faults. Only reconnect once you have noted your current settings, and never connect a second catalog for the same store unless you understand which one your shop uses."
+   },
+   {
+    "type": "h2",
+    "text": "📦 3. Make Products Eligible for the Channel"
+   },
+   {
+    "type": "p",
+    "text": "A product cannot appear in your Facebook or Instagram Shop if it is not available to that sales channel. Open a missing product in Shopify and check that its status is Active, that it is included in the Facebook & Instagram channel, and that it has a price, an image and enough inventory information to sell."
+   },
+   {
+    "type": "p",
+    "text": "Draft and archived products will not sync. Products with no image, a zero or missing price, or a title stuffed with promotional claims are commonly rejected or limited. Also check that the product is not excluded by a market or location setting if you sell to specific countries. Fix one product completely, wait for it to sync, and use it as your template for the rest."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 4. Fix Titles, Descriptions and Images"
+   },
+   {
+    "type": "p",
+    "text": "Meta reviews product data more strictly than many store owners expect. Titles should name the product plainly, without excessive capital letters, emojis, discount shouting or claims such as \"best in the world\". Descriptions should describe the product itself, not repeat shipping offers or contact details."
+   },
+   {
+    "type": "p",
+    "text": "Images must show the actual product clearly. Avoid heavy text overlays, before-and-after style images, borders that look like buttons, and images that do not match the variant being sold. If a whole group of products was rejected together, compare them: they usually share the same title pattern, image style or missing field. Our guide to [Shopify product images](/blog/shopify-product-images) covers sizes and alt text that also help here."
+   },
+   {
+    "type": "h2",
+    "text": "💲 5. Check Price, Currency and Availability Mismatches"
+   },
+   {
+    "type": "p",
+    "text": "If Facebook shows a different price from your store, check for a sale price that ended in Shopify but not in the catalog, a compare-at price being read as the selling price, or a currency conversion difference for your market. The catalog price should match the price a customer pays on the product page."
+   },
+   {
+    "type": "p",
+    "text": "Availability errors are just as common. If inventory tracking is on and stock is zero, the item may show as out of stock even though you planned to keep selling it. Decide deliberately: either keep stock accurate, or allow overselling where that is genuinely safe for your business. For the inventory side, see [Shopify collections that sell](/blog/shopify-collections-that-sell) for organising ranges, and keep variant stock tidy so the feed stays believable."
+   },
+   {
+    "type": "h2",
+    "text": "🧩 6. Variants: The Silent Catalog Killer"
+   },
+   {
+    "type": "p",
+    "text": "Variant problems cause a large share of catalog errors. Each variant needs its own clear option values, price and, ideally, its own image and SKU. Duplicate SKUs, missing size or colour values, and variants that share one image for very different options all create confusion in the feed."
+   },
+   {
+    "type": "p",
+    "text": "If only some variants are rejected, open the product and compare the rejected variant with an approved one line by line. The difference is usually small: a missing barcode, an empty option, or a price of zero on one size. Clean variant structure also improves your product page conversion, as explained in [Shopify product page not converting](/blog/shopify-product-page-not-converting)."
+   },
+   {
+    "type": "h2",
+    "text": "🌍 7. Domains, Policies and Shop Eligibility"
+   },
+   {
+    "type": "p",
+    "text": "Your shop can be limited if Meta cannot verify your domain, if your store policies are missing, or if your business details are incomplete. Check that your primary domain is verified where required, and that shipping, returns and privacy information is published on your store and easy to find."
+   },
+   {
+    "type": "p",
+    "text": "Also confirm your products are allowed to be sold on Meta platforms. Restricted categories, misleading health or income claims, and products that look like replicas of branded goods can be rejected regardless of how clean the feed is. If a rejection mentions policy, fix the product itself rather than resubmitting the same data and hoping."
+   },
+   {
+    "type": "h2",
+    "text": "🔄 8. Force a Clean Re-Sync the Right Way"
+   },
+   {
+    "type": "p",
+    "text": "After fixing product data, give the sync time before making more changes. Small catalogs update quickly; large ones can take longer, and repeated edits during a sync make diagnosis harder."
+   },
+   {
+    "type": "p",
+    "text": "If a corrected product still shows the old error after a reasonable wait, make one small, real change to the product in Shopify, such as editing the description slightly, and save it. That encourages the channel to send fresh data. Avoid deleting and recreating products to solve feed errors: you lose URLs, reviews and history, and the new product often inherits the same data problem. If the whole catalog is stuck, check the channel status messages again before disconnecting anything."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 9. Test Like a Customer"
+   },
+   {
+    "type": "p",
+    "text": "Once diagnostics look clean, test the shop as a customer would. Open your Facebook Page shop and Instagram profile, tap a product, confirm the price and variant match your store, and continue to checkout. Check on mobile, where most social shoppers buy."
+   },
+   {
+    "type": "p",
+    "text": "If the product opens the wrong variant or an old price, the catalog data is still stale. If checkout fails, the problem may be payments or shipping rather than the catalog; work through [Shopify checkout and store problems](/blog/shopify-website-problems-and-fixes) and [Shopify shipping settings](/blog/shopify-shipping-settings) next."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 10. Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Read the exact error in Shopify and in Commerce Manager before editing.",
+     "Confirm Page, Instagram account, Business Manager and admin permissions.",
+     "Missing products are Active and included in the Facebook & Instagram channel.",
+     "Titles plain, descriptions accurate, images clean and matching the variant.",
+     "Price, currency and availability match the live product page.",
+     "Every variant has clear options, its own price and a unique SKU.",
+     "Domain verified; shipping, returns and privacy policies published.",
+     "Fix one product, let it sync, then apply the same fix to the group.",
+     "Test the shop on mobile through to checkout."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 11. Get Your Social Shop Selling Again"
+   },
+   {
+    "type": "p",
+    "text": "Catalog errors feel mysterious, but they are almost always data, permission or policy issues with a specific message attached. Read the message, fix the source in Shopify, and let the sync do its work. If your catalog is large or errors keep returning, explore our [services](/services) for hands-on help, or join our [online classes](/online-classes) to learn product uploading and store management step by step. Your next customer may be scrolling Instagram right now — make sure your products are there to meet them."
+   }
+  ]
+ },
+ {
+  "slug": "woocommerce-meta-pixel-catalog-feed-errors",
+  "title": "WooCommerce Meta Pixel and Catalog Feed Errors? How to Fix Them (2027)",
+  "description": "WooCommerce Meta Pixel or catalog feed errors? Fix missing events, duplicate tracking, rejected products and price mismatches step by step today.",
+  "category": "WooCommerce",
+  "date": "2027-01-02",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "You installed a Meta plugin, connected your catalog, and now Ads Manager shows missing events, duplicated purchases, or products rejected for reasons that make no sense. WooCommerce gives you more control than hosted platforms, which also means more ways for tracking and feeds to break: theme changes, caching, consent plugins and duplicate code all interfere. This guide separates the two systems — the Meta Pixel that tracks visitors, and the catalog feed that lists your products — and fixes each one methodically."
+   },
+   {
+    "type": "h2",
+    "text": "🧭 1. Separate Pixel Problems From Feed Problems"
+   },
+   {
+    "type": "p",
+    "text": "First decide which system is actually broken. Pixel problems look like this: events missing in Events Manager, purchases counted twice, or values that do not match order totals. Feed problems look different: products missing or rejected in Commerce Manager, wrong prices in ads, or items stuck as out of stock."
+   },
+   {
+    "type": "p",
+    "text": "Fixing the feed will not repair tracking, and reinstalling the pixel will not approve rejected products. Note the exact error, the product or event involved, and when it started. If the problem began right after a plugin update, theme change or new caching setting, that timing is your biggest clue."
+   },
+   {
+    "type": "h2",
+    "text": "🔌 2. Use One Official Connection, Not Three"
+   },
+   {
+    "type": "p",
+    "text": "The most common WooCommerce tracking fault is duplication: a Meta plugin adding the pixel, a tag manager adding it again, and an old code snippet pasted into the theme years ago. Every duplicate inflates your data and confuses optimisation."
+   },
+   {
+    "type": "p",
+    "text": "Choose one method to install the pixel — ideally the official Meta plugin for WooCommerce, which also handles catalog sync — and remove the others. Search your theme settings, header/footer code plugins and tag manager for stray pixel code. After removing duplicates, clear your cache and test again before judging the result. The same one-tool discipline applies to SEO plugins, as covered in our [WooCommerce SEO guide](/blog/woocommerce-seo-guide)."
+   },
+   {
+    "type": "h2",
+    "text": "🧪 3. Test Events the Right Way"
+   },
+   {
+    "type": "p",
+    "text": "Use Meta Events Manager's test tools and browse your own store like a customer: view a product, add it to the cart, start checkout and place a test order if possible. You should see the standard events fire once each, with the correct product IDs, currency and value."
+   },
+   {
+    "type": "p",
+    "text": "If events fire on your computer but not for real customers, suspect consent settings or ad blockers rather than broken code. If no events fire at all, check that the pixel ID in your plugin matches the dataset in Events Manager — connecting the wrong pixel is surprisingly common when agencies have worked on a store. Also confirm the plugin is connected to the correct Facebook Page, catalog and ad account."
+   },
+   {
+    "type": "h2",
+    "text": "🛡️ 4. Consent, Caching and Speed Plugins"
+   },
+   {
+    "type": "p",
+    "text": "Privacy and consent plugins can block the pixel until a visitor accepts cookies. That may be legally necessary where you sell, but make sure the consent tool is configured to release marketing tags after acceptance, not block them forever."
+   },
+   {
+    "type": "p",
+    "text": "Caching and optimisation plugins cause a different class of error: deferred or combined JavaScript can delay the pixel so short visits never register, and aggressive page caching can serve one visitor's page state to another. If events are intermittent, temporarily exclude the pixel script from delay/combine features and retest. Our guide to [WooCommerce website slow](/blog/woocommerce-website-slow) explains how to speed up a store without breaking tracking."
+   },
+   {
+    "type": "h2",
+    "text": "📦 5. Feed Basics: What Meta Needs for Every Product"
+   },
+   {
+    "type": "p",
+    "text": "A healthy catalog feed sends, for every product: a stable ID, a clear title, an accurate description, a link to the product page, a good image, the current price, availability, and condition where relevant. Variable products should send each variation properly, with its own price, stock status and image."
+   },
+   {
+    "type": "p",
+    "text": "In WooCommerce, check the products Meta rejected and look for the usual gaps: no featured image, missing price, empty short description, or a product set to draft or private. Products excluded from the catalog by visibility settings will not appear no matter how often you resync. Fix the product data at the source; editing only inside Commerce Manager is overwritten by the next sync."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 6. Rejected Products: Read the Reason, Fix the Group"
+   },
+   {
+    "type": "p",
+    "text": "Commerce Manager groups rejections by reason. Read one full message before acting. Typical causes include titles with excessive capitals or promotional claims, images with heavy text or borders, prices that do not match the landing page, and products in restricted categories or making claims Meta does not allow."
+   },
+   {
+    "type": "p",
+    "text": "When dozens of products share one rejection, they almost always share one data pattern from a bulk upload: the same title template, image style or missing field. Fix the pattern in WooCommerce, ideally in bulk with a clean spreadsheet, then resync. Our [WooCommerce product import errors](/blog/woocommerce-product-import-errors) guide covers cleaning product data before upload so these errors stop recurring."
+   },
+   {
+    "type": "h2",
+    "text": "💲 7. Price and Stock Mismatches"
+   },
+   {
+    "type": "p",
+    "text": "If ads show a lower price than your product page, check sale prices that have expired, tax display settings, and currency conversion if you sell in multiple currencies. Meta compares the feed price with the landing page; a mismatch can limit or reject the item."
+   },
+   {
+    "type": "p",
+    "text": "Stock mismatches work the same way. If WooCommerce says out of stock but your feed says available, customers click through to disappointment and Meta may penalise the catalog. Decide how backorders should be presented, keep stock quantities honest, and make sure the feed refreshes after large stock changes. Accurate data also protects your conversion rate, as discussed in [WooCommerce checkout not working](/blog/woocommerce-checkout-not-working) when buyers reach the final step."
+   },
+   {
+    "type": "h2",
+    "text": "🔄 8. Sync Timing and Stuck Catalogs"
+   },
+   {
+    "type": "p",
+    "text": "Catalog sync is not instant. After fixing products, allow time for the next sync and check the feed's last update time in Commerce Manager before making more changes. Editing products repeatedly during a sync makes it impossible to tell which change worked."
+   },
+   {
+    "type": "p",
+    "text": "If the catalog has not updated for an unusually long time, check that scheduled actions are running in WordPress, that the Meta plugin connection is still authorised, and that no security plugin is blocking outgoing requests. A broken WordPress cron quietly stops many WooCommerce automations, including feeds and emails. Fixing the scheduler often revives several \"separate\" problems at once."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 9. Match Pixel IDs With Catalog IDs"
+   },
+   {
+    "type": "p",
+    "text": "For dynamic ads to work, the product IDs sent by the pixel must match the IDs in your catalog. If your pixel sends variation IDs while the catalog lists parent products, or the reverse, Meta cannot match viewed products to catalog items and retargeting quietly fails."
+   },
+   {
+    "type": "p",
+    "text": "Test a variable product: view it, add a specific variation to the cart, and compare the ID in the event with the ID in Commerce Manager. If they differ, adjust the plugin settings so both systems use the same ID format, then retest. This single check solves many \"ads show the wrong product\" complaints."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 10. Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Decide first: pixel tracking problem or catalog feed problem?",
+     "Only one pixel installation; remove theme/tag-manager duplicates.",
+     "Pixel ID, Page, catalog and ad account all match in the plugin.",
+     "Test view, add-to-cart, checkout and purchase events firing once.",
+     "Consent tool releases marketing tags after acceptance.",
+     "Cache/optimisation plugins do not delay or break the pixel.",
+     "Every product has image, price, description and correct visibility.",
+     "Rejection reasons read and fixed at the source in WooCommerce.",
+     "Feed price and stock match the live product page.",
+     "Pixel product IDs match catalog IDs, including variations."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 11. Fix the Data, Then Scale the Ads"
+   },
+   {
+    "type": "p",
+    "text": "Meta ads amplify whatever data you feed them — clean data scales, broken data wastes budget. Spend an hour on the checks above before increasing spend. If your catalog is large or tracking keeps breaking after updates, explore our [services](/services) for hands-on WooCommerce help, grab a free guide from [Free Downloads](/downloads), or join our [online classes](/online-classes) to learn store management properly. Accurate tracking is not a technical luxury; it is how you know which ads actually make money."
+   }
+  ]
+ },
+ {
+  "slug": "clean-messy-excel-data",
+  "title": "Clean Messy Excel Data: Remove Extra Spaces, Blank Rows and Errors (2027)",
+  "description": "Clean messy Excel data fast: remove extra spaces, blank rows, duplicates and errors with TRIM, CLEAN and simple formulas, step by step with examples.",
+  "category": "Excel",
+  "date": "2027-01-02",
+  "readMinutes": 6,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A product list from a supplier, a customer export from a website, or an old stock sheet from a colleague — messy Excel data wastes hours and breaks uploads, formulas and reports. Extra spaces make VLOOKUP fail, blank rows break sorting, and numbers stored as text refuse to add up. This guide shows a safe cleaning routine in the right order, with formulas you can copy. Always work on a copy of the file first, so the original stays untouched if anything goes wrong."
+   },
+   {
+    "type": "h2",
+    "text": "🛡️ 1. Start With a Copy and a Quick Inspection"
+   },
+   {
+    "type": "p",
+    "text": "Save a copy of the workbook with a clear name, then look at the data before changing it. Turn on filters, check how many rows you have, and note which columns matter. Press Ctrl+End to jump to the last used cell; if it lands far below your real data, stray formatting or values are hiding in empty-looking rows."
+   },
+   {
+    "type": "p",
+    "text": "Decide what \"clean\" means for this sheet: consistent names, real numbers, no duplicates, no blank rows inside the table. Cleaning without a target leads to deleting things you later need. If the file will be uploaded to a store, our guide to [clean a product list in Excel](/blog/clean-product-list-in-excel) shows the upload-specific checks."
+   },
+   {
+    "type": "h2",
+    "text": "✂️ 2. Remove Extra Spaces With TRIM"
+   },
+   {
+    "type": "p",
+    "text": "Extra spaces are invisible troublemakers. \"Blue Shoes \" with a trailing space does not match \"Blue Shoes\" in a lookup, which is a classic cause of [VLOOKUP not working](/blog/vlookup-not-working). The TRIM function removes leading and trailing spaces and reduces repeated spaces between words to one."
+   },
+   {
+    "type": "p",
+    "text": "If the messy name is in A2, put this in a helper column:"
+   },
+   {
+    "type": "p",
+    "text": "=TRIM(A2)"
+   },
+   {
+    "type": "p",
+    "text": "Copy it down, check the results, then copy the helper column and Paste Special, Values, over the original column. Delete the helper column afterwards. For product titles built from parts, combine cleaning with joining, as shown in our [TEXTJOIN guide](/blog/textjoin-excel)."
+   },
+   {
+    "type": "h2",
+    "text": "🧹 3. Remove Hidden Characters With CLEAN"
+   },
+   {
+    "type": "p",
+    "text": "Data copied from websites and PDFs often contains non-printing characters that TRIM cannot remove. The CLEAN function strips those characters. Combine both for stubborn text:"
+   },
+   {
+    "type": "p",
+    "text": "=TRIM(CLEAN(A2))"
+   },
+   {
+    "type": "p",
+    "text": "This pairing fixes most \"looks identical but does not match\" problems. If a value still refuses to match after TRIM and CLEAN, check for non-breaking spaces from web pages. You can replace them with a normal space using SUBSTITUTE with CHAR(160):"
+   },
+   {
+    "type": "p",
+    "text": "=TRIM(SUBSTITUTE(A2,CHAR(160),\" \"))"
+   },
+   {
+    "type": "p",
+    "text": "Test on a few rows first and compare lengths with =LEN(A2) before and after, so you can see exactly what was removed."
+   },
+   {
+    "type": "h2",
+    "text": "🕳️ 4. Delete Blank Rows Safely"
+   },
+   {
+    "type": "p",
+    "text": "Blank rows inside a table break sorting, filtering and PivotTables. To remove them, select the table range, press F5, choose Special, then Blanks. This selects empty cells — but be careful: it selects blank cells, not only fully blank rows, so deleting can shift data wrongly if some rows have gaps."
+   },
+   {
+    "type": "p",
+    "text": "A safer method for fully blank rows: add a helper column counting filled cells in each row. For data in A2:F2, use:"
+   },
+   {
+    "type": "p",
+    "text": "=COUNTA(A2:F2)"
+   },
+   {
+    "type": "p",
+    "text": "Filter the helper column for 0, delete those visible rows, then remove the filter and helper column. This guarantees you only delete rows that are completely empty."
+   },
+   {
+    "type": "h2",
+    "text": "🔢 5. Turn Text Numbers Into Real Numbers"
+   },
+   {
+    "type": "p",
+    "text": "Numbers stored as text align left, show a green triangle, and are ignored by SUM. They arrive from CSV imports and supplier files constantly, as explained in [Excel CSV import messing up dates and numbers](/blog/excel-csv-import-dates-numbers)."
+   },
+   {
+    "type": "p",
+    "text": "To convert a column, select it, then use Data, Text to Columns, and simply click Finish — Excel re-reads the values as numbers. Or use a formula in a helper column:"
+   },
+   {
+    "type": "p",
+    "text": "=VALUE(A2)"
+   },
+   {
+    "type": "p",
+    "text": "VALUE fails on text that contains currency symbols or commas in some settings, so clean those first if needed. After converting, test with =SUM on the column and compare with a rough manual total. Also watch for leading zeros in SKUs and phone numbers: those must stay as text, or the zeros disappear."
+   },
+   {
+    "type": "h2",
+    "text": "🔁 6. Remove Duplicates Without Losing the Wrong Row"
+   },
+   {
+    "type": "p",
+    "text": "Before removing duplicates, sort the data so the row you want to keep appears first, for example the most recent order or the row with complete details. Then select the range, go to Data, Remove Duplicates, and tick only the columns that define a duplicate, such as SKU or email address."
+   },
+   {
+    "type": "p",
+    "text": "Excel keeps the first occurrence and deletes the rest, and it tells you how many were removed. Write that number down and sanity-check it. If you only want to find duplicates without deleting, use COUNTIF in a helper column:"
+   },
+   {
+    "type": "p",
+    "text": "=COUNTIF($A$2:$A$100,A2)"
+   },
+   {
+    "type": "p",
+    "text": "Values above 1 are duplicates. For a fuller walkthrough, see [remove duplicates in Excel](/blog/remove-duplicates-in-excel)."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 7. Handle Errors Without Hiding Real Problems"
+   },
+   {
+    "type": "p",
+    "text": "Error values such as #N/A, #VALUE! and #REF! break totals and look unprofessional in reports. First understand them — our [Excel errors explained](/blog/excel-errors-explained) guide covers each one — then wrap formulas so expected errors display cleanly. For a lookup that may not find a match:"
+   },
+   {
+    "type": "p",
+    "text": "=IFNA(VLOOKUP(A2,$D$2:$E$50,2,FALSE),\"Not found\")"
+   },
+   {
+    "type": "p",
+    "text": "IFNA only catches #N/A, which is safer than IFERROR catching everything, because real mistakes stay visible. Never blanket-wrap a whole sheet in IFERROR to make it look tidy; you will hide the very problems cleaning is meant to find."
+   },
+   {
+    "type": "h2",
+    "text": "🔤 8. Standardise Capitalisation and Formats"
+   },
+   {
+    "type": "p",
+    "text": "Inconsistent capitalisation (\"blue shoes\", \"BLUE SHOES\", \"Blue Shoes\") looks messy and can split categories in reports. Use PROPER for names and titles, UPPER for codes, and LOWER for email addresses:"
+   },
+   {
+    "type": "p",
+    "text": "=PROPER(A2)"
+   },
+   {
+    "type": "p",
+    "text": "Be careful: PROPER turns \"McDonald\" into \"Mcdonald\" and capitalises after apostrophes, so review brand names afterwards. For dates, make sure every cell is a real date, not text, and apply one consistent date format to the whole column. Mixed date formats are a silent cause of wrong sorting and wrong monthly reports."
+   },
+   {
+    "type": "h2",
+    "text": "📋 9. Split and Merge Columns Cleanly"
+   },
+   {
+    "type": "p",
+    "text": "Messy data often crams several facts into one cell, such as \"Blue Shoes, Size 42, SKU-1001\". Use Data, Text to Columns with the right delimiter to split it, as covered in [Text to Columns in Excel](/blog/text-to-columns-excel). In the opposite direction, TEXTJOIN merges cleaned parts into one tidy title or address line."
+   },
+   {
+    "type": "p",
+    "text": "After splitting, re-run TRIM on the new columns, because split pieces often carry leading spaces. Small habits like this prevent the next round of lookup failures."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 10. Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Work on a copy; keep the original file untouched.",
+     "Inspect row count and last used cell before editing.",
+     "TRIM names and titles; add CLEAN for web-copied data.",
+     "Replace CHAR(160) non-breaking spaces where matches still fail.",
+     "Delete only fully blank rows using a COUNTA helper.",
+     "Convert text numbers to real numbers; protect leading zeros.",
+     "Sort first, then Remove Duplicates on the right columns.",
+     "Use IFNA for expected lookup misses, not blanket IFERROR.",
+     "Standardise capitalisation and date formats.",
+     "Split crammed cells, then TRIM the pieces again."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 11. Clean Once, Reuse the Routine"
+   },
+   {
+    "type": "p",
+    "text": "Messy data is not a one-time problem; every supplier file and export brings it back. Save your cleaned structure as a template and reuse the same routine each time, and cleaning takes minutes instead of hours. For ready-made guides, visit [Free Downloads](/downloads), or join our [online classes](/online-classes) to learn Excel step by step with real examples. Clean data is the foundation of every accurate report, upload and business decision."
+   }
+  ]
+ },
+ {
+  "slug": "ai-seo-tools",
+  "title": "AI SEO Tools in 2027: Keywords, Meta Titles and Internal Links",
+  "description": "AI SEO tools in 2027 explained honestly: keyword ideas, meta titles and internal links with AI, plus the limits you must check yourself before publishing.",
+  "category": "AI",
+  "date": "2027-01-02",
+  "readMinutes": 7,
+  "blocks": [
+   {
+    "type": "p",
+    "text": "AI can speed up SEO work dramatically — brainstorming keywords, drafting meta titles, spotting internal-link opportunities — but it cannot guarantee rankings, and it confidently invents search volumes, competitor data and even URLs. The winners in 2027 are not the people who publish the most AI text; they are the people who use AI for the repetitive parts and keep human judgement for accuracy and strategy. This guide shows a practical workflow for keywords, meta titles and internal links, and where you must verify everything yourself."
+   },
+   {
+    "type": "h2",
+    "text": "🧭 1. What AI SEO Tools Actually Do Well"
+   },
+   {
+    "type": "p",
+    "text": "Think of AI as a fast assistant, not an oracle. It is genuinely good at expanding a seed keyword into related phrases, grouping keywords by intent, rewriting a title in several styles, summarising a competitor page you provide, and suggesting which of your existing pages could link to a new post."
+   },
+   {
+    "type": "p",
+    "text": "It is weak at facts it cannot see: real search volume, current rankings, live competitor pages and your own analytics. Any number an AI tool shows you without a data source behind it is an estimate at best. Treat AI output as a draft to verify in Google Search Console and your analytics, the same honest approach we recommend in our [AI blog writing workflow](/blog/ai-blog-writing)."
+   },
+   {
+    "type": "h2",
+    "text": "🔑 2. Keyword Research With AI, Verified by Data"
+   },
+   {
+    "type": "p",
+    "text": "Start with one seed topic, such as \"shopify shipping\", and ask the AI for related questions, comparisons, problem phrases and beginner variations. You will get a long list in seconds. Then sort that list by search intent: people learning, people comparing, and people ready to buy need different pages."
+   },
+   {
+    "type": "p",
+    "text": "Now verify. Check which queries already bring impressions to your site in Google Search Console, and use a keyword tool with real data if you have one. AI suggestions with no impressions and no data behind them are guesses. Keep the phrases that match what your customers actually ask, and delete the rest. One page should target one main intent; stuffing five intents into one post ranks for none of them. Our [Shopify SEO guide](/blog/shopify-seo-guide) shows how to apply this to product pages."
+   },
+   {
+    "type": "h2",
+    "text": "🎯 3. Map Keywords to Pages Before Writing"
+   },
+   {
+    "type": "p",
+    "text": "Before writing anything, list your existing pages and the keyword each one targets. AI can help draft this map from your page titles, but you must check it against reality. Cannibalisation — two of your own pages competing for the same search — is a common reason good posts never rank."
+   },
+   {
+    "type": "p",
+    "text": "When you plan a new post, ask: does an existing page already answer this intent? If yes, improve that page instead of publishing a rival. If no, the new post has a clear job. This simple map, reviewed monthly, is worth more than any single AI tool subscription."
+   },
+   {
+    "type": "h2",
+    "text": "🏷️ 4. Meta Titles and Descriptions in Minutes"
+   },
+   {
+    "type": "p",
+    "text": "AI is excellent at generating title variations. Give it the page topic, the main keyword, the audience and a character limit, and ask for ten options in different styles: how-to, number list, question and benefit-led. Then choose and edit like an editor, not a fan."
+   },
+   {
+    "type": "p",
+    "text": "Check every title for honesty: does the page actually deliver what the title promises? Avoid clickbait that earns a click and an instant bounce. Keep the main keyword near the front where it reads naturally, write for humans first, and make sure the description adds information instead of repeating the title. Never let AI invent prices, ratings, discounts or results in your meta text."
+   },
+   {
+    "type": "h2",
+    "text": "🔗 5. Internal Links: AI Suggests, You Decide"
+   },
+   {
+    "type": "p",
+    "text": "Internal links help readers and search engines find your best pages. AI can scan a draft and suggest where links to your existing posts would fit, if you give it your list of URLs and titles. That saves real time on a large blog."
+   },
+   {
+    "type": "p",
+    "text": "But verify every suggested link: AI invents plausible-looking URLs that do not exist, and links to pages that do not match the anchor text. Click each link before publishing, use descriptive anchor text that tells the reader what they will find, and link to genuinely related content rather than forcing links into every paragraph. A few relevant links beat twenty random ones."
+   },
+   {
+    "type": "h2",
+    "text": "📝 6. Content Briefs and Outlines"
+   },
+   {
+    "type": "p",
+    "text": "Ask AI to turn a target keyword into a brief: the search intent, questions the page must answer, sections to include, and examples to add from your own experience. Compare the brief with the pages currently ranking, which you should open and read yourself."
+   },
+   {
+    "type": "p",
+    "text": "Your advantage over every AI-generated competitor is real experience: screenshots, mistakes you fixed, prices you checked, steps you actually performed. Add those. A page that copies the average of the internet adds nothing; a page with your tested process earns links and trust. For WooCommerce stores, the same principle applies in our [WooCommerce SEO guide](/blog/woocommerce-seo-guide)."
+   },
+   {
+    "type": "h2",
+    "text": "🛠️ 7. Choosing Tools Without Wasting Money"
+   },
+   {
+    "type": "p",
+    "text": "You do not need a stack of subscriptions to start. A general AI assistant for brainstorming and rewriting, Google Search Console for real query data, and your site's own analytics cover most small-site SEO. Dedicated SEO platforms add keyword databases, rank tracking and site audits, which become valuable as a site grows."
+   },
+   {
+    "type": "p",
+    "text": "Before paying for any tool, check its current pricing and limits on the official site, because plans change and free tiers are often trials or heavily limited. Never trust a blog post's price list, including this one — verify at the source. Also be sceptical of tools promising guaranteed rankings or automated backlinks; those claims are a red flag, not a feature."
+   },
+   {
+    "type": "h2",
+    "text": "⚠️ 8. The Limits You Must Respect"
+   },
+   {
+    "type": "p",
+    "text": "AI hallucinates facts, statistics, quotes and citations. Fact-check every claim, number and named feature before publishing, especially anything about prices, policies or other companies. AI also writes in a recognisable average voice; edit for your own examples and tone so readers have a reason to choose you."
+   },
+   {
+    "type": "p",
+    "text": "Do not publish AI text at scale without review. Thin, duplicated pages can drag down a whole site's quality signals, and fixing that later costs more than writing fewer, better posts. The honest workflow in [AI for students](/blog/ai-for-students) applies here too: AI helps you learn and draft, but the work and the responsibility stay yours."
+   },
+   {
+    "type": "h2",
+    "text": "📊 9. Measure, Then Improve"
+   },
+   {
+    "type": "p",
+    "text": "After publishing, watch Search Console for impressions and clicks on the target query. If a page gets impressions but few clicks, improve the title and description. If it gets clicks but readers leave instantly, the content does not match the intent. If it gets neither, the keyword may be wrong or the page needs internal links from stronger pages."
+   },
+   {
+    "type": "p",
+    "text": "Review your top pages every month and update facts, screenshots and examples. AI can help you spot what is outdated, but the update itself needs your knowledge. SEO is a compounding habit, not a one-time AI generation."
+   },
+   {
+    "type": "h2",
+    "text": "✅ 10. Quick Checklist"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Use AI for ideas and drafts; verify facts and numbers yourself.",
+     "Expand seed keywords with AI, then check real data in Search Console.",
+     "One page, one main search intent; map keywords before writing.",
+     "Generate title options with AI; edit for honesty and clarity.",
+     "AI suggests internal links; you click and verify every URL.",
+     "Add your own experience, examples and screenshots to every post.",
+     "Check current tool pricing and free limits on official sites.",
+     "Never publish unreviewed AI text at scale.",
+     "Measure impressions and clicks monthly; improve titles and content."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "🚀 11. Start With One Page This Week"
+   },
+   {
+    "type": "p",
+    "text": "Pick one important page, run the keyword, title and internal-link workflow above, and publish the improvement. Then measure for a few weeks before scaling the process. If you want help ranking your store, explore our [services](/services), download a free guide from [Free Downloads](/downloads), or join our [online classes](/online-classes) to learn SEO and AI tools step by step. AI makes SEO faster; your judgement makes it work."
+   }
+  ]
+ },
 {
   "slug": "shopify-email-marketing",
   "title": "Shopify Email Marketing in 2027: Recover Sales Without Running Ads",
